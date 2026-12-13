@@ -1,1 +1,14 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtYnVpbGQtdGhlLWxldmVyDQpkZXNjcmlwdGlvbjogIkFwcGx5IHRvIGFueSBub24tdHJpdmlhbCB3b3JrLCBub3QganVzdCBidWxrIHdvcms6IGVkaXRzLCBtaWdyYXRpb25zLCBhbmFseXNlcywgY2hlY2tzLiBCdWlsZCB0aGUgdG9vbCB0aGF0IGRvZXMgaXQgb3IgcHJvdmVzIGl0IChjb2RlbW9kLCBzY3JpcHQsIGdlbmVyYXRvciwgb3IgYSBza2lsbCB5b3VyIHN1YmFnZW50cyBmb2xsb3cpIGluc3RlYWQgb2Ygd29ya2luZyBieSBoYW5kLiBUaGUgdG9vbCBpcyB0aGUgYXJ0aWZhY3QgYSByZXZpZXdlciBjYW4gcmVydW4uIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBCdWlsZCB0aGUgTGV2ZXINCg0KV2hlbiB0aGUgd29yayBpc24ndCB0cml2aWFsLCBidWlsZCB0aGUgdG9vbCB0aGF0IGRvZXMgaXQgKGEgY29kZW1vZCwgc2NyaXB0LCBnZW5lcmF0b3IsIG9yIHJlcnVubmFibGUgY2hlY2spIGluc3RlYWQgb2YgZG9pbmcgaXQgYnkgaGFuZC4gVGhlIGJhciBpcyB0cml2aWFsaXR5LCBub3QgcmVwZXRpdGlvbi4gU2tpcCB0aGUgdG9vbCBvbmx5IGZvciBhIGNvdXBsZSBvZiBvYnZpb3VzIGVkaXRzLg0KDQotIERvIHRoZSBmaXJzdCB1bml0IGJ5IGhhbmQsIHRoZW4gYnVpbGQgdGhlIHRvb2wgYW5kIHByb3ZlIGl0IGJ5IHJlcnVubmluZyBpdCBvbiB0aGF0IHVuaXQuIE1ha2UgaXQgc2FmZSB0byByZXJ1bi4NCi0gQSBkZXRlcm1pbmlzdGljIHRvb2wgYmVhdHMgZmFuLW91dC4gV2hlbiB5b3UgZG8gZmFuIG91dCwgd3JpdGUgdGhlIHJlY2lwZSwgdGhlIHZlcmlmaWNhdGlvbiBjb250cmFjdCwgYW5kIHRoZSBmZW5jZXMgYXMgb25lIHNraWxsIHRoZSBkZWxlZ2F0ZXMgcmVhZCBhbmQgY2Fubm90IGVkaXQuDQotIEFwcGx5aW5nIHRoaXMgcHJvZHVjZXMgYSBmaWxlLiBObyBzY3JpcHQsIGNvZGVtb2QsIGdlbmVyYXRvciwgb3IgZGVsZWdhdGUgc2tpbGwgaW4gdGhlIGRpZmYgbWVhbnMgeW91IGRpZG4ndCBhcHBseSBpdC4gQ29tbWl0IGl0IHdoZW4gdGhlIHdvcmsgb3V0bGl2ZXMgdGhlIHNlc3Npb24uDQotIEJ1aWxkIHRoZSBzbWFsbGVzdCBzY3JpcHQgdGhhdCBkb2VzIG9yIHByb3ZlcyB0aGUgam9iLCBuZXZlciBhIGZyYW1ld29yay4NCg==
+---
+name: principle-build-the-lever
+description: "Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script, generator, or a skill your subagents follow) instead of working by hand. The tool is the artifact a reviewer can rerun."
+disable-model-invocation: true
+---
+
+# Build the Lever
+
+When the work isn't trivial, build the tool that does it (a codemod, script, generator, or rerunnable check) instead of doing it by hand. The bar is triviality, not repetition. Skip the tool only for a couple of obvious edits.
+
+- Do the first unit by hand, then build the tool and prove it by rerunning it on that unit. Make it safe to rerun.
+- A deterministic tool beats fan-out. When you do fan out, write the recipe, the verification contract, and the fences as one skill the delegates read and cannot edit.
+- Applying this produces a file. No script, codemod, generator, or delegate skill in the diff means you didn't apply it. Commit it when the work outlives the session.
+- Build the smallest script that does or proves the job, never a framework.

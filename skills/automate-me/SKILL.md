@@ -1,1 +1,112 @@
-LS0tDQpuYW1lOiBhdXRvbWF0ZS1tZQ0KZGVzY3JpcHRpb246ICJVc2UgZm9yIFwiYXV0b21hdGUgbWVcIiwgXCJjcmVhdGUvdXBkYXRlL3JlZnJlc2ggbXkgLW1vZGUgc2tpbGxcIiwgXCJ0dXJuL2NhcHR1cmUgbXkgcHJlZmVyZW5jZXMgb3Igd29ya2luZyBzdHlsZSBpbnRvIGEgc2tpbGxcIiwgb3Igd2FudGluZyBhZ2VudHMgdG8gZm9sbG93IGhvdyB0aGUgdXNlciB3b3Jrcy4gRHJhZnRzIG9yIHJldmlzZXMgYSBwZXJzb25hbCAtbW9kZSBza2lsbCB2aWEgY3JlYXRlLXNraWxsICsgdW5zbG9wLCBvcHRpb25hbGx5IHB1bGxpbmcgZnJlc2ggZXZpZGVuY2UgZnJvbSByZWNlbnQgdHJhbnNjcmlwdHMuIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBBdXRvbWF0ZSBtZQ0KDQpBIGd1aWRlZCBmbG93IGZvciB0dXJuaW5nIHRoZSB1c2VyJ3Mgd29ya2luZyBjb252ZW50aW9ucyBpbnRvIGEgc2tpbGwgYWdlbnRzIHdpbGwgZm9sbG93LiBUaGUgb3V0cHV0IGlzIG9uZSBgLW1vZGVgIHNraWxsIHRhaWxvcmVkIHRvIHRoZW0gKGUuZy4gYGpheS1tb2RlYCwgYHByaXlhLW1vZGVgKS4NCg0KVGhpcyBza2lsbCBvcmNoZXN0cmF0ZXMgdGhyZWUgb3RoZXJzOiBhbiBpbmxpbmUgbWluaW5nIHBhc3MgKHNlZSBzdGVwIDEpLCB5b3VyIGhhcm5lc3MncyBza2lsbC1hdXRob3Jpbmcgc2tpbGwgKGF1dGhvcmluZyksIGFuZCB0aGUgKip1bnNsb3AqKiBza2lsbCAocHJvc2UgZGlzY2lwbGluZSkuIEl0IHNlcXVlbmNlcyB0aGVtLiBJdCBkb2Vzbid0IHJlcGxhY2UgdGhlbS4NCg0KVGhlIHNraWxsLWF1dGhvcmluZyBza2lsbCBpcyBgY3JlYXRlLXNraWxsYCBpbiBDdXJzb3IgKGJ1aWx0IGluKSBvciBBbnRocm9waWMncyBgc2tpbGwtY3JlYXRvcmAuIElmIHlvdSBoYXZlIG5laXRoZXIsIGZvbGxvdyB0aGUgQWdlbnQgU2tpbGxzIGZvcm1hdCBhdCBhZ2VudHNraWxscy5pby4gImBjcmVhdGUtc2tpbGxgIiBiZWxvdyBtZWFucyB3aGljaGV2ZXIgb2YgdGhlc2UgeW91IHVzZS4NCg0KIyMgRmxvdw0KDQojIyMgMC4gQ2hlY2sgZm9yIGFuIGV4aXN0aW5nIHNraWxsDQoNCkxvb2sgcmVjdXJzaXZlbHkgZm9yIGAqLW1vZGUvU0tJTEwubWRgIG1hdGNoaW5nIHRoZSB1c2VyJ3MgaGFuZGxlIGluIHlvdXIgaGFybmVzcydzIHNraWxsIGZvbGRlcnMuIEluIHRoZSBwcm9qZWN0OiBgLmN1cnNvci9za2lsbHMvYCAoQ3Vyc29yKSwgYC5jbGF1ZGUvc2tpbGxzL2AgKENsYXVkZSBDb2RlKSwgYC5waS9za2lsbHMvYCAoUGkpLCBvciBgLmFnZW50cy9za2lsbHMvYCAoQ29kZXgsIE9wZW5Db2RlLCBhbmQgb3RoZXJzKS4gRm9yIHRoZSB1c2VyOiBgfi8uY3Vyc29yL3NraWxscy9gLCBgfi8uY2xhdWRlL3NraWxscy9gLCBgfi8ucGkvYWdlbnQvc2tpbGxzL2AsIGB+Ly5jb2RleC9za2lsbHMvYCwgYH4vLmNvbmZpZy9vcGVuY29kZS9za2lsbHMvYCwgb3IgYH4vLmFnZW50cy9za2lsbHMvYC4gTW9kZSBza2lsbHMgY2FuIGxpdmUgaW4gYSBwZXJzb25hbCBjYXRlZ29yeSBkaXJlY3RvcnkgKGA8c2tpbGxzPi88aGFuZGxlPi9gKSwgbm90IG9ubHkgYXQgdGhlIHRvcCBsZXZlbC4gSWYgb25lIGV4aXN0cywgY29uZmlybSBpbnRlbnQgd2l0aCB5b3VyIHN0cnVjdHVyZWQtcXVlc3Rpb24gdG9vbCAoYEFza1F1ZXN0aW9uYCBpbiBDdXJzb3IsIGBBc2tVc2VyUXVlc3Rpb25gIGluIENsYXVkZSBDb2RlLCBgcXVlc3Rpb25gIGluIE9wZW5Db2RlKSB1bmxlc3MgdGhleSBhbHJlYWR5IHNhaWQgInVwZGF0ZSBteSBza2lsbCIgb3Igc2ltaWxhcjoNCg0KLSBVcGRhdGUgdGhlIGV4aXN0aW5nIHNraWxsIChkZWZhdWx0IGZvciByZXBlYXQgcnVucykNCi0gU3RhcnQgZnJlc2ggKHJhcmUsIGFzayB3aHkgYmVmb3JlIGRvaW5nIGl0KQ0KDQpVcGRhdGUgbW9kZSBjaGFuZ2VzIHRoZSByZXN0IG9mIHRoZSBmbG93Og0KLSBTdGVwIDEgbWluZXMgb25seSBoaXN0b3J5IHNpbmNlIHRoZSBza2lsbCB3YXMgbGFzdCBlZGl0ZWQgKGBnaXQgbG9nIC0xIC0tZm9ybWF0PSVjSSA8cGF0aD5gKS4NCi0gU3RlcCAyIGFza3Mgd2hhdCdzIGNoYW5nZWQgb3IgbWlzc2luZywgbm90IHdoYXQgdG8gY2FwdHVyZSBmcm9tIHplcm8uDQotIFN0ZXAgNCBlZGl0cyB0aGUgZXhpc3RpbmcgZmlsZSBpbiBwbGFjZS4gUHJlc2VydmUgc2VjdGlvbnMgdGhlIHVzZXIgaGFzbid0IGNvbnRyYWRpY3RlZC4gUmV2aXNlIG9uZXMgd2l0aCBuZXcgZXZpZGVuY2UuIEFkZCBuZXcgc2VjdGlvbnMgb25seSBmb3IgZ2VudWluZWx5IG5ldyBydWxlcy4NCg0KIyMjIDEuIE1pbmUgdGhlaXIgaGlzdG9yeQ0KDQpMb2NhdGUgdGhlIGFjdGl2ZSB3b3Jrc3BhY2UncyB0cmFuc2NyaXB0cyBiZWZvcmUgZmFubmluZyBvdXQuIFVzZSBvbmx5IHRoYXQgd29ya3NwYWNlJ3MgZGlyZWN0b3J5LiBEb24ndCBnbG9iIGFjcm9zcyBldmVyeSBwcm9qZWN0J3MgZGlyZWN0b3J5LiBUaGF0IGNyb3NzZXMgd29ya3NwYWNlIGJvdW5kYXJpZXMgYW5kIHJlYWRzIHByaXZhdGUgY2hhdHMgZnJvbSB1bnJlbGF0ZWQgcHJvamVjdHMuIFdoZXJlIHRoZXkgbGl2ZSBkZXBlbmRzIG9uIHlvdXIgaGFybmVzczoNCg0KLSAqKkN1cnNvcjoqKiB0aGUgc3lzdGVtIHByb21wdCBuYW1lcyB0aGUgd29ya3NwYWNlJ3MgYGFnZW50LXRyYW5zY3JpcHRzL2AgZGlyZWN0b3J5IHVuZGVyIGB+Ly5jdXJzb3IvcHJvamVjdHMvYC4NCi0gKipDbGF1ZGUgQ29kZToqKiBgfi8uY2xhdWRlL3Byb2plY3RzLzxzbHVnPi8qLmpzb25sYCwgd2hlcmUgYDxzbHVnPmAgaXMgdGhlIHdvcmtzcGFjZSBwYXRoIHdpdGggZXZlcnkgY2hhcmFjdGVyIHRoYXQgaXNuJ3QgYSBsZXR0ZXIgb3IgZGlnaXQgdHVybmVkIGludG8gIi0iLg0KLSAqKlBpOioqIGB+Ly5waS9hZ2VudC9zZXNzaW9ucy8tLTxzbHVnPi0tLyouanNvbmxgLCB3aGVyZSBgPHNsdWc+YCBpcyB0aGUgd29ya3NwYWNlIHBhdGggd2l0aCB0aGUgbGVhZGluZyBzbGFzaCBkcm9wcGVkIGFuZCBlYWNoICIvIiB0dXJuZWQgaW50byAiLSIuDQotICoqQ29kZXg6KiogYH4vLmNvZGV4L3Nlc3Npb25zL1lZWVkvTU0vREQvcm9sbG91dC0qLmpzb25sYC4gS2VlcCBvbmx5IGZpbGVzIHdob3NlIGZpcnN0IGxpbmUgaGFzIGBwYXlsb2FkLmN3ZGAgZXF1YWwgdG8gdGhlIHdvcmtzcGFjZSBwYXRoLg0KLSAqKk90aGVyIGhhcm5lc3NlczoqKiB0aGUgaGFybmVzcydzIHNlc3Npb24gZGlyZWN0b3J5IGZvciB0aGlzIHdvcmtzcGFjZS4NCg0KU3VydmV5IHJlY2VudCBhZ2VudCBjb252ZXJzYXRpb25zIHdpdGhpbiB0aGF0IHNjb3BlIGZvciByZWN1cnJpbmcgcGF0dGVybnMuIFJ1biBtdWx0aXBsZSBwYXJhbGxlbCBzdWJhZ2VudHMgYWNyb3NzIHNsaWNlcyBvZiBoaXN0b3J5IChlLmcuIGxhc3QgMi00IHdlZWtzLCBzcGxpdCBpbnRvIDMgc2xpY2VzIHNvIGVhY2ggaGFzIGVub3VnaCBtYXRlcmlhbCkuIFBpY2sgZWFjaCBzdWJhZ2VudCdzIHJlYXNvbmluZyBsZXZlbCBmb3IgdGhlIGpvYiwgcGVyIHRoZSBTdWJhZ2VudHMgc2VjdGlvbiBvZiB0aGUgKipwb3RldG8tbW9kZSoqIHNraWxsLiBFYWNoIHNsaWNlIG1pbmluZyBzdWJhZ2VudCByZWFkcyB0cmFuc2NyaXB0cyBmcm9tIHRoZSB3b3Jrc3BhY2Utc2NvcGVkIHBhdGggdGhlIHBhcmVudCBwcm92aWRlcywgbG9va3MgZm9yIHRoZSBzaWduYWxzIGJlbG93LCBhbmQgcmV0dXJucyBhIHNob3J0IHN0cnVjdHVyZWQgbGlzdCBvZiBwYXR0ZXJucyBpdCBzYXcgd2l0aCBldmlkZW5jZSBwb2ludGVycy4gRGVmYXVsdCBzaWduYWxzIHdvcnRoIGh1bnRpbmc6DQoNCi0gUmVzcG9uc2UgcHJlZmVyZW5jZXMgKGxlbmd0aCwgdG9uZSwgZm9ybWF0LCAiZHVtYiBpdCBkb3duIiBjb3JyZWN0aW9ucykNCi0gRGVsZWdhdGlvbiBoYWJpdHMgKHN1YmFnZW50cywgbW9kZWxzLCBzcGVjaWFsaXplZCB3b3JrZmxvd3MsIHBhcmFsbGVsaXNtKQ0KLSBWZXJpZmljYXRpb24gcG9zdHVyZSAod2hhdCAiZG9uZSIgbWVhbnMsIHVuaXQgdGVzdHMgdnMgbGl2ZSByZXBybywgcmV2aWV3ZXJzKQ0KLSBDb2RlIGFuZCBwcm9zZSBkaXNjaXBsaW5lIChzdHlsZSwgcHJpbmNpcGxlcyBjaXRlZCwgbGludC9mb3JtYXQgdG9vbHMpDQotIFByb2Nlc3MgY29udmVudGlvbnMgKHdvcmt0cmVlcywgY29tbWl0cywgUFJzLCByZXZpZXcvbWVyZ2UgdG9vbGluZykNCi0gTWV0YSBwcmVmZXJlbmNlcyAoZml4aW5nIHNraWxscyBtaWQtdGFzaywgcHJvcG9zaW5nIG5ldyBvbmVzKQ0KDQpDcm9zcy1jaGVjayBhY3Jvc3Mgc2xpY2VzIGJlZm9yZSBlbGV2YXRpbmcgYSBzaWduYWwuIFBhdHRlcm5zIHNlZW4gaW4gMisgc2xpY2VzIGFyZSBoaWdoLWNvbmZpZGVuY2UuIExvbmUgc2lnbmFscyBhcmUgd2VhayBhbmQgdXN1YWxseSBnZXQgZHJvcHBlZC4NCg0KIyMjIDIuIEFzayB0aGUgdXNlciBkaXJlY3RseQ0KDQpNaW5pbmcgbWlzc2VzIGludGVudCB0aGF0IGhhc24ndCBjb21lIHVwIHlldC4gVXNlIHlvdXIgc3RydWN0dXJlZC1xdWVzdGlvbiB0b29sIChzdHJ1Y3R1cmVkIG11bHRpLWNob2ljZTogYEFza1F1ZXN0aW9uYCBpbiBDdXJzb3IsIGBBc2tVc2VyUXVlc3Rpb25gIGluIENsYXVkZSBDb2RlLCBgcXVlc3Rpb25gIGluIE9wZW5Db2RlKSByYXRoZXIgdGhhbiBhc2tpbmcgdGhlIHVzZXIgdG8gdHlwZSBmcm9tIHNjcmF0Y2guIElmIHlvdXIgaGFybmVzcyBoYXMgbm9uZSwgYXNrIGluIGNoYXQgd2l0aCBudW1iZXJlZCBvcHRpb25zLg0KDQpTaGFwZTogb25lIG9yIHR3byBxdWVzdGlvbnMgd2l0aCA0LTYgb3B0aW9ucyBlYWNoLCBtdWx0aS1zZWxlY3QgKGBhbGxvd19tdWx0aXBsZTogdHJ1ZWAgaW4gQ3Vyc29yKSBmb3IgY2F0ZWdvcnkgcXVlc3Rpb25zLiBTdGFydCBicm9hZCAoIldoaWNoIGFyZWFzIG1hdHRlciBtb3N0PyIpLCB0aGVuIGZvbGxvdyB1cCBvbiBzZWxlY3RlZCBhcmVhcyB3aXRoIHNwZWNpZmljIG9wdGlvbnMuIEFmdGVyIHRoZSBzdHJ1Y3R1cmVkIHJvdW5kcywgb25lIGZyZWUtZm9ybSBjaGF0IHF1ZXN0aW9uIGNhdGNoZXMgYW55dGhpbmcgdGhlIG9wdGlvbnMgbWlzc2VkLg0KDQpEb24ndCBkdW1wIDIwIHF1ZXN0aW9ucy4NCg0KIyMjIDMuIENsdXN0ZXIgZmluZGluZ3MNCg0KR3JvdXAgdGhlIGNvbWJpbmVkIHNpZ25hbHMgaW50byBzZWN0aW9ucy4gQ29tbW9uIG9uZXMgKHVzZSBvbmx5IHdoYXQgYXBwbGllcyk6DQoNCi0gKipSZXNwb25zZSBzdHlsZSoqOiBsZW5ndGgsIHRvbmUsIGZvcm1hdC4NCi0gKipBdXRvbm9teSoqOiBob3cgbXVjaCB0byBkbyB3aXRob3V0IGFza2luZywgTUNQIHRvb2wgdXNlLg0KLSAqKlVuZGVyc3RhbmQgZmlyc3QqKjogd2hpY2ggc2tpbGxzIHRvIHJlYWNoIGZvciB3aGVuIHNjb3Bpbmcgb3IgaW52ZXN0aWdhdGluZyBhIGNoYW5nZS4NCi0gKipTdWJhZ2VudHMqKjogZGVmYXVsdCwgcGFyYWxsZWxpc20sIG1vZGVsLXRvLXRhc2ssIHNwZWNpYWxpemVkIHdvcmtmbG93cy4NCi0gKipQcm9zZSAvIGNvZGUgZGlzY2lwbGluZSoqOiBwcmluY2lwbGVzLCBsaW50IHRvb2xzLCBzdHlsZSBndWlkZXMuDQotICoqUmV2aWV3IGFuZCB2ZXJpZnkqKjogcmVwcm8gcG9zdHVyZSwgdmVyaWZpY2F0aW9uIHNraWxscywgbGl2ZS10ZXN0aW5nIHRvb2xzLg0KLSAqKlByb2Nlc3MqKjogZ2l0IHdvcmt0cmVlcywgY29tbWl0cywgUFJzLCByZXZpZXcvbWVyZ2UgdG9vbGluZy4NCi0gKipTa2lsbHMqKjogc2tpbGwtYXV0aG9yaW5nIGhhYml0cywgZml4LXRoZS1za2lsbC1maXJzdCwgcHJvcG9zaW5nIG5ldyBza2lsbHMuDQoNClRoZSAqKnBvdGV0by1tb2RlKiogc2tpbGwgc2hvd3MgdGhlIHNoYXBlLiBSZWFkIGl0IGZvciBncmFudWxhcml0eS4gRG9uJ3QgY29weSBpdHMgY29udGVudC4gVGhlIHVzZXIncyBydWxlcyBhcmUgbm90IHRoZSBzYW1lIGFzIHBvdGV0by1tb2RlJ3MuDQoNCiMjIyA0LiBEcmFmdCB0aGUgc2tpbGwNCg0KVXNlIHlvdXIgc2tpbGwtYXV0aG9yaW5nIHNraWxsIChgY3JlYXRlLXNraWxsYCkgdG8gYXV0aG9yIHRoZSBza2lsbC4gUGxhY2VtZW50Og0KDQotIFBhdGg6IHByZXNlcnZlIGFuIGV4aXN0aW5nIG1vZGUgc2tpbGwncyBjYXRlZ29yeS4gRm9yIGEgbmV3IG1vZGUsIHVzZSBgPHNraWxscz4vPGhhbmRsZT4vPGhhbmRsZT4tbW9kZS9TS0lMTC5tZGAgd2hlbiB0aGUgcmVwbyBoYXMgYW4gZXN0YWJsaXNoZWQgcGVyc29uYWwgY2F0ZWdvcnkgZm9yIHRoYXQgaGFuZGxlLiBPdGhlcndpc2UgZGVmYXVsdCB0byBgPHNraWxscz4vPGhhbmRsZT4tbW9kZS9TS0lMTC5tZGAgaW4gdGhlIHByb2plY3QsIG9yIHRoZSB1c2VyLWxldmVsIHNraWxsIGZvbGRlciBpZiB0aGUgdXNlciBwcmVmZXJzIGEgcGVyc29uYWwgc2tpbGwuIGA8c2tpbGxzPmAgaXMgeW91ciBoYXJuZXNzJ3Mgc2tpbGwgZm9sZGVyIGZyb20gc3RlcCAwLg0KLSBIYW5kbGU6IHRoZSB1c2VyJ3MgZmlyc3QgbmFtZSBvciBjaG9zZW4gaWRlbnRpZmllci4NCi0gRnJvbnRtYXR0ZXIgYGRlc2NyaXB0aW9uYDogdHJpZ2dlciBvbiB0aGVpciBuYW1lICsgYC88aGFuZGxlPi1tb2RlYCArICJ3b3JrIGluIHRoZWlyIHN0eWxlIiwgbm90IG9uIGdlbmVyaWMga2V5d29yZHMgbGlrZSAid3JpdGUgY29kZSIgb3IgInJldmlldyBQUiIuDQotIEZyb250bWF0dGVyIGZvcm1hdHRpbmc6IGZvbGxvdyBgY3JlYXRlLXNraWxsYCdzIFlBTUwgcnVsZXMuIEtlZXAgYGRlc2NyaXB0aW9uYCBhcyBvbmUgWUFNTCBzY2FsYXIuIFF1b3RlIGl0IG9yIHVzZSBgZGVzY3JpcHRpb246ID4tYCB3aXRoIGluZGVudGVkIGNvbnRpbnVhdGlvbiBsaW5lcyB3aGVuIHB1bmN0dWF0aW9uIG9yIHdyYXBwaW5nIHJlcXVpcmVzIGl0Lg0KLSBGcm9udG1hdHRlciBgZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlYCBieSBkZWZhdWx0LiBPcHQgb3V0IG9ubHkgaWYgdGhlIHVzZXIgZXhwbGljaXRseSB3YW50cyB0aGVpciBtb2RlIHRvIGFwcGx5IG9uIGV2ZXJ5IHR1cm4uDQoNCiMjIyA1LiBJdGVyYXRlIG9uIHByb3NlDQoNCkFwcGx5IHRoZSAqKnVuc2xvcCoqIHNraWxsIGFuZCBgY3JlYXRlLXNraWxsYCdzIHdyaXRpbmcgZ3VpZGVsaW5lcyB0byBldmVyeSBsaW5lLg0KDQpTaG93IHRoZSBkcmFmdCB0byB0aGUgdXNlciBhbmQgdGFrZSBmZWVkYmFjay4gRXhwZWN0IG11bHRpcGxlIGl0ZXJhdGlvbnMuIEN1dCBydXRobGVzc2x5LiBBIG1vZGUgc2tpbGwgaXMgbm90IGEgbWFudWFsLg0KDQojIyMgNi4gTGFuZCBpdA0KDQpXb3JrIGluIGEgd29ya3RyZWUgb2ZmIG1haW4uIENvbW1pdCBhbmQgb3BlbiBhIFBSLiBEb24ndCBwdXNoIHRvIG1haW4gZGlyZWN0bHkuDQoNCiMjIEd1YXJkcmFpbHMNCg0KLSAqKkRvbid0IG92ZXJmaXQgdG8gb25lIGNvbnZlcnNhdGlvbi4qKiBBIHByZWZlcmVuY2Ugc3RhdGVkIG9uY2UgYW5kIGNvbnRyYWRpY3RlZCBhbm90aGVyIHRpbWUgaXMgbm9pc2UuIFJlcXVpcmUgbXVsdGlwbGUgaW5zdGFuY2VzIGJlZm9yZSBjb2RpZnlpbmcgaXQuDQotICoqRG9uJ3QgYmUgY2xldmVyLioqIFJlc3RhdGluZyBvdGhlciBza2lsbHMnIGNvbnRlbnRzLCBpbnZlbnRpbmcgbWV0YXBob3JzLCBvciB3cml0aW5nICJwb2V0aWMiIHByb3NlIGZvciBhbiBhZ2VudCByZWFkZXIgaXMgY29zdCB3aXRob3V0IGJlbmVmaXQuIEtlZXAgaXQgb3BlcmF0aW9uYWwuDQotICoqUmVmZXJlbmNlLCBkb24ndCBpbmxpbmUuKiogT3RoZXIgc2tpbGxzIHRoZSB1c2VyIHJlbGllcyBvbiBzaG91bGQgYXBwZWFyIGFzIHBhdGggcmVmZXJlbmNlcywgbm90IHBhc3RlZCBleGNlcnB0cy4gU2FtZSBmb3IgYW55IHByaW5jaXBsZSBkb2NzIHRoZXkgbWFpbnRhaW4gZWxzZXdoZXJlLg0KLSAqKktlZXAgc2VjdGlvbnMgbWluaW1hbC4qKiBPbmx5IGFkZCBhIHNlY3Rpb24gaWYgdGhlIHVzZXIgaGFzIGEgc3BlY2lmaWMsIG5vbi1kZWZhdWx0IHJ1bGUgdGhlcmUuICJDb21tdW5pY2F0ZSBjbGVhcmx5IiBpcyBub3QgYSBzZWN0aW9uLiAiU2hvcnQgcGFyYWdyYXBocy4gVGFibGVzIHdoZW4gY29tcGFyaW5nIG9wdGlvbnMuIEJ1bGxldHMgb25seSB3aGVuIGl0ZW1zIGFyZSBnZW51aW5lbHkgcGFyYWxsZWwuIiBpcy4NCi0gKipOYW1lIGNvbnZlbnRpb25zIGdlbmVyaWMuKiogVXNlICJ0aGUgdXNlciIgb3IgInRoZSBodW1hbiIgaW4gaW1wZXJhdGl2ZXMsIG5vdCB0aGUgYXV0aG9yJ3MgZmlyc3QgbmFtZS4NCi0gKipEb24ndCBmb3JjZSBzeW1tZXRyeS4qKiBJZiBhIHVzZXIgaGFzIG5vIHByb2Nlc3MgcnVsZXMgd29ydGggd3JpdGluZyBkb3duLCBza2lwIHRoZSBQcm9jZXNzIHNlY3Rpb24gZW50aXJlbHkuDQoNCiMjIEV2YWx1YXRpb24NCg0KQSBgLW1vZGVgIHNraWxsIGlzIHN1YmplY3RpdmUgb3V0cHV0LiBBIGBjcmVhdGUtc2tpbGxgLXN0eWxlIHRlc3QvaXRlcmF0ZSBiZW5jaG1hcmsgbG9vcCBpc24ndCB1c2VmdWwgaGVyZS4gVmliZS1jaGVjayB3aXRoIHRoZSB1c2VyOiBkb2VzIGl0IHJlYWQgbGlrZSB0aGVtPyBEaWQgaXQgbWlzcyBhbnl0aGluZz8gVGhlbiBzaGlwLg0KDQpSdW4gYSBkZXNjcmlwdGlvbi1vcHRpbWl6YXRpb24gbG9vcCBvbmx5IGlmIHRoZSBza2lsbCdzIHRyaWdnZXIgYWNjdXJhY3kgdHVybnMgb3V0IHRvIGJlIGEgcHJvYmxlbSBpbiBwcmFjdGljZS4NCg0KIyMgV2hlbiBub3QgdG8gdXNlDQoNCi0gVXNlciB3YW50cyBhIHRhc2stc3BlY2lmaWMgc2tpbGwgKG5vdCB3b3JraW5nIGNvbnZlbnRpb25zKTogYGNyZWF0ZS1za2lsbGAgYWxvbmUsIG5vIG1pbmluZyByZXF1aXJlZC4NCi0gVXNlciB3YW50cyB0byBjYXB0dXJlIG9uZSBuYXJyb3cgd29ya2Zsb3cgKGUuZy4gImhvdyBJIHdyaXRlIGNvbW1pdCBtZXNzYWdlcyIpLiBUaGF0J3MgYSByZWd1bGFyIHNraWxsLCBub3QgYSBtb2RlIHNraWxsLg0KDQo=
+---
+name: automate-me
+description: "Use for \"automate me\", \"create/update/refresh my -mode skill\", \"turn/capture my preferences or working style into a skill\", or wanting agents to follow how the user works. Drafts or revises a personal -mode skill via create-skill + unslop, optionally pulling fresh evidence from recent transcripts."
+disable-model-invocation: true
+---
+
+# Automate me
+
+A guided flow for turning the user's working conventions into a skill agents will follow. The output is one `-mode` skill tailored to them (e.g. `jay-mode`, `priya-mode`).
+
+This skill orchestrates three others: an inline mining pass (see step 1), your harness's skill-authoring skill (authoring), and the **unslop** skill (prose discipline). It sequences them. It doesn't replace them.
+
+The skill-authoring skill is `create-skill` in Cursor (built in) or Anthropic's `skill-creator`. If you have neither, follow the Agent Skills format at agentskills.io. "`create-skill`" below means whichever of these you use.
+
+## Flow
+
+### 0. Check for an existing skill
+
+Look recursively for `*-mode/SKILL.md` matching the user's handle in your harness's skill folders. In the project: `.cursor/skills/` (Cursor), `.claude/skills/` (Claude Code), `.pi/skills/` (Pi), or `.agents/skills/` (Codex, OpenCode, and others). For the user: `~/.cursor/skills/`, `~/.claude/skills/`, `~/.pi/agent/skills/`, `~/.codex/skills/`, `~/.config/opencode/skills/`, or `~/.agents/skills/`. Mode skills can live in a personal category directory (`<skills>/<handle>/`), not only at the top level. If one exists, confirm intent with your structured-question tool (`AskQuestion` in Cursor, `AskUserQuestion` in Claude Code, `question` in OpenCode) unless they already said "update my skill" or similar:
+
+- Update the existing skill (default for repeat runs)
+- Start fresh (rare, ask why before doing it)
+
+Update mode changes the rest of the flow:
+- Step 1 mines only history since the skill was last edited (`git log -1 --format=%cI <path>`).
+- Step 2 asks what's changed or missing, not what to capture from zero.
+- Step 4 edits the existing file in place. Preserve sections the user hasn't contradicted. Revise ones with new evidence. Add new sections only for genuinely new rules.
+
+### 1. Mine their history
+
+Locate the active workspace's transcripts before fanning out. Use only that workspace's directory. Don't glob across every project's directory. That crosses workspace boundaries and reads private chats from unrelated projects. Where they live depends on your harness:
+
+- **Cursor:** the system prompt names the workspace's `agent-transcripts/` directory under `~/.cursor/projects/`.
+- **Claude Code:** `~/.claude/projects/<slug>/*.jsonl`, where `<slug>` is the workspace path with every character that isn't a letter or digit turned into "-".
+- **Pi:** `~/.pi/agent/sessions/--<slug>--/*.jsonl`, where `<slug>` is the workspace path with the leading slash dropped and each "/" turned into "-".
+- **Codex:** `~/.codex/sessions/YYYY/MM/DD/rollout-*.jsonl`. Keep only files whose first line has `payload.cwd` equal to the workspace path.
+- **Other harnesses:** the harness's session directory for this workspace.
+
+Survey recent agent conversations within that scope for recurring patterns. Run multiple parallel subagents across slices of history (e.g. last 2-4 weeks, split into 3 slices so each has enough material). Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill. Each slice mining subagent reads transcripts from the workspace-scoped path the parent provides, looks for the signals below, and returns a short structured list of patterns it saw with evidence pointers. Default signals worth hunting:
+
+- Response preferences (length, tone, format, "dumb it down" corrections)
+- Delegation habits (subagents, models, specialized workflows, parallelism)
+- Verification posture (what "done" means, unit tests vs live repro, reviewers)
+- Code and prose discipline (style, principles cited, lint/format tools)
+- Process conventions (worktrees, commits, PRs, review/merge tooling)
+- Meta preferences (fixing skills mid-task, proposing new ones)
+
+Cross-check across slices before elevating a signal. Patterns seen in 2+ slices are high-confidence. Lone signals are weak and usually get dropped.
+
+### 2. Ask the user directly
+
+Mining misses intent that hasn't come up yet. Use your structured-question tool (structured multi-choice: `AskQuestion` in Cursor, `AskUserQuestion` in Claude Code, `question` in OpenCode) rather than asking the user to type from scratch. If your harness has none, ask in chat with numbered options.
+
+Shape: one or two questions with 4-6 options each, multi-select (`allow_multiple: true` in Cursor) for category questions. Start broad ("Which areas matter most?"), then follow up on selected areas with specific options. After the structured rounds, one free-form chat question catches anything the options missed.
+
+Don't dump 20 questions.
+
+### 3. Cluster findings
+
+Group the combined signals into sections. Common ones (use only what applies):
+
+- **Response style**: length, tone, format.
+- **Autonomy**: how much to do without asking, MCP tool use.
+- **Understand first**: which skills to reach for when scoping or investigating a change.
+- **Subagents**: default, parallelism, model-to-task, specialized workflows.
+- **Prose / code discipline**: principles, lint tools, style guides.
+- **Review and verify**: repro posture, verification skills, live-testing tools.
+- **Process**: git worktrees, commits, PRs, review/merge tooling.
+- **Skills**: skill-authoring habits, fix-the-skill-first, proposing new skills.
+
+The **poteto-mode** skill shows the shape. Read it for granularity. Don't copy its content. The user's rules are not the same as poteto-mode's.
+
+### 4. Draft the skill
+
+Use your skill-authoring skill (`create-skill`) to author the skill. Placement:
+
+- Path: preserve an existing mode skill's category. For a new mode, use `<skills>/<handle>/<handle>-mode/SKILL.md` when the repo has an established personal category for that handle. Otherwise default to `<skills>/<handle>-mode/SKILL.md` in the project, or the user-level skill folder if the user prefers a personal skill. `<skills>` is your harness's skill folder from step 0.
+- Handle: the user's first name or chosen identifier.
+- Frontmatter `description`: trigger on their name + `/<handle>-mode` + "work in their style", not on generic keywords like "write code" or "review PR".
+- Frontmatter formatting: follow `create-skill`'s YAML rules. Keep `description` as one YAML scalar. Quote it or use `description: >-` with indented continuation lines when punctuation or wrapping requires it.
+- Frontmatter `disable-model-invocation: true` by default. Opt out only if the user explicitly wants their mode to apply on every turn.
+
+### 5. Iterate on prose
+
+Apply the **unslop** skill and `create-skill`'s writing guidelines to every line.
+
+Show the draft to the user and take feedback. Expect multiple iterations. Cut ruthlessly. A mode skill is not a manual.
+
+### 6. Land it
+
+Work in a worktree off main. Commit and open a PR. Don't push to main directly.
+
+## Guardrails
+
+- **Don't overfit to one conversation.** A preference stated once and contradicted another time is noise. Require multiple instances before codifying it.
+- **Don't be clever.** Restating other skills' contents, inventing metaphors, or writing "poetic" prose for an agent reader is cost without benefit. Keep it operational.
+- **Reference, don't inline.** Other skills the user relies on should appear as path references, not pasted excerpts. Same for any principle docs they maintain elsewhere.
+- **Keep sections minimal.** Only add a section if the user has a specific, non-default rule there. "Communicate clearly" is not a section. "Short paragraphs. Tables when comparing options. Bullets only when items are genuinely parallel." is.
+- **Name conventions generic.** Use "the user" or "the human" in imperatives, not the author's first name.
+- **Don't force symmetry.** If a user has no process rules worth writing down, skip the Process section entirely.
+
+## Evaluation
+
+A `-mode` skill is subjective output. A `create-skill`-style test/iterate benchmark loop isn't useful here. Vibe-check with the user: does it read like them? Did it miss anything? Then ship.
+
+Run a description-optimization loop only if the skill's trigger accuracy turns out to be a problem in practice.
+
+## When not to use
+
+- User wants a task-specific skill (not working conventions): `create-skill` alone, no mining required.
+- User wants to capture one narrow workflow (e.g. "how I write commit messages"). That's a regular skill, not a mode skill.
+

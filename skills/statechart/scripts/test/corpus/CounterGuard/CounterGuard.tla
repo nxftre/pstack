@@ -1,1 +1,13 @@
-LS0tLSBNT0RVTEUgQ291bnRlckd1YXJkIC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNClZBUklBQkxFIHgNCg0KSW5pdCA9PSB4ID0gMA0KTmV4dCA9PSB4JyA9IHggKyAxDQoNClNtYWxsID09IHggPCAyDQoNClR5cGVPSyA9PSB4IFxpbiAwLi4xDQpOYW1lID09IDw8Inplcm8iLCAib25lIj4+DQpMb29rdXAgPT0gTmFtZVt4ICsgMV0gIyAibm9uZSINCj09PT0NCg==
+---- MODULE CounterGuard ----
+EXTENDS Naturals
+VARIABLE x
+
+Init == x = 0
+Next == x' = x + 1
+
+Small == x < 2
+
+TypeOK == x \in 0..1
+Name == <<"zero", "one">>
+Lookup == Name[x + 1] # "none"
+====

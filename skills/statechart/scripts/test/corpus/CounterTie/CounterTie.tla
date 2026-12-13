@@ -1,1 +1,14 @@
-LS0tLSBNT0RVTEUgQ291bnRlclRpZSAtLS0tDQpFWFRFTkRTIE5hdHVyYWxzDQpWQVJJQUJMRSB4DQpJbml0ID09IHggPSAwDQpJbmMgPT0geCcgPSB4ICsgMQ0KQnVtcCA9PSB4ID0gMCAvXCB4JyA9IDMNCk5leHQgPT0gSW5jIFwvIEJ1bXANClNwZWMgPT0gSW5pdCAvXCBbXVtOZXh0XV94DQpTbWFsbCA9PSB4IDwgNQ0KTm9CdW1wID09IH4oeCA9IDAgL1wgeCcgPSAzKQ0KTm90VGhyZWUgPT0geCAjIDMNCk5vdEZpdmUgPT0geCAjIDUNCk5vdE9kZCA9PSB4ICUgMiA9IDANCj09PT0NCg==
+---- MODULE CounterTie ----
+EXTENDS Naturals
+VARIABLE x
+Init == x = 0
+Inc == x' = x + 1
+Bump == x = 0 /\ x' = 3
+Next == Inc \/ Bump
+Spec == Init /\ [][Next]_x
+Small == x < 5
+NoBump == ~(x = 0 /\ x' = 3)
+NotThree == x # 3
+NotFive == x # 5
+NotOdd == x % 2 = 0
+====

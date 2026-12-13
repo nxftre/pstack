@@ -1,1 +1,31 @@
-IyBDb3VudGVyR3VhcmQNCg0KVExDIHJlYWNoZWQgMiBzdGF0ZXMgYW5kIDEgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyAyIHN0YXRlcyBhbmQgMSBhcnJvd3MuDQpUTEMgc3RvcHBlZCB0aGUgZHJhd2luZyBydW4gd2l0aCBleGl0IDc1LCBzbyB0aGUgY2hhcnQgZHJhd3Mgb25seSB0aGUgc3RhdGVzIHRoYXQgaXQgcmVhY2hlZCBiZWZvcmUgaXQgc3RvcHBlZC4NCg0KIyMgVHlwZU9LIGJyZWFrcw0KVExDIGZvdW5kIGEgY291bnRlcmV4YW1wbGUuIEl0IGlzIGluIHRsYy1UeXBlT0sub3V0Lg0KDQojIyBSdWxlcyBub3QgY2hlY2tlZA0KTG9va3VwLCBOb0RlYWRsb2NrDQpUTEMgc3RvcHBlZCB3aXRoIGV4aXQgNzUgYmVmb3JlIGl0IGNoZWNrZWQgdGhlc2UgcnVsZXM6DQpgYGANCkVycm9yOiBFdmFsdWF0aW5nIGludmFyaWFudCBMb29rdXAgZmFpbGVkLg0KQXR0ZW1wdGVkIHRvIGFwcGx5IHR1cGxlDQo8PCJ6ZXJvIiwgIm9uZSI+Pg0KdG8gaW50ZWdlciAzIHdoaWNoIGlzIG91dCBvZiBkb21haW4uDQpFcnJvcjogVGhlIGJlaGF2aW9yIHVwIHRvIHRoaXMgcG9pbnQgaXM6DQpTdGF0ZSAxOiA8SW5pdGlhbCBwcmVkaWNhdGU+DQp4ID0gMA0KDQpTdGF0ZSAyOiA8TmV4dCBsaW5lIDYsIGNvbCA5IHRvIGxpbmUgNiwgY29sIDE4IG9mIG1vZHVsZSBDb3VudGVyR3VhcmQ+DQp4ID0gMQ0KDQpTdGF0ZSAzOiA8TmV4dCBsaW5lIDYsIGNvbCA5IHRvIGxpbmUgNiwgY29sIDE4IG9mIG1vZHVsZSBDb3VudGVyR3VhcmQ+DQp4ID0gMg0KDQpFcnJvcjogVGhlIGVycm9yIG9jY3VycmVkIHdoZW4gVExDIHdhcyBldmFsdWF0aW5nIHRoZSBuZXN0ZWQNCmV4cHJlc3Npb25zIGF0IHRoZSBmb2xsb3dpbmcgcG9zaXRpb25zOg0KMC4gTGluZSAxMiwgY29sdW1uIDExIHRvIGxpbmUgMTIsIGNvbHVtbiAzMCBpbiBDb3VudGVyR3VhcmQNCjEuIExpbmUgMTIsIGNvbHVtbiAxMSB0byBsaW5lIDEyLCBjb2x1bW4gMjEgaW4gQ291bnRlckd1YXJkDQpgYGANCg==
+# CounterGuard
+
+TLC reached 2 states and 1 steps. The chart draws 2 states and 1 arrows.
+TLC stopped the drawing run with exit 75, so the chart draws only the states that it reached before it stopped.
+
+## TypeOK breaks
+TLC found a counterexample. It is in tlc-TypeOK.out.
+
+## Rules not checked
+Lookup, NoDeadlock
+TLC stopped with exit 75 before it checked these rules:
+```
+Error: Evaluating invariant Lookup failed.
+Attempted to apply tuple
+<<"zero", "one">>
+to integer 3 which is out of domain.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = 0
+
+State 2: <Next line 6, col 9 to line 6, col 18 of module CounterGuard>
+x = 1
+
+State 3: <Next line 6, col 9 to line 6, col 18 of module CounterGuard>
+x = 2
+
+Error: The error occurred when TLC was evaluating the nested
+expressions at the following positions:
+0. Line 12, column 11 to line 12, column 30 in CounterGuard
+1. Line 12, column 11 to line 12, column 21 in CounterGuard
+```

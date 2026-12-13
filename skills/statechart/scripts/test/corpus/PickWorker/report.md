@@ -1,1 +1,7 @@
-IyBQaWNrV29ya2VyDQoNClRMQyByZWFjaGVkIDIgc3RhdGVzIGFuZCAxIHN0ZXBzLiBUaGUgY2hhcnQgZHJhd3MgMiBzdGF0ZXMgYW5kIDEgYXJyb3dzLg0KV2l0aCBTWU1NRVRSWSwgVExDIGtlZXBzIG9uZSByZXByZXNlbnRhdGl2ZSBmb3IgZWFjaCBncm91cCBvZiBzdGF0ZXMgdGhhdCBpdCBjb3VudHMgYXMgdGhlIHNhbWUuIEFuIGFycm93IGNhbiBsZWFkIHRvIHRoZSByZXByZXNlbnRhdGl2ZSByYXRoZXIgdGhhbiB0byB0aGUgc3RhdGUgdGhhdCB0aGUgc3RlcCByZWFjaGVzLg0KDQojIyBSdWxlcyB0aGF0IGhvbGQNClBpY2tzRmlyc3QNCg==
+# PickWorker
+
+TLC reached 2 states and 1 steps. The chart draws 2 states and 1 arrows.
+With SYMMETRY, TLC keeps one representative for each group of states that it counts as the same. An arrow can lead to the representative rather than to the state that the step reaches.
+
+## Rules that hold
+PicksFirst

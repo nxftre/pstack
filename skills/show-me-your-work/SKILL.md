@@ -1,1 +1,82 @@
-LS0tDQpuYW1lOiBzaG93LW1lLXlvdXItd29yaw0KZGVzY3JpcHRpb246ICJLZWVwIGEgcmV2aWV3YWJsZSBkZWNpc2lvbiB0cmFpbCBmb3IgbG9uZy1ydW5uaW5nIG9yIHVuYXR0ZW5kZWQgd29yazogYSBUU1YgbG9nIHdpdGggb25lIHJvdyBwZXIgZGVjaXNpb24gKHdoYXQsIHdoeSwgZXZpZGVuY2UsIHJlc3VsdCkuIExvY2FsIGJ5IGRlZmF1bHQ7IGNvbW1pdCBpdCB3aGVuIGEgcmV2aWV3ZXIgbmVlZHMgdGhlIHRyYWlsIHRvIHRydXN0IHRoZSByZXN1bHQuIFVzZSBmb3IgL3Nob3ctbWUteW91ci13b3JrLCBhdXRvbm9tb3VzIG9yIG11bHRpLXBoYXNlIHJ1bnMsIG9yIHdvcmsgYSBodW1hbiByZXZpZXdzIGFmdGVyIHN0ZXBwaW5nIGF3YXkuIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBTaG93IG1lIHlvdXIgd29yaw0KDQpLZWVwIG9uZSBjYW5vbmljYWwgbG9nLg0KDQojIyBUaGUgZm9ybWF0DQoNCkEgc2luZ2xlIFRTViBmaWxlLCBvbmUgcm93IHBlciBkZWNpc2lvbi4gQ2VsbHMgc3RheSBzaW5nbGUtbGluZS4gRXZpZGVuY2UgaXMgYSBwb2ludGVyLCBub3QgcHJvc2UuDQoNCkNvcHkgYHJlZmVyZW5jZXMvZGVjaXNpb24tbG9nLXRlbXBsYXRlLnRzdmAgKHRoZSBoZWFkZXIgcm93KSB0byBzdGFydCBhIGNsZWFuIGxvZy4gQ29sdW1uczoNCg0KLSAqKnRzLioqIElTTzg2MDEgdGltZXN0YW1wLg0KLSAqKnBoYXNlLioqIFRoZSBwaGFzZSBvciB3b3Jrc3RyZWFtLg0KLSAqKmRlY2lzaW9uLioqIFdoYXQgd2FzIGNob3NlbiBvciBkb25lLCBvbmUgbGluZS4NCi0gKip3aHkuKiogVGhlIHJlYXNvbiBpbiBwbGFpbiB3b3Jkcy4gSWYgYSBwcmluY2lwbGUgZHJvdmUgaXQsIHNheSBpdCBwbGFpbmx5LCBub3QgYXMgYSBqYXJnb24gdGFnLg0KLSAqKmV2aWRlbmNlLioqIEEgbGluayBvciBwYXRoIHRoYXQgcHJvdmVzIGl0OiBjb21taXQgU0hBLCBQUiBudW1iZXIsIGBmaWxlOmxpbmVgLCBvciBhbiBhcnRpZmFjdCwgdHJhY2UsIG9yIHNjcmVlbnNob3QgcGF0aC4gTmV2ZXIgYSBwYXJhZ3JhcGguDQotICoqcmVzdWx0LioqIFRoZSBvdXRjb21lIG9yIHByZWRpY2F0ZSBzdGF0ZTogYHRlc3RzIGdyZWVuYCwgYHJldmVydGVkYCwgYHBpeGVsLWRpZmYgMGAsIGBJTkNPTkNMVVNJVkVgLCBgb3BlbmAuDQoNCkFuIGV4YW1wbGUsIHBsYWluLXNwb2tlbiBzbyBhIHJldmlld2VyIHJlYWRzIGl0IGF0IGEgZ2xhbmNlLg0KDQpgYGANCnRzCXBoYXNlCWRlY2lzaW9uCXdoeQlldmlkZW5jZQlyZXN1bHQNCjIwMjYtMDUtMjRUMDk6MDI6MDBaCWZyYW1lCWNvdW50ZWQgdGhlIHdvcmsgZmlyc3QsIGFib3V0IDEwMCBjb21wb25lbnRzIGFuZCByb3VnaGx5IDc1IGhvdXJzCXdhbnRlZCB0byBrbm93IHRoZSBzaXplIGJlZm9yZSBzdGFydGluZyBhIGxvbmcgcnVuCWNvbW1pdCAzYTlmMWMyCWZvdW5kIDUgdGhpbmdzIHRvIHNvcnQgb3V0IGJlZm9yZSBzdGFydGluZw0KMjAyNi0wNS0yNFQwOTo0MDowMFoJaGFybmVzcwl0b29rIHNjcmVlbnNob3RzIG9mIHRoZSBvbGQgdmVyc2lvbiBiZWZvcmUgY2hhbmdpbmcgYW55dGhpbmcJc28gd2UgY2FuIGNvbXBhcmUgb2xkIGFnYWluc3QgbmV3IGFuZCBjYXRjaCBhbnkgdmlzdWFsIGNoYW5nZQlzY3JpcHRzL3NuYXBzaG90LnNoLCBiYXNlbGluZS8Jc2F2ZWQgMTIwIHJlZmVyZW5jZSBzY3JlZW5zaG90cw0KMjAyNi0wNS0yNFQxMToxNTowMFoJd2lkZ2V0CW1vdmVkIHRoZSB3aWRnZXQgc3R5bGVzIG92ZXIgd2l0aG91dCBjaGFuZ2luZyBob3cgaXQgbG9va3MJa2VlcCB0aGUgY2hhbmdlIHNtYWxsIGFuZCB0aGUgcmVzdWx0IGlkZW50aWNhbAljb21taXQgN2MyMWUwYSwgcGl4ZWwtZGlmZiAwCWxvb2tzIGlkZW50aWNhbCwgdGVzdHMgcGFzcw0KMjAyNi0wNS0yNFQxMjozMDowMFoJd2lkZ2V0CXRocmV3IG91dCBhIGhlbHBlcidzIHdvcmsgYmVjYXVzZSBpdHMgc2NyZWVuc2hvdHMgd2VyZSBibGFuawljaGVja2VkIHRoZSByZWFsIGZpbGVzIGluc3RlYWQgb2YgdHJ1c3RpbmcgaXRzIHN1bW1hcnkJd29ya3RyZWUgcmVzZXQJcmV2ZXJ0ZWQsIHRpZ2h0ZW5lZCB0aGUgaW5zdHJ1Y3Rpb25zIGZvciBuZXh0IHRpbWUNCmBgYA0KDQojIyBMb2dnaW5nIGEgcm93DQoNCldyaXRlIGVhY2ggZW50cnkgdGhlIHdheSB5b3UnZCB0ZWxsIGEgdGVhbW1hdGUgd2hhdCB5b3UgZGlkLiBQbGFpbiB3b3JkcywgY29uY3JldGUgYWN0aW9ucywgbm8gQUkgc3BlYWsgb3IgYWJzdHJhY3QgamFyZ29uICh0aGUgKip1bnNsb3AqKiBza2lsbCBhcHBsaWVzIHRvIGxvZyB0ZXh0IHRvbykuDQoNClVzZSB0aGUgaGVscGVyIGBzY3JpcHRzL2xvZy5zaCA8bG9nZmlsZT4gPHBoYXNlPiA8ZGVjaXNpb24+IDx3aHk+IDxldmlkZW5jZT4gPHJlc3VsdD5gLiBJdCBzdGFtcHMgYHRzYCwgd3JpdGVzIHRoZSBoZWFkZXIgb24gZmlyc3QgdXNlLCBzdHJpcHMgc3RyYXkgdGFicy9uZXdsaW5lcywgYW5kIHByZWZpeGVzIGFueSBjZWxsIHN0YXJ0aW5nIHdpdGggYD1gLCBgK2AsIGAtYCwgb3IgYEBgIHdpdGggYSBzaW5nbGUgcXVvdGUuIEEgYmFyZSBgcHJpbnRmYCBhcHBlbmRpbmcgYSByb3cgd29ya3MgdG9vLCBidXQgbWluZCB0aG9zZSBzYW1lIGJ5dGVzIGlmIGNlbGxzIGNvbWUgZnJvbSBnZW5lcmF0ZWQgb3IgdXNlci1zdXBwbGllZCB0ZXh0Lg0KDQpMb2cgZGVjaXNpb24gcG9pbnRzIGFuZCBjaGVja3BvaW50cywgbm90IGV2ZXJ5IGFjdGlvbjogYSBmb3JrIGNob3NlbiwgYSB1bml0IGNvbXBsZXRlZCB3aXRoIGl0cyB2ZXJpZmljYXRpb24gcmVzdWx0LCBhIHBpdm90IG9yIHJldmVydCB3aXRoIGl0cyB0cmlnZ2VyLCBhIGJsb2NrZXIgc3VyZmFjZWQsIGEgZ2F0ZSBmaXhlZC4gRm9yIGxvb3AgcnVucywgb25lIHJvdyBwZXIgaXRlcmF0aW9uLiBTa2lwIHRoZSB0cml2aWFsIGFuZCBzZWxmLWV2aWRlbnQuDQoNCkEgcnVuIGlzIG9uZSBhZ2VudCBjb252ZXJzYXRpb24sIGluY2x1ZGluZyBpdHMgbGF0ZXIgdHVybnMgYW5kIGFueSBzdW1tYXJ5IG9mIGl0LiBBIHBpY2t1cCwgYSByZXBsYWNlbWVudCBhZ2VudCwgb3IgYSBuZXcgY2hhdCBzdGFydHMgYSBuZXcgcnVuLiBXaGVuIGEgcnVuIGFkZHMgdG8gYSBsb2cgdGhhdCBhbHJlYWR5IGhhcyByb3dzLCBpdHMgZmlyc3Qgcm93IGhhcyBwaGFzZSBgc3RhcnRgLCBhbmQgc28gZG9lcyBpdHMgZmlyc3Qgcm93IGFmdGVyIGFub3RoZXIgcnVuJ3MgYHN0YXJ0YCByb3cuIFNvIGEgcnVuIHRoYXQgY29tZXMgYmFjayB0byBhIGxvZyBpbiBhIGxhdGVyIHR1cm4gZmlyc3QgcmVhZHMgdGhlIGxvZydzIGxhc3Qgcm93cyB0byBzZWUgd2hldGhlciBhbm90aGVyIHJ1biB3cm90ZSBzaW5jZS4gQSBgc3RhcnRgIHJvdyBuYW1lcyB0aGUgYHRzYCByYW5nZSBvZiB0aGUgcm93cyBiZWZvcmUgaXQgdGhhdCB0aGlzIHJ1biBkaWQgbm90IHdyaXRlLCBhbmQgaXRzIGV2aWRlbmNlIG5hbWVzIHRoaXMgcnVuLCBzdWNoIGFzIGl0cyBhZ2VudCBpZC4gVXNlIHBoYXNlIGBzdGFydGAgZm9yIG5vdGhpbmcgZWxzZS4NCg0KIyMgV2hlcmUgaXQgbGl2ZXMNCg0KQnkgZGVmYXVsdCB0aGUgbG9nIGlzIGEgd29ya2luZyBhcnRpZmFjdCwgbm90IGNvbW1pdHRlZC4gS2VlcCBpdCBhdCBgZGVjaXNpb25zLnRzdmAgaW4gdGhlIHdvcmsgZGlyLCBvciBgLmF1ZGl0Lzx0YXNrLXNsdWc+LnRzdmAgd2hlbiBzZXZlcmFsIGVmZm9ydHMgcnVuIGF0IG9uY2UsIGFuZCBsZWF2ZSBpdCBvdXQgb2YgZ2l0Lg0KDQpDb21taXQgaXQgb25seSB3aGVuIHRoZSB3b3JrIGlzIGFtYml0aW91cyBlbm91Z2ggdGhhdCBhIHJldmlld2VyIG5lZWRzIHRoZSB0cmFpbCB0byB0cnVzdCB0aGUgcmVzdWx0Lg0KDQojIyBSdWxlcw0KDQotIEFwcGVuZC1vbmx5LiBBIHdyb25nIGNhbGwgZ2V0cyBhIG5ldyByb3cgdGhhdCBzdXBlcnNlZGVzIGl0LiBOZXZlciBlZGl0IG9yIGRlbGV0ZSBoaXN0b3J5Lg0KLSBQcmVmZXIgZXZpZGVuY2UgcHJvZHVjZWQgYnkgY29tbWl0dGVkIHNjcmlwdHMgb3ZlciBoYW5kLW1hZGUgb25lLW9mZnMgKHRoZSAqKmVuY29kZS1sZXNzb25zLWluLXN0cnVjdHVyZSoqIHByaW5jaXBsZSBza2lsbCkuDQoNCiMjIEF1ZGl0IHRoZSBsb2cgYWdhaW5zdCB0aGUgdHJhbnNjcmlwdA0KDQpBdCB0aGUgZW5kIG9mIHRoZSBydW4sIGJlZm9yZSBoYW5kaW5nIGJhY2ssIGNoZWNrIHRoZSBsb2cgdG9sZCB0aGUgdHJ1dGguIFJlYWQgdGhpcyBydW4ncyB0cmFuc2NyaXB0IGZyb20gdGhlIGFjdGl2ZSB3b3Jrc3BhY2UncyBzZXNzaW9uIGRpcmVjdG9yeTogaW4gQ3Vyc29yLCB0aGUgYGFnZW50LXRyYW5zY3JpcHRzL2AgZGlyZWN0b3J5IHRoZSBzeXN0ZW0gcHJvbXB0IG5hbWVzLiBJbiBDbGF1ZGUgQ29kZSwgYH4vLmNsYXVkZS9wcm9qZWN0cy88c2x1Zz4vYCAodGhlIHdvcmtzcGFjZSBwYXRoIHdpdGggZXZlcnkgY2hhcmFjdGVyIHRoYXQgaXNuJ3QgYSBsZXR0ZXIgb3IgZGlnaXQgdHVybmVkIGludG8gIi0iKS4gSW4gUGksIGB+Ly5waS9hZ2VudC9zZXNzaW9ucy8tLTxzbHVnPi0tL2AuIEluIENvZGV4LCB0aGUgYH4vLmNvZGV4L3Nlc3Npb25zL2AgZmlsZSB3aG9zZSBmaXJzdCBsaW5lIGhhcyBgcGF5bG9hZC5jd2RgIGVxdWFsIHRvIHRoZSB3b3Jrc3BhY2UgcGF0aC4gRG9uJ3QgZ2xvYiBhY3Jvc3MgZXZlcnkgcHJvamVjdCdzIGRpcmVjdG9yeS4gVGhhdCByZWFkcyB1bnJlbGF0ZWQgcHJpdmF0ZSBjaGF0cy4gV2FsayB0aGlzIHJ1bidzIHJvd3MgYWdhaW5zdCB3aGF0IGFjdHVhbGx5IGhhcHBlbmVkLiBFYWNoIHN0cmV0Y2ggb2YgdGhlbSBiZWdpbnMgYXQgb25lIG9mIHRoaXMgcnVuJ3MgYHN0YXJ0YCByb3dzLCBvciBhdCB0aGUgZmlyc3Qgcm93IGlmIHRoaXMgcnVuIGNyZWF0ZWQgdGhlIGxvZywgYW5kIGVuZHMgYXQgdGhlIG5leHQgYHN0YXJ0YCByb3cgb2YgYW5vdGhlciBydW46DQoNCi0gQ2hlY2sgdGhhdCBldmVyeSByb3cgbWFwcyB0byBhIHJlYWwgZGVjaXNpb24gb3IgYWN0aW9uLg0KLSBDaGVjayB0aGF0IGVhY2ggcm93J3MgZXZpZGVuY2UgcmVzb2x2ZXMgYW5kIHNob3dzIHdoYXQgdGhlIHJvdyBjbGFpbXMuDQotIEEgZm9yaywgcGl2b3QsIG9yIGFiYW5kb25lZCBhcHByb2FjaCB0aGF0IHNoYXBlZCB0aGUgd29yayBidXQgaXNuJ3QgbG9nZ2VkIGlzIGEgZ2FwLiBBZGQgaXQuDQoNCkNvcnJlY3QgdGhlIGxvZywgbm90IHRoZSBzdG9yeS4gVGhlIGF1ZGl0IG5ldmVyIGVkaXRzIG9yIHJlbW92ZXMgYSByb3csIGV2ZW4gYW4gaW52ZW50ZWQgb25lLiBXaGVuIGEgcm93IHJlY29yZHMgbmVpdGhlciBhIHJlYWwgZGVjaXNpb24gbm9yIGEgcmVhbCBhY3Rpb24sIG9yIGl0cyBjbGFpbSBvciBldmlkZW5jZSBpcyB3cm9uZywgYWRkIGEgcm93IHRoYXQgc3VwZXJzZWRlcyBpdCB3aXRoIHdoYXQgYWN0dWFsbHkgaGFwcGVuZWQgYW5kIGEgcG9pbnRlciB0aGF0IHJlc29sdmVzLiBUaGlzIGF1ZGl0IGRvZXMgbm90IGNoZWNrIHJvd3Mgb3V0c2lkZSB0aGlzIHJ1bidzIHN0cmV0Y2hlcy4gSWYgdGhpcyBydW4ncyBvd24gd29yayBzaG93cyBvbmUgb2YgdGhlbSBpcyB3cm9uZywgc3VwZXJzZWRlIGl0IGxpa2UgYW55IHdyb25nIGNhbGwuDQoNCiMjIENyb3NzLW1vZGVsIHJldmlldyBvZiB0aGUgdHJhaWwNCg0KQmVmb3JlIGhhbmRpbmcgYmFjaywgc3Bhd24gYSBzdWJhZ2VudCBvbiBhbm90aGVyIHZlbmRvcidzIG1vZGVsIHRoYW4gdGhlIG9uZSB0aGF0IGRpZCB0aGUgd29yay4gU2VsZi1yZXZpZXcgaXMgbm90IGEgc3Vic3RpdHV0ZS4gVGhlIHN1YmFnZW50IHJlYWRzIHRoZSBhdWRpdCB0cmFpbCBhbmQgdGhlIHJ1bidzIHRyYW5zY3JpcHQsIHRoZW4gZmxhZ3Mgd2hhdCB0aGUgdXNlciBzaG91bGQgcGF5IGF0dGVudGlvbiB0by4gTm90IGEgcmVkbyBvZiB0aGUgd29yaywgYSBzY2FuIGZvciB3aGF0J3Mgc3Vib3B0aW1hbCBvciByaXNreS4gUGljayBlYWNoIHN1YmFnZW50J3MgcmVhc29uaW5nIGxldmVsIGZvciB0aGUgam9iLCBwZXIgdGhlIFN1YmFnZW50cyBzZWN0aW9uIG9mIHRoZSAqKnBvdGV0by1tb2RlKiogc2tpbGwuDQoNCi0gRGVjaXNpb25zIGxvZ2dlZCB3aXRoIHdlYWsgb3IgYWJzZW50IGV2aWRlbmNlLg0KLSBWZXJpZmljYXRpb24gc3RlcHMgc2tpcHBlZCBvciBjbGFpbWVkIHdpdGhvdXQgcHJvb2YgaW4gdGhlIHRyYW5zY3JpcHQuDQotIENob2ljZXMgdGhhdCBsb29rIHJpc2t5IGluIGhpbmRzaWdodCAocHJlbWF0dXJlLCBzY29wZS1jcmVlcGluZywgcGFwZXJpbmcgb3ZlciBhIHN5bXB0b20pLg0KLSBHYXBzIHRoZSB1c2VyIHdvdWxkIG90aGVyd2lzZSBtaXNzIG9uIGEgY2FzdWFsIHNraW0uDQoNCkV2ZXJ5IHJlcGx5IGZvciBhIHJ1biB0aGF0IHByb2R1Y2VkIGEgdHJhaWwgZW5kcyB3aXRoIGFuICJBdHRlbnRpb24iIHNlY3Rpb24uIExlYWQgd2l0aCB0aGUgcmV2aWV3ZXIncyBtb2RlbCBvbiBpdHMgb3duIGxpbmUgKGByZXZpZXdlZCBieSA8bW9kZWw+YCksIHRoZW4gbGlzdCBlYWNoIGZsYWcgcG9pbnRpbmcgdG8gc3BlY2lmaWMgcm93cyBvciBtb21lbnRzLiAiTm8gZmxhZ3MiIGlzIGEgdmFsaWQgdmFsdWUuIFRoZSBtb2RlbCBuYW1lIGlzIG5vdC4NCg0KIyMgUmV2aWV3aW5nIHRoZSB0cmFpbA0KDQpSZWFkIHRvcCB0byBib3R0b20sIGZvbGxvdyB0aGUgZXZpZGVuY2UgcG9pbnRlcnMsIHNwb3QtY2hlY2suIEdpdEh1YiByZW5kZXJzIGEgY29tbWl0dGVkIFRTViBhcyBhIHRhYmxlLiBgY29sdW1uIC1zJCdcdCcgLXQgZGVjaXNpb25zLnRzdmAgcmVuZGVycyBpdCBpbiBhIHRlcm1pbmFsLg0KDQojIyBDb21wb3NpbmcgdGhpcyBza2lsbA0KDQpPdGhlciBza2lsbHMgcm91dGUgdGhlaXIgYXVkaXQgdHJhaWwgaGVyZSBpbnN0ZWFkIG9mIGludmVudGluZyBvbmUuIFJlZmVyZW5jZSBpdCBieSBuYW1lIGFuZCBsZXQgaXQgb3duIHRoZSBmb3JtYXQuIERvbid0IHJlc3RhdGUgdGhlIGNvbHVtbnMuDQo=
+---
+name: show-me-your-work
+description: "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human reviews after stepping away."
+disable-model-invocation: true
+---
+
+# Show me your work
+
+Keep one canonical log.
+
+## The format
+
+A single TSV file, one row per decision. Cells stay single-line. Evidence is a pointer, not prose.
+
+Copy `references/decision-log-template.tsv` (the header row) to start a clean log. Columns:
+
+- **ts.** ISO8601 timestamp.
+- **phase.** The phase or workstream.
+- **decision.** What was chosen or done, one line.
+- **why.** The reason in plain words. If a principle drove it, say it plainly, not as a jargon tag.
+- **evidence.** A link or path that proves it: commit SHA, PR number, `file:line`, or an artifact, trace, or screenshot path. Never a paragraph.
+- **result.** The outcome or predicate state: `tests green`, `reverted`, `pixel-diff 0`, `INCONCLUSIVE`, `open`.
+
+An example, plain-spoken so a reviewer reads it at a glance.
+
+```
+ts	phase	decision	why	evidence	result
+2026-05-24T09:02:00Z	frame	counted the work first, about 100 components and roughly 75 hours	wanted to know the size before starting a long run	commit 3a9f1c2	found 5 things to sort out before starting
+2026-05-24T09:40:00Z	harness	took screenshots of the old version before changing anything	so we can compare old against new and catch any visual change	scripts/snapshot.sh, baseline/	saved 120 reference screenshots
+2026-05-24T11:15:00Z	widget	moved the widget styles over without changing how it looks	keep the change small and the result identical	commit 7c21e0a, pixel-diff 0	looks identical, tests pass
+2026-05-24T12:30:00Z	widget	threw out a helper's work because its screenshots were blank	checked the real files instead of trusting its summary	worktree reset	reverted, tightened the instructions for next time
+```
+
+## Logging a row
+
+Write each entry the way you'd tell a teammate what you did. Plain words, concrete actions, no AI speak or abstract jargon (the **unslop** skill applies to log text too).
+
+Use the helper `scripts/log.sh <logfile> <phase> <decision> <why> <evidence> <result>`. It stamps `ts`, writes the header on first use, strips stray tabs/newlines, and prefixes any cell starting with `=`, `+`, `-`, or `@` with a single quote. A bare `printf` appending a row works too, but mind those same bytes if cells come from generated or user-supplied text.
+
+Log decision points and checkpoints, not every action: a fork chosen, a unit completed with its verification result, a pivot or revert with its trigger, a blocker surfaced, a gate fixed. For loop runs, one row per iteration. Skip the trivial and self-evident.
+
+A run is one agent conversation, including its later turns and any summary of it. A pickup, a replacement agent, or a new chat starts a new run. When a run adds to a log that already has rows, its first row has phase `start`, and so does its first row after another run's `start` row. So a run that comes back to a log in a later turn first reads the log's last rows to see whether another run wrote since. A `start` row names the `ts` range of the rows before it that this run did not write, and its evidence names this run, such as its agent id. Use phase `start` for nothing else.
+
+## Where it lives
+
+By default the log is a working artifact, not committed. Keep it at `decisions.tsv` in the work dir, or `.audit/<task-slug>.tsv` when several efforts run at once, and leave it out of git.
+
+Commit it only when the work is ambitious enough that a reviewer needs the trail to trust the result.
+
+## Rules
+
+- Append-only. A wrong call gets a new row that supersedes it. Never edit or delete history.
+- Prefer evidence produced by committed scripts over hand-made one-offs (the **encode-lessons-in-structure** principle skill).
+
+## Audit the log against the transcript
+
+At the end of the run, before handing back, check the log told the truth. Read this run's transcript from the active workspace's session directory: in Cursor, the `agent-transcripts/` directory the system prompt names. In Claude Code, `~/.claude/projects/<slug>/` (the workspace path with every character that isn't a letter or digit turned into "-"). In Pi, `~/.pi/agent/sessions/--<slug>--/`. In Codex, the `~/.codex/sessions/` file whose first line has `payload.cwd` equal to the workspace path. Don't glob across every project's directory. That reads unrelated private chats. Walk this run's rows against what actually happened. Each stretch of them begins at one of this run's `start` rows, or at the first row if this run created the log, and ends at the next `start` row of another run:
+
+- Check that every row maps to a real decision or action.
+- Check that each row's evidence resolves and shows what the row claims.
+- A fork, pivot, or abandoned approach that shaped the work but isn't logged is a gap. Add it.
+
+Correct the log, not the story. The audit never edits or removes a row, even an invented one. When a row records neither a real decision nor a real action, or its claim or evidence is wrong, add a row that supersedes it with what actually happened and a pointer that resolves. This audit does not check rows outside this run's stretches. If this run's own work shows one of them is wrong, supersede it like any wrong call.
+
+## Cross-model review of the trail
+
+Before handing back, spawn a subagent on another vendor's model than the one that did the work. Self-review is not a substitute. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. Not a redo of the work, a scan for what's suboptimal or risky. Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill.
+
+- Decisions logged with weak or absent evidence.
+- Verification steps skipped or claimed without proof in the transcript.
+- Choices that look risky in hindsight (premature, scope-creeping, papering over a symptom).
+- Gaps the user would otherwise miss on a casual skim.
+
+Every reply for a run that produced a trail ends with an "Attention" section. Lead with the reviewer's model on its own line (`reviewed by <model>`), then list each flag pointing to specific rows or moments. "No flags" is a valid value. The model name is not.
+
+## Reviewing the trail
+
+Read top to bottom, follow the evidence pointers, spot-check. GitHub renders a committed TSV as a table. `column -s$'\t' -t decisions.tsv` renders it in a terminal.
+
+## Composing this skill
+
+Other skills route their audit trail here instead of inventing one. Reference it by name and let it own the format. Don't restate the columns.

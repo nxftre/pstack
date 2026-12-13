@@ -1,1 +1,76 @@
-aW1wb3J0IHsgbWVybWFpZExpbmVzIH0gZnJvbSAiLi9iYWNrZW5kcy9tZXJtYWlkLnRzIjsNCmltcG9ydCB7IHBsYWluVGV4dCB9IGZyb20gIi4vYmFja2VuZHMvcGxhaW4tdGV4dC50cyI7DQppbXBvcnQgeyByZXBvcnQgfSBmcm9tICIuL2JhY2tlbmRzL3JlcG9ydC50cyI7DQppbXBvcnQgew0KICB0eXBlIEFuc3dlcnMsDQogIHR5cGUgQnVnLA0KICB0eXBlIENoYXJ0LA0KICB0eXBlIENoZWNrZWRWaWV3LA0KICB0eXBlIENoZWNrUmVzdWx0LA0KICB0eXBlIEdyYXBoLA0KICBQQVJULA0KICBydWxlS2V5LA0KICB0eXBlIFN0b3J5LA0KICB0eXBlIFZpZXcsDQogIHR5cGUgV2FsaywNCn0gZnJvbSAiLi9pci50cyI7DQppbXBvcnQgeyBhc1BhcmVudHMsIGFzaywgbGFiZWxHcmFwaCwgc3Rvcmllc09mIH0gZnJvbSAiLi9wYXNzZXMvbGFiZWwudHMiOw0KaW1wb3J0IHsgbGlmdCB9IGZyb20gIi4vcGFzc2VzL2xpZnQudHMiOw0KaW1wb3J0IHsgbG9vcENoZWNrIH0gZnJvbSAiLi9wYXNzZXMvbG9vcC1jaGVjay50cyI7DQppbXBvcnQgeyBidWdzLCBkcmF3T3JkZXIsIHdhbGsgfSBmcm9tICIuL3Bhc3Nlcy9yZWFjaC50cyI7DQppbXBvcnQgeyByZWdpb25zTGllIH0gZnJvbSAiLi9wYXNzZXMvcmVnaW9uLWNoZWNrLnRzIjsNCmltcG9ydCB7IGRyYXdSZWdpb25zIH0gZnJvbSAiLi9wYXNzZXMvcmVnaW9ucy50cyI7DQoNCmZ1bmN0aW9uKiBpblBhcnRzKGxpbmVzOiBzdHJpbmdbXSkgew0KICBsZXQgc3RhcnQgPSAwOw0KICBsZXQgc2l6ZSA9IDA7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgbGluZXMubGVuZ3RoOyBpKyspIHsNCiAgICBzaXplICs9IGxpbmVzW2ldLmxlbmd0aCArIDE7DQogICAgaWYgKHNpemUgPiBQQVJUIHx8IGkgPT09IGxpbmVzLmxlbmd0aCAtIDEpIHsNCiAgICAgIHlpZWxkIChzdGFydCA/ICJcbiIgOiAiIikgKyBsaW5lcy5zbGljZShzdGFydCwgaSArIDEpLmpvaW4oIlxuIik7DQogICAgICBzdGFydCA9IGkgKyAxOw0KICAgICAgc2l6ZSA9IDA7DQogICAgfQ0KICB9DQp9DQoNCmNvbnN0IHNob3J0ZXN0Rmlyc3QgPSAoYTogeyBwYXRoOiB1bmtub3duW10gfSwgYjogeyBwYXRoOiB1bmtub3duW10gfSkgPT4NCiAgYS5wYXRoLmxlbmd0aCAtIGIucGF0aC5sZW5ndGg7DQoNCmV4cG9ydCBmdW5jdGlvbiBwcm9qZWN0KGdyYXBoOiBHcmFwaCwgd2Fsa2VkOiBXYWxrLCB2aWV3OiBWaWV3LCBmb3VuZDogQnVnW10pIHsNCiAgY29uc3QgeyBvcmRlciwgcmFuayB9ID0gZHJhd09yZGVyKHdhbGtlZCk7DQogIGNvbnN0IGRyYXcgPSAoYW5zd2VyczogQW5zd2VycykgPT4gew0KICAgIGNvbnN0IGxhYmVscyA9IGxhYmVsR3JhcGgoZ3JhcGgsIHdhbGtlZCwgYW5zd2VycywgcmFuaywgZm91bmQpOw0KICAgIHJldHVybiB7IGxhYmVscywgY2hhcnQ6IGRyYXdSZWdpb25zKHdhbGtlZCwgbGFiZWxzLCBvcmRlciwgZm91bmQsIHZpZXcpIH07DQogIH07DQogIGNvbnN0IGFuc3dlcnMgPSBhc2soZ3JhcGgsIHdhbGtlZCwgdmlldyk7DQogIGNvbnN0IGZpcnN0ID0gZHJhdyhhbnN3ZXJzKTsNCiAgY29uc3QgbGllID0gcmVnaW9uc0xpZShmaXJzdC5jaGFydC5yZWdpb25zLCBmaXJzdC5sYWJlbHMsIHdhbGtlZCwgb3JkZXIpOw0KICBjb25zdCB7IGxhYmVscywgY2hhcnQgfSA9IGxpZSA/IGRyYXcoYXNQYXJlbnRzKHdhbGtlZCwgYW5zd2VycykpIDogZmlyc3Q7DQogIGxvb3BDaGVjayhjaGFydCwgbGFiZWxzLCB3YWxrZWQsIGZvdW5kKTsNCiAgcmV0dXJuIHsNCiAgICBjaGFydDogbGlmdChsaWUgPyB7IC4uLmNoYXJ0LCBsaWUgfSA6IGNoYXJ0KSwNCiAgICBzdG9yaWVzOiBzdG9yaWVzT2YoZ3JhcGgsIGZvdW5kLCB3YWxrZWQsIGZpcnN0LmxhYmVscyksDQogIH07DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBjb21waWxlKHJlc3VsdDogQ2hlY2tSZXN1bHQsIHZpZXc6IENoZWNrZWRWaWV3KSB7DQogIGNvbnN0IHdhbGtlZCA9IHdhbGsocmVzdWx0LmdyYXBoKTsNCiAgY29uc3QgZm91bmQgPSBbLi4uKHJlc3VsdC5wYXRocyA/PyBidWdzKHJlc3VsdC5ncmFwaCwgd2Fsa2VkKSldLnNvcnQoc2hvcnRlc3RGaXJzdCk7DQogIGZvciAoY29uc3QgcCBvZiByZXN1bHQucHJvcGVydGllcykgaWYgKHAuYnVnKSBmb3VuZC5wdXNoKHsgcnVsZTogcC5ydWxlLCAuLi5wLmJ1ZyB9KTsNCiAgY29uc3QgeyBjaGFydCwgc3RvcmllcyB9ID0NCiAgICBmb3VuZC5sZW5ndGggfHwgIXJlc3VsdC5wYXRocw0KICAgICAgPyBwcm9qZWN0KHJlc3VsdC5ncmFwaCwgd2Fsa2VkLCB2aWV3LCBmb3VuZCkNCiAgICAgIDogeyBjaGFydDogdW5kZWZpbmVkLCBzdG9yaWVzOiBuZXcgTWFwPEJ1ZywgU3Rvcnk+KCkgfTsNCiAgY29uc3QgdGV4dCA9IHJlcG9ydChyZXN1bHQsIGZvdW5kLCBjaGFydCwgc3Rvcmllcyk7DQogIGNvbnN0IGZpbGVzID0gbmV3IE1hcDxzdHJpbmcsIEl0ZXJhYmxlPHN0cmluZyB8IFVpbnQ4QXJyYXk+PigpOw0KICBpZiAoY2hhcnQpIGZpbGVzLnNldCgiY2hhcnQubW1kIiwgaW5QYXJ0cyhtZXJtYWlkTGluZXMoY2hhcnQpKSk7DQogIGZpbGVzLnNldCgicmVwb3J0Lm1kIiwgW3RleHRdKTsNCiAgZmlsZXMuc2V0KCJ0bGMub3V0IiwgcGxhaW5UZXh0KHJlc3VsdC5tZXNzYWdlcykpOw0KICBjb25zdCBkcmF3biA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICBmb3IgKGNvbnN0IGIgb2YgZm91bmQpIGlmIChiLnJ1bGUua2luZCAhPT0gInByb3BlcnR5IikgZHJhd24uYWRkKHJ1bGVLZXkoYi5ydWxlKSk7DQogIGZvciAoY29uc3QgeyBydWxlLCBvdXRjb21lLCBtZXNzYWdlcyB9IG9mIFsuLi5yZXN1bHQucnVsZXMsIC4uLnJlc3VsdC5wcm9wZXJ0aWVzXSkNCiAgICBpZiAob3V0Y29tZSA9PT0gImJyb2tlbiIgJiYgbWVzc2FnZXMgJiYgIWRyYXduLmhhcyhydWxlS2V5KHJ1bGUpKSkNCiAgICAgIGZpbGVzLnNldChgdGxjLSR7cnVsZS5uYW1lfS5vdXRgLCBwbGFpblRleHQobWVzc2FnZXMpKTsNCiAgcmV0dXJuIHsgcmVwb3J0OiB0ZXh0LCBmaWxlcywgZXhpdDogcmVzdWx0LmV4aXQgfTsNCn0NCg==
+import { mermaidLines } from "./backends/mermaid.ts";
+import { plainText } from "./backends/plain-text.ts";
+import { report } from "./backends/report.ts";
+import {
+  type Answers,
+  type Bug,
+  type Chart,
+  type CheckedView,
+  type CheckResult,
+  type Graph,
+  PART,
+  ruleKey,
+  type Story,
+  type View,
+  type Walk,
+} from "./ir.ts";
+import { asParents, ask, labelGraph, storiesOf } from "./passes/label.ts";
+import { lift } from "./passes/lift.ts";
+import { loopCheck } from "./passes/loop-check.ts";
+import { bugs, drawOrder, walk } from "./passes/reach.ts";
+import { regionsLie } from "./passes/region-check.ts";
+import { drawRegions } from "./passes/regions.ts";
+
+function* inParts(lines: string[]) {
+  let start = 0;
+  let size = 0;
+  for (let i = 0; i < lines.length; i++) {
+    size += lines[i].length + 1;
+    if (size > PART || i === lines.length - 1) {
+      yield (start ? "\n" : "") + lines.slice(start, i + 1).join("\n");
+      start = i + 1;
+      size = 0;
+    }
+  }
+}
+
+const shortestFirst = (a: { path: unknown[] }, b: { path: unknown[] }) =>
+  a.path.length - b.path.length;
+
+export function project(graph: Graph, walked: Walk, view: View, found: Bug[]) {
+  const { order, rank } = drawOrder(walked);
+  const draw = (answers: Answers) => {
+    const labels = labelGraph(graph, walked, answers, rank, found);
+    return { labels, chart: drawRegions(walked, labels, order, found, view) };
+  };
+  const answers = ask(graph, walked, view);
+  const first = draw(answers);
+  const lie = regionsLie(first.chart.regions, first.labels, walked, order);
+  const { labels, chart } = lie ? draw(asParents(walked, answers)) : first;
+  loopCheck(chart, labels, walked, found);
+  return {
+    chart: lift(lie ? { ...chart, lie } : chart),
+    stories: storiesOf(graph, found, walked, first.labels),
+  };
+}
+
+export function compile(result: CheckResult, view: CheckedView) {
+  const walked = walk(result.graph);
+  const found = [...(result.paths ?? bugs(result.graph, walked))].sort(shortestFirst);
+  for (const p of result.properties) if (p.bug) found.push({ rule: p.rule, ...p.bug });
+  const { chart, stories } =
+    found.length || !result.paths
+      ? project(result.graph, walked, view, found)
+      : { chart: undefined, stories: new Map<Bug, Story>() };
+  const text = report(result, found, chart, stories);
+  const files = new Map<string, Iterable<string | Uint8Array>>();
+  if (chart) files.set("chart.mmd", inParts(mermaidLines(chart)));
+  files.set("report.md", [text]);
+  files.set("tlc.out", plainText(result.messages));
+  const drawn = new Set<string>();
+  for (const b of found) if (b.rule.kind !== "property") drawn.add(ruleKey(b.rule));
+  for (const { rule, outcome, messages } of [...result.rules, ...result.properties])
+    if (outcome === "broken" && messages && !drawn.has(ruleKey(rule)))
+      files.set(`tlc-${rule.name}.out`, plainText(messages));
+  return { report: text, files, exit: result.exit };
+}

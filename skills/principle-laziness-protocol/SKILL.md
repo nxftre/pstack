@@ -1,1 +1,10 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtbGF6aW5lc3MtcHJvdG9jb2wNCmRlc2NyaXB0aW9uOiAiQXBwbHkgd2hlbiByZWZhY3RvcmluZywgZXZhbHVhdGluZyBkaWZmIHNpemUsIG9yIHRlbXB0ZWQgdG8gYWRkIGFic3RyYWN0aW9ucywgbGF5ZXJzLCBvciBzaWduYWwgdGhyZWFkaW5nLiBCaWFzIHRvd2FyZCBkZWxldGlvbiBhbmQgdGhlIHNtYWxsZXN0IGNoYW5nZSB0aGF0IHNvbHZlcyB0aGUgcHJvYmxlbS4iDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQojIExhemluZXNzIFByb3RvY29sDQoNCi0gKipDb25zb2xpZGF0ZSBkZWNpc2lvbnMuKiogRG8gbm90IHJlcGVhdCB0aGUgc2FtZSBjaG9pY2UgaW4gc2V2ZXJhbCBwbGFjZXMuIFB1dCBpdCBiZWhpbmQgb25lIHNvdXJjZSBvZiB0cnV0aCBhbmQgcGFzcyB0aGUgcmVzdWx0IGFzIGEgc2ltcGxlIGZsYWcuDQotICoqTWluaW1pemUgdGhlIGRpZmYuKiogTWFrZSB0aGUgc21hbGxlc3QgY2hhbmdlIHRoYXQgc29sdmVzIHRoZSBwcm9ibGVtLiBGZXdlciBsaW5lcyBiZWF0ICJlbGVnYW50IiBib2lsZXJwbGF0ZS4NCg==
+---
+name: principle-laziness-protocol
+description: "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem."
+disable-model-invocation: true
+---
+
+# Laziness Protocol
+
+- **Consolidate decisions.** Do not repeat the same choice in several places. Put it behind one source of truth and pass the result as a simple flag.
+- **Minimize the diff.** Make the smallest change that solves the problem. Fewer lines beat "elegant" boilerplate.

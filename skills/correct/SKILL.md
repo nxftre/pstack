@@ -1,1 +1,32 @@
-LS0tDQpuYW1lOiBjb3JyZWN0DQpkZXNjcmlwdGlvbjogIkZpbmQgdGhlIG1pc3Rha2VzIGFnZW50cyBrZWVwIHJlcGVhdGluZyBpbiB0aGlzIHJlcG8gYW5kIG1ha2UgZWFjaCBvbmUgaW1wb3NzaWJsZS4gVHJ5IGFyY2hpdGVjdHVyZSBmaXJzdCwgdGhlbiB0eXBlcywgdGhlbiBhIGxpbnQgd2hvc2UgZXJyb3IgbmFtZXMgdGhlIGZpeCwgdGhlbiBhIHRlc3QsIGFuZCB3cml0ZSBkb2NzIGxhc3QuIFByb3ZlIGVhY2ggY2hlY2sgZmFpbHMgb24gYSByZWFsIHBhc3QgbWlzdGFrZS4gUmVwZWF0IHRoaXMgZWFjaCB0aW1lIHRoZSBvcGVyYXRvciBjb3JyZWN0cyB5b3UuIFVzZSBmb3IgL2NvcnJlY3QuIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBDb3JyZWN0DQoNClRoZSBvcGVyYXRvciBrZWVwcyBjb3JyZWN0aW5nIGFnZW50cyBpbiB0aGlzIHJlcG8gZm9yIHRoZSBzYW1lIG1pc3Rha2VzLiBDaGFuZ2UgdGhlIHJlcG8gc28gdGhlIG5leHQgYWdlbnQgY2FuJ3QgbWFrZSB0aGVtLg0KDQpBc3N1bWUgZXZlcnkgY29udHJpYnV0b3IgaXMgYW4gYWdlbnQgdGhhdCBzZWVzIG9ubHkgdGhlIGZpbGVzIGl0IG9wZW5lZCwgY29waWVzIHRoZSBuZWFyZXN0IGV4YW1wbGUsIGFuZCB0YWtlcyB0aGUgc2hvcnRlc3QgcGF0aCB0aGF0IGNvbXBpbGVzLiBEZXNpZ24gdGhlIHJlcG8gc28gYSBjaGFuZ2UgdGhhdCBsb29rcyByaWdodCBmcm9tIG9uZSBmaWxlIGlzIHJpZ2h0IGZvciB0aGUgd2hvbGUgcmVwby4NCg0KIyMgRmluZCB0aGUgbWlzdGFrZSBjbGFzc2VzDQoNCkZpcnN0LCByZWFkIHJlY2VudCBjb21taXRzLCByZXZlcnRzLCByZXZpZXcgY29tbWVudHMsIGFnZW50IGluc3RydWN0aW9uIGZpbGVzLCBhbmQgY29tbWVudHMgdGhhdCBleHBsYWluIHdvcmthcm91bmRzLiBHcm91cCB0aGUgbWlzdGFrZXMgaW50byBjbGFzc2VzLiBBIGNsYXNzIGNvdW50cyBvbmNlIGl0IGhhcyBoYXBwZW5lZCB0d2ljZS4NCg0KIyMgRml4IGVhY2ggY2xhc3MgYXQgdGhlIGhpZ2hlc3QgbGV2ZWwgdGhhdCB3b3Jrcw0KDQoxLiAqKkVsaW1pbmF0ZSBpdCB3aXRoIGFyY2hpdGVjdHVyZS4qKiBHaXZlIGVhY2ggcGllY2Ugb2Ygc3RhdGUgb25lIG93bmVyIGFuZCBlYWNoIHRhc2sgb25lIHN1cHBvcnRlZCB3YXkuIEhpZGUgaW50ZXJuYWxzIHNvIHRoZSB3cm9uZyBpbXBvcnQgZmFpbHMuIFJlcGxhY2UgaGFuZC1zeW5jZWQgbGlzdHMgd2l0aCBvbmUgc291cmNlIG9mIHRydXRoLiBEZWxldGUgb2xkIHdheXMgYW5kIGRlYWQgY29kZSBhbiBhZ2VudCB3b3VsZCBjb3B5Lg0KMi4gKipFbmZvcmNlIGl0IHdpdGggdHlwZXMgc28gdGhlIGJhZCBzdGF0ZSBjYW4ndCBiZSB3cml0dGVuLioqIElmIGJhZCBjb2RlIHN0aWxsIGNvbXBpbGVzLCBhZGQgYSBsaW50IG9yIENJIGNoZWNrIHdob3NlIGVycm9yIG5hbWVzIHRoZSBmaWxlLCB0eXBlLCBvciBmdW5jdGlvbiB0byB1c2UgaW5zdGVhZC4gSWYgdGhlIHBhdHRlcm4gaXMgYWxyZWFkeSBjb21tb24sIGZhaWwgb25seSB3aGVuIGEgY2hhbmdlIGFkZHMgbW9yZS4NCjMuICoqVGVzdCB0aGUgYmVoYXZpb3IuKiogRml4IG9yIGRlbGV0ZSBhbnkgdGVzdCB0aGF0IHN0aWxsIHBhc3NlcyB3aGVuIHRoZSBiZWhhdmlvciBpdCBjaGVja3MgYnJlYWtzLCBvciB0aGF0IGZhaWxzIHdoZW4gb25seSB0aGUgaW50ZXJuYWxzIGNoYW5nZS4NCjQuICoqV3JpdGUgZG9jcyBvciBhZ2VudCBydWxlcyBsYXN0LCBvbmx5IGZvciBqdWRnbWVudCBjYWxscy4qKiBOb3RoaW5nIGZhaWxzIHdoZW4gYW4gYWdlbnQgc2tpcHMgdGhlbS4NCg0KIyMgRml4IGFuZCBwcm92ZQ0KDQpUaGVuIGZpeCB0aGUgbW9zdCBmcmVxdWVudCBjbGFzc2VzIG5vdywgb25lIGNvbW1pdCBlYWNoLiBQcm92ZSBlYWNoIG5ldyBjaGVjayBmYWlscyBvbiBhIHJlYWwgcGFzdCBtaXN0YWtlLiBSdW4gdGhlIHNhbWUgY29tbWFuZCBsb2NhbGx5IGFuZCBpbiBDSS4gRXhjZXB0aW9ucyBnbyBvbiB0aGUgb2ZmZW5kaW5nIGxpbmUgd2l0aCBhIHJlYXNvbiwgYW4gZXhwaXJ5IGRhdGUsIGFuZCBhIGh1bWFuJ3MgYXBwcm92YWwuDQoNCiMjIEtlZXAgdGhlIHJ1bGUgdGFibGUNCg0KTGFzdCwga2VlcCBhIHRhYmxlIGluIHRoZSBhZ2VudCBpbnN0cnVjdGlvbiBmaWxlIHRoYXQgcGFpcnMgZWFjaCBydWxlIHdpdGggd2hhdCBlbmZvcmNlcyBpdC4gV2hlbiB0aGUgb3BlcmF0b3IgY29ycmVjdHMgeW91LCBmaXggdGhlIG1pc3Rha2UgYW5kIGFkZCB0aGUgcnVsZS4gSWYgdGhlIHJ1bGUgd2FzIGFscmVhZHkgdGhlcmUgYW5kIG5vdGhpbmcgZW5mb3JjZXMgaXQsIHRoYXQncyBhIHJlcGVhdCwgc28gZml4IGl0IGF0IHRoZSBoaWdoZXN0IGxldmVsIGluIHRoZSBzYW1lIGNoYW5nZS4gRHJvcCBhIHJ1bGUgb25jZSBpdHMgbWlzdGFrZSBjYW4ndCBoYXBwZW4uDQoNCioqUmVwbHk6KiogZWFjaCBjbGFzcyB3aXRoIGl0cyBldmlkZW5jZSwgdGhlIGxldmVsIHlvdSBwaWNrZWQsIGFuZCB3aHkgYSBoaWdoZXIgbGV2ZWwgZGlkbid0IHdvcmsuDQo=
+---
+name: correct
+description: "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct."
+disable-model-invocation: true
+---
+
+# Correct
+
+The operator keeps correcting agents in this repo for the same mistakes. Change the repo so the next agent can't make them.
+
+Assume every contributor is an agent that sees only the files it opened, copies the nearest example, and takes the shortest path that compiles. Design the repo so a change that looks right from one file is right for the whole repo.
+
+## Find the mistake classes
+
+First, read recent commits, reverts, review comments, agent instruction files, and comments that explain workarounds. Group the mistakes into classes. A class counts once it has happened twice.
+
+## Fix each class at the highest level that works
+
+1. **Eliminate it with architecture.** Give each piece of state one owner and each task one supported way. Hide internals so the wrong import fails. Replace hand-synced lists with one source of truth. Delete old ways and dead code an agent would copy.
+2. **Enforce it with types so the bad state can't be written.** If bad code still compiles, add a lint or CI check whose error names the file, type, or function to use instead. If the pattern is already common, fail only when a change adds more.
+3. **Test the behavior.** Fix or delete any test that still passes when the behavior it checks breaks, or that fails when only the internals change.
+4. **Write docs or agent rules last, only for judgment calls.** Nothing fails when an agent skips them.
+
+## Fix and prove
+
+Then fix the most frequent classes now, one commit each. Prove each new check fails on a real past mistake. Run the same command locally and in CI. Exceptions go on the offending line with a reason, an expiry date, and a human's approval.
+
+## Keep the rule table
+
+Last, keep a table in the agent instruction file that pairs each rule with what enforces it. When the operator corrects you, fix the mistake and add the rule. If the rule was already there and nothing enforces it, that's a repeat, so fix it at the highest level in the same change. Drop a rule once its mistake can't happen.
+
+**Reply:** each class with its evidence, the level you picked, and why a higher level didn't work.

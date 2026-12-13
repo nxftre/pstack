@@ -1,1 +1,276 @@
-aW1wb3J0IHsgQ0hFQ0tfREVBRExPQ0ssIHR5cGUgQ29uZmlnIH0gZnJvbSAiLi4vaXIudHMiOw0KDQp0eXBlIExpc3RGaWVsZCA9ICJpbnZhcmlhbnRzIiB8ICJwcm9wZXJ0aWVzIiB8ICJjb25zdHJhaW50cyIgfCAiYWN0aW9uQ29uc3RyYWludHMiOw0KdHlwZSBTZWN0aW9uID0gew0KICBrZXk6IHN0cmluZzsNCiAgcGx1cmFsPzogc3RyaW5nOw0KICBmaWVsZD86DQogICAgfCBMaXN0RmllbGQNCiAgICB8ICJjaGVja0RlYWRsb2NrIg0KICAgIHwgImluaXQiDQogICAgfCAibmV4dCINCiAgICB8ICJzcGVjIg0KICAgIHwgInZpZXciDQogICAgfCAic3ltbWV0cnkiDQogICAgfCAidHlwZSINCiAgICB8ICJ0eXBlQ29uc3RyYWludCI7DQogIHVuZGVmaW5lZE5vdW4/OiBzdHJpbmc7DQp9Ow0KY29uc3QgaXNMaXN0RmllbGQgPSAoZmllbGQ6IFNlY3Rpb25bImZpZWxkIl0pOiBmaWVsZCBpcyBMaXN0RmllbGQgPT4NCiAgZmllbGQgPT09ICJpbnZhcmlhbnRzIiB8fA0KICBmaWVsZCA9PT0gInByb3BlcnRpZXMiIHx8DQogIGZpZWxkID09PSAiY29uc3RyYWludHMiIHx8DQogIGZpZWxkID09PSAiYWN0aW9uQ29uc3RyYWludHMiOw0KDQpjb25zdCBTRUNUSU9OUyA9IG5ldyBNYXA8c3RyaW5nLCBTZWN0aW9uPigpOw0KZm9yIChjb25zdCBzZWN0aW9uIG9mIFsNCiAgeyBrZXk6ICJDT05TVEFOVCIsIHBsdXJhbDogIkNPTlNUQU5UUyIgfSwNCiAgeyBrZXk6IENIRUNLX0RFQURMT0NLLCBmaWVsZDogImNoZWNrRGVhZGxvY2siIH0sDQogIHsga2V5OiAiSU5JVCIsIGZpZWxkOiAiaW5pdCIsIHVuZGVmaW5lZE5vdW46ICJpbml0aWFsIHByZWRpY2F0ZSIgfSwNCiAgeyBrZXk6ICJORVhUIiwgZmllbGQ6ICJuZXh0IiwgdW5kZWZpbmVkTm91bjogIm5leHQgc3RhdGUgYWN0aW9uIiB9LA0KICB7IGtleTogIlNQRUNJRklDQVRJT04iLCBmaWVsZDogInNwZWMiLCB1bmRlZmluZWROb3VuOiAibmFtZSIgfSwNCiAgeyBrZXk6ICJWSUVXIiwgZmllbGQ6ICJ2aWV3IiwgdW5kZWZpbmVkTm91bjogInZpZXcgZnVuY3Rpb24iIH0sDQogIHsga2V5OiAiU1lNTUVUUlkiLCBmaWVsZDogInN5bW1ldHJ5IiwgdW5kZWZpbmVkTm91bjogInN5bW1ldHJ5IGZ1bmN0aW9uIiB9LA0KICB7IGtleTogIlRZUEUiLCBmaWVsZDogInR5cGUiIH0sDQogIHsga2V5OiAiVFlQRV9DT05TVFJBSU5UIiwgZmllbGQ6ICJ0eXBlQ29uc3RyYWludCIgfSwNCiAgeyBrZXk6ICJJTlZBUklBTlQiLCBwbHVyYWw6ICJJTlZBUklBTlRTIiwgZmllbGQ6ICJpbnZhcmlhbnRzIiwgdW5kZWZpbmVkTm91bjogImludmFyaWFudCIgfSwNCiAgeyBrZXk6ICJQUk9QRVJUWSIsIHBsdXJhbDogIlBST1BFUlRJRVMiLCBmaWVsZDogInByb3BlcnRpZXMiLCB1bmRlZmluZWROb3VuOiAicHJvcGVydHkiIH0sDQogIHsga2V5OiAiQ09OU1RSQUlOVCIsIHBsdXJhbDogIkNPTlNUUkFJTlRTIiwgZmllbGQ6ICJjb25zdHJhaW50cyIsIHVuZGVmaW5lZE5vdW46ICJjb25zdHJhaW50IiB9LA0KICB7DQogICAga2V5OiAiQUNUSU9OX0NPTlNUUkFJTlQiLA0KICAgIHBsdXJhbDogIkFDVElPTl9DT05TVFJBSU5UUyIsDQogICAgZmllbGQ6ICJhY3Rpb25Db25zdHJhaW50cyIsDQogICAgdW5kZWZpbmVkTm91bjogImFjdGlvbiBjb25zdHJhaW50IiwNCiAgfSwNCl0gc2F0aXNmaWVzIFNlY3Rpb25bXSkgew0KICBTRUNUSU9OUy5zZXQoc2VjdGlvbi5rZXksIHNlY3Rpb24pOw0KICBpZiAoc2VjdGlvbi5wbHVyYWwpIFNFQ1RJT05TLnNldChzZWN0aW9uLnBsdXJhbCwgc2VjdGlvbik7DQp9DQpleHBvcnQgY29uc3QgTkFNRSA9IC9eXHcqW0EtWmEtel1cdyokLzsNCmNvbnN0IFdPUkQgPSAvXHcrL3k7DQpjb25zdCBDT05GSUdfSE9MRFMgPQ0KICAiQSBjb25maWcgY2FuIGhvbGQgb25seSBuYW1lcywgbnVtYmVycywgc3RyaW5ncywgY29tbWVudHMsIGFuZCB0aGUgc3ltYm9scyB7IH0gKCApIFsgXSAsID0gISA8LS4iOw0KY29uc3Qgc2hvd24gPSAoYzogc3RyaW5nKSA9PiB7DQogIGNvbnN0IGNvZGUgPSBjLmNvZGVQb2ludEF0KDApID8/IDA7DQogIGNvbnN0IGhleCA9IGBVKyR7Y29kZS50b1N0cmluZygxNikudG9VcHBlckNhc2UoKS5wYWRTdGFydCg0LCAiMCIpfWA7DQogIGlmIChjb2RlIDwgMHgyMCB8fCBjb2RlID09PSAweDdmKSByZXR1cm4gaGV4Ow0KICByZXR1cm4gY29kZSA8IDB4N2YgPyBgIiR7Y30iYCA6IGAiJHtjfSIgKCR7aGV4fSlgOw0KfTsNCg0KdHlwZSBUb2tlbiA9IHsgaW1hZ2U6IHN0cmluZzsgbGluZTogbnVtYmVyIH07DQoNCmZ1bmN0aW9uIHRva2VuaXplQ29uZmlnKHRleHQ6IHN0cmluZywgY2Fubm90OiAobGluZTogbnVtYmVyLCB3b3Jkczogc3RyaW5nKSA9PiBFcnJvcikgew0KICBpZiAodGV4dC5zdGFydHNXaXRoKCJcdUZFRkYiKSkNCiAgICB0aHJvdyBjYW5ub3QoMSwgIlRoZSBmaWxlIHN0YXJ0cyB3aXRoIGEgYnl0ZSBvcmRlciBtYXJrLiBTYXZlIGl0IGFzIFVURi04IHdpdGhvdXQgb25lLiIpOw0KICBjb25zdCB0b2tlbnM6IFRva2VuW10gPSBbXTsNCiAgbGV0IGxpbmUgPSAxOw0KICBsZXQgbGFzdCA9IDE7DQogIGxldCBpID0gMDsNCiAgY29uc3Qgc2tpcCA9ICh0bzogbnVtYmVyKSA9PiB7DQogICAgZm9yICg7IGkgPCB0bzsgaSsrKSB7DQogICAgICBsYXN0ID0gbGluZTsNCiAgICAgIGlmICh0ZXh0W2ldID09PSAiXG4iIHx8ICh0ZXh0W2ldID09PSAiXHIiICYmIHRleHRbaSArIDFdICE9PSAiXG4iKSkgbGluZSsrOw0KICAgIH0NCiAgfTsNCiAgY29uc3QgcHVzaCA9IChpbWFnZTogc3RyaW5nKSA9PiB7DQogICAgdG9rZW5zLnB1c2goeyBpbWFnZSwgbGluZSB9KTsNCiAgICBza2lwKGkgKyBpbWFnZS5sZW5ndGgpOw0KICB9Ow0KICB3aGlsZSAoaSA8IHRleHQubGVuZ3RoKSB7DQogICAgY29uc3QgYyA9IHRleHRbaV07DQogICAgY29uc3QgdHdvID0gdGV4dC5zbGljZShpLCBpICsgMik7DQogICAgY29uc3Qgc3RhcnQgPSBsaW5lOw0KICAgIGlmIChjID09PSAiICIgfHwgYyA9PT0gIlx0IiB8fCBjID09PSAiXG4iIHx8IGMgPT09ICJcciIpIHNraXAoaSArIDEpOw0KICAgIGVsc2UgaWYgKHR3byA9PT0gIlxcKiIpIHsNCiAgICAgIGNvbnN0IGVuZCA9IHRleHQuc2xpY2UoaSkuc2VhcmNoKC9bXG5ccl0vKTsNCiAgICAgIHNraXAoZW5kIDwgMCA/IHRleHQubGVuZ3RoIDogaSArIGVuZCk7DQogICAgfSBlbHNlIGlmICh0d28gPT09ICIoKiIpIHsNCiAgICAgIGNvbnN0IG1hcmtzID0gL1woXCp8XCpcKS9nOw0KICAgICAgbGV0IGRlcHRoID0gMDsNCiAgICAgIGRvIHsNCiAgICAgICAgbWFya3MubGFzdEluZGV4ID0gaTsNCiAgICAgICAgY29uc3QgbSA9IG1hcmtzLmV4ZWModGV4dCk7DQogICAgICAgIGlmICghbSkgdGhyb3cgY2Fubm90KHN0YXJ0LCAiQSBjb21tZW50IHN0YXJ0cyBoZXJlIGFuZCBkb2VzIG5vdCBlbmQuIik7DQogICAgICAgIGRlcHRoICs9IG1bMF0gPT09ICIoKiIgPyAxIDogLTE7DQogICAgICAgIHNraXAobS5pbmRleCArIDIpOw0KICAgICAgfSB3aGlsZSAoZGVwdGgpOw0KICAgIH0gZWxzZSBpZiAoYyA9PT0gJyInKSB7DQogICAgICBsZXQgaiA9IGkgKyAxOw0KICAgICAgd2hpbGUgKHRleHRbal0gIT09ICciJykgew0KICAgICAgICBjb25zdCBjaCA9IHRleHRbal07DQogICAgICAgIGlmIChjaCA9PT0gdW5kZWZpbmVkKSB0aHJvdyBjYW5ub3Qoc3RhcnQsICJBIHN0cmluZyBzdGFydHMgaGVyZSBhbmQgZG9lcyBub3QgZW5kLiIpOw0KICAgICAgICBpZiAoY2ggPT09ICJcbiIgfHwgY2ggPT09ICJcciIpDQogICAgICAgICAgdGhyb3cgY2Fubm90KA0KICAgICAgICAgICAgc3RhcnQsDQogICAgICAgICAgICAiQSBzdHJpbmcgc3RhcnRzIGhlcmUgYW5kIGRvZXMgbm90IGVuZCBvbiBpdHMgbGluZS4gV3JpdGUgXFxuIGZvciBhIGxpbmUgYnJlYWsgaW4gYSBzdHJpbmcuIiwNCiAgICAgICAgICApOw0KICAgICAgICBpZiAoY2ggPT09ICJcMCIpIHRocm93IGNhbm5vdChzdGFydCwgIkEgc3RyaW5nIGhhcyB0aGUgY2hhcmFjdGVyIFUrMDAwMC4iKTsNCiAgICAgICAgaWYgKGNoID09PSAiXFwiICYmIHRleHRbaiArIDFdICE9PSB1bmRlZmluZWQgJiYgISciXFxudHJmJy5pbmNsdWRlcyh0ZXh0W2ogKyAxXSkpDQogICAgICAgICAgdGhyb3cgY2Fubm90KA0KICAgICAgICAgICAgc3RhcnQsDQogICAgICAgICAgICBgQSBzdHJpbmcgaGFzIGEgYmFja3NsYXNoIGJlZm9yZSAke3Nob3duKHRleHRbaiArIDFdKX0uIEEgc3RyaW5nIGNhbiB1c2Ugb25seSB0aGUgZXNjYXBlcyBcXCIgXFxcXCBcXG4gXFx0IFxcciBcXGYuYCwNCiAgICAgICAgICApOw0KICAgICAgICBqICs9IGNoID09PSAiXFwiID8gMiA6IDE7DQogICAgICB9DQogICAgICBwdXNoKHRleHQuc2xpY2UoaSwgaiArIDEpKTsNCiAgICB9IGVsc2UgaWYgKC9cdy8udGVzdChjKSkgew0KICAgICAgV09SRC5sYXN0SW5kZXggPSBpOw0KICAgICAgY29uc3Qgd29yZCA9IFdPUkQuZXhlYyh0ZXh0KT8uWzBdID8/IGM7DQogICAgICBpZiAoL15bV1NdRl8vLnRlc3Qod29yZCkpDQogICAgICAgIHRocm93IGNhbm5vdCgNCiAgICAgICAgICBzdGFydCwNCiAgICAgICAgICBgVExDIHJlYWRzICR7d29yZC5zbGljZSgwLCAzKX0gYXQgdGhlIHN0YXJ0IG9mIGEgd29yZCBhcyBhIFRMQSsga2V5d29yZCwgc28gaXQgY2Fubm90IHJlYWQgJHt3b3JkfSBhcyBhIG5hbWUuYCwNCiAgICAgICAgKTsNCiAgICAgIGlmICghL1tBLVphLXpdLy50ZXN0KHdvcmQpICYmIHdvcmQgIT09ICJfIikgew0KICAgICAgICBpZiAoL1xELy50ZXN0KHdvcmQpKQ0KICAgICAgICAgIHRocm93IGNhbm5vdCgNCiAgICAgICAgICAgIHN0YXJ0LA0KICAgICAgICAgICAgYFRMQyBzcGxpdHMgJHt3b3JkfSBpbnRvICR7d29yZC5tYXRjaCgvXGQrfF8vZyk/LmpvaW4oIiAiKX0sIGJlY2F1c2UgYSBuYW1lIG5lZWRzIGEgbGV0dGVyLmAsDQogICAgICAgICAgKTsNCiAgICAgICAgaWYgKE51bWJlcih3b3JkKSA+IDIxNDc0ODM2NDcpDQogICAgICAgICAgdGhyb3cgY2Fubm90KHN0YXJ0LCBgVExDIGNhbm5vdCByZWFkIGEgbnVtYmVyIGFib3ZlIDIxNDc0ODM2NDcsIHN1Y2ggYXMgJHt3b3JkfS5gKTsNCiAgICAgIH0NCiAgICAgIHB1c2god29yZCk7DQogICAgfSBlbHNlIGlmICh0d28gPT09ICI8LSIpIHB1c2godHdvKTsNCiAgICBlbHNlIGlmIChbIltdIiwgIl1fIiwgIj09IiwgIj08IiwgIiEhIl0uaW5jbHVkZXModHdvKSkNCiAgICAgIHRocm93IGNhbm5vdChzdGFydCwgYFRMQyByZWFkcyAke3R3b30gYXMgb25lIFRMQSsgc3ltYm9sLCBhbmQgYSBjb25maWcgY2Fubm90IGhvbGQgaXQuYCk7DQogICAgZWxzZSBpZiAoInt9KClbXSw9ISIuaW5jbHVkZXMoYykpIHB1c2goYyk7DQogICAgZWxzZSB7DQogICAgICBjb25zdCBjaCA9IFN0cmluZy5mcm9tQ29kZVBvaW50KHRleHQuY29kZVBvaW50QXQoaSkgPz8gMCk7DQogICAgICBjb25zdCB3aGVyZSA9IGNoID4gIlx4N2YiID8gIiBvdXRzaWRlIGEgc3RyaW5nIiA6ICIiOw0KICAgICAgdGhyb3cgY2Fubm90KHN0YXJ0LCBgSXQgY2Fubm90IHJlYWQgdGhlIGNoYXJhY3RlciAke3Nob3duKGNoKX0ke3doZXJlfS4gJHtDT05GSUdfSE9MRFN9YCk7DQogICAgfQ0KICB9DQogIHJldHVybiB7IHRva2VucywgZW5kOiBsYXN0IH07DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiByZWFkQ29uZmlnKHsgZmlsZSwgdGV4dCB9OiB7IGZpbGU6IHN0cmluZzsgdGV4dDogc3RyaW5nIH0pOiBDb25maWcgew0KICBjb25zdCByZWZ1c2UgPSAobGluZTogbnVtYmVyLCB3b3Jkczogc3RyaW5nKSA9Pg0KICAgIG5ldyBFcnJvcihgVExDIHJlZnVzZXMgdGhlIGNvbmZpZyAke2ZpbGV9IGF0IGxpbmUgJHtsaW5lfS4gJHt3b3Jkc31gKTsNCiAgY29uc3QgY2Fubm90ID0gKGxpbmU6IG51bWJlciwgd29yZHM6IHN0cmluZykgPT4NCiAgICBuZXcgRXJyb3IoYFRoZSBjb21tYW5kIGNhbm5vdCByZWFkIHRoZSBjb25maWcgJHtmaWxlfSBhdCBsaW5lICR7bGluZX0uICR7d29yZHN9YCk7DQogIGNvbnN0IHsgdG9rZW5zLCBlbmQgfSA9IHRva2VuaXplQ29uZmlnKHRleHQsIGNhbm5vdCk7DQogIGNvbnN0IGVvZjogVG9rZW4gPSB7IGltYWdlOiAiIiwgbGluZTogZW5kIH07DQogIGxldCBhdCA9IDA7DQogIGNvbnN0IG5leHQgPSAoKSA9PiB0b2tlbnNbYXQrK10gPz8gZW9mOw0KICBsZXQgZGVmZXJyZWQ6IEVycm9yIHwgdW5kZWZpbmVkOw0KICBjb25zdCBkZWZlciA9IChlcnJvcjogRXJyb3IpID0+IChkZWZlcnJlZCA/Pz0gZXJyb3IpOw0KICBjb25zdCBkZWZpbmVkID0gKHQ6IFRva2VuLCB1bmRlZmluZWROb3VuOiBzdHJpbmcgfCB1bmRlZmluZWQpID0+IHsNCiAgICBpZiAoIU5BTUUudGVzdCh0LmltYWdlKSkNCiAgICAgIGRlZmVyKA0KICAgICAgICByZWZ1c2UoDQogICAgICAgICAgdC5saW5lLA0KICAgICAgICAgIGBUaGUgJHt1bmRlZmluZWROb3VufSAke3QuaW1hZ2V9IHNwZWNpZmllZCBpbiB0aGUgY29uZmlndXJhdGlvbiBmaWxlIGlzIG5vdCBkZWZpbmVkIGluIHRoZSBzcGVjaWZpY2F0aW9uLmAsDQogICAgICAgICksDQogICAgICApOw0KICB9Ow0KICBjb25zdCBuYW1lID0gKHQ6IFRva2VuLCB3aGF0OiBzdHJpbmcpID0+IHsNCiAgICBpZiAoU0VDVElPTlMuaGFzKHQuaW1hZ2UpKQ0KICAgICAgZGVmZXIoY2Fubm90KHQubGluZSwgYFRMQyB3b3VsZCByZWFkIHRoZSBrZXl3b3JkICR7dC5pbWFnZX0gYXMgJHt3aGF0fS5gKSk7DQogICAgZWxzZSBpZiAoIU5BTUUudGVzdCh0LmltYWdlKSkNCiAgICAgIGRlZmVyKGNhbm5vdCh0LmxpbmUsIGBUTEMgd291bGQgcmVhZCAke3QuaW1hZ2V9IGFzICR7d2hhdH0sIGFuZCBpdCBpcyBub3QgYSBuYW1lLmApKTsNCiAgfTsNCiAgY29uc3QgdmFsdWUgPSAodDogVG9rZW4pOiB2b2lkID0+IHsNCiAgICBpZiAodCA9PT0gZW9mKSB0aHJvdyByZWZ1c2UodC5saW5lLCAiSXQgd2FzIGV4cGVjdGluZyBhIHZhbHVlLCBidXQgZGlkIG5vdCBmaW5kIGl0LiIpOw0KICAgIGlmICh0LmltYWdlID09PSAieyIpIHsNCiAgICAgIHQgPSBuZXh0KCk7DQogICAgICBpZiAodC5pbWFnZSA9PT0gIn0iKSByZXR1cm47DQogICAgICB2YWx1ZSh0KTsNCiAgICAgIHdoaWxlICgodCA9IG5leHQoKSkuaW1hZ2UgPT09ICIsIikgdmFsdWUobmV4dCgpKTsNCiAgICAgIGlmICh0LmltYWdlICE9PSAifSIpIHRocm93IHJlZnVzZSh0LmxpbmUsICJJdCB3YXMgZXhwZWN0aW5nIH0sIGJ1dCBkaWQgbm90IGZpbmQgaXQuIik7DQogICAgfSBlbHNlIGlmIChTRUNUSU9OUy5oYXModC5pbWFnZSkpDQogICAgICBkZWZlcihjYW5ub3QodC5saW5lLCBgVExDIHdvdWxkIHJlYWQgdGhlIGtleXdvcmQgJHt0LmltYWdlfSBhcyBhIHZhbHVlLmApKTsNCiAgICBlbHNlIGlmICghTkFNRS50ZXN0KHQuaW1hZ2UpICYmICEvXihcZCt8Ii4qIikkLy50ZXN0KHQuaW1hZ2UpKQ0KICAgICAgZGVmZXIoDQogICAgICAgIGNhbm5vdCgNCiAgICAgICAgICB0LmxpbmUsDQogICAgICAgICAgYFRMQyB3b3VsZCByZWFkICR7dC5pbWFnZX0gYXMgYSB2YWx1ZS4gQSB2YWx1ZSBpcyBhIG5hbWUsIGEgbnVtYmVyLCBhIHN0cmluZywgb3IgYSBzZXQgaW4gYnJhY2VzLmAsDQogICAgICAgICksDQogICAgICApOw0KICB9Ow0KICBjb25zdCBjb25zdGFudCA9ICh0OiBUb2tlbiwgbG9jOiBudW1iZXIpID0+IHsNCiAgICBuYW1lKHQsICJhIGNvbnN0YW50IG5hbWUiKTsNCiAgICBmb3IgKHQgPSBuZXh0KCk7IHQuaW1hZ2UgPT09ICIhIjsgdCA9IG5leHQoKSkgbmFtZSgodCA9IG5leHQoKSksICJhIGNvbnN0YW50IG5hbWUiKTsNCiAgICBpZiAodC5pbWFnZSA9PT0gIjwtIikgew0KICAgICAgdCA9IG5leHQoKTsNCiAgICAgIGlmICh0LmltYWdlID09PSAiWyIpIHsNCiAgICAgICAgdCA9IG5leHQoKTsNCiAgICAgICAgaWYgKHQgPT09IGVvZikgdGhyb3cgcmVmdXNlKHQubGluZSwgIkV4cGVjdGVkIGFuIGlkZW50aWZpZXIgYWZ0ZXIgPC1bLiIpOw0KICAgICAgICBuYW1lKHQsICJhIG1vZHVsZSBuYW1lIik7DQogICAgICAgIHQgPSBuZXh0KCk7DQogICAgICAgIGlmICh0LmltYWdlICE9PSAiXSIpIHRocm93IHJlZnVzZSh0LmxpbmUsICJJdCB3YXMgZXhwZWN0aW5nIF0sIGJ1dCBkaWQgbm90IGZpbmQgaXQuIik7DQogICAgICAgIHQgPSBuZXh0KCk7DQogICAgICAgIGlmICh0ID09PSBlb2YpIHRocm93IHJlZnVzZSh0LmxpbmUsICJFeHBlY3RlZCBhbiBpZGVudGlmaWVyIGFmdGVyIDwtW21vZF0uIik7DQogICAgICB9IGVsc2UgaWYgKHQgPT09IGVvZikgdGhyb3cgcmVmdXNlKHQubGluZSwgIkV4cGVjdGVkIGFuIGlkZW50aWZpZXIgYWZ0ZXIgPC0uIik7DQogICAgICBuYW1lKHQsICJ0aGUgbmFtZSBhZnRlciA8LSIpOw0KICAgICAgcmV0dXJuOw0KICAgIH0NCiAgICBpZiAodC5pbWFnZSA9PT0gIigiKSB7DQogICAgICB2YWx1ZShuZXh0KCkpOw0KICAgICAgd2hpbGUgKCh0ID0gbmV4dCgpKS5pbWFnZSA9PT0gIiwiKSB2YWx1ZShuZXh0KCkpOw0KICAgICAgaWYgKHQuaW1hZ2UgIT09ICIpIikNCiAgICAgICAgdGhyb3cgcmVmdXNlKA0KICAgICAgICAgIGxvYywNCiAgICAgICAgICAiVExDIGdpdmVzIG5vIHJlYXNvbiBoZXJlLiBBbiBvcGVyYXRvcidzIGFyZ3VtZW50cyBhcmUgb25lIG9yIG1vcmUgdmFsdWVzIGluICggKSwgd2l0aCBjb21tYXMgYmV0d2VlbiB0aGVtLiIsDQogICAgICAgICk7DQogICAgICB0ID0gbmV4dCgpOw0KICAgIH0NCiAgICBpZiAodC5pbWFnZSAhPT0gIj0iKSB0aHJvdyByZWZ1c2UodC5saW5lLCAiSXQgd2FzIGV4cGVjdGluZyA9IG9yIDwtLCBidXQgZGlkIG5vdCBmaW5kIGl0LiIpOw0KICAgIHQgPSBuZXh0KCk7DQogICAgaWYgKHQuaW1hZ2UgPT09ICJbIikgew0KICAgICAgdCA9IG5leHQoKTsNCiAgICAgIGlmICh0ID09PSBlb2YpIHRocm93IHJlZnVzZSh0LmxpbmUsICJFeHBlY3RlZCBhbiBpZGVudGlmaWVyIGFmdGVyID1bLiIpOw0KICAgICAgbmFtZSh0LCAiYSBtb2R1bGUgbmFtZSIpOw0KICAgICAgdCA9IG5leHQoKTsNCiAgICAgIGlmICh0LmltYWdlICE9PSAiXSIpIHRocm93IHJlZnVzZSh0LmxpbmUsICJJdCB3YXMgZXhwZWN0aW5nIF0sIGJ1dCBkaWQgbm90IGZpbmQgaXQuIik7DQogICAgICB0ID0gbmV4dCgpOw0KICAgIH0NCiAgICB2YWx1ZSh0KTsNCiAgfTsNCiAgY29uc3QgY29uZmlnOiBDb25maWcgPSB7DQogICAgc2VjdGlvbnM6IFtdLA0KICAgIGludmFyaWFudHM6IFtdLA0KICAgIHByb3BlcnRpZXM6IFtdLA0KICAgIGNvbnN0cmFpbnRzOiBbXSwNCiAgICBhY3Rpb25Db25zdHJhaW50czogW10sDQogIH07DQogIGZvciAobGV0IHQgPSBuZXh0KCk7IHQgIT09IGVvZjspIHsNCiAgICBjb25zdCBrZXl3b3JkID0gdDsNCiAgICBjb25zdCBzZWN0aW9uID0gU0VDVElPTlMuZ2V0KGtleXdvcmQuaW1hZ2UpOw0KICAgIGlmICghc2VjdGlvbikgdGhyb3cgcmVmdXNlKHQubGluZSwgIkl0IHdhcyBleHBlY3RpbmcgYSBrZXl3b3JkLCBidXQgZGlkIG5vdCBmaW5kIGl0LiIpOw0KICAgIGNvbnN0IHsga2V5LCBmaWVsZCwgdW5kZWZpbmVkTm91biB9ID0gc2VjdGlvbjsNCiAgICBjb25zdCBiZWdpbiA9IGF0Ow0KICAgIGlmIChmaWVsZCA9PT0gdW5kZWZpbmVkKSB7DQogICAgICBmb3IgKHQgPSBuZXh0KCk7IHQgIT09IGVvZiAmJiAhU0VDVElPTlMuaGFzKHQuaW1hZ2UpOyB0ID0gbmV4dCgpKSBjb25zdGFudCh0LCBrZXl3b3JkLmxpbmUpOw0KICAgIH0gZWxzZSBpZiAoaXNMaXN0RmllbGQoZmllbGQpKSB7DQogICAgICBmb3IgKHQgPSBuZXh0KCk7IHQgIT09IGVvZiAmJiAhU0VDVElPTlMuaGFzKHQuaW1hZ2UpOyB0ID0gbmV4dCgpKSB7DQogICAgICAgIGNvbmZpZ1tmaWVsZF0ucHVzaCh0LmltYWdlKTsNCiAgICAgICAgZGVmaW5lZCh0LCB1bmRlZmluZWROb3VuKTsNCiAgICAgIH0NCiAgICB9IGVsc2Ugew0KICAgICAgdCA9IG5leHQoKTsNCiAgICAgIGlmICh0ID09PSBlb2YpDQogICAgICAgIHRocm93IHJlZnVzZSgNCiAgICAgICAgICBrZXl3b3JkLmxpbmUsDQogICAgICAgICAgYFRoZSBrZXl3b3JkICR7a2V5d29yZC5pbWFnZX0gd2FzIG5vdCBmb2xsb3dlZCBieSBhbiBpZGVudGlmaWVyLmAsDQogICAgICAgICk7DQogICAgICBpZiAoZmllbGQgPT09ICJjaGVja0RlYWRsb2NrIiAmJiB0LmltYWdlICE9PSAiVFJVRSIgJiYgdC5pbWFnZSAhPT0gIkZBTFNFIikNCiAgICAgICAgdGhyb3cgcmVmdXNlKHQubGluZSwgIkl0IHdhcyBleHBlY3RpbmcgVFJVRSBvciBGQUxTRSwgYnV0IGRpZCBub3QgZmluZCBpdC4iKTsNCiAgICAgIGlmIChjb25maWdbZmllbGRdICE9PSB1bmRlZmluZWQpDQogICAgICAgIHRocm93IHJlZnVzZShrZXl3b3JkLmxpbmUsIGBUaGUga2V5d29yZCAke2tleXdvcmQuaW1hZ2V9IGFwcGVhcmVkIHR3aWNlLmApOw0KICAgICAgaWYgKGZpZWxkID09PSAiY2hlY2tEZWFkbG9jayIpIGNvbmZpZ1tmaWVsZF0gPSB0LmltYWdlID09PSAiVFJVRSI7DQogICAgICBlbHNlIHsNCiAgICAgICAgY29uZmlnW2ZpZWxkXSA9IHQuaW1hZ2U7DQogICAgICAgIGlmIChTRUNUSU9OUy5oYXModC5pbWFnZSkpDQogICAgICAgICAgZGVmZXIoY2Fubm90KHQubGluZSwgYFRMQyB3b3VsZCByZWFkIHRoZSBrZXl3b3JkICR7dC5pbWFnZX0gYXMgdGhlIG5hbWUgYWZ0ZXIgJHtrZXl9LmApKTsNCiAgICAgICAgZWxzZSBpZiAodW5kZWZpbmVkTm91bikgZGVmaW5lZCh0LCB1bmRlZmluZWROb3VuKTsNCiAgICAgIH0NCiAgICAgIHQgPSBuZXh0KCk7DQogICAgfQ0KICAgIGNvbnN0IGltYWdlczogc3RyaW5nW10gPSBbXTsNCiAgICBmb3IgKGxldCBrID0gYmVnaW47IGsgPCAodCA9PT0gZW9mID8gdG9rZW5zLmxlbmd0aCA6IGF0IC0gMSk7IGsrKykgaW1hZ2VzLnB1c2godG9rZW5zW2tdLmltYWdlKTsNCiAgICBjb25maWcuc2VjdGlvbnMucHVzaCh7IGtleSwgbGluZToga2V5d29yZC5saW5lLCB0b2tlbnM6IGltYWdlcyB9KTsNCiAgfQ0KICBpZiAoZGVmZXJyZWQpIHRocm93IGRlZmVycmVkOw0KICByZXR1cm4gY29uZmlnOw0KfQ0K
+import { CHECK_DEADLOCK, type Config } from "../ir.ts";
+
+type ListField = "invariants" | "properties" | "constraints" | "actionConstraints";
+type Section = {
+  key: string;
+  plural?: string;
+  field?:
+    | ListField
+    | "checkDeadlock"
+    | "init"
+    | "next"
+    | "spec"
+    | "view"
+    | "symmetry"
+    | "type"
+    | "typeConstraint";
+  undefinedNoun?: string;
+};
+const isListField = (field: Section["field"]): field is ListField =>
+  field === "invariants" ||
+  field === "properties" ||
+  field === "constraints" ||
+  field === "actionConstraints";
+
+const SECTIONS = new Map<string, Section>();
+for (const section of [
+  { key: "CONSTANT", plural: "CONSTANTS" },
+  { key: CHECK_DEADLOCK, field: "checkDeadlock" },
+  { key: "INIT", field: "init", undefinedNoun: "initial predicate" },
+  { key: "NEXT", field: "next", undefinedNoun: "next state action" },
+  { key: "SPECIFICATION", field: "spec", undefinedNoun: "name" },
+  { key: "VIEW", field: "view", undefinedNoun: "view function" },
+  { key: "SYMMETRY", field: "symmetry", undefinedNoun: "symmetry function" },
+  { key: "TYPE", field: "type" },
+  { key: "TYPE_CONSTRAINT", field: "typeConstraint" },
+  { key: "INVARIANT", plural: "INVARIANTS", field: "invariants", undefinedNoun: "invariant" },
+  { key: "PROPERTY", plural: "PROPERTIES", field: "properties", undefinedNoun: "property" },
+  { key: "CONSTRAINT", plural: "CONSTRAINTS", field: "constraints", undefinedNoun: "constraint" },
+  {
+    key: "ACTION_CONSTRAINT",
+    plural: "ACTION_CONSTRAINTS",
+    field: "actionConstraints",
+    undefinedNoun: "action constraint",
+  },
+] satisfies Section[]) {
+  SECTIONS.set(section.key, section);
+  if (section.plural) SECTIONS.set(section.plural, section);
+}
+export const NAME = /^\w*[A-Za-z]\w*$/;
+const WORD = /\w+/y;
+const CONFIG_HOLDS =
+  "A config can hold only names, numbers, strings, comments, and the symbols { } ( ) [ ] , = ! <-.";
+const shown = (c: string) => {
+  const code = c.codePointAt(0) ?? 0;
+  const hex = `U+${code.toString(16).toUpperCase().padStart(4, "0")}`;
+  if (code < 0x20 || code === 0x7f) return hex;
+  return code < 0x7f ? `"${c}"` : `"${c}" (${hex})`;
+};
+
+type Token = { image: string; line: number };
+
+function tokenizeConfig(text: string, cannot: (line: number, words: string) => Error) {
+  if (text.startsWith("\uFEFF"))
+    throw cannot(1, "The file starts with a byte order mark. Save it as UTF-8 without one.");
+  const tokens: Token[] = [];
+  let line = 1;
+  let last = 1;
+  let i = 0;
+  const skip = (to: number) => {
+    for (; i < to; i++) {
+      last = line;
+      if (text[i] === "\n" || (text[i] === "\r" && text[i + 1] !== "\n")) line++;
+    }
+  };
+  const push = (image: string) => {
+    tokens.push({ image, line });
+    skip(i + image.length);
+  };
+  while (i < text.length) {
+    const c = text[i];
+    const two = text.slice(i, i + 2);
+    const start = line;
+    if (c === " " || c === "\t" || c === "\n" || c === "\r") skip(i + 1);
+    else if (two === "\\*") {
+      const end = text.slice(i).search(/[\n\r]/);
+      skip(end < 0 ? text.length : i + end);
+    } else if (two === "(*") {
+      const marks = /\(\*|\*\)/g;
+      let depth = 0;
+      do {
+        marks.lastIndex = i;
+        const m = marks.exec(text);
+        if (!m) throw cannot(start, "A comment starts here and does not end.");
+        depth += m[0] === "(*" ? 1 : -1;
+        skip(m.index + 2);
+      } while (depth);
+    } else if (c === '"') {
+      let j = i + 1;
+      while (text[j] !== '"') {
+        const ch = text[j];
+        if (ch === undefined) throw cannot(start, "A string starts here and does not end.");
+        if (ch === "\n" || ch === "\r")
+          throw cannot(
+            start,
+            "A string starts here and does not end on its line. Write \\n for a line break in a string.",
+          );
+        if (ch === "\0") throw cannot(start, "A string has the character U+0000.");
+        if (ch === "\\" && text[j + 1] !== undefined && !'"\\ntrf'.includes(text[j + 1]))
+          throw cannot(
+            start,
+            `A string has a backslash before ${shown(text[j + 1])}. A string can use only the escapes \\" \\\\ \\n \\t \\r \\f.`,
+          );
+        j += ch === "\\" ? 2 : 1;
+      }
+      push(text.slice(i, j + 1));
+    } else if (/\w/.test(c)) {
+      WORD.lastIndex = i;
+      const word = WORD.exec(text)?.[0] ?? c;
+      if (/^[WS]F_/.test(word))
+        throw cannot(
+          start,
+          `TLC reads ${word.slice(0, 3)} at the start of a word as a TLA+ keyword, so it cannot read ${word} as a name.`,
+        );
+      if (!/[A-Za-z]/.test(word) && word !== "_") {
+        if (/\D/.test(word))
+          throw cannot(
+            start,
+            `TLC splits ${word} into ${word.match(/\d+|_/g)?.join(" ")}, because a name needs a letter.`,
+          );
+        if (Number(word) > 2147483647)
+          throw cannot(start, `TLC cannot read a number above 2147483647, such as ${word}.`);
+      }
+      push(word);
+    } else if (two === "<-") push(two);
+    else if (["[]", "]_", "==", "=<", "!!"].includes(two))
+      throw cannot(start, `TLC reads ${two} as one TLA+ symbol, and a config cannot hold it.`);
+    else if ("{}()[],=!".includes(c)) push(c);
+    else {
+      const ch = String.fromCodePoint(text.codePointAt(i) ?? 0);
+      const where = ch > "\x7f" ? " outside a string" : "";
+      throw cannot(start, `It cannot read the character ${shown(ch)}${where}. ${CONFIG_HOLDS}`);
+    }
+  }
+  return { tokens, end: last };
+}
+
+export function readConfig({ file, text }: { file: string; text: string }): Config {
+  const refuse = (line: number, words: string) =>
+    new Error(`TLC refuses the config ${file} at line ${line}. ${words}`);
+  const cannot = (line: number, words: string) =>
+    new Error(`The command cannot read the config ${file} at line ${line}. ${words}`);
+  const { tokens, end } = tokenizeConfig(text, cannot);
+  const eof: Token = { image: "", line: end };
+  let at = 0;
+  const next = () => tokens[at++] ?? eof;
+  let deferred: Error | undefined;
+  const defer = (error: Error) => (deferred ??= error);
+  const defined = (t: Token, undefinedNoun: string | undefined) => {
+    if (!NAME.test(t.image))
+      defer(
+        refuse(
+          t.line,
+          `The ${undefinedNoun} ${t.image} specified in the configuration file is not defined in the specification.`,
+        ),
+      );
+  };
+  const name = (t: Token, what: string) => {
+    if (SECTIONS.has(t.image))
+      defer(cannot(t.line, `TLC would read the keyword ${t.image} as ${what}.`));
+    else if (!NAME.test(t.image))
+      defer(cannot(t.line, `TLC would read ${t.image} as ${what}, and it is not a name.`));
+  };
+  const value = (t: Token): void => {
+    if (t === eof) throw refuse(t.line, "It was expecting a value, but did not find it.");
+    if (t.image === "{") {
+      t = next();
+      if (t.image === "}") return;
+      value(t);
+      while ((t = next()).image === ",") value(next());
+      if (t.image !== "}") throw refuse(t.line, "It was expecting }, but did not find it.");
+    } else if (SECTIONS.has(t.image))
+      defer(cannot(t.line, `TLC would read the keyword ${t.image} as a value.`));
+    else if (!NAME.test(t.image) && !/^(\d+|".*")$/.test(t.image))
+      defer(
+        cannot(
+          t.line,
+          `TLC would read ${t.image} as a value. A value is a name, a number, a string, or a set in braces.`,
+        ),
+      );
+  };
+  const constant = (t: Token, loc: number) => {
+    name(t, "a constant name");
+    for (t = next(); t.image === "!"; t = next()) name((t = next()), "a constant name");
+    if (t.image === "<-") {
+      t = next();
+      if (t.image === "[") {
+        t = next();
+        if (t === eof) throw refuse(t.line, "Expected an identifier after <-[.");
+        name(t, "a module name");
+        t = next();
+        if (t.image !== "]") throw refuse(t.line, "It was expecting ], but did not find it.");
+        t = next();
+        if (t === eof) throw refuse(t.line, "Expected an identifier after <-[mod].");
+      } else if (t === eof) throw refuse(t.line, "Expected an identifier after <-.");
+      name(t, "the name after <-");
+      return;
+    }
+    if (t.image === "(") {
+      value(next());
+      while ((t = next()).image === ",") value(next());
+      if (t.image !== ")")
+        throw refuse(
+          loc,
+          "TLC gives no reason here. An operator's arguments are one or more values in ( ), with commas between them.",
+        );
+      t = next();
+    }
+    if (t.image !== "=") throw refuse(t.line, "It was expecting = or <-, but did not find it.");
+    t = next();
+    if (t.image === "[") {
+      t = next();
+      if (t === eof) throw refuse(t.line, "Expected an identifier after =[.");
+      name(t, "a module name");
+      t = next();
+      if (t.image !== "]") throw refuse(t.line, "It was expecting ], but did not find it.");
+      t = next();
+    }
+    value(t);
+  };
+  const config: Config = {
+    sections: [],
+    invariants: [],
+    properties: [],
+    constraints: [],
+    actionConstraints: [],
+  };
+  for (let t = next(); t !== eof;) {
+    const keyword = t;
+    const section = SECTIONS.get(keyword.image);
+    if (!section) throw refuse(t.line, "It was expecting a keyword, but did not find it.");
+    const { key, field, undefinedNoun } = section;
+    const begin = at;
+    if (field === undefined) {
+      for (t = next(); t !== eof && !SECTIONS.has(t.image); t = next()) constant(t, keyword.line);
+    } else if (isListField(field)) {
+      for (t = next(); t !== eof && !SECTIONS.has(t.image); t = next()) {
+        config[field].push(t.image);
+        defined(t, undefinedNoun);
+      }
+    } else {
+      t = next();
+      if (t === eof)
+        throw refuse(
+          keyword.line,
+          `The keyword ${keyword.image} was not followed by an identifier.`,
+        );
+      if (field === "checkDeadlock" && t.image !== "TRUE" && t.image !== "FALSE")
+        throw refuse(t.line, "It was expecting TRUE or FALSE, but did not find it.");
+      if (config[field] !== undefined)
+        throw refuse(keyword.line, `The keyword ${keyword.image} appeared twice.`);
+      if (field === "checkDeadlock") config[field] = t.image === "TRUE";
+      else {
+        config[field] = t.image;
+        if (SECTIONS.has(t.image))
+          defer(cannot(t.line, `TLC would read the keyword ${t.image} as the name after ${key}.`));
+        else if (undefinedNoun) defined(t, undefinedNoun);
+      }
+      t = next();
+    }
+    const images: string[] = [];
+    for (let k = begin; k < (t === eof ? tokens.length : at - 1); k++) images.push(tokens[k].image);
+    config.sections.push({ key, line: keyword.line, tokens: images });
+  }
+  if (deferred) throw deferred;
+  return config;
+}

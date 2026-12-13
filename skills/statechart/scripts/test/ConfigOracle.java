@@ -1,1 +1,63 @@
-aW1wb3J0IGphdmEuaW8uQnVmZmVyZWRSZWFkZXI7DQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbVJlYWRlcjsNCmltcG9ydCBqYXZhLmxhbmcucmVmbGVjdC5GaWVsZDsNCmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LlN0YW5kYXJkQ2hhcnNldHM7DQppbXBvcnQgamF2YS51dGlsLkhhc2h0YWJsZTsNCmltcG9ydCBqYXZhLnV0aWwuTWFwOw0KaW1wb3J0IGphdmEudXRpbC5TdHJpbmdKb2luZXI7DQppbXBvcnQgamF2YS51dGlsLlRyZWVNYXA7DQppbXBvcnQgdGxjMi50b29sLmltcGwuTW9kZWxDb25maWc7DQppbXBvcnQgdGxjMi51dGlsLlZlY3Q7DQppbXBvcnQgdXRpbC5TaW1wbGVGaWxlbmFtZVRvU3RyZWFtOw0KDQpwdWJsaWMgY2xhc3MgQ29uZmlnT3JhY2xlIHsNCiAgc3RhdGljIFN0cmluZyBqc29uKE9iamVjdCB2KSB7DQogICAgaWYgKHYgaW5zdGFuY2VvZiBCb29sZWFuKSByZXR1cm4gdi50b1N0cmluZygpOw0KICAgIGlmICh2IGluc3RhbmNlb2YgVmVjdCkgew0KICAgICAgVmVjdDw/PiB2ZWN0ID0gKFZlY3Q8Pz4pIHY7DQogICAgICBTdHJpbmdKb2luZXIgb3V0ID0gbmV3IFN0cmluZ0pvaW5lcigiLCIsICJbIiwgIl0iKTsNCiAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgdmVjdC5zaXplKCk7IGkrKykgb3V0LmFkZChqc29uKHZlY3QuZWxlbWVudEF0KGkpKSk7DQogICAgICByZXR1cm4gb3V0LnRvU3RyaW5nKCk7DQogICAgfQ0KICAgIGlmICh2IGluc3RhbmNlb2YgSGFzaHRhYmxlKSB7DQogICAgICBTdHJpbmdKb2luZXIgb3V0ID0gbmV3IFN0cmluZ0pvaW5lcigiLCIsICJ7IiwgIn0iKTsNCiAgICAgIGZvciAoTWFwLkVudHJ5PFN0cmluZywgT2JqZWN0PiBlIDogc29ydGVkKChIYXNodGFibGU8PywgPz4pIHYpLmVudHJ5U2V0KCkpDQogICAgICAgIG91dC5hZGQoanNvbihlLmdldEtleSgpKSArICI6IiArIGpzb24oZS5nZXRWYWx1ZSgpKSk7DQogICAgICByZXR1cm4gb3V0LnRvU3RyaW5nKCk7DQogICAgfQ0KICAgIFN0cmluZ0J1aWxkZXIgYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCJcIiIpOw0KICAgIGZvciAoY2hhciBjIDogU3RyaW5nLnZhbHVlT2YodikudG9DaGFyQXJyYXkoKSkNCiAgICAgIGIuYXBwZW5kKGMgPT0gJyInIHx8IGMgPT0gJ1xcJyA/ICJcXCIgKyBjIDogYyA8IDB4MjAgfHwgYyA+IDB4N2UgPyBTdHJpbmcuZm9ybWF0KCJcXHUlMDR4IiwgKGludCkgYykgOiBjKTsNCiAgICByZXR1cm4gYi5hcHBlbmQoJyInKS50b1N0cmluZygpOw0KICB9DQoNCiAgc3RhdGljIFRyZWVNYXA8U3RyaW5nLCBPYmplY3Q+IHNvcnRlZChIYXNodGFibGU8PywgPz4gdGFibGUpIHsNCiAgICBUcmVlTWFwPFN0cmluZywgT2JqZWN0PiBvdXQgPSBuZXcgVHJlZU1hcDw+KCk7DQogICAgZm9yIChNYXAuRW50cnk8PywgPz4gZSA6IHRhYmxlLmVudHJ5U2V0KCkpIG91dC5wdXQoZS5nZXRLZXkoKS50b1N0cmluZygpLCBlLmdldFZhbHVlKCkpOw0KICAgIHJldHVybiBvdXQ7DQogIH0NCg0KICBwdWJsaWMgc3RhdGljIHZvaWQgbWFpbihTdHJpbmdbXSBhcmdzKSB0aHJvd3MgRXhjZXB0aW9uIHsNCiAgICBGaWVsZCB0YWJsZSA9IE1vZGVsQ29uZmlnLmNsYXNzLmdldERlY2xhcmVkRmllbGQoImNvbmZpZ1RibCIpOw0KICAgIHRhYmxlLnNldEFjY2Vzc2libGUodHJ1ZSk7DQogICAgLy8gVExDIGtlZXBzIHRoZSBjb21tZW50IGRlcHRoIGluIGEgc3RhdGljIGZpZWxkIGFuZCBuZXZlciByZXNldHMgaXQsIHNvIGEgY29uZmlnIHRoYXQgZW5kcw0KICAgIC8vIGluc2lkZSBhIG5lc3RlZCBjb21tZW50IHdvdWxkIGNoYW5nZSBob3cgdGhlIG5leHQgY29uZmlnIGluIHRoaXMgSlZNIHJlYWRzLg0KICAgIEZpZWxkIGRlcHRoID0gQ2xhc3MuZm9yTmFtZSgidGxhMnNhbnkucGFyc2VyLlRMQXBsdXNQYXJzZXJUb2tlbk1hbmFnZXIiKS5nZXREZWNsYXJlZEZpZWxkKCJicmFja2V0Q291bnQiKTsNCiAgICBkZXB0aC5zZXRBY2Nlc3NpYmxlKHRydWUpOw0KICAgIEJ1ZmZlcmVkUmVhZGVyIGluID0gbmV3IEJ1ZmZlcmVkUmVhZGVyKG5ldyBJbnB1dFN0cmVhbVJlYWRlcihTeXN0ZW0uaW4sIFN0YW5kYXJkQ2hhcnNldHMuVVRGXzgpKTsNCiAgICBmb3IgKFN0cmluZyBmaWxlOyAoZmlsZSA9IGluLnJlYWRMaW5lKCkpICE9IG51bGw7ICkgew0KICAgICAgU3RyaW5nIG91dDsNCiAgICAgIHRyeSB7DQogICAgICAgIGRlcHRoLnNldEludChudWxsLCAwKTsNCiAgICAgICAgTW9kZWxDb25maWcgY29uZmlnID0gbmV3IE1vZGVsQ29uZmlnKGZpbGUsIG5ldyBTaW1wbGVGaWxlbmFtZVRvU3RyZWFtKCkpOw0KICAgICAgICBjb25maWcucGFyc2UoKTsNCiAgICAgICAgb3V0ID0gIntcInRhYmxlXCI6IiArIGpzb24odGFibGUuZ2V0KGNvbmZpZykpICsgIixcIm92ZXJyaWRlc1wiOiIgKyBqc29uKGNvbmZpZy5nZXRPdmVycmlkZXMoKSkNCiAgICAgICAgICAgICsgIixcIm1vZENvbnN0YW50c1wiOiIgKyBqc29uKGNvbmZpZy5nZXRNb2RDb25zdGFudHMoKSkgKyAiLFwibW9kT3ZlcnJpZGVzXCI6IiArIGpzb24oY29uZmlnLmdldE1vZE92ZXJyaWRlcygpKQ0KICAgICAgICAgICAgKyAiLFwiZGVhZGxvY2tcIjoiICsgY29uZmlnLmdldENoZWNrRGVhZGxvY2soKSArICJ9IjsNCiAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSBlKSB7DQogICAgICAgIG91dCA9ICJ7XCJlcnJvclwiOiIgKyBqc29uKGUuZ2V0Q2xhc3MoKS5nZXRTaW1wbGVOYW1lKCkgKyAiOiAiICsgZS5nZXRNZXNzYWdlKCkpICsgIn0iOw0KICAgICAgfQ0KICAgICAgU3lzdGVtLm91dC5wcmludGxuKG91dCk7DQogICAgfQ0KICB9DQp9DQo=
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.lang.reflect.Field;
+import java.nio.charset.StandardCharsets;
+import java.util.Hashtable;
+import java.util.Map;
+import java.util.StringJoiner;
+import java.util.TreeMap;
+import tlc2.tool.impl.ModelConfig;
+import tlc2.util.Vect;
+import util.SimpleFilenameToStream;
+
+public class ConfigOracle {
+  static String json(Object v) {
+    if (v instanceof Boolean) return v.toString();
+    if (v instanceof Vect) {
+      Vect<?> vect = (Vect<?>) v;
+      StringJoiner out = new StringJoiner(",", "[", "]");
+      for (int i = 0; i < vect.size(); i++) out.add(json(vect.elementAt(i)));
+      return out.toString();
+    }
+    if (v instanceof Hashtable) {
+      StringJoiner out = new StringJoiner(",", "{", "}");
+      for (Map.Entry<String, Object> e : sorted((Hashtable<?, ?>) v).entrySet())
+        out.add(json(e.getKey()) + ":" + json(e.getValue()));
+      return out.toString();
+    }
+    StringBuilder b = new StringBuilder("\"");
+    for (char c : String.valueOf(v).toCharArray())
+      b.append(c == '"' || c == '\\' ? "\\" + c : c < 0x20 || c > 0x7e ? String.format("\\u%04x", (int) c) : c);
+    return b.append('"').toString();
+  }
+
+  static TreeMap<String, Object> sorted(Hashtable<?, ?> table) {
+    TreeMap<String, Object> out = new TreeMap<>();
+    for (Map.Entry<?, ?> e : table.entrySet()) out.put(e.getKey().toString(), e.getValue());
+    return out;
+  }
+
+  public static void main(String[] args) throws Exception {
+    Field table = ModelConfig.class.getDeclaredField("configTbl");
+    table.setAccessible(true);
+    // TLC keeps the comment depth in a static field and never resets it, so a config that ends
+    // inside a nested comment would change how the next config in this JVM reads.
+    Field depth = Class.forName("tla2sany.parser.TLAplusParserTokenManager").getDeclaredField("bracketCount");
+    depth.setAccessible(true);
+    BufferedReader in = new BufferedReader(new InputStreamReader(System.in, StandardCharsets.UTF_8));
+    for (String file; (file = in.readLine()) != null; ) {
+      String out;
+      try {
+        depth.setInt(null, 0);
+        ModelConfig config = new ModelConfig(file, new SimpleFilenameToStream());
+        config.parse();
+        out = "{\"table\":" + json(table.get(config)) + ",\"overrides\":" + json(config.getOverrides())
+            + ",\"modConstants\":" + json(config.getModConstants()) + ",\"modOverrides\":" + json(config.getModOverrides())
+            + ",\"deadlock\":" + config.getCheckDeadlock() + "}";
+      } catch (Throwable e) {
+        out = "{\"error\":" + json(e.getClass().getSimpleName() + ": " + e.getMessage()) + "}";
+      }
+      System.out.println(out);
+    }
+  }
+}

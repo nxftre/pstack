@@ -1,1 +1,11 @@
-LS0tLSBNT0RVTEUgU2hhZG93IC0tLS0NCkVYVEVORFMgTmF0dXJhbHMsIFNoYWRvd0xpYg0KQ09OU1RBTlQgSG9sZA0KVkFSSUFCTEUgeA0KdmFycyA9PSA8PHg+Pg0KSW5pdCA9PSB4ID0gMA0KTmV4dCA9PSB4IDwgMyAvXCB4JyA9IHggKyAxDQpTcGVjID09IEluaXQgL1wgW11bTmV4dF1fdmFycyAvXCBXRl92YXJzKE5leHQpDQpTaGFkb3cgPT0gPD4oeCA9IDMpDQpTaGFkZSA9PSB4IFxpbiAwLi4xDQo9PT09DQo=
+---- MODULE Shadow ----
+EXTENDS Naturals, ShadowLib
+CONSTANT Hold
+VARIABLE x
+vars == <<x>>
+Init == x = 0
+Next == x < 3 /\ x' = x + 1
+Spec == Init /\ [][Next]_vars /\ WF_vars(Next)
+Shadow == <>(x = 3)
+Shade == x \in 0..1
+====

@@ -1,1 +1,107 @@
-aW1wb3J0IHsNCiAgYnlUZXh0LA0KICB0eXBlIERvdWJ0LA0KICBkb3VidEtleSwNCiAgaXNOYXRpdmVBeGlvbSwNCiAgaXNTdGFuZGFyZEF4aW9tLA0KICB0eXBlIExlbW1hLA0KICB0eXBlIExlbW1hR3JhcGgsDQogIHR5cGUgVHJ1c3QsDQp9IGZyb20gIi4uL2lyLnRzIjsNCg0KZnVuY3Rpb24gZGVkdXBlRG91YnRzKGl0ZW1zOiBJdGVyYWJsZTxEb3VidD4pOiBEb3VidFtdIHsNCiAgY29uc3Qgc2VlbiA9IG5ldyBNYXA8c3RyaW5nLCBEb3VidD4oKTsNCiAgZm9yIChjb25zdCBpdGVtIG9mIGl0ZW1zKSB7DQogICAgY29uc3Qga2V5ID0gZG91YnRLZXkoaXRlbSk7DQogICAgaWYgKCFzZWVuLmhhcyhrZXkpKSBzZWVuLnNldChrZXksIGl0ZW0pOw0KICB9DQogIHJldHVybiBbLi4uc2Vlbi5lbnRyaWVzKCldLnNvcnQoKFthXSwgW2JdKSA9PiBieVRleHQoYSwgYikpLm1hcCgoWywgZF0pID0+IGQpOw0KfQ0KDQpmdW5jdGlvbiBvd25Eb3VidHNPZihsZW1tYTogTGVtbWEpOiBEb3VidFtdIHsNCiAgY29uc3Qgb3V0OiBEb3VidFtdID0gW107DQogIGZvciAoY29uc3QgcyBvZiBsZW1tYS5zb3JyaWVzKSB7DQogICAgb3V0LnB1c2goew0KICAgICAga2luZDogcy5zeW50aGV0aWMgPyAiZXJyb3IiIDogInNvcnJ5IiwNCiAgICAgIGluOiBzLmluLA0KICAgICAgYXQ6IHMuYXQsDQogICAgfSk7DQogIH0NCiAgZm9yIChjb25zdCBheCBvZiBsZW1tYS5heGlvbXMpIHsNCiAgICBpZiAoYXggPT09ICJzb3JyeUF4Iikgew0KICAgICAgaWYgKGxlbW1hLnNvcnJpZXMubGVuZ3RoID09PSAwKQ0KICAgICAgICBvdXQucHVzaCh7IGtpbmQ6ICJzb3JyeSIsIGluOiBsZW1tYS5kZWNsLnVzZXJOYW1lLCBhdDogdW5kZWZpbmVkIH0pOw0KICAgICAgY29udGludWU7DQogICAgfQ0KICAgIGlmIChpc1N0YW5kYXJkQXhpb20oYXgpKSBjb250aW51ZTsNCiAgICBpZiAoaXNOYXRpdmVBeGlvbShheCkpIG91dC5wdXNoKHsga2luZDogIm5hdGl2ZSIsIG5hbWU6IGF4IH0pOw0KICAgIGVsc2Ugb3V0LnB1c2goeyBraW5kOiAiYXhpb20iLCBuYW1lOiBheCB9KTsNCiAgfQ0KICByZXR1cm4gZGVkdXBlRG91YnRzKG91dCk7DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBhbmFseXplVHJ1c3QoZ3JhcGg6IExlbW1hR3JhcGgpOiBUcnVzdCB7DQogIGNvbnN0IG93biA9IG5ldyBNYXA8c3RyaW5nLCBEb3VidFtdPigpOw0KICBmb3IgKGNvbnN0IFtuYW1lLCBsZW1tYV0gb2YgZ3JhcGgubGVtbWFzKSBvd24uc2V0KG5hbWUsIG93bkRvdWJ0c09mKGxlbW1hKSk7DQoNCiAgY29uc3QgYmVsb3cgPSBuZXcgTWFwPHN0cmluZywgRG91YnRbXT4oKTsNCiAgY29uc3QgcmVzb2x2ZUJlbG93ID0gKG5hbWU6IHN0cmluZyk6IERvdWJ0W10gPT4gew0KICAgIGNvbnN0IGNhY2hlZCA9IGJlbG93LmdldChuYW1lKTsNCiAgICBpZiAoY2FjaGVkKSByZXR1cm4gY2FjaGVkOw0KICAgIGNvbnN0IGFjYzogRG91YnRbXSA9IFsuLi4ob3duLmdldChuYW1lKSA/PyBbXSldOw0KICAgIGNvbnN0IGxlbW1hID0gZ3JhcGgubGVtbWFzLmdldChuYW1lKTsNCiAgICBpZiAobGVtbWEpIHsNCiAgICAgIGZvciAoY29uc3QgZWRnZSBvZiBsZW1tYS50bykgew0KICAgICAgICBmb3IgKGNvbnN0IGQgb2YgcmVzb2x2ZUJlbG93KGVkZ2UubmFtZSkpIGFjYy5wdXNoKGQpOw0KICAgICAgfQ0KICAgIH0NCiAgICBjb25zdCByZXN1bHQgPSBkZWR1cGVEb3VidHMoYWNjKTsNCiAgICBiZWxvdy5zZXQobmFtZSwgcmVzdWx0KTsNCiAgICByZXR1cm4gcmVzdWx0Ow0KICB9Ow0KICBmb3IgKGNvbnN0IG5hbWUgb2YgZ3JhcGgubGVtbWFzLmtleXMoKSkgcmVzb2x2ZUJlbG93KG5hbWUpOw0KDQogIGNvbnN0IHBhcmVudCA9IG5ldyBNYXA8c3RyaW5nLCBzdHJpbmcgfCB1bmRlZmluZWQ+KFtbZ3JhcGgudGFyZ2V0LCB1bmRlZmluZWRdXSk7DQogIGNvbnN0IG9yZGVyOiBzdHJpbmdbXSA9IFtncmFwaC50YXJnZXRdOw0KICBsZXQgaWR4ID0gMDsNCiAgd2hpbGUgKGlkeCA8IG9yZGVyLmxlbmd0aCkgew0KICAgIGNvbnN0IGN1ciA9IG9yZGVyW2lkeCsrXTsNCiAgICBjb25zdCBsZW1tYSA9IGdyYXBoLmxlbW1hcy5nZXQoY3VyKTsNCiAgICBpZiAoIWxlbW1hKSBjb250aW51ZTsNCiAgICBjb25zdCBuZXh0TmFtZXMgPSBsZW1tYS50by5tYXAoKGUpID0+IGUubmFtZSkuc29ydChieVRleHQpOw0KICAgIGZvciAoY29uc3QgbmV4dCBvZiBuZXh0TmFtZXMpIHsNCiAgICAgIGlmIChwYXJlbnQuaGFzKG5leHQpKSBjb250aW51ZTsNCiAgICAgIHBhcmVudC5zZXQobmV4dCwgY3VyKTsNCiAgICAgIG9yZGVyLnB1c2gobmV4dCk7DQogICAgfQ0KICB9DQoNCiAgY29uc3QgcGF0aFRvID0gKG5vZGU6IHN0cmluZyk6IHN0cmluZ1tdID0+IHsNCiAgICBjb25zdCByZXY6IHN0cmluZ1tdID0gW107DQogICAgbGV0IGN1cjogc3RyaW5nIHwgdW5kZWZpbmVkID0gbm9kZTsNCiAgICB3aGlsZSAoY3VyICE9PSB1bmRlZmluZWQpIHsNCiAgICAgIHJldi5wdXNoKGN1cik7DQogICAgICBjdXIgPSBwYXJlbnQuZ2V0KGN1cik7DQogICAgfQ0KICAgIHJldHVybiByZXYucmV2ZXJzZSgpOw0KICB9Ow0KDQogIGNvbnN0IHNlZW5QYXRoID0gbmV3IFNldDxzdHJpbmc+KCk7DQogIGNvbnN0IHBhdGhzOiB7IGRvdWJ0OiBEb3VidDsgcGF0aDogc3RyaW5nW10gfVtdID0gW107DQogIGZvciAoY29uc3Qgbm9kZSBvZiBvcmRlcikgew0KICAgIGNvbnN0IGRvdWJ0cyA9IG93bi5nZXQobm9kZSkgPz8gW107DQogICAgaWYgKGRvdWJ0cy5sZW5ndGggPT09IDApIGNvbnRpbnVlOw0KICAgIGNvbnN0IHBhdGggPSBwYXRoVG8obm9kZSk7DQogICAgZm9yIChjb25zdCBkb3VidCBvZiBkb3VidHMpIHsNCiAgICAgIGNvbnN0IGtleSA9IGRvdWJ0S2V5KGRvdWJ0KTsNCiAgICAgIGlmIChzZWVuUGF0aC5oYXMoa2V5KSkgY29udGludWU7DQogICAgICBzZWVuUGF0aC5hZGQoa2V5KTsNCiAgICAgIHBhdGhzLnB1c2goeyBkb3VidCwgcGF0aCB9KTsNCiAgICB9DQogIH0NCg0KICBwYXRocy5zb3J0KA0KICAgIChhLCBiKSA9PiBhLnBhdGgubGVuZ3RoIC0gYi5wYXRoLmxlbmd0aCB8fCBieVRleHQoZG91YnRLZXkoYS5kb3VidCksIGRvdWJ0S2V5KGIuZG91YnQpKSwNCiAgKTsNCiAgcmV0dXJuIHsgb3duLCBiZWxvdywgcGF0aHMgfTsNCn0NCg==
+import {
+  byText,
+  type Doubt,
+  doubtKey,
+  isNativeAxiom,
+  isStandardAxiom,
+  type Lemma,
+  type LemmaGraph,
+  type Trust,
+} from "../ir.ts";
+
+function dedupeDoubts(items: Iterable<Doubt>): Doubt[] {
+  const seen = new Map<string, Doubt>();
+  for (const item of items) {
+    const key = doubtKey(item);
+    if (!seen.has(key)) seen.set(key, item);
+  }
+  return [...seen.entries()].sort(([a], [b]) => byText(a, b)).map(([, d]) => d);
+}
+
+function ownDoubtsOf(lemma: Lemma): Doubt[] {
+  const out: Doubt[] = [];
+  for (const s of lemma.sorries) {
+    out.push({
+      kind: s.synthetic ? "error" : "sorry",
+      in: s.in,
+      at: s.at,
+    });
+  }
+  for (const ax of lemma.axioms) {
+    if (ax === "sorryAx") {
+      if (lemma.sorries.length === 0)
+        out.push({ kind: "sorry", in: lemma.decl.userName, at: undefined });
+      continue;
+    }
+    if (isStandardAxiom(ax)) continue;
+    if (isNativeAxiom(ax)) out.push({ kind: "native", name: ax });
+    else out.push({ kind: "axiom", name: ax });
+  }
+  return dedupeDoubts(out);
+}
+
+export function analyzeTrust(graph: LemmaGraph): Trust {
+  const own = new Map<string, Doubt[]>();
+  for (const [name, lemma] of graph.lemmas) own.set(name, ownDoubtsOf(lemma));
+
+  const below = new Map<string, Doubt[]>();
+  const resolveBelow = (name: string): Doubt[] => {
+    const cached = below.get(name);
+    if (cached) return cached;
+    const acc: Doubt[] = [...(own.get(name) ?? [])];
+    const lemma = graph.lemmas.get(name);
+    if (lemma) {
+      for (const edge of lemma.to) {
+        for (const d of resolveBelow(edge.name)) acc.push(d);
+      }
+    }
+    const result = dedupeDoubts(acc);
+    below.set(name, result);
+    return result;
+  };
+  for (const name of graph.lemmas.keys()) resolveBelow(name);
+
+  const parent = new Map<string, string | undefined>([[graph.target, undefined]]);
+  const order: string[] = [graph.target];
+  let idx = 0;
+  while (idx < order.length) {
+    const cur = order[idx++];
+    const lemma = graph.lemmas.get(cur);
+    if (!lemma) continue;
+    const nextNames = lemma.to.map((e) => e.name).sort(byText);
+    for (const next of nextNames) {
+      if (parent.has(next)) continue;
+      parent.set(next, cur);
+      order.push(next);
+    }
+  }
+
+  const pathTo = (node: string): string[] => {
+    const rev: string[] = [];
+    let cur: string | undefined = node;
+    while (cur !== undefined) {
+      rev.push(cur);
+      cur = parent.get(cur);
+    }
+    return rev.reverse();
+  };
+
+  const seenPath = new Set<string>();
+  const paths: { doubt: Doubt; path: string[] }[] = [];
+  for (const node of order) {
+    const doubts = own.get(node) ?? [];
+    if (doubts.length === 0) continue;
+    const path = pathTo(node);
+    for (const doubt of doubts) {
+      const key = doubtKey(doubt);
+      if (seenPath.has(key)) continue;
+      seenPath.add(key);
+      paths.push({ doubt, path });
+    }
+  }
+
+  paths.sort(
+    (a, b) => a.path.length - b.path.length || byText(doubtKey(a.doubt), doubtKey(b.doubt)),
+  );
+  return { own, below, paths };
+}

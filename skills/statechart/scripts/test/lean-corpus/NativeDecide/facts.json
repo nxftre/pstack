@@ -1,1 +1,137 @@
-ew0KICAiZm9ybWF0IjogMSwNCiAgImxlYW4iOiAidjQuMzQuMSIsDQogICJmaWxlIjogIk5hdGl2ZURlY2lkZS5sZWFuIiwNCiAgIm1vZHVsZSI6ICJOYXRpdmVEZWNpZGUiLA0KICAidGFyZ2V0IjogIk5hdGl2ZURlY2lkZS5tYWluIiwNCiAgInRhcmdldFNwYW4iOiB7DQogICAgImxpbmUiOiAzLA0KICAgICJjb2x1bW4iOiAwLA0KICAgICJlbmRMaW5lIjogNCwNCiAgICAiZW5kQ29sdW1uIjogMTUNCiAgfSwNCiAgImF4aW9tcyI6IFsNCiAgICAiTmF0aXZlRGVjaWRlLm1haW4uX25hdGl2ZS5uYXRpdmVfZGVjaWRlLmF4XzEiDQogIF0sDQogICJkZWNscyI6IFsNCiAgICB7DQogICAgICAibmFtZSI6ICJOYXRpdmVEZWNpZGUubWFpbiIsDQogICAgICAidXNlck5hbWUiOiAiTmF0aXZlRGVjaWRlLm1haW4iLA0KICAgICAgImtpbmQiOiAidGhlb3JlbSIsDQogICAgICAidmlzaWJsZSI6IHRydWUsDQogICAgICAiaXNVc2VyRGVmIjogZmFsc2UsDQogICAgICAibW9kdWxlIjogIk5hdGl2ZURlY2lkZSIsDQogICAgICAibGluZSI6IDMsDQogICAgICAic3RhdGVtZW50IjogIjIgKyAyID0gNCIsDQogICAgICAiZ3JvdXAiOiBbDQogICAgICAgICJOYXRpdmVEZWNpZGUubWFpbiINCiAgICAgIF0sDQogICAgICAidXNlcyI6IFsNCiAgICAgICAgIkVxIiwNCiAgICAgICAgIk5hdCIsDQogICAgICAgICJpbnN0QWRkTmF0IiwNCiAgICAgICAgImluc3REZWNpZGFibGVFcU5hdCIsDQogICAgICAgICJpbnN0SEFkZCIsDQogICAgICAgICJpbnN0T2ZOYXROYXQiLA0KICAgICAgICAib2ZfZGVjaWRlX2VxX3RydWUiLA0KICAgICAgICAiSEFkZC5oQWRkIiwNCiAgICAgICAgIk9mTmF0Lm9mTmF0IiwNCiAgICAgICAgIk5hdGl2ZURlY2lkZS5tYWluLl9uYXRpdmUubmF0aXZlX2RlY2lkZS5heF8xIg0KICAgICAgXSwNCiAgICAgICJzb3JyaWVzIjogW10NCiAgICB9LA0KICAgIHsNCiAgICAgICJuYW1lIjogIk5hdGl2ZURlY2lkZS5tYWluLl9uYXRpdmUubmF0aXZlX2RlY2lkZS5heF8xIiwNCiAgICAgICJ1c2VyTmFtZSI6ICJOYXRpdmVEZWNpZGUubWFpbi5fbmF0aXZlLm5hdGl2ZV9kZWNpZGUuYXhfMSIsDQogICAgICAia2luZCI6ICJheGlvbSIsDQogICAgICAidmlzaWJsZSI6IHRydWUsDQogICAgICAiaXNVc2VyRGVmIjogZmFsc2UsDQogICAgICAibW9kdWxlIjogIk5hdGl2ZURlY2lkZSIsDQogICAgICAibGluZSI6IDQsDQogICAgICAic3RhdGVtZW50IjogImRlY2lkZSAoMiArIDIgPSA0KSA9IHRydWUiLA0KICAgICAgImdyb3VwIjogWw0KICAgICAgICAiTmF0aXZlRGVjaWRlLm1haW4uX25hdGl2ZS5uYXRpdmVfZGVjaWRlLmF4XzEiDQogICAgICBdLA0KICAgICAgInVzZXMiOiBbDQogICAgICAgICJCb29sIiwNCiAgICAgICAgIkVxIiwNCiAgICAgICAgIk5hdCIsDQogICAgICAgICJpbnN0QWRkTmF0IiwNCiAgICAgICAgImluc3REZWNpZGFibGVFcU5hdCIsDQogICAgICAgICJpbnN0SEFkZCIsDQogICAgICAgICJpbnN0T2ZOYXROYXQiLA0KICAgICAgICAiQm9vbC50cnVlIiwNCiAgICAgICAgIkRlY2lkYWJsZS5kZWNpZGUiLA0KICAgICAgICAiSEFkZC5oQWRkIiwNCiAgICAgICAgIk9mTmF0Lm9mTmF0Ig0KICAgICAgXSwNCiAgICAgICJzb3JyaWVzIjogW10NCiAgICB9DQogIF0sDQogICJvdXRzaWRlIjogWw0KICAgIHsNCiAgICAgICJuYW1lIjogIm9mX2RlY2lkZV9lcV90cnVlIiwNCiAgICAgICJraW5kIjogInRoZW9yZW0iLA0KICAgICAgImhvbWUiOiAiSW5pdC5QcmVsdWRlIiwNCiAgICAgICJheGlvbXMiOiBbXQ0KICAgIH0NCiAgXSwNCiAgInNjcmlwdCI6IHsNCiAgICAiYm9keVRleHQiOiAiOj0gYnlcbiAgbmF0aXZlX2RlY2lkZSIsDQogICAgInJvb3RzIjogWw0KICAgICAgew0KICAgICAgICAiZ29hbCI6IDAsDQogICAgICAgICJ3aGVyZSI6ICJib2R5Ig0KICAgICAgfQ0KICAgIF0sDQogICAgImdvYWxzIjogWw0KICAgICAgew0KICAgICAgICAiaWQiOiAwLA0KICAgICAgICAiaHlwcyI6IFtdLA0KICAgICAgICAidGFyZ2V0IjogIjIgKyAyID0gNCIsDQogICAgICAgICJmaW5hbCI6ICJhc3NpZ25lZCIsDQogICAgICAgICJjbG9zZWRCeSI6ICJwcm9vZiINCiAgICAgIH0NCiAgICBdLA0KICAgICJoeXBzIjogW10sDQogICAgInN0ZXBzIjogWw0KICAgICAgew0KICAgICAgICAiaWQiOiAwLA0KICAgICAgICAia2luZCI6ICJMZWFuLlBhcnNlci5UYWN0aWMubmF0aXZlRGVjaWRlIiwNCiAgICAgICAgInRleHQiOiAibmF0aXZlX2RlY2lkZSIsDQogICAgICAgICJzcGFuIjogew0KICAgICAgICAgICJsaW5lIjogNCwNCiAgICAgICAgICAiY29sdW1uIjogMiwNCiAgICAgICAgICAiZW5kTGluZSI6IDQsDQogICAgICAgICAgImVuZENvbHVtbiI6IDE1DQogICAgICAgIH0sDQogICAgICAgICJuYW1lcyI6IFsNCiAgICAgICAgICAib2ZfZGVjaWRlX2VxX3RydWUiLA0KICAgICAgICAgICJOYXRpdmVEZWNpZGUubWFpbi5fbmF0aXZlLm5hdGl2ZV9kZWNpZGUuYXhfMSINCiAgICAgICAgXQ0KICAgICAgfQ0KICAgIF0sDQogICAgImV2ZW50cyI6IFsNCiAgICAgIHsNCiAgICAgICAgInN0ZXAiOiAwLA0KICAgICAgICAiYmVmb3JlIjogWw0KICAgICAgICAgIDANCiAgICAgICAgXSwNCiAgICAgICAgImFmdGVyIjogW10sDQogICAgICAgICJhc3NpZ25lZCI6IFsNCiAgICAgICAgICAwDQogICAgICAgIF0sDQogICAgICAgICJkZWNsYXJlZCI6IFtdLA0KICAgICAgICAicmVhY2giOiBbDQogICAgICAgICAgWw0KICAgICAgICAgICAgMCwNCiAgICAgICAgICAgIFtdDQogICAgICAgICAgXQ0KICAgICAgICBdLA0KICAgICAgICAiY2hpbGRyZW4iOiBbXQ0KICAgICAgfQ0KICAgIF0sDQogICAgInBhcnRpYWwiOiBmYWxzZQ0KICB9LA0KICAibWVzc2FnZXMiOiBbXQ0KfQ0K
+{
+  "format": 1,
+  "lean": "v4.34.1",
+  "file": "NativeDecide.lean",
+  "module": "NativeDecide",
+  "target": "NativeDecide.main",
+  "targetSpan": {
+    "line": 3,
+    "column": 0,
+    "endLine": 4,
+    "endColumn": 15
+  },
+  "axioms": [
+    "NativeDecide.main._native.native_decide.ax_1"
+  ],
+  "decls": [
+    {
+      "name": "NativeDecide.main",
+      "userName": "NativeDecide.main",
+      "kind": "theorem",
+      "visible": true,
+      "isUserDef": false,
+      "module": "NativeDecide",
+      "line": 3,
+      "statement": "2 + 2 = 4",
+      "group": [
+        "NativeDecide.main"
+      ],
+      "uses": [
+        "Eq",
+        "Nat",
+        "instAddNat",
+        "instDecidableEqNat",
+        "instHAdd",
+        "instOfNatNat",
+        "of_decide_eq_true",
+        "HAdd.hAdd",
+        "OfNat.ofNat",
+        "NativeDecide.main._native.native_decide.ax_1"
+      ],
+      "sorries": []
+    },
+    {
+      "name": "NativeDecide.main._native.native_decide.ax_1",
+      "userName": "NativeDecide.main._native.native_decide.ax_1",
+      "kind": "axiom",
+      "visible": true,
+      "isUserDef": false,
+      "module": "NativeDecide",
+      "line": 4,
+      "statement": "decide (2 + 2 = 4) = true",
+      "group": [
+        "NativeDecide.main._native.native_decide.ax_1"
+      ],
+      "uses": [
+        "Bool",
+        "Eq",
+        "Nat",
+        "instAddNat",
+        "instDecidableEqNat",
+        "instHAdd",
+        "instOfNatNat",
+        "Bool.true",
+        "Decidable.decide",
+        "HAdd.hAdd",
+        "OfNat.ofNat"
+      ],
+      "sorries": []
+    }
+  ],
+  "outside": [
+    {
+      "name": "of_decide_eq_true",
+      "kind": "theorem",
+      "home": "Init.Prelude",
+      "axioms": []
+    }
+  ],
+  "script": {
+    "bodyText": ":= by\n  native_decide",
+    "roots": [
+      {
+        "goal": 0,
+        "where": "body"
+      }
+    ],
+    "goals": [
+      {
+        "id": 0,
+        "hyps": [],
+        "target": "2 + 2 = 4",
+        "final": "assigned",
+        "closedBy": "proof"
+      }
+    ],
+    "hyps": [],
+    "steps": [
+      {
+        "id": 0,
+        "kind": "Lean.Parser.Tactic.nativeDecide",
+        "text": "native_decide",
+        "span": {
+          "line": 4,
+          "column": 2,
+          "endLine": 4,
+          "endColumn": 15
+        },
+        "names": [
+          "of_decide_eq_true",
+          "NativeDecide.main._native.native_decide.ax_1"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "step": 0,
+        "before": [
+          0
+        ],
+        "after": [],
+        "assigned": [
+          0
+        ],
+        "declared": [],
+        "reach": [
+          [
+            0,
+            []
+          ]
+        ],
+        "children": []
+      }
+    ],
+    "partial": false
+  },
+  "messages": []
+}

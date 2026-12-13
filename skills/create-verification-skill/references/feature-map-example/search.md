@@ -1,1 +1,45 @@
-IyBTZWFyY2ggbm90ZXMNCg0KU2VhcmNoIGxldHMgYSB1c2VyIGZpbmQgbm90ZXMgYnkgdGl0bGUgb3IgYm9keSB0ZXh0LCBpbnNwZWN0IGEgbWF0Y2hpbmcgbm90ZSwgYW5kIGRpc3Rpbmd1aXNoIG5vIG1hdGNoZXMgZnJvbSBhbiB1bmF2YWlsYWJsZSBzZWFyY2guDQoNCiMjIFN1Yi1mZWF0dXJlcw0KDQotIGBzZWFyY2gtb3BlbmAgb3BlbnMgc2VhcmNoIGZyb20gZWFjaCBzdXBwb3J0ZWQgYnJvd3NlciBlbnRyeSBwb2ludC4NCi0gYHNlYXJjaC1tYXRjaGAgcmV0dXJucyB0aXRsZSBhbmQgYm9keSBtYXRjaGVzIHdpdGhvdXQgY2hhbmdpbmcgbm90ZSBkYXRhLg0KLSBgc2VhcmNoLW9wZW4tcmVzdWx0YCBvcGVucyBhIHJlc3VsdCBpbiB0aGUgbm90ZSBlZGl0b3IuDQotIGBzZWFyY2gtZW1wdHlgIHNob3dzIGEgY29tcGxldGUgZW1wdHkgc3RhdGUgZm9yIGEgcXVlcnkgd2l0aCBubyBtYXRjaGVzLg0KLSBgc2VhcmNoLWNsZWFyYCByZW1vdmVzIHRoZSBxdWVyeSBhbmQgcmVzdG9yZXMgdGhlIHJlY2VudC1ub3RlcyB2aWV3Lg0KLSBgc2VhcmNoLWNsaWAgcmV0dXJucyB0aGUgc2FtZSBtYXRjaGluZyBub3RlcyBmcm9tIHRoZSB0ZXJtaW5hbC4NCg0KIyMgSG93IHRvIGdldCB0byBpdCAodXNlciBQT1YpDQoNCi0gQ2hvb3NlIHRoZSBgU2VhcmNoYCBidXR0b24gaW4gdGhlIGJyb3dzZXIgdG9vbGJhci4NCi0gUHJlc3MgYC9gIGluIHRoZSBicm93c2VyIHdoaWxlIGZvY3VzIGlzIG91dHNpZGUgYW4gZWRpdGFibGUgZmllbGQuDQotIFJ1biBgbm90ZXMgc2VhcmNoIDxxdWVyeT5gIGluIGEgdGVybWluYWwuDQoNCiMjIERyaXZpbmcgaXQgd2l0aCBjb250cm9sLW5vdGVzDQoNClByZWNvbmRpdGlvbnM6DQoNCi0gTm90ZXMgaXMgaGVhbHRoeSBhdCBgaHR0cDovLzEyNy4wLjAuMTo0MTczYC4NCi0gVGhlIGRpc3Bvc2FibGUgZGF0YSBkaXJlY3RvcnkgY29udGFpbnMgYFF1YXJ0ZXJseSBwbGFuYCB3aXRoIGJvZHkgdGV4dCBgRHJhZnQgYnVkZ2V0YC4NCi0gYGNvbnRyb2wtbm90ZXMgZG9jdG9yYCByZXBvcnRzIHRoZSBleHBlY3RlZCBVUkwgYW5kIGRhdGEgZGlyZWN0b3J5Lg0KDQotICoqVG9vbGJhciBlbnRyeS4qKiBDaG9vc2UgdGhlIGBTZWFyY2hgIGJ1dHRvbi4gUnVuIGBjb250cm9sLW5vdGVzIGJyb3dzZXIgY2xpY2sgLS1yb2xlIGJ1dHRvbiAtLW5hbWUgIlNlYXJjaCJgLiBBIGRpYWxvZyBuYW1lZCBgU2VhcmNoIG5vdGVzYCBhcHBlYXJzIHdpdGggZm9jdXMgaW4gaXRzIHNlYXJjaGJveC4NCi0gKipLZXlib2FyZCBlbnRyeS4qKiBDbG9zZSB0aGUgZGlhbG9nLCBmb2N1cyB0aGUgcGFnZSwgYW5kIHByZXNzIGAvYC4gUnVuIGBjb250cm9sLW5vdGVzIGJyb3dzZXIgcHJlc3MgLS1rZXkgIi8iYC4gVGhlIHNhbWUgZGlhbG9nIGFwcGVhcnMgYW5kIHRoZSBwYWdlIGRvZXMgbm90IGluc2VydCBhIHNsYXNoLg0KLSAqKlRpdGxlIG1hdGNoLioqIFR5cGUgYHF1YXJ0ZXJseWAuIFJ1biBgY29udHJvbC1ub3RlcyBicm93c2VyIGZpbGwgLS1yb2xlIHNlYXJjaGJveCAtLW5hbWUgIlNlYXJjaCBub3RlcyIgLS12YWx1ZSAicXVhcnRlcmx5ImAuIFRoZSBgU2VhcmNoIHJlc3VsdHNgIGxpc3QgY29udGFpbnMgYFF1YXJ0ZXJseSBwbGFuYCBhbmQgZG9lcyBub3QgY29udGFpbiBgR3JvY2VyeSBsaXN0YC4NCi0gKipCb2R5IG1hdGNoLioqIFJlcGxhY2UgdGhlIHF1ZXJ5IHdpdGggYGJ1ZGdldGAuIFJ1biBgY29udHJvbC1ub3RlcyBicm93c2VyIGZpbGwgLS1yb2xlIHNlYXJjaGJveCAtLW5hbWUgIlNlYXJjaCBub3RlcyIgLS12YWx1ZSAiYnVkZ2V0ImAuIFRoZSByZXN1bHQgYFF1YXJ0ZXJseSBwbGFuYCByZW1haW5zIHZpc2libGUgd2l0aCBhIGJvZHktbWF0Y2ggZXhjZXJwdC4NCi0gKipPcGVuIHJlc3VsdC4qKiBDaG9vc2UgYFF1YXJ0ZXJseSBwbGFuYC4gUnVuIGBjb250cm9sLW5vdGVzIGJyb3dzZXIgY2xpY2sgLS1yb2xlIGxpbmsgLS1uYW1lICJRdWFydGVybHkgcGxhbiJgLiBUaGUgZGlhbG9nIGNsb3NlcyBhbmQgdGhlIGVkaXRvciBoZWFkaW5nIHJlYWRzIGBRdWFydGVybHkgcGxhbmAuDQotICoqRW1wdHkgc3RhdGUuKiogUmVvcGVuIHNlYXJjaCBhbmQgZW50ZXIgYHZvbGNhbm9gLiBSdW4gYGNvbnRyb2wtbm90ZXMgYnJvd3NlciBmaWxsIC0tcm9sZSBzZWFyY2hib3ggLS1uYW1lICJTZWFyY2ggbm90ZXMiIC0tdmFsdWUgInZvbGNhbm8iYC4gQSBzdGF0dXMgbmFtZWQgYE5vIG1hdGNoaW5nIG5vdGVzYCBhcHBlYXJzIGFmdGVyIHNlYXJjaCBjb21wbGV0ZXMuDQotICoqQ2xlYXIgcXVlcnkuKiogQ2hvb3NlIGBDbGVhciBzZWFyY2hgLiBSdW4gYGNvbnRyb2wtbm90ZXMgYnJvd3NlciBjbGljayAtLXJvbGUgYnV0dG9uIC0tbmFtZSAiQ2xlYXIgc2VhcmNoImAuIFRoZSBzZWFyY2hib3ggaXMgZW1wdHkgYW5kIHRoZSBgUmVjZW50IG5vdGVzYCByZWdpb24gcmVwbGFjZXMgdGhlIHJlc3VsdCBsaXN0Lg0KLSAqKkNMSSBtYXRjaC4qKiBTZWFyY2ggZnJvbSB0aGUgdGVybWluYWwuIFJ1biBgY29udHJvbC1ub3RlcyBjbGkgLS0gbm90ZXMgc2VhcmNoICJxdWFydGVybHkiIC0tZm9ybWF0IGpzb25gLiBFeGl0IGNvZGUgYDBgIGFuZCBzdGRvdXQgY29udGFpbiBvbmUgb2JqZWN0IHdob3NlIHRpdGxlIGlzIGBRdWFydGVybHkgcGxhbmAuDQotICoqQ0xJIG1pc3MuKiogU2VhcmNoIGZvciBhbiBhYnNlbnQgdmFsdWUuIFJ1biBgY29udHJvbC1ub3RlcyBjbGkgLS0gbm90ZXMgc2VhcmNoICJ2b2xjYW5vIiAtLWZvcm1hdCBqc29uYC4gRXhpdCBjb2RlIGAwYCBhbmQgc3Rkb3V0IGFyZSBgW11gLg0KLSAqKlByb29mLioqIENhcHR1cmUgdGhlIHBvcHVsYXRlZCByZXN1bHQgc3RhdGUuIFJ1biBgY29udHJvbC1ub3RlcyBicm93c2VyIHNuYXBzaG90IC0tYXJpYSAtLXBhdGggYXJ0aWZhY3RzL3NlYXJjaC9yZXN1bHRzLmFyaWEudHh0YCBhbmQgYGNvbnRyb2wtbm90ZXMgYnJvd3NlciBzY3JlZW5zaG90IC0tcGF0aCBhcnRpZmFjdHMvc2VhcmNoL3Jlc3VsdHMucG5nYC4gQm90aCBhcnRpZmFjdHMgaWRlbnRpZnkgTm90ZXMsIHRoZSBxdWVyeSwgYW5kIGBRdWFydGVybHkgcGxhbmAuDQoNCiMjIEdvdGNoYXMNCg0KLSBQcmVzc2luZyBgL2Agd2hpbGUgdGhlIGVkaXRvciBvciBzZWFyY2hib3ggaGFzIGZvY3VzIGluc2VydHMgdGV4dCBpbnN0ZWFkIG9mIG9wZW5pbmcgc2VhcmNoLg0KLSBSZXN1bHRzIHVwZGF0ZSBhZnRlciBhIHNob3J0IGRlYm91bmNlLiBXYWl0IGZvciB0aGUgcmVzdWx0cyBsaXN0IG9yIGVtcHR5IHN0YXR1cywgbm90IGEgZml4ZWQgc2xlZXAuDQotIEFyY2hpdmVkIG5vdGVzIGFyZSBleGNsdWRlZCB1bmxlc3MgdGhlIHVzZXIgZW5hYmxlcyBgSW5jbHVkZSBhcmNoaXZlZGAuDQotIFRoZSBDTEkgZGVmYXVsdHMgdG8gaHVtYW4tcmVhZGFibGUgb3V0cHV0LiBVc2UgYC0tZm9ybWF0IGpzb25gIGZvciBzdGFibGUgYXNzZXJ0aW9ucy4NCi0gT3BlbmluZyBhIHJlc3VsdCBjaGFuZ2VzIGJyb3dzZXIgc3RhdGUuIFJlb3BlbiBzZWFyY2ggYmVmb3JlIHByb3ZpbmcgYW5vdGhlciBxdWVyeS4NCg==
+# Search notes
+
+Search lets a user find notes by title or body text, inspect a matching note, and distinguish no matches from an unavailable search.
+
+## Sub-features
+
+- `search-open` opens search from each supported browser entry point.
+- `search-match` returns title and body matches without changing note data.
+- `search-open-result` opens a result in the note editor.
+- `search-empty` shows a complete empty state for a query with no matches.
+- `search-clear` removes the query and restores the recent-notes view.
+- `search-cli` returns the same matching notes from the terminal.
+
+## How to get to it (user POV)
+
+- Choose the `Search` button in the browser toolbar.
+- Press `/` in the browser while focus is outside an editable field.
+- Run `notes search <query>` in a terminal.
+
+## Driving it with control-notes
+
+Preconditions:
+
+- Notes is healthy at `http://127.0.0.1:4173`.
+- The disposable data directory contains `Quarterly plan` with body text `Draft budget`.
+- `control-notes doctor` reports the expected URL and data directory.
+
+- **Toolbar entry.** Choose the `Search` button. Run `control-notes browser click --role button --name "Search"`. A dialog named `Search notes` appears with focus in its searchbox.
+- **Keyboard entry.** Close the dialog, focus the page, and press `/`. Run `control-notes browser press --key "/"`. The same dialog appears and the page does not insert a slash.
+- **Title match.** Type `quarterly`. Run `control-notes browser fill --role searchbox --name "Search notes" --value "quarterly"`. The `Search results` list contains `Quarterly plan` and does not contain `Grocery list`.
+- **Body match.** Replace the query with `budget`. Run `control-notes browser fill --role searchbox --name "Search notes" --value "budget"`. The result `Quarterly plan` remains visible with a body-match excerpt.
+- **Open result.** Choose `Quarterly plan`. Run `control-notes browser click --role link --name "Quarterly plan"`. The dialog closes and the editor heading reads `Quarterly plan`.
+- **Empty state.** Reopen search and enter `volcano`. Run `control-notes browser fill --role searchbox --name "Search notes" --value "volcano"`. A status named `No matching notes` appears after search completes.
+- **Clear query.** Choose `Clear search`. Run `control-notes browser click --role button --name "Clear search"`. The searchbox is empty and the `Recent notes` region replaces the result list.
+- **CLI match.** Search from the terminal. Run `control-notes cli -- notes search "quarterly" --format json`. Exit code `0` and stdout contain one object whose title is `Quarterly plan`.
+- **CLI miss.** Search for an absent value. Run `control-notes cli -- notes search "volcano" --format json`. Exit code `0` and stdout are `[]`.
+- **Proof.** Capture the populated result state. Run `control-notes browser snapshot --aria --path artifacts/search/results.aria.txt` and `control-notes browser screenshot --path artifacts/search/results.png`. Both artifacts identify Notes, the query, and `Quarterly plan`.
+
+## Gotchas
+
+- Pressing `/` while the editor or searchbox has focus inserts text instead of opening search.
+- Results update after a short debounce. Wait for the results list or empty status, not a fixed sleep.
+- Archived notes are excluded unless the user enables `Include archived`.
+- The CLI defaults to human-readable output. Use `--format json` for stable assertions.
+- Opening a result changes browser state. Reopen search before proving another query.

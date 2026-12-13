@@ -1,1 +1,58 @@
-QCFAIUBTVEFSVE1TRyAyMjYyOjAgQCFAIUANClRMQzIgVmVyc2lvbiAyLjE5IG9mIDA4IEF1Z3VzdCAyMDI0IChyZXY6IDVhNDc4MDIpDQpAIUAhQEVORE1TRyAyMjYyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDI0MDE6MyBAIUAhQA0KUGxlYXNlIHJ1biB0aGUgSmF2YSBWTSB3aGljaCBleGVjdXRlcyBUTEMgd2l0aCBhIHRocm91Z2hwdXQgb3B0aW1pemVkIGdhcmJhZ2UgY29sbGVjdG9yIGJ5IHBhc3NpbmcgdGhlICItWFg6K1VzZVBhcmFsbGVsR0MiIHByb3BlcnR5Lg0KQCFAIUBFTkRNU0cgMjQwMSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg3OjAgQCFAIUANClJ1bm5pbmcgYnJlYWR0aC1maXJzdCBzZWFyY2ggTW9kZWwtQ2hlY2tpbmcgd2l0aCBmcCAwIGFuZCBzZWVkIDE0Nzc2OTA3MzYyMTg1MDkxMTkgd2l0aCAxIHdvcmtlciBvbiA4IGNvcmVzIHdpdGggMjM4ODhNQiBoZWFwIGFuZCA2NE1CIG9mZmhlYXAgbWVtb3J5IFtwaWQ6IDU3OTI4MV0gKExpbnV4IDYuMTIuOTQrIGFtZDY0LCBFY2xpcHNlIEFkb3B0aXVtIDI1LjAuNSB4ODZfNjQsIE1TQkRpc2tGUFNldCwgRGlza1N0YXRlUXVldWUpLg0KQCFAIUBFTkRNU0cgMjE4NyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjIwOjAgQCFAIUANClN0YXJ0aW5nIFNBTlkuLi4NCkAhQCFARU5ETVNHIDIyMjAgQCFAIUANClBhcnNpbmcgZmlsZSAvYWdlbnQvcmVwb3MvcGx1Z2lucy9wc3RhY2svc2tpbGxzL3N0YXRlY2hhcnQvc2NyaXB0cy90ZXN0L2NvcnB1cy9NZWRpYVBsYXllclByb3BzL01lZGlhUGxheWVyUHJvcHMudGxhDQpQYXJzaW5nIGZpbGUgL2FnZW50L3JlcG9zL3BsdWdpbnMvcHN0YWNrL3NraWxscy9zdGF0ZWNoYXJ0L3NjcmlwdHMvdGVzdC9jb3JwdXMvTWVkaWFQbGF5ZXJQcm9wcy9NZWRpYVBsYXllci50bGENClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIE1lZGlhUGxheWVyDQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBNZWRpYVBsYXllclByb3BzDQpAIUAhQFNUQVJUTVNHIDIyMTk6MCBAIUAhQA0KU0FOWSBmaW5pc2hlZC4NCkAhQCFARU5ETVNHIDIyMTkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4NTowIEAhQCFADQpTdGFydGluZy4uLiAoMjAyNi0xMC0yNiAyMTo0NjoyNSkNCkAhQCFARU5ETVNHIDIxODUgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4OTowIEAhQCFADQpDb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXMuLi4NCkAhQCFARU5ETVNHIDIxODkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5MDowIEAhQCFADQpGaW5pc2hlZCBjb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXM6IDEgZGlzdGluY3Qgc3RhdGUgZ2VuZXJhdGVkIGF0IDIwMjYtMTAtMjYgMjE6NDY6MjUuDQpAIUAhQEVORE1TRyAyMTkwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxMTA6MSBAIUAhQA0KSW52YXJpYW50IExvdWRXaGVuU3RvcHBlZCBpcyB2aW9sYXRlZC4NCkAhQCFARU5ETVNHIDIxMTAgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjEyMToxIEAhQCFADQpUaGUgYmVoYXZpb3IgdXAgdG8gdGhpcyBwb2ludCBpczoNCkAhQCFARU5ETVNHIDIxMjEgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIxNzo0IEAhQCFADQoxOiA8SW5pdGlhbCBwcmVkaWNhdGU+DQovXCB2b2x1bWUgPSAiTm9ybWFsIHZvbHVtZSINCi9cIHBsYXliYWNrID0gIlN0b3BwZWQiDQoNCkAhQCFARU5ETVNHIDIyMTcgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIxNzo0IEAhQCFADQoyOiA8WW91VHVybkl0VXAgbGluZSA3MywgY29sIDUgdG8gbGluZSA3NCwgY29sIDI5IG9mIG1vZHVsZSBNZWRpYVBsYXllcj4NCi9cIHZvbHVtZSA9ICJMb3VkIg0KL1wgcGxheWJhY2sgPSAiU3RvcHBlZCINCg0KQCFAIUBFTkRNU0cgMjIxNyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjAwOjAgQCFAIUANClByb2dyZXNzKDIpIGF0IDIwMjYtMTAtMjYgMjE6NDY6MjU6IDQgc3RhdGVzIGdlbmVyYXRlZCAoNzMxIHMvbWluKSwgNCBkaXN0aW5jdCBzdGF0ZXMgZm91bmQgKDczMSBkcy9taW4pLCAyIHN0YXRlcyBsZWZ0IG9uIHF1ZXVlLg0KQCFAIUBFTkRNU0cgMjIwMCBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTk5OjAgQCFAIUANCjQgc3RhdGVzIGdlbmVyYXRlZCwgNCBkaXN0aW5jdCBzdGF0ZXMgZm91bmQsIDIgc3RhdGVzIGxlZnQgb24gcXVldWUuDQpAIUAhQEVORE1TRyAyMTk5IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxOTQ6MCBAIUAhQA0KVGhlIGRlcHRoIG9mIHRoZSBjb21wbGV0ZSBzdGF0ZSBncmFwaCBzZWFyY2ggaXMgMi4NCkAhQCFARU5ETVNHIDIxOTQgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4NjowIEAhQCFADQpGaW5pc2hlZCBpbiAzMzJtcyBhdCAoMjAyNi0xMC0yNiAyMTo0NjoyNSkNCkAhQCFARU5ETVNHIDIxODYgQCFAIUANCg==
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2401:3 @!@!@
+Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+@!@!@ENDMSG 2401 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 0 and seed 1477690736218509119 with 1 worker on 8 cores with 23888MB heap and 64MB offheap memory [pid: 579281] (Linux 6.12.94+ amd64, Eclipse Adoptium 25.0.5 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/MediaPlayerProps/MediaPlayerProps.tla
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/MediaPlayerProps/MediaPlayer.tla
+Semantic processing of module MediaPlayer
+Semantic processing of module MediaPlayerProps
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-10-26 21:46:25)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-10-26 21:46:25.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2110:1 @!@!@
+Invariant LoudWhenStopped is violated.
+@!@!@ENDMSG 2110 @!@!@
+@!@!@STARTMSG 2121:1 @!@!@
+The behavior up to this point is:
+@!@!@ENDMSG 2121 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+1: <Initial predicate>
+/\ volume = "Normal volume"
+/\ playback = "Stopped"
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+2: <YouTurnItUp line 73, col 5 to line 74, col 29 of module MediaPlayer>
+/\ volume = "Loud"
+/\ playback = "Stopped"
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(2) at 2026-10-26 21:46:25: 4 states generated (731 s/min), 4 distinct states found (731 ds/min), 2 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+4 states generated, 4 distinct states found, 2 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 2.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 332ms at (2026-10-26 21:46:25)
+@!@!@ENDMSG 2186 @!@!@

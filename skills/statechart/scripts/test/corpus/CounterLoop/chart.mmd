@@ -1,1 +1,17 @@
-c3RhdGVEaWFncmFtLXYyDQogIHN0YXRlICJMZWdlbmQiIGFzIGxlZ2VuZCB7DQogICAgbGcwOiBQYXRoIHRvIHRoZSBSZWFjaGVzVGhyZWUgYnVnDQogICAgbGcxOiBSZXBlYXRzIGZvcmV2ZXIsIHNvIFJlYWNoZXNUaHJlZSBicmVha3MNCiAgfQ0KICBjbGFzcyBsZzAgYnVnUGF0aA0KICBjbGFzcyBsZzEgcmVwZWF0cw0KICBzMDogMA0KICBzMTogMQ0KICBzMjogMg0KICBbKl0gLS0+IHMwDQogIHMwIC0tPiBzMTogVXANCiAgczEgLS0+IHMyOiBVcA0KICBzMiAtLT4gczE6IEJhY2sNCiAgY2xhc3MgczAgYnVnUGF0aA0KICBjbGFzcyBzMSByZXBlYXRzDQogIGNsYXNzIHMyIHJlcGVhdHMNCg==
+stateDiagram-v2
+  state "Legend" as legend {
+    lg0: Path to the ReachesThree bug
+    lg1: Repeats forever, so ReachesThree breaks
+  }
+  class lg0 bugPath
+  class lg1 repeats
+  s0: 0
+  s1: 1
+  s2: 2
+  [*] --> s0
+  s0 --> s1: Up
+  s1 --> s2: Up
+  s2 --> s1: Back
+  class s0 bugPath
+  class s1 repeats
+  class s2 repeats

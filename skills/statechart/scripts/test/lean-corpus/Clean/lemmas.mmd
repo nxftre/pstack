@@ -1,1 +1,18 @@
-LS0tDQp0aXRsZTogIm1haW4gLSBsZW1tYXMiDQotLS0NCmZsb3djaGFydCBURA0KICBuMCgiRXZlcnkgbmF0dXJhbCBudW1iZXIgaGFzIGFuIGV2ZW4gZG91YmxlLjxici8+bWFpbiIpDQogIG4xWyJIZWxwZXIgZm9yIHN1Y2Nlc3NvciBkb3VibGluZy48YnIvPmRvdWJsZV9zdWNjIl0NCiAgbjJbIkRvdWJsaW5nIGEgbmF0dXJhbCBudW1iZXIgcHJlc2VydmVzIHplcm8uPGJyLz5kb3VibGVfemVybyJdDQogIG4wIC0tPiBuMQ0KICBuMCAtLT4gbjINCiAgc3ViZ3JhcGggbGcgWyJMZWdlbmQiXQ0KICAgIGxnMFsiVGhlb3JlbSJdDQogICAgbGcxWyJBcnJvd3MgbWVhbiB1c2VzIl0NCiAgZW5kDQogIGNsYXNzRGVmIHRhcmdldCBmaWxsOiNlOGYyZmYsc3Ryb2tlOiMxNjgwZjMsc3Ryb2tlLXdpZHRoOjIuNXB4LGNvbG9yOiMwZDRlYTYNCiAgY2xhc3NEZWYgbm90ZSBmaWxsOiNmYWZhZmEsc3Ryb2tlOiNkNGQ0ZDgsc3Ryb2tlLXdpZHRoOjFweCxjb2xvcjojNTI1MjViDQogIGNsYXNzIG4wIHRhcmdldA0KICBjbGFzcyBsZzAgdGFyZ2V0DQogIGNsYXNzIGxnMSBub3RlDQo=
+---
+title: "main - lemmas"
+---
+flowchart TD
+  n0("Every natural number has an even double.<br/>main")
+  n1["Helper for successor doubling.<br/>double_succ"]
+  n2["Doubling a natural number preserves zero.<br/>double_zero"]
+  n0 --> n1
+  n0 --> n2
+  subgraph lg ["Legend"]
+    lg0["Theorem"]
+    lg1["Arrows mean uses"]
+  end
+  classDef target fill:#e8f2ff,stroke:#1680f3,stroke-width:2.5px,color:#0d4ea6
+  classDef note fill:#fafafa,stroke:#d4d4d8,stroke-width:1px,color:#52525b
+  class n0 target
+  class lg0 target
+  class lg1 note

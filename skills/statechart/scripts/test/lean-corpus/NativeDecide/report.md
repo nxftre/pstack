@@ -1,1 +1,24 @@
-IyBOYXRpdmVEZWNpZGUubWFpbg0KDQpBdWRpdCBmaW5kaW5nczogMSB1bnByb3ZlbiBwYXRoLg0KDQpGaWxlOiBgTmF0aXZlRGVjaWRlLmxlYW5gIMK3IE1vZHVsZTogYE5hdGl2ZURlY2lkZWAgwrcgTGVhbjogYHY0LjM0LjFgDQpMZW1tYXM6IDIgZHJhd24gb2YgMiDCtyBQcm9vZiBibG9ja3M6IDEgZHJhd24gb2YgMS4NCg0KIyMgRG91YnQgcGF0aHMNCjEuIHVuY2hlY2tlZCBuYXRpdmUgY29kZSAoTmF0aXZlRGVjaWRlLm1haW4uX25hdGl2ZS5uYXRpdmVfZGVjaWRlLmF4XzEpOiBOYXRpdmVEZWNpZGUubWFpbiAtPiBOYXRpdmVEZWNpZGUubWFpbi5fbmF0aXZlLm5hdGl2ZV9kZWNpZGUuYXhfMQ0KDQojIyBBeGlvbXMNCi0gYE5hdGl2ZURlY2lkZS5tYWluLl9uYXRpdmUubmF0aXZlX2RlY2lkZS5heF8xYCAodW5jaGVja2VkIG5hdGl2ZSBjb2RlKQ0KDQojIyBHb2Fscw0KLSAqKnJvb3QqKiAocmVzdHNPbiwgYXNzaWduZWQsIHByb29mKQ0KICBg4oqiIDIgKyAyID0gNGANCiAgVGFjdGljczogYG5hdGl2ZV9kZWNpZGVgDQoNCiMjIExlbW1hcw0KLSBgTmF0aXZlRGVjaWRlLm1haW5gICh0aGVvcmVtLCBOYXRpdmVEZWNpZGU6MykNCiAgYDIgKyAyID0gNGANCiAgTGlicmFyeTogb2ZfZGVjaWRlX2VxX3RydWUNCi0gYE5hdGl2ZURlY2lkZS5tYWluLl9uYXRpdmUubmF0aXZlX2RlY2lkZS5heF8xYCAoYXhpb20sIE5hdGl2ZURlY2lkZTo0KQ0KICBgZGVjaWRlICgyICsgMiA9IDQpID0gdHJ1ZWANCg==
+# NativeDecide.main
+
+Audit findings: 1 unproven path.
+
+File: `NativeDecide.lean` · Module: `NativeDecide` · Lean: `v4.34.1`
+Lemmas: 2 drawn of 2 · Proof blocks: 1 drawn of 1.
+
+## Doubt paths
+1. unchecked native code (NativeDecide.main._native.native_decide.ax_1): NativeDecide.main -> NativeDecide.main._native.native_decide.ax_1
+
+## Axioms
+- `NativeDecide.main._native.native_decide.ax_1` (unchecked native code)
+
+## Goals
+- **root** (restsOn, assigned, proof)
+  `⊢ 2 + 2 = 4`
+  Tactics: `native_decide`
+
+## Lemmas
+- `NativeDecide.main` (theorem, NativeDecide:3)
+  `2 + 2 = 4`
+  Library: of_decide_eq_true
+- `NativeDecide.main._native.native_decide.ax_1` (axiom, NativeDecide:4)
+  `decide (2 + 2 = 4) = true`

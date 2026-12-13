@@ -1,1 +1,12 @@
-LS0tLSBNT0RVTEUgQ291bnRlclRpZUluR3JhcGggLS0tLQ0KRVhURU5EUyBOYXR1cmFscw0KVkFSSUFCTEUgeA0KSW5pdCA9PSB4ID0gMA0KSW5jID09IHggPCAzIC9cIHgnID0geCArIDENCkFscGhhID09IHggPSAwIC9cIHgnID0gMw0KRG93biA9PSB4ID4gMCAvXCB4JyA9IHggLSAxDQpOZXh0ID09IEluYyBcLyBBbHBoYSBcLyBEb3duDQpTcGVjID09IEluaXQgL1wgW11bTmV4dF1feA0KTm9Eb3duRnJvbVR3byA9PSB+KHggPSAyIC9cIHgnID0gMSkNCk9uZU9yVGhyZWUgPT0geCAjIDEgL1wgeCAjIDMNCj09PT0NCg==
+---- MODULE CounterTieInGraph ----
+EXTENDS Naturals
+VARIABLE x
+Init == x = 0
+Inc == x < 3 /\ x' = x + 1
+Alpha == x = 0 /\ x' = 3
+Down == x > 0 /\ x' = x - 1
+Next == Inc \/ Alpha \/ Down
+Spec == Init /\ [][Next]_x
+NoDownFromTwo == ~(x = 2 /\ x' = 1)
+OneOrThree == x # 1 /\ x # 3
+====

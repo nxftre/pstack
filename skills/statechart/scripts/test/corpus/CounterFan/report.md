@@ -1,1 +1,12 @@
-IyBDb3VudGVyRmFuDQoNClRMQyByZWFjaGVkIDI1IHN0YXRlcyBhbmQgMzYgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyAyNSBzdGF0ZXMgYW5kIDM2IGFycm93cy4NCg0KIyMgTm90RG9uZSBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyAyIHN0ZXBzOg0KMC4gZG9uZT1GQUxTRSB4PTANCjEuIFBpY2s6IGRvbmU9RkFMU0UgeD0xDQoyLiBGaW5pc2g6IGRvbmU9VFJVRSB4PTENCg0KIyMgUnVsZXMgdGhhdCBob2xkDQpOb0RlYWRsb2NrDQo=
+# CounterFan
+
+TLC reached 25 states and 36 steps. The chart draws 25 states and 36 arrows.
+
+## NotDone breaks
+The shortest path has 2 steps:
+0. done=FALSE x=0
+1. Pick: done=FALSE x=1
+2. Finish: done=TRUE x=1
+
+## Rules that hold
+NoDeadlock

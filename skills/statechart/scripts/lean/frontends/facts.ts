@@ -1,1 +1,276 @@
-aW1wb3J0IHsNCiAgREVDTF9LSU5EUywNCiAgdHlwZSBEZWNsLA0KICB0eXBlIERlY2xLaW5kLA0KICB0eXBlIEV2ZW50LA0KICB0eXBlIEZhY3RzLA0KICBGT1JNQVRfVkVSU0lPTiwNCiAgdHlwZSBHb2FsLA0KICB0eXBlIEdvYWxDbG9zZWRCeSwNCiAgdHlwZSBHb2FsRmluYWwsDQogIHR5cGUgSHlwLA0KICB0eXBlIE1lc3NhZ2UsDQogIHR5cGUgT3V0c2lkZSwNCiAgdHlwZSBQbGFjZSwNCiAgdHlwZSBSb290LA0KICB0eXBlIFNjcmlwdCwNCiAgdHlwZSBTb3JyeVVzZSwNCiAgdHlwZSBTcGFuLA0KICB0eXBlIFN0ZXAsDQp9IGZyb20gIi4uL2lyLnRzIjsNCg0KY29uc3QgS0lORF9TRVQ6IFJlYWRvbmx5U2V0PHN0cmluZz4gPSBuZXcgU2V0KERFQ0xfS0lORFMpOw0KDQp0eXBlIFJhd1JlY29yZCA9IHsgW2tleTogc3RyaW5nXTogdW5rbm93biB9Ow0KDQpjb25zdCBmYWlsID0gKHdoZXJlOiBzdHJpbmcsIGV4cGVjdGVkOiBzdHJpbmcpOiBuZXZlciA9PiB7DQogIHRocm93IG5ldyBFcnJvcihgSW52YWxpZCBmYWN0cyBKU09OIGF0ICR7d2hlcmV9OiBleHBlY3RlZCAke2V4cGVjdGVkfS5gKTsNCn07DQoNCmNvbnN0IGlzT2JqID0gKHY6IHVua25vd24pOiB2IGlzIFJhd1JlY29yZCA9Pg0KICB0eXBlb2YgdiA9PT0gIm9iamVjdCIgJiYgdiAhPT0gbnVsbCAmJiAhQXJyYXkuaXNBcnJheSh2KTsNCg0KY29uc3Qgb2JqID0gKHY6IHVua25vd24sIHdoZXJlOiBzdHJpbmcpOiBSYXdSZWNvcmQgPT4gKGlzT2JqKHYpID8gdiA6IGZhaWwod2hlcmUsICJhbiBvYmplY3QiKSk7DQoNCmNvbnN0IHN0ciA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogc3RyaW5nID0+DQogIHR5cGVvZiB2ID09PSAic3RyaW5nIiA/IHYgOiBmYWlsKHdoZXJlLCAiYSBzdHJpbmciKTsNCg0KY29uc3Qgb3B0U3RyID0gKHY6IHVua25vd24sIHdoZXJlOiBzdHJpbmcpOiBzdHJpbmcgfCB1bmRlZmluZWQgPT4NCiAgdiA9PT0gbnVsbCB8fCB2ID09PSB1bmRlZmluZWQgPyB1bmRlZmluZWQgOiBzdHIodiwgd2hlcmUpOw0KDQpjb25zdCBib29sID0gKHY6IHVua25vd24sIHdoZXJlOiBzdHJpbmcpOiBib29sZWFuID0+DQogIHR5cGVvZiB2ID09PSAiYm9vbGVhbiIgPyB2IDogZmFpbCh3aGVyZSwgImEgYm9vbGVhbiIpOw0KDQpjb25zdCBpbnQgPSAodjogdW5rbm93biwgd2hlcmU6IHN0cmluZyk6IG51bWJlciA9Pg0KICB0eXBlb2YgdiA9PT0gIm51bWJlciIgJiYgTnVtYmVyLmlzSW50ZWdlcih2KSA/IHYgOiBmYWlsKHdoZXJlLCAiYW4gaW50ZWdlciIpOw0KDQpjb25zdCBvcHRJbnQgPSAodjogdW5rbm93biwgd2hlcmU6IHN0cmluZyk6IG51bWJlciB8IHVuZGVmaW5lZCA9Pg0KICB2ID09PSBudWxsIHx8IHYgPT09IHVuZGVmaW5lZCA/IHVuZGVmaW5lZCA6IGludCh2LCB3aGVyZSk7DQoNCmNvbnN0IGFyciA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogdW5rbm93bltdID0+DQogIEFycmF5LmlzQXJyYXkodikgPyB2IDogZmFpbCh3aGVyZSwgImFuIGFycmF5Iik7DQoNCmNvbnN0IHN0ckFyciA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogc3RyaW5nW10gPT4NCiAgYXJyKHYsIHdoZXJlKS5tYXAoKGl0ZW0sIGkpID0+IHN0cihpdGVtLCBgJHt3aGVyZX1bJHtpfV1gKSk7DQoNCmNvbnN0IGludEFyciA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogbnVtYmVyW10gPT4NCiAgYXJyKHYsIHdoZXJlKS5tYXAoKGl0ZW0sIGkpID0+IGludChpdGVtLCBgJHt3aGVyZX1bJHtpfV1gKSk7DQoNCmNvbnN0IGRlY2xLaW5kID0gKHY6IHVua25vd24sIHdoZXJlOiBzdHJpbmcpOiBEZWNsS2luZCA9PiB7DQogIGNvbnN0IHMgPSBzdHIodiwgd2hlcmUpOw0KICBpZiAoIUtJTkRfU0VULmhhcyhzKSkgZmFpbCh3aGVyZSwgYG9uZSBvZiAke0RFQ0xfS0lORFMuam9pbigiLCAiKX1gKTsNCiAgc3dpdGNoIChzKSB7DQogICAgY2FzZSAidGhlb3JlbSI6DQogICAgY2FzZSAiYXhpb20iOg0KICAgIGNhc2UgImRlZiI6DQogICAgY2FzZSAib3BhcXVlIjoNCiAgICBjYXNlICJpbmR1Y3RpdmUiOg0KICAgIGNhc2UgImNvbnN0cnVjdG9yIjoNCiAgICBjYXNlICJyZWN1cnNvciI6DQogICAgY2FzZSAicXVvdCI6DQogICAgICByZXR1cm4gczsNCiAgICBkZWZhdWx0Og0KICAgICAgcmV0dXJuIGZhaWwod2hlcmUsIGBvbmUgb2YgJHtERUNMX0tJTkRTLmpvaW4oIiwgIil9YCk7DQogIH0NCn07DQoNCmNvbnN0IHBsYWNlID0gKHY6IHVua25vd24sIHdoZXJlOiBzdHJpbmcpOiBQbGFjZSA9PiB7DQogIGNvbnN0IG8gPSBvYmoodiwgd2hlcmUpOw0KICByZXR1cm4gew0KICAgIGxpbmU6IGludChvLmxpbmUsIGAke3doZXJlfS5saW5lYCksDQogICAgY29sdW1uOiBpbnQoby5jb2x1bW4sIGAke3doZXJlfS5jb2x1bW5gKSwNCiAgfTsNCn07DQoNCmNvbnN0IG9wdFBsYWNlID0gKHY6IHVua25vd24sIHdoZXJlOiBzdHJpbmcpOiBQbGFjZSB8IHVuZGVmaW5lZCA9Pg0KICB2ID09PSBudWxsIHx8IHYgPT09IHVuZGVmaW5lZCA/IHVuZGVmaW5lZCA6IHBsYWNlKHYsIHdoZXJlKTsNCg0KY29uc3Qgc3BhbiA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogU3BhbiA9PiB7DQogIGNvbnN0IG8gPSBvYmoodiwgd2hlcmUpOw0KICByZXR1cm4gew0KICAgIGxpbmU6IGludChvLmxpbmUsIGAke3doZXJlfS5saW5lYCksDQogICAgY29sdW1uOiBpbnQoby5jb2x1bW4sIGAke3doZXJlfS5jb2x1bW5gKSwNCiAgICBlbmRMaW5lOiBpbnQoby5lbmRMaW5lLCBgJHt3aGVyZX0uZW5kTGluZWApLA0KICAgIGVuZENvbHVtbjogaW50KG8uZW5kQ29sdW1uLCBgJHt3aGVyZX0uZW5kQ29sdW1uYCksDQogIH07DQp9Ow0KDQpjb25zdCBzb3JyeVVzZSA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogU29ycnlVc2UgPT4gew0KICBjb25zdCBvID0gb2JqKHYsIHdoZXJlKTsNCiAgY29uc3Qgb3duZXIgPSBvcHRTdHIoby5pbiwgYCR7d2hlcmV9LmluYCk7DQogIHJldHVybiB7DQogICAgc3ludGhldGljOiBib29sKG8uc3ludGhldGljLCBgJHt3aGVyZX0uc3ludGhldGljYCksDQogICAgYXQ6IG9wdFBsYWNlKG8uYXQsIGAke3doZXJlfS5hdGApLA0KICAgIC4uLihvd25lciAhPT0gdW5kZWZpbmVkID8geyBpbjogb3duZXIgfSA6IHt9KSwNCiAgfTsNCn07DQoNCmNvbnN0IGRlY2wgPSAodjogdW5rbm93biwgd2hlcmU6IHN0cmluZyk6IERlY2wgPT4gew0KICBjb25zdCBvID0gb2JqKHYsIHdoZXJlKTsNCiAgcmV0dXJuIHsNCiAgICBuYW1lOiBzdHIoby5uYW1lLCBgJHt3aGVyZX0ubmFtZWApLA0KICAgIHVzZXJOYW1lOiBzdHIoby51c2VyTmFtZSwgYCR7d2hlcmV9LnVzZXJOYW1lYCksDQogICAga2luZDogZGVjbEtpbmQoby5raW5kLCBgJHt3aGVyZX0ua2luZGApLA0KICAgIHZpc2libGU6IGJvb2woby52aXNpYmxlLCBgJHt3aGVyZX0udmlzaWJsZWApLA0KICAgIGlzVXNlckRlZjogYm9vbChvLmlzVXNlckRlZiwgYCR7d2hlcmV9LmlzVXNlckRlZmApLA0KICAgIG1vZHVsZTogc3RyKG8ubW9kdWxlLCBgJHt3aGVyZX0ubW9kdWxlYCksDQogICAgbGluZTogb3B0SW50KG8ubGluZSwgYCR7d2hlcmV9LmxpbmVgKSwNCiAgICBkb2M6IG9wdFN0cihvLmRvYywgYCR7d2hlcmV9LmRvY2ApLA0KICAgIHN0YXRlbWVudDogc3RyKG8uc3RhdGVtZW50LCBgJHt3aGVyZX0uc3RhdGVtZW50YCksDQogICAgZ3JvdXA6IHN0ckFycihvLmdyb3VwLCBgJHt3aGVyZX0uZ3JvdXBgKSwNCiAgICB1c2VzOiBzdHJBcnIoby51c2VzLCBgJHt3aGVyZX0udXNlc2ApLA0KICAgIHNvcnJpZXM6IGFycihvLnNvcnJpZXMsIGAke3doZXJlfS5zb3JyaWVzYCkubWFwKChpdGVtLCBpKSA9Pg0KICAgICAgc29ycnlVc2UoaXRlbSwgYCR7d2hlcmV9LnNvcnJpZXNbJHtpfV1gKSwNCiAgICApLA0KICB9Ow0KfTsNCg0KY29uc3Qgb3V0c2lkZSA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogT3V0c2lkZSA9PiB7DQogIGNvbnN0IG8gPSBvYmoodiwgd2hlcmUpOw0KICByZXR1cm4gew0KICAgIG5hbWU6IHN0cihvLm5hbWUsIGAke3doZXJlfS5uYW1lYCksDQogICAga2luZDogZGVjbEtpbmQoby5raW5kLCBgJHt3aGVyZX0ua2luZGApLA0KICAgIGhvbWU6IHN0cihvLmhvbWUsIGAke3doZXJlfS5ob21lYCksDQogICAgYXhpb21zOiBzdHJBcnIoby5heGlvbXMsIGAke3doZXJlfS5heGlvbXNgKSwNCiAgfTsNCn07DQoNCmNvbnN0IGh5cCA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogSHlwID0+IHsNCiAgY29uc3QgbyA9IG9iaih2LCB3aGVyZSk7DQogIHJldHVybiB7DQogICAgbmFtZTogc3RyKG8ubmFtZSwgYCR7d2hlcmV9Lm5hbWVgKSwNCiAgICB0eXBlOiBzdHIoby50eXBlLCBgJHt3aGVyZX0udHlwZWApLA0KICAgIHZhbHVlOiBvcHRTdHIoby52YWx1ZSwgYCR7d2hlcmV9LnZhbHVlYCksDQogIH07DQp9Ow0KDQpjb25zdCBnb2FsRmluYWwgPSAodjogdW5rbm93biwgd2hlcmU6IHN0cmluZyk6IEdvYWxGaW5hbCA9PiB7DQogIGNvbnN0IHMgPSBzdHIodiwgd2hlcmUpOw0KICBpZiAocyA9PT0gImFzc2lnbmVkIiB8fCBzID09PSAib3BlbiIgfHwgcyA9PT0gImdvbmUiKSByZXR1cm4gczsNCiAgcmV0dXJuIGZhaWwod2hlcmUsICJhc3NpZ25lZCwgb3Blbiwgb3IgZ29uZSIpOw0KfTsNCg0KY29uc3QgZ29hbENsb3NlZEJ5ID0gKHY6IHVua25vd24sIHdoZXJlOiBzdHJpbmcpOiBHb2FsQ2xvc2VkQnkgPT4gew0KICBpZiAodiA9PT0gbnVsbCB8fCB2ID09PSB1bmRlZmluZWQpIHJldHVybiB1bmRlZmluZWQ7DQogIGNvbnN0IHMgPSBzdHIodiwgd2hlcmUpOw0KICBpZiAocyA9PT0gInByb29mIiB8fCBzID09PSAic29ycnkiIHx8IHMgPT09ICJlcnJvciIpIHJldHVybiBzOw0KICByZXR1cm4gZmFpbCh3aGVyZSwgInByb29mLCBzb3JyeSwgZXJyb3IsIG9yIG51bGwiKTsNCn07DQoNCmNvbnN0IGdvYWwgPSAodjogdW5rbm93biwgd2hlcmU6IHN0cmluZyk6IEdvYWwgPT4gew0KICBjb25zdCBvID0gb2JqKHYsIHdoZXJlKTsNCiAgcmV0dXJuIHsNCiAgICBpZDogaW50KG8uaWQsIGAke3doZXJlfS5pZGApLA0KICAgIHRhZzogb3B0U3RyKG8udGFnLCBgJHt3aGVyZX0udGFnYCksDQogICAgaHlwczogaW50QXJyKG8uaHlwcywgYCR7d2hlcmV9Lmh5cHNgKSwNCiAgICB0YXJnZXQ6IHN0cihvLnRhcmdldCwgYCR7d2hlcmV9LnRhcmdldGApLA0KICAgIGZpbmFsOiBnb2FsRmluYWwoby5maW5hbCwgYCR7d2hlcmV9LmZpbmFsYCksDQogICAgY2xvc2VkQnk6IGdvYWxDbG9zZWRCeShvLmNsb3NlZEJ5LCBgJHt3aGVyZX0uY2xvc2VkQnlgKSwNCiAgfTsNCn07DQoNCmNvbnN0IHN0ZXAgPSAodjogdW5rbm93biwgd2hlcmU6IHN0cmluZyk6IFN0ZXAgPT4gew0KICBjb25zdCBvID0gb2JqKHYsIHdoZXJlKTsNCiAgcmV0dXJuIHsNCiAgICBpZDogaW50KG8uaWQsIGAke3doZXJlfS5pZGApLA0KICAgIGtpbmQ6IHN0cihvLmtpbmQsIGAke3doZXJlfS5raW5kYCksDQogICAgdGV4dDogc3RyKG8udGV4dCwgYCR7d2hlcmV9LnRleHRgKSwNCiAgICBzcGFuOiBzcGFuKG8uc3BhbiwgYCR7d2hlcmV9LnNwYW5gKSwNCiAgICBuYW1lczogc3RyQXJyKG8ubmFtZXMsIGAke3doZXJlfS5uYW1lc2ApLA0KICB9Ow0KfTsNCg0KY29uc3QgcmVhY2hFbnRyeSA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogW251bWJlciwgbnVtYmVyW11dID0+IHsNCiAgY29uc3QgcGFpciA9IGFycih2LCB3aGVyZSk7DQogIGlmIChwYWlyLmxlbmd0aCAhPT0gMikgZmFpbCh3aGVyZSwgImEgW2dvYWxJZCwgZ29hbElkW11dIHBhaXIiKTsNCiAgcmV0dXJuIFtpbnQocGFpclswXSwgYCR7d2hlcmV9WzBdYCksIGludEFycihwYWlyWzFdLCBgJHt3aGVyZX1bMV1gKV07DQp9Ow0KDQpjb25zdCBldmVudCA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogRXZlbnQgPT4gew0KICBjb25zdCBvID0gb2JqKHYsIHdoZXJlKTsNCiAgcmV0dXJuIHsNCiAgICBzdGVwOiBpbnQoby5zdGVwLCBgJHt3aGVyZX0uc3RlcGApLA0KICAgIGJlZm9yZTogaW50QXJyKG8uYmVmb3JlLCBgJHt3aGVyZX0uYmVmb3JlYCksDQogICAgYWZ0ZXI6IGludEFycihvLmFmdGVyLCBgJHt3aGVyZX0uYWZ0ZXJgKSwNCiAgICBhc3NpZ25lZDogaW50QXJyKG8uYXNzaWduZWQsIGAke3doZXJlfS5hc3NpZ25lZGApLA0KICAgIGRlY2xhcmVkOiBpbnRBcnIoby5kZWNsYXJlZCwgYCR7d2hlcmV9LmRlY2xhcmVkYCksDQogICAgcmVhY2g6IGFycihvLnJlYWNoLCBgJHt3aGVyZX0ucmVhY2hgKS5tYXAoKGl0ZW0sIGkpID0+DQogICAgICByZWFjaEVudHJ5KGl0ZW0sIGAke3doZXJlfS5yZWFjaFske2l9XWApLA0KICAgICksDQogICAgY2hpbGRyZW46IGFycihvLmNoaWxkcmVuLCBgJHt3aGVyZX0uY2hpbGRyZW5gKS5tYXAoKGl0ZW0sIGkpID0+DQogICAgICBldmVudChpdGVtLCBgJHt3aGVyZX0uY2hpbGRyZW5bJHtpfV1gKSwNCiAgICApLA0KICB9Ow0KfTsNCg0KY29uc3Qgcm9vdCA9ICh2OiB1bmtub3duLCB3aGVyZTogc3RyaW5nKTogUm9vdCA9PiB7DQogIGNvbnN0IG8gPSBvYmoodiwgd2hlcmUpOw0KICBjb25zdCB3ID0gc3RyKG8ud2hlcmUsIGAke3doZXJlfS53aGVyZWApOw0KICBpZiAodyA9PT0gImJvZHkiIHx8IHcgPT09ICJ0ZXJtIiB8fCB3ID09PSAidGVybWluYXRpb24iKSB7DQogICAgcmV0dXJuIHsNCiAgICAgIGdvYWw6IGludChvLmdvYWwsIGAke3doZXJlfS5nb2FsYCksDQogICAgICB3aGVyZTogdywNCiAgICB9Ow0KICB9DQogIHJldHVybiBmYWlsKGAke3doZXJlfS53aGVyZWAsICJib2R5LCB0ZXJtLCBvciB0ZXJtaW5hdGlvbiIpOw0KfTsNCg0KY29uc3Qgc2NyaXB0ID0gKHY6IHVua25vd24sIHdoZXJlOiBzdHJpbmcpOiBTY3JpcHQgPT4gew0KICBjb25zdCBvID0gb2JqKHYsIHdoZXJlKTsNCiAgY29uc3QgcGFydGlhbCA9DQogICAgby5wYXJ0aWFsID09PSB1bmRlZmluZWQgfHwgby5wYXJ0aWFsID09PSBudWxsID8gZmFsc2UgOiBib29sKG8ucGFydGlhbCwgYCR7d2hlcmV9LnBhcnRpYWxgKTsNCiAgcmV0dXJuIHsNCiAgICBib2R5VGV4dDogc3RyKG8uYm9keVRleHQsIGAke3doZXJlfS5ib2R5VGV4dGApLA0KICAgIHJvb3RzOiBhcnIoby5yb290cywgYCR7d2hlcmV9LnJvb3RzYCkubWFwKChpdGVtLCBpKSA9PiByb290KGl0ZW0sIGAke3doZXJlfS5yb290c1ske2l9XWApKSwNCiAgICBnb2FsczogYXJyKG8uZ29hbHMsIGAke3doZXJlfS5nb2Fsc2ApLm1hcCgoaXRlbSwgaSkgPT4gZ29hbChpdGVtLCBgJHt3aGVyZX0uZ29hbHNbJHtpfV1gKSksDQogICAgaHlwczogYXJyKG8uaHlwcywgYCR7d2hlcmV9Lmh5cHNgKS5tYXAoKGl0ZW0sIGkpID0+IGh5cChpdGVtLCBgJHt3aGVyZX0uaHlwc1ske2l9XWApKSwNCiAgICBzdGVwczogYXJyKG8uc3RlcHMsIGAke3doZXJlfS5zdGVwc2ApLm1hcCgoaXRlbSwgaSkgPT4gc3RlcChpdGVtLCBgJHt3aGVyZX0uc3RlcHNbJHtpfV1gKSksDQogICAgZXZlbnRzOiBhcnIoby5ldmVudHMsIGAke3doZXJlfS5ldmVudHNgKS5tYXAoKGl0ZW0sIGkpID0+IGV2ZW50KGl0ZW0sIGAke3doZXJlfS5ldmVudHNbJHtpfV1gKSksDQogICAgcGFydGlhbCwNCiAgfTsNCn07DQoNCmNvbnN0IG1lc3NhZ2UgPSAodjogdW5rbm93biwgd2hlcmU6IHN0cmluZyk6IE1lc3NhZ2UgPT4gew0KICBjb25zdCBvID0gb2JqKHYsIHdoZXJlKTsNCiAgY29uc3Qgc2V2ID0gc3RyKG8uc2V2ZXJpdHksIGAke3doZXJlfS5zZXZlcml0eWApOw0KICBpZiAoc2V2ID09PSAiZXJyb3IiIHx8IHNldiA9PT0gIndhcm5pbmciKSB7DQogICAgcmV0dXJuIHsNCiAgICAgIHNldmVyaXR5OiBzZXYsDQogICAgICBhdDogcGxhY2Uoby5hdCwgYCR7d2hlcmV9LmF0YCksDQogICAgICB0ZXh0OiBzdHIoby50ZXh0LCBgJHt3aGVyZX0udGV4dGApLA0KICAgIH07DQogIH0NCiAgcmV0dXJuIGZhaWwoYCR7d2hlcmV9LnNldmVyaXR5YCwgImVycm9yIG9yIHdhcm5pbmciKTsNCn07DQoNCmV4cG9ydCBmdW5jdGlvbiByZWFkRmFjdHMocmF3OiB1bmtub3duKTogRmFjdHMgew0KICBjb25zdCBvID0gb2JqKHJhdywgInJvb3QiKTsNCiAgaWYgKG8uZm9ybWF0ICE9PSBGT1JNQVRfVkVSU0lPTikgZmFpbCgiZm9ybWF0IiwgYCR7Rk9STUFUX1ZFUlNJT059YCk7DQogIHJldHVybiB7DQogICAgZm9ybWF0OiBGT1JNQVRfVkVSU0lPTiwNCiAgICBsZWFuOiBzdHIoby5sZWFuLCAibGVhbiIpLA0KICAgIGZpbGU6IHN0cihvLmZpbGUsICJmaWxlIiksDQogICAgbW9kdWxlOiBzdHIoby5tb2R1bGUsICJtb2R1bGUiKSwNCiAgICBwYWNrYWdlOiBvcHRTdHIoby5wYWNrYWdlLCAicGFja2FnZSIpLA0KICAgIHRhcmdldDogc3RyKG8udGFyZ2V0LCAidGFyZ2V0IiksDQogICAgdGFyZ2V0U3Bhbjogc3BhbihvLnRhcmdldFNwYW4sICJ0YXJnZXRTcGFuIiksDQogICAgYXhpb21zOiBzdHJBcnIoby5heGlvbXMsICJheGlvbXMiKSwNCiAgICBkZWNsczogYXJyKG8uZGVjbHMsICJkZWNscyIpLm1hcCgoaXRlbSwgaSkgPT4gZGVjbChpdGVtLCBgZGVjbHNbJHtpfV1gKSksDQogICAgb3V0c2lkZTogYXJyKG8ub3V0c2lkZSwgIm91dHNpZGUiKS5tYXAoKGl0ZW0sIGkpID0+IG91dHNpZGUoaXRlbSwgYG91dHNpZGVbJHtpfV1gKSksDQogICAgc2NyaXB0OiBvLnNjcmlwdCA9PT0gbnVsbCB8fCBvLnNjcmlwdCA9PT0gdW5kZWZpbmVkID8gdW5kZWZpbmVkIDogc2NyaXB0KG8uc2NyaXB0LCAic2NyaXB0IiksDQogICAgbWVzc2FnZXM6IGFycihvLm1lc3NhZ2VzLCAibWVzc2FnZXMiKS5tYXAoKGl0ZW0sIGkpID0+IG1lc3NhZ2UoaXRlbSwgYG1lc3NhZ2VzWyR7aX1dYCkpLA0KICB9Ow0KfQ0KDQpleHBvcnQgZnVuY3Rpb24gcGFyc2VGYWN0cyh0ZXh0OiBzdHJpbmcpOiBGYWN0cyB7DQogIGxldCBwYXJzZWQ6IHVua25vd247DQogIHRyeSB7DQogICAgcGFyc2VkID0gSlNPTi5wYXJzZSh0ZXh0KTsNCiAgfSBjYXRjaCAoZXJyb3IpIHsNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgQ2Fubm90IHBhcnNlIGZhY3RzIEpTT046ICR7ZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpfWAsDQogICAgICB7IGNhdXNlOiBlcnJvciB9LA0KICAgICk7DQogIH0NCiAgcmV0dXJuIHJlYWRGYWN0cyhwYXJzZWQpOw0KfQ0K
+import {
+  DECL_KINDS,
+  type Decl,
+  type DeclKind,
+  type Event,
+  type Facts,
+  FORMAT_VERSION,
+  type Goal,
+  type GoalClosedBy,
+  type GoalFinal,
+  type Hyp,
+  type Message,
+  type Outside,
+  type Place,
+  type Root,
+  type Script,
+  type SorryUse,
+  type Span,
+  type Step,
+} from "../ir.ts";
+
+const KIND_SET: ReadonlySet<string> = new Set(DECL_KINDS);
+
+type RawRecord = { [key: string]: unknown };
+
+const fail = (where: string, expected: string): never => {
+  throw new Error(`Invalid facts JSON at ${where}: expected ${expected}.`);
+};
+
+const isObj = (v: unknown): v is RawRecord =>
+  typeof v === "object" && v !== null && !Array.isArray(v);
+
+const obj = (v: unknown, where: string): RawRecord => (isObj(v) ? v : fail(where, "an object"));
+
+const str = (v: unknown, where: string): string =>
+  typeof v === "string" ? v : fail(where, "a string");
+
+const optStr = (v: unknown, where: string): string | undefined =>
+  v === null || v === undefined ? undefined : str(v, where);
+
+const bool = (v: unknown, where: string): boolean =>
+  typeof v === "boolean" ? v : fail(where, "a boolean");
+
+const int = (v: unknown, where: string): number =>
+  typeof v === "number" && Number.isInteger(v) ? v : fail(where, "an integer");
+
+const optInt = (v: unknown, where: string): number | undefined =>
+  v === null || v === undefined ? undefined : int(v, where);
+
+const arr = (v: unknown, where: string): unknown[] =>
+  Array.isArray(v) ? v : fail(where, "an array");
+
+const strArr = (v: unknown, where: string): string[] =>
+  arr(v, where).map((item, i) => str(item, `${where}[${i}]`));
+
+const intArr = (v: unknown, where: string): number[] =>
+  arr(v, where).map((item, i) => int(item, `${where}[${i}]`));
+
+const declKind = (v: unknown, where: string): DeclKind => {
+  const s = str(v, where);
+  if (!KIND_SET.has(s)) fail(where, `one of ${DECL_KINDS.join(", ")}`);
+  switch (s) {
+    case "theorem":
+    case "axiom":
+    case "def":
+    case "opaque":
+    case "inductive":
+    case "constructor":
+    case "recursor":
+    case "quot":
+      return s;
+    default:
+      return fail(where, `one of ${DECL_KINDS.join(", ")}`);
+  }
+};
+
+const place = (v: unknown, where: string): Place => {
+  const o = obj(v, where);
+  return {
+    line: int(o.line, `${where}.line`),
+    column: int(o.column, `${where}.column`),
+  };
+};
+
+const optPlace = (v: unknown, where: string): Place | undefined =>
+  v === null || v === undefined ? undefined : place(v, where);
+
+const span = (v: unknown, where: string): Span => {
+  const o = obj(v, where);
+  return {
+    line: int(o.line, `${where}.line`),
+    column: int(o.column, `${where}.column`),
+    endLine: int(o.endLine, `${where}.endLine`),
+    endColumn: int(o.endColumn, `${where}.endColumn`),
+  };
+};
+
+const sorryUse = (v: unknown, where: string): SorryUse => {
+  const o = obj(v, where);
+  const owner = optStr(o.in, `${where}.in`);
+  return {
+    synthetic: bool(o.synthetic, `${where}.synthetic`),
+    at: optPlace(o.at, `${where}.at`),
+    ...(owner !== undefined ? { in: owner } : {}),
+  };
+};
+
+const decl = (v: unknown, where: string): Decl => {
+  const o = obj(v, where);
+  return {
+    name: str(o.name, `${where}.name`),
+    userName: str(o.userName, `${where}.userName`),
+    kind: declKind(o.kind, `${where}.kind`),
+    visible: bool(o.visible, `${where}.visible`),
+    isUserDef: bool(o.isUserDef, `${where}.isUserDef`),
+    module: str(o.module, `${where}.module`),
+    line: optInt(o.line, `${where}.line`),
+    doc: optStr(o.doc, `${where}.doc`),
+    statement: str(o.statement, `${where}.statement`),
+    group: strArr(o.group, `${where}.group`),
+    uses: strArr(o.uses, `${where}.uses`),
+    sorries: arr(o.sorries, `${where}.sorries`).map((item, i) =>
+      sorryUse(item, `${where}.sorries[${i}]`),
+    ),
+  };
+};
+
+const outside = (v: unknown, where: string): Outside => {
+  const o = obj(v, where);
+  return {
+    name: str(o.name, `${where}.name`),
+    kind: declKind(o.kind, `${where}.kind`),
+    home: str(o.home, `${where}.home`),
+    axioms: strArr(o.axioms, `${where}.axioms`),
+  };
+};
+
+const hyp = (v: unknown, where: string): Hyp => {
+  const o = obj(v, where);
+  return {
+    name: str(o.name, `${where}.name`),
+    type: str(o.type, `${where}.type`),
+    value: optStr(o.value, `${where}.value`),
+  };
+};
+
+const goalFinal = (v: unknown, where: string): GoalFinal => {
+  const s = str(v, where);
+  if (s === "assigned" || s === "open" || s === "gone") return s;
+  return fail(where, "assigned, open, or gone");
+};
+
+const goalClosedBy = (v: unknown, where: string): GoalClosedBy => {
+  if (v === null || v === undefined) return undefined;
+  const s = str(v, where);
+  if (s === "proof" || s === "sorry" || s === "error") return s;
+  return fail(where, "proof, sorry, error, or null");
+};
+
+const goal = (v: unknown, where: string): Goal => {
+  const o = obj(v, where);
+  return {
+    id: int(o.id, `${where}.id`),
+    tag: optStr(o.tag, `${where}.tag`),
+    hyps: intArr(o.hyps, `${where}.hyps`),
+    target: str(o.target, `${where}.target`),
+    final: goalFinal(o.final, `${where}.final`),
+    closedBy: goalClosedBy(o.closedBy, `${where}.closedBy`),
+  };
+};
+
+const step = (v: unknown, where: string): Step => {
+  const o = obj(v, where);
+  return {
+    id: int(o.id, `${where}.id`),
+    kind: str(o.kind, `${where}.kind`),
+    text: str(o.text, `${where}.text`),
+    span: span(o.span, `${where}.span`),
+    names: strArr(o.names, `${where}.names`),
+  };
+};
+
+const reachEntry = (v: unknown, where: string): [number, number[]] => {
+  const pair = arr(v, where);
+  if (pair.length !== 2) fail(where, "a [goalId, goalId[]] pair");
+  return [int(pair[0], `${where}[0]`), intArr(pair[1], `${where}[1]`)];
+};
+
+const event = (v: unknown, where: string): Event => {
+  const o = obj(v, where);
+  return {
+    step: int(o.step, `${where}.step`),
+    before: intArr(o.before, `${where}.before`),
+    after: intArr(o.after, `${where}.after`),
+    assigned: intArr(o.assigned, `${where}.assigned`),
+    declared: intArr(o.declared, `${where}.declared`),
+    reach: arr(o.reach, `${where}.reach`).map((item, i) =>
+      reachEntry(item, `${where}.reach[${i}]`),
+    ),
+    children: arr(o.children, `${where}.children`).map((item, i) =>
+      event(item, `${where}.children[${i}]`),
+    ),
+  };
+};
+
+const root = (v: unknown, where: string): Root => {
+  const o = obj(v, where);
+  const w = str(o.where, `${where}.where`);
+  if (w === "body" || w === "term" || w === "termination") {
+    return {
+      goal: int(o.goal, `${where}.goal`),
+      where: w,
+    };
+  }
+  return fail(`${where}.where`, "body, term, or termination");
+};
+
+const script = (v: unknown, where: string): Script => {
+  const o = obj(v, where);
+  const partial =
+    o.partial === undefined || o.partial === null ? false : bool(o.partial, `${where}.partial`);
+  return {
+    bodyText: str(o.bodyText, `${where}.bodyText`),
+    roots: arr(o.roots, `${where}.roots`).map((item, i) => root(item, `${where}.roots[${i}]`)),
+    goals: arr(o.goals, `${where}.goals`).map((item, i) => goal(item, `${where}.goals[${i}]`)),
+    hyps: arr(o.hyps, `${where}.hyps`).map((item, i) => hyp(item, `${where}.hyps[${i}]`)),
+    steps: arr(o.steps, `${where}.steps`).map((item, i) => step(item, `${where}.steps[${i}]`)),
+    events: arr(o.events, `${where}.events`).map((item, i) => event(item, `${where}.events[${i}]`)),
+    partial,
+  };
+};
+
+const message = (v: unknown, where: string): Message => {
+  const o = obj(v, where);
+  const sev = str(o.severity, `${where}.severity`);
+  if (sev === "error" || sev === "warning") {
+    return {
+      severity: sev,
+      at: place(o.at, `${where}.at`),
+      text: str(o.text, `${where}.text`),
+    };
+  }
+  return fail(`${where}.severity`, "error or warning");
+};
+
+export function readFacts(raw: unknown): Facts {
+  const o = obj(raw, "root");
+  if (o.format !== FORMAT_VERSION) fail("format", `${FORMAT_VERSION}`);
+  return {
+    format: FORMAT_VERSION,
+    lean: str(o.lean, "lean"),
+    file: str(o.file, "file"),
+    module: str(o.module, "module"),
+    package: optStr(o.package, "package"),
+    target: str(o.target, "target"),
+    targetSpan: span(o.targetSpan, "targetSpan"),
+    axioms: strArr(o.axioms, "axioms"),
+    decls: arr(o.decls, "decls").map((item, i) => decl(item, `decls[${i}]`)),
+    outside: arr(o.outside, "outside").map((item, i) => outside(item, `outside[${i}]`)),
+    script: o.script === null || o.script === undefined ? undefined : script(o.script, "script"),
+    messages: arr(o.messages, "messages").map((item, i) => message(item, `messages[${i}]`)),
+  };
+}
+
+export function parseFacts(text: string): Facts {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(text);
+  } catch (error) {
+    throw new Error(
+      `Cannot parse facts JSON: ${error instanceof Error ? error.message : String(error)}`,
+      { cause: error },
+    );
+  }
+  return readFacts(parsed);
+}

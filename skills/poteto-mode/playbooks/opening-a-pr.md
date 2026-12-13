@@ -1,1 +1,9 @@
-IyMjIE9wZW5pbmcgYSBQUg0KDQpJbnZva2VkIGF0IHRoZSBlbmQgb2YgZXZlcnkgb3RoZXIgcGxheWJvb2suDQoNCldvcmsgZnJvbSBhIGdpdCB3b3JrdHJlZSBvZmYgdHJ1bmssIGFuZCBrZWVwIHVucmVsYXRlZCB3b3JrIG91dCBvZiBpdC4gUmViYXNlIGludG8gc21hbGwsIGxhbmRhYmxlIGNvbW1pdHMuIFJ1biBgL2Rlc2xvcGAgZnJvbSBgY3Vyc29yLXRlYW0ta2l0YCBvdmVyIHRoZSBkaWZmIGJlZm9yZSBjb21taXQuDQoNClRpdGxlOiBgdHlwZShzY29wZSk6IHN1YmplY3RgLCBuYW1pbmcgYSByZWFsIHN5bWJvbCB3aGVuIG9uZSBjYXJyaWVzIHRoZSBjaGFuZ2UuIEJvZHk6IGEgb25lLW1pbnV0ZSBicmllZmluZyB1bmRlciA0MCBsaW5lcyB3aXRoIHRoZXNlIGAjI2AgaGVhZGluZ3MgaW4gb3JkZXIsIGRyb3BwaW5nIGVtcHR5IG9uZXM6IGAjIyBXaHlgLCBgIyMgV2hhdCBjaGFuZ2VkYCwgYCMjIFNjb3BlYCwgYCMjIFRyYWRlb2Zmc2AgKG9ubHkgcmVqZWN0ZWQgYWx0ZXJuYXRpdmVzIGEgcmV2aWV3ZXIgd291bGQgb3RoZXJ3aXNlIGFzayBhYm91dCksIGAjIyBCbGFzdCBSYWRpdXNgLCBgIyMgVmVyaWZpY2F0aW9uYC4NCg0KU3RhY2sgZm9sbG93LXVwcyBieSBiYXNlIGJyYW5jaC4gT3BlbiBQUnMgcmVhZHksIHRocm91Z2ggdGhlIHJ1bidzIFBSIHRvb2wgd2l0aCBgZHJhZnQ6IGZhbHNlYC4gV2l0aG91dCBvbmUsIHVzZSBgZ2ggcHIgY3JlYXRlYCB3aXRob3V0IGAtLWRyYWZ0YCwgb3IgYG9yaWdpbiBwciBjcmVhdGUgLS1zdGF0dXMgb3BlbmAgd2hlbiBPcmlnaW4ncyBDTEkgcmVzb2x2ZXMgdGhlIHJlcG9zaXRvcnkuIE9wZW5pbmcgYSBQUiBkb2VzIG5vdCBzdGFydCBhIGJhYnlzaXQuDQo=
+### Opening a PR
+
+Invoked at the end of every other playbook.
+
+Work from a git worktree off trunk, and keep unrelated work out of it. Rebase into small, landable commits. Run `/deslop` from `cursor-team-kit` over the diff before commit.
+
+Title: `type(scope): subject`, naming a real symbol when one carries the change. Body: a one-minute briefing under 40 lines with these `##` headings in order, dropping empty ones: `## Why`, `## What changed`, `## Scope`, `## Tradeoffs` (only rejected alternatives a reviewer would otherwise ask about), `## Blast Radius`, `## Verification`.
+
+Stack follow-ups by base branch. Open PRs ready, through the run's PR tool with `draft: false`. Without one, use `gh pr create` without `--draft`, or `origin pr create --status open` when Origin's CLI resolves the repository. Opening a PR does not start a babysit.

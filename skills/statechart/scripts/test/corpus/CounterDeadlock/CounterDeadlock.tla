@@ -1,1 +1,11 @@
-LS0tLSBNT0RVTEUgQ291bnRlckRlYWRsb2NrIC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNClZBUklBQkxFIHgNCkluaXQgPT0geCA9IDANCkluYyA9PSB4IDwgMyAvXCB4JyA9IHggKyAxDQpKdW1wID09IHggPSAwIC9cIHgnID0gMw0KTmV4dCA9PSBJbmMgXC8gSnVtcA0KU3BlYyA9PSBJbml0IC9cIFtdW05leHRdX3gNCk5vSnVtcCA9PSB+KHggPSAwIC9cIHgnID0gMykNCk5vdFRocmVlID09IHggIyAzDQo9PT09DQo=
+---- MODULE CounterDeadlock ----
+EXTENDS Naturals
+VARIABLE x
+Init == x = 0
+Inc == x < 3 /\ x' = x + 1
+Jump == x = 0 /\ x' = 3
+Next == Inc \/ Jump
+Spec == Init /\ [][Next]_x
+NoJump == ~(x = 0 /\ x' = 3)
+NotThree == x # 3
+====

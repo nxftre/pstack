@@ -1,1 +1,135 @@
-aW1wb3J0IHsNCiAgdHlwZSBCdWcsDQogIGJ5VGV4dCwNCiAgY291bnQsDQogIGRlZmF1bHRTdGF0ZSwNCiAgdHlwZSBHcmFwaCwNCiAgbXVzdCwNCiAgdHlwZSBQYXRoU3RlcCwNCiAgdHlwZSBSdWxlLA0KICBydWxlS2V5LA0KICBzb3J0QnksDQogIHR5cGUgU3RhdGUsDQogIHR5cGUgV2FsaywNCn0gZnJvbSAiLi4vaXIudHMiOw0KDQpleHBvcnQgZnVuY3Rpb24gd2FsayhncmFwaDogR3JhcGgpOiBXYWxrIHsNCiAgY29uc3QgaWRzOiBzdHJpbmdbXSA9IFtdOw0KICBjb25zdCBzdGF0ZXM6IFN0YXRlW10gPSBbXTsNCiAgY29uc3QgbmFtZU9mOiBzdHJpbmdbXSA9IFtdOw0KICBjb25zdCBzdGFydHM6IG51bWJlcltdID0gW107DQogIGNvbnN0IHVuaXF1ZSA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICBmb3IgKGNvbnN0IFtpZCwgc10gb2YgZ3JhcGguc3RhdGVzKSB7DQogICAgY29uc3QgbmFtZSA9IGRlZmF1bHRTdGF0ZShzLnZhcnMpOw0KICAgIGlmIChzLnN0YXJ0KSBzdGFydHMucHVzaChpZHMubGVuZ3RoKTsNCiAgICBpZHMucHVzaChpZCk7DQogICAgc3RhdGVzLnB1c2gocyk7DQogICAgbmFtZU9mLnB1c2gobmFtZSk7DQogICAgdW5pcXVlLmFkZChuYW1lKTsNCiAgfQ0KICBjb25zdCBuYW1lcyA9IEFycmF5LmZyb20odW5pcXVlKS5zb3J0KGJ5VGV4dCk7DQogIGNvbnN0IHJhbmtPZiA9IG5ldyBNYXA8c3RyaW5nLCBudW1iZXI+KCk7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgbmFtZXMubGVuZ3RoOyBpKyspIHJhbmtPZi5zZXQobmFtZXNbaV0sIGkpOw0KICBjb25zdCBuID0gaWRzLmxlbmd0aDsNCiAgY29uc3QgaW5kZXggPSBuZXcgTWFwPHN0cmluZywgbnVtYmVyPigpOw0KICBjb25zdCBuYW1lUmFuayA9IG5ldyBJbnQzMkFycmF5KG4pOw0KICBmb3IgKGxldCBpID0gMDsgaSA8IG47IGkrKykgew0KICAgIGluZGV4LnNldChpZHNbaV0sIGkpOw0KICAgIG5hbWVSYW5rW2ldID0gbXVzdChyYW5rT2YsIG5hbWVPZltpXSk7DQogIH0NCiAgY29uc3QgbSA9IGdyYXBoLnN0ZXBzLmxlbmd0aDsNCiAgY29uc3QgZnJvbSA9IG5ldyBJbnQzMkFycmF5KG0pOw0KICBjb25zdCB0byA9IG5ldyBJbnQzMkFycmF5KG0pOw0KICBjb25zdCBhY3Rpb24gPSBuZXcgSW50MzJBcnJheShtKTsNCiAgY29uc3QgYWN0aW9ucyA9IG5ldyBNYXA8c3RyaW5nLCBudW1iZXI+KCk7DQogIGZvciAobGV0IGogPSAwOyBqIDwgbTsgaisrKSB7DQogICAgY29uc3QgdCA9IGdyYXBoLnN0ZXBzW2pdOw0KICAgIGZyb21bal0gPSBtdXN0KGluZGV4LCB0LmZyb20pOw0KICAgIHRvW2pdID0gbXVzdChpbmRleCwgdC50byk7DQogICAgbGV0IGEgPSBhY3Rpb25zLmdldCh0LmFjdGlvbik7DQogICAgaWYgKGEgPT09IHVuZGVmaW5lZCkgYWN0aW9ucy5zZXQodC5hY3Rpb24sIChhID0gYWN0aW9ucy5zaXplKSk7DQogICAgYWN0aW9uW2pdID0gYTsNCiAgfQ0KICBjb25zdCBhY3Rpb25SYW5rID0gbmV3IEludDMyQXJyYXkoYWN0aW9ucy5zaXplKTsNCiAgZm9yIChjb25zdCBbaSwgYV0gb2YgWy4uLmFjdGlvbnMua2V5cygpXS5zb3J0KGJ5VGV4dCkuZW50cmllcygpKSBhY3Rpb25SYW5rW211c3QoYWN0aW9ucywgYSldID0gaTsNCiAgY29uc3QgdG9OYW1lID0gbmV3IEludDMyQXJyYXkobSk7DQogIGZvciAobGV0IGogPSAwOyBqIDwgbTsgaisrKSB7DQogICAgYWN0aW9uW2pdID0gYWN0aW9uUmFua1thY3Rpb25bal1dOw0KICAgIHRvTmFtZVtqXSA9IG5hbWVSYW5rW3RvW2pdXTsNCiAgfQ0KICBjb25zdCBmaXJzdCA9IG5ldyBJbnQzMkFycmF5KG4gKyAxKTsNCiAgZm9yIChsZXQgaiA9IDA7IGogPCBtOyBqKyspIGZpcnN0W2Zyb21bal0gKyAxXSsrOw0KICBmb3IgKGxldCBpID0gMDsgaSA8IG47IGkrKykgZmlyc3RbaSArIDFdICs9IGZpcnN0W2ldOw0KICBjb25zdCBmaWxsID0gZmlyc3Quc2xpY2UoMCwgbik7DQogIGNvbnN0IG5leHQgPSBuZXcgSW50MzJBcnJheShtKTsNCiAgZm9yIChjb25zdCBqIG9mIHNvcnRCeShjb3VudChtKSwgW2FjdGlvbiwgdG9OYW1lXSkpIG5leHRbZmlsbFtmcm9tW2pdXSsrXSA9IGo7DQogIHN0YXJ0cy5zb3J0KChhLCBiKSA9PiBuYW1lUmFua1thXSAtIG5hbWVSYW5rW2JdKTsNCiAgY29uc3QgZGVwdGggPSBuZXcgSW50MzJBcnJheShuKS5maWxsKC0xKTsNCiAgY29uc3QgdmlhID0gbmV3IEludDMyQXJyYXkobikuZmlsbCgtMSk7DQogIGNvbnN0IHJlYWNoZWQgPSBuZXcgSW50MzJBcnJheShuKTsNCiAgbGV0IHNpemUgPSAwOw0KICBmb3IgKGNvbnN0IHMgb2Ygc3RhcnRzKSB7DQogICAgZGVwdGhbc10gPSAwOw0KICAgIHJlYWNoZWRbc2l6ZSsrXSA9IHM7DQogIH0NCiAgZm9yIChsZXQgcSA9IDA7IHEgPCBzaXplOyBxKyspIHsNCiAgICBjb25zdCBzID0gcmVhY2hlZFtxXTsNCiAgICBmb3IgKGxldCBlID0gZmlyc3Rbc107IGUgPCBmaXJzdFtzICsgMV07IGUrKykgew0KICAgICAgY29uc3QgdCA9IHRvW25leHRbZV1dOw0KICAgICAgaWYgKGRlcHRoW3RdID49IDApIGNvbnRpbnVlOw0KICAgICAgZGVwdGhbdF0gPSBkZXB0aFtzXSArIDE7DQogICAgICB2aWFbdF0gPSBuZXh0W2VdOw0KICAgICAgcmVhY2hlZFtzaXplKytdID0gdDsNCiAgICB9DQogIH0NCiAgcmV0dXJuIHsNCiAgICBpZHMsDQogICAgc3RhdGVzLA0KICAgIGluZGV4LA0KICAgIG5hbWVPZiwNCiAgICBuYW1lUmFuaywNCiAgICBmcm9tLA0KICAgIHRvLA0KICAgIGFjdGlvbiwNCiAgICBkZXB0aCwNCiAgICB2aWEsDQogICAgcmVhY2hlZDogcmVhY2hlZC5zdWJhcnJheSgwLCBzaXplKSwNCiAgICBzdGFydHMsDQogIH07DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBkcmF3T3JkZXIoeyBkZXB0aCwgbmFtZVJhbmsgfTogV2Fsaykgew0KICBjb25zdCBuID0gZGVwdGgubGVuZ3RoOw0KICBsZXQgZGVlcGVzdCA9IDA7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgbjsgaSsrKSBpZiAoZGVwdGhbaV0gPiBkZWVwZXN0KSBkZWVwZXN0ID0gZGVwdGhbaV07DQogIGNvbnN0IGxldmVsID0gbmV3IEludDMyQXJyYXkobik7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgbjsgaSsrKSBsZXZlbFtpXSA9IGRlcHRoW2ldIDwgMCA/IGRlZXBlc3QgKyAxIDogZGVwdGhbaV07DQogIGNvbnN0IG9yZGVyID0gc29ydEJ5KGNvdW50KG4pLCBbbGV2ZWwsIG5hbWVSYW5rXSk7DQogIGNvbnN0IHJhbmsgPSBuZXcgSW50MzJBcnJheShuKTsNCiAgZm9yIChsZXQgcCA9IDA7IHAgPCBuOyBwKyspIHJhbmtbb3JkZXJbcF1dID0gcDsNCiAgcmV0dXJuIHsgb3JkZXIsIHJhbmsgfTsNCn0NCg0KZXhwb3J0IGZ1bmN0aW9uIGJ1Z3MoZ3JhcGg6IEdyYXBoLCB7IGlkcywgZnJvbSwgdmlhLCByZWFjaGVkIH06IFdhbGsgPSB3YWxrKGdyYXBoKSkgew0KICBjb25zdCBlbmRzID0gbmV3IE1hcDxzdHJpbmcsIHN0cmluZz4oKTsNCiAgZm9yIChjb25zdCBbaWQsIHNdIG9mIGdyYXBoLnN0YXRlcykgZm9yIChjb25zdCBydWxlIG9mIHMuZW5kcyA/PyBbXSkgZW5kcy5zZXQocnVsZUtleShydWxlKSwgaWQpOw0KICBjb25zdCBmaXJzdCA9IG5ldyBNYXA8c3RyaW5nLCB7IHJ1bGU6IFJ1bGU7IGk6IG51bWJlciB9PigpOw0KICBmb3IgKGNvbnN0IGkgb2YgcmVhY2hlZCkgew0KICAgIGNvbnN0IHMgPSBtdXN0KGdyYXBoLnN0YXRlcywgaWRzW2ldKTsNCiAgICBmb3IgKGNvbnN0IHJ1bGUgb2Ygcy5wYXN0ID8gcy5lbmRzIDogcy5icmVha3MpIHsNCiAgICAgIGNvbnN0IGsgPSBydWxlS2V5KHJ1bGUpOw0KICAgICAgaWYgKCFmaXJzdC5oYXMoaykgJiYgKGVuZHMuZ2V0KGspID8/IGlkc1tpXSkgPT09IGlkc1tpXSkgZmlyc3Quc2V0KGssIHsgcnVsZSwgaSB9KTsNCiAgICB9DQogIH0NCiAgY29uc3QgZm91bmQ6IEJ1Z1tdID0gW107DQogIGZvciAoY29uc3QgeyBydWxlLCBpIH0gb2YgZmlyc3QudmFsdWVzKCkpIHsNCiAgICBjb25zdCBwYXRoOiBQYXRoU3RlcFtdID0gW107DQogICAgbGV0IHN0YXJ0ID0gaTsNCiAgICBmb3IgKGxldCBqOiBudW1iZXI7IChqID0gdmlhW3N0YXJ0XSkgPj0gMDsgc3RhcnQgPSBmcm9tW2pdKSB7DQogICAgICBjb25zdCBzdGVwID0gZ3JhcGguc3RlcHNbal07DQogICAgICBwYXRoLnVuc2hpZnQoeyBhY3Rpb246IHN0ZXAuYWN0aW9uLCBzdGF0ZTogc3RlcC50bywgc3RlcCB9KTsNCiAgICB9DQogICAgZm91bmQucHVzaCh7IHJ1bGUsIHN0YXJ0OiBpZHNbc3RhcnRdLCBwYXRoIH0pOw0KICB9DQogIHJldHVybiBmb3VuZDsNCn0NCg==
+import {
+  type Bug,
+  byText,
+  count,
+  defaultState,
+  type Graph,
+  must,
+  type PathStep,
+  type Rule,
+  ruleKey,
+  sortBy,
+  type State,
+  type Walk,
+} from "../ir.ts";
+
+export function walk(graph: Graph): Walk {
+  const ids: string[] = [];
+  const states: State[] = [];
+  const nameOf: string[] = [];
+  const starts: number[] = [];
+  const unique = new Set<string>();
+  for (const [id, s] of graph.states) {
+    const name = defaultState(s.vars);
+    if (s.start) starts.push(ids.length);
+    ids.push(id);
+    states.push(s);
+    nameOf.push(name);
+    unique.add(name);
+  }
+  const names = Array.from(unique).sort(byText);
+  const rankOf = new Map<string, number>();
+  for (let i = 0; i < names.length; i++) rankOf.set(names[i], i);
+  const n = ids.length;
+  const index = new Map<string, number>();
+  const nameRank = new Int32Array(n);
+  for (let i = 0; i < n; i++) {
+    index.set(ids[i], i);
+    nameRank[i] = must(rankOf, nameOf[i]);
+  }
+  const m = graph.steps.length;
+  const from = new Int32Array(m);
+  const to = new Int32Array(m);
+  const action = new Int32Array(m);
+  const actions = new Map<string, number>();
+  for (let j = 0; j < m; j++) {
+    const t = graph.steps[j];
+    from[j] = must(index, t.from);
+    to[j] = must(index, t.to);
+    let a = actions.get(t.action);
+    if (a === undefined) actions.set(t.action, (a = actions.size));
+    action[j] = a;
+  }
+  const actionRank = new Int32Array(actions.size);
+  for (const [i, a] of [...actions.keys()].sort(byText).entries()) actionRank[must(actions, a)] = i;
+  const toName = new Int32Array(m);
+  for (let j = 0; j < m; j++) {
+    action[j] = actionRank[action[j]];
+    toName[j] = nameRank[to[j]];
+  }
+  const first = new Int32Array(n + 1);
+  for (let j = 0; j < m; j++) first[from[j] + 1]++;
+  for (let i = 0; i < n; i++) first[i + 1] += first[i];
+  const fill = first.slice(0, n);
+  const next = new Int32Array(m);
+  for (const j of sortBy(count(m), [action, toName])) next[fill[from[j]]++] = j;
+  starts.sort((a, b) => nameRank[a] - nameRank[b]);
+  const depth = new Int32Array(n).fill(-1);
+  const via = new Int32Array(n).fill(-1);
+  const reached = new Int32Array(n);
+  let size = 0;
+  for (const s of starts) {
+    depth[s] = 0;
+    reached[size++] = s;
+  }
+  for (let q = 0; q < size; q++) {
+    const s = reached[q];
+    for (let e = first[s]; e < first[s + 1]; e++) {
+      const t = to[next[e]];
+      if (depth[t] >= 0) continue;
+      depth[t] = depth[s] + 1;
+      via[t] = next[e];
+      reached[size++] = t;
+    }
+  }
+  return {
+    ids,
+    states,
+    index,
+    nameOf,
+    nameRank,
+    from,
+    to,
+    action,
+    depth,
+    via,
+    reached: reached.subarray(0, size),
+    starts,
+  };
+}
+
+export function drawOrder({ depth, nameRank }: Walk) {
+  const n = depth.length;
+  let deepest = 0;
+  for (let i = 0; i < n; i++) if (depth[i] > deepest) deepest = depth[i];
+  const level = new Int32Array(n);
+  for (let i = 0; i < n; i++) level[i] = depth[i] < 0 ? deepest + 1 : depth[i];
+  const order = sortBy(count(n), [level, nameRank]);
+  const rank = new Int32Array(n);
+  for (let p = 0; p < n; p++) rank[order[p]] = p;
+  return { order, rank };
+}
+
+export function bugs(graph: Graph, { ids, from, via, reached }: Walk = walk(graph)) {
+  const ends = new Map<string, string>();
+  for (const [id, s] of graph.states) for (const rule of s.ends ?? []) ends.set(ruleKey(rule), id);
+  const first = new Map<string, { rule: Rule; i: number }>();
+  for (const i of reached) {
+    const s = must(graph.states, ids[i]);
+    for (const rule of s.past ? s.ends : s.breaks) {
+      const k = ruleKey(rule);
+      if (!first.has(k) && (ends.get(k) ?? ids[i]) === ids[i]) first.set(k, { rule, i });
+    }
+  }
+  const found: Bug[] = [];
+  for (const { rule, i } of first.values()) {
+    const path: PathStep[] = [];
+    let start = i;
+    for (let j: number; (j = via[start]) >= 0; start = from[j]) {
+      const step = graph.steps[j];
+      path.unshift({ action: step.action, state: step.to, step });
+    }
+    found.push({ rule, start: ids[start], path });
+  }
+  return found;
+}

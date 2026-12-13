@@ -1,1 +1,17 @@
-LS0tDQp0aXRsZTogIm1haW4gLSBwcm9vZiINCi0tLQ0KZmxvd2NoYXJ0IFREDQogIGIwKCJzY29yZSBjID0gMSIpDQogIGIxKCLDlzMgKHJlZCwgZ3JlZW4sIGJsdWUpPGJyLz7ilIDilIDilIDilIDilIDilIDilIDilIA8YnIvPlByb3ZlbiIpDQogIGIwIC0tPnwicmVkLCBncmVlbiwgYmx1ZSJ8IGIxDQogIHN1YmdyYXBoIGxnIFsiTGVnZW5kIl0NCiAgICBsZzBbIlRoZW9yZW0iXQ0KICAgIGxnMVsiRm9sZGVkIGJyYW5jaGVzIChzYW1lIHN0ZXBzKSJdDQogIGVuZA0KICBjbGFzc0RlZiBnb2FsUm9vdCBmaWxsOiNlOGYyZmYsc3Ryb2tlOiMxNjgwZjMsc3Ryb2tlLXdpZHRoOjJweCxjb2xvcjojMGQ0ZWE2DQogIGNsYXNzRGVmIGZvbGRlZCBmaWxsOiNmM2VjZmYsc3Ryb2tlOiM4YjVjZjYsc3Ryb2tlLXdpZHRoOjEuNXB4LGNvbG9yOiM1YjIxYjYNCiAgY2xhc3MgYjAgZ29hbFJvb3QNCiAgY2xhc3MgYjEgZm9sZGVkDQogIGNsYXNzIGxnMCBnb2FsUm9vdA0KICBjbGFzcyBsZzEgZm9sZGVkDQo=
+---
+title: "main - proof"
+---
+flowchart TD
+  b0("score c = 1")
+  b1("×3 (red, green, blue)<br/>────────<br/>Proven")
+  b0 -->|"red, green, blue"| b1
+  subgraph lg ["Legend"]
+    lg0["Theorem"]
+    lg1["Folded branches (same steps)"]
+  end
+  classDef goalRoot fill:#e8f2ff,stroke:#1680f3,stroke-width:2px,color:#0d4ea6
+  classDef folded fill:#f3ecff,stroke:#8b5cf6,stroke-width:1.5px,color:#5b21b6
+  class b0 goalRoot
+  class b1 folded
+  class lg0 goalRoot
+  class lg1 folded

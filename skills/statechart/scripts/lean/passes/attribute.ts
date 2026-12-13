@@ -1,1 +1,167 @@
-aW1wb3J0IHR5cGUgeyBDbG9zZSwgRXZlbnQsIEdvYWwsIEdvYWxJZCwgUHJvb2ZUcmVlLCBTY3JpcHQgfSBmcm9tICIuLi9pci50cyI7DQoNCnR5cGUgV2Fsa1Jlc3VsdCA9IHsNCiAgY2xvc2VkOiBTZXQ8R29hbElkPjsNCiAgb3BlbmVkOiBTZXQ8R29hbElkPjsNCiAgZW50ZXJlZDogR29hbElkW107DQp9Ow0KDQpjb25zdCBkZWR1cGUgPSAoaXRlbXM6IHJlYWRvbmx5IEdvYWxJZFtdKTogR29hbElkW10gPT4gew0KICBjb25zdCBzZWVuID0gbmV3IFNldDxHb2FsSWQ+KCk7DQogIGNvbnN0IG91dDogR29hbElkW10gPSBbXTsNCiAgZm9yIChjb25zdCBpZCBvZiBpdGVtcykgew0KICAgIGlmIChzZWVuLmhhcyhpZCkpIGNvbnRpbnVlOw0KICAgIHNlZW4uYWRkKGlkKTsNCiAgICBvdXQucHVzaChpZCk7DQogIH0NCiAgcmV0dXJuIG91dDsNCn07DQoNCmV4cG9ydCBmdW5jdGlvbiBhdHRyaWJ1dGUoc2NyaXB0OiBTY3JpcHQpOiBQcm9vZlRyZWUgew0KICBjb25zdCBnb2FsQnlJZCA9IG5ldyBNYXA8R29hbElkLCBHb2FsPigpOw0KICBmb3IgKGNvbnN0IGcgb2Ygc2NyaXB0LmdvYWxzKSBnb2FsQnlJZC5zZXQoZy5pZCwgZyk7DQoNCiAgY29uc3Qgcm9vdFNldCA9IG5ldyBTZXQ8R29hbElkPihzY3JpcHQucm9vdHMubWFwKChyKSA9PiByLmdvYWwpKTsNCiAgY29uc3QgY2xvc2VzID0gbmV3IE1hcDxHb2FsSWQsIENsb3NlPigpOw0KICBjb25zdCBub3Rlczogc3RyaW5nW10gPSBbXTsNCg0KICBjb25zdCBpc0dvbmUgPSAoaWQ6IEdvYWxJZCk6IGJvb2xlYW4gPT4gZ29hbEJ5SWQuZ2V0KGlkKT8uZmluYWwgPT09ICJnb25lIjsNCg0KICBjb25zdCB3YWxrID0gKGV2OiBFdmVudCk6IFdhbGtSZXN1bHQgPT4gew0KICAgIGNvbnN0IGJlbG93Q2xvc2VkID0gbmV3IFNldDxHb2FsSWQ+KCk7DQogICAgY29uc3QgYmVsb3dPcGVuZWQgPSBuZXcgU2V0PEdvYWxJZD4oKTsNCiAgICBjb25zdCBjaGlsZEVudGVyZWRSYXc6IEdvYWxJZFtdID0gW107DQoNCiAgICBmb3IgKGNvbnN0IGNoaWxkIG9mIGV2LmNoaWxkcmVuKSB7DQogICAgICBjb25zdCBzdWIgPSB3YWxrKGNoaWxkKTsNCiAgICAgIGZvciAoY29uc3QgZyBvZiBzdWIuY2xvc2VkKSBiZWxvd0Nsb3NlZC5hZGQoZyk7DQogICAgICBmb3IgKGNvbnN0IGcgb2Ygc3ViLm9wZW5lZCkgYmVsb3dPcGVuZWQuYWRkKGcpOw0KICAgICAgZm9yIChjb25zdCBnIG9mIHN1Yi5lbnRlcmVkKSBjaGlsZEVudGVyZWRSYXcucHVzaChnKTsNCiAgICB9DQoNCiAgICBjb25zdCBhZnRlclNldCA9IG5ldyBTZXQ8R29hbElkPihldi5hZnRlcik7DQogICAgZm9yIChjb25zdCBnIG9mIGV2LmFmdGVyKSB7DQogICAgICBpZiAoYmVsb3dDbG9zZWQuaGFzKGcpKSB7DQogICAgICAgIGJlbG93Q2xvc2VkLmRlbGV0ZShnKTsNCiAgICAgICAgY2xvc2VzLmRlbGV0ZShnKTsNCiAgICAgIH0NCiAgICB9DQoNCiAgICBjb25zdCBjaGlsZFJvb3RzID0gZGVkdXBlKGNoaWxkRW50ZXJlZFJhdykuZmlsdGVyKA0KICAgICAgKGcpID0+ICFiZWxvd09wZW5lZC5oYXMoZykgJiYgIWlzR29uZShnKSAmJiAhYWZ0ZXJTZXQuaGFzKGcpLA0KICAgICk7DQoNCiAgICBjb25zdCBhc3NpZ25lZFNldCA9IG5ldyBTZXQ8R29hbElkPihldi5hc3NpZ25lZCk7DQogICAgY29uc3QgYmVmb3JlUmFuayA9IG5ldyBNYXA8R29hbElkLCBudW1iZXI+KCk7DQogICAgZm9yIChjb25zdCBbaSwgZ10gb2YgZXYuYmVmb3JlLmVudHJpZXMoKSkgew0KICAgICAgaWYgKCFiZWZvcmVSYW5rLmhhcyhnKSkgYmVmb3JlUmFuay5zZXQoZywgaSk7DQogICAgfQ0KDQogICAgY29uc3QgZGVjbGFyZWRTZXQgPSBuZXcgU2V0PEdvYWxJZD4oZXYuZGVjbGFyZWQpOw0KICAgIGNvbnN0IHJlYWNoTWFwID0gbmV3IE1hcDxHb2FsSWQsIEdvYWxJZFtdPigpOw0KICAgIGZvciAoY29uc3QgW2Zyb20sIHRvc10gb2YgZXYucmVhY2gpIHJlYWNoTWFwLnNldChmcm9tLCB0b3MpOw0KDQogICAgY29uc3QgaGFzR29uZVJlYWNoID0gKGc6IEdvYWxJZCk6IGJvb2xlYW4gPT4gKHJlYWNoTWFwLmdldChnKSA/PyBbXSkuc29tZShpc0dvbmUpOw0KDQogICAgY29uc3QgbWluZSA9IGRlZHVwZShldi5hc3NpZ25lZCkNCiAgICAgIC5maWx0ZXIoDQogICAgICAgIChnKSA9Pg0KICAgICAgICAgICFkZWNsYXJlZFNldC5oYXMoZykgJiYNCiAgICAgICAgICAhYmVsb3dDbG9zZWQuaGFzKGcpICYmDQogICAgICAgICAgIWFmdGVyU2V0LmhhcyhnKSAmJg0KICAgICAgICAgICFpc0dvbmUoZykgJiYNCiAgICAgICAgICAhaGFzR29uZVJlYWNoKGcpLA0KICAgICAgKQ0KICAgICAgLnNvcnQoKGEsIGIpID0+IHsNCiAgICAgICAgY29uc3QgcmEgPSBiZWZvcmVSYW5rLmdldChhKSA/PyBOdW1iZXIuTUFYX1NBRkVfSU5URUdFUjsNCiAgICAgICAgY29uc3QgcmIgPSBiZWZvcmVSYW5rLmdldChiKSA/PyBOdW1iZXIuTUFYX1NBRkVfSU5URUdFUjsNCiAgICAgICAgcmV0dXJuIHJhIC0gcmI7DQogICAgICB9KTsNCg0KICAgIGNvbnN0IG1pbmVTZXQgPSBuZXcgU2V0PEdvYWxJZD4obWluZSk7DQoNCiAgICBjb25zdCBvcGVuZWROb3cgPSBuZXcgU2V0PEdvYWxJZD4oKTsNCg0KICAgIGlmIChtaW5lLmxlbmd0aCA+IDApIHsNCiAgICAgIGNvbnN0IHBvb2xSYXc6IEdvYWxJZFtdID0gWy4uLmNoaWxkUm9vdHMsIC4uLmV2LmFmdGVyXTsNCiAgICAgIGZvciAoY29uc3QgZyBvZiBtaW5lKSB7DQogICAgICAgIGNvbnN0IHJzID0gcmVhY2hNYXAuZ2V0KGcpOw0KICAgICAgICBpZiAocnMpIHsNCiAgICAgICAgICBmb3IgKGNvbnN0IGMgb2YgcnMpIHBvb2xSYXcucHVzaChjKTsNCiAgICAgICAgfQ0KICAgICAgfQ0KICAgICAgY29uc3QgcG9vbCA9IGRlZHVwZShwb29sUmF3KS5maWx0ZXIoDQogICAgICAgIChjKSA9Pg0KICAgICAgICAgIGRlY2xhcmVkU2V0LmhhcyhjKSAmJg0KICAgICAgICAgICFtaW5lU2V0LmhhcyhjKSAmJg0KICAgICAgICAgICFyb290U2V0LmhhcyhjKSAmJg0KICAgICAgICAgICFiZWxvd09wZW5lZC5oYXMoYykgJiYNCiAgICAgICAgICAhaXNHb25lKGMpLA0KICAgICAgKTsNCg0KICAgICAgY29uc3QgY2xhaW1lZCA9IG5ldyBTZXQ8R29hbElkPigpOw0KICAgICAgY29uc3Qgb3BlbnNCeUdvYWwgPSBuZXcgTWFwPEdvYWxJZCwgR29hbElkW10+KCk7DQoNCiAgICAgIGZvciAoY29uc3QgZyBvZiBtaW5lKSB7DQogICAgICAgIGNvbnN0IHJlYWNoID0gcmVhY2hNYXAuZ2V0KGcpOw0KICAgICAgICBjb25zdCBvcGVuczogR29hbElkW10gPSBbXTsNCiAgICAgICAgaWYgKHJlYWNoICE9PSB1bmRlZmluZWQpIHsNCiAgICAgICAgICBjb25zdCByZWFjaFNldCA9IG5ldyBTZXQ8R29hbElkPihyZWFjaCk7DQogICAgICAgICAgZm9yIChjb25zdCBjIG9mIHBvb2wpIHsNCiAgICAgICAgICAgIGlmIChyZWFjaFNldC5oYXMoYykgJiYgIWNsYWltZWQuaGFzKGMpICYmIGMgIT09IGcpIHsNCiAgICAgICAgICAgICAgY2xhaW1lZC5hZGQoYyk7DQogICAgICAgICAgICAgIG9wZW5zLnB1c2goYyk7DQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9IGVsc2UgaWYgKG1pbmUubGVuZ3RoID09PSAxKSB7DQogICAgICAgICAgZm9yIChjb25zdCBjIG9mIHBvb2wpIHsNCiAgICAgICAgICAgIGlmICghY2xhaW1lZC5oYXMoYykgJiYgYyAhPT0gZykgew0KICAgICAgICAgICAgICBjbGFpbWVkLmFkZChjKTsNCiAgICAgICAgICAgICAgb3BlbnMucHVzaChjKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgb3BlbnNCeUdvYWwuc2V0KGcsIG9wZW5zKTsNCiAgICAgIH0NCg0KICAgICAgY29uc3QgdW5jbGFpbWVkID0gcG9vbC5maWx0ZXIoKGMpID0+ICFjbGFpbWVkLmhhcyhjKSk7DQogICAgICBpZiAodW5jbGFpbWVkLmxlbmd0aCA+IDApIHsNCiAgICAgICAgY29uc3Qgb3duZXIgPSBtaW5lWzBdOw0KICAgICAgICBjb25zdCBsaXN0ID0gb3BlbnNCeUdvYWwuZ2V0KG93bmVyKSA/PyBbXTsNCiAgICAgICAgZm9yIChjb25zdCBjIG9mIHVuY2xhaW1lZCkgew0KICAgICAgICAgIGlmIChjID09PSBvd25lcikgY29udGludWU7DQogICAgICAgICAgY2xhaW1lZC5hZGQoYyk7DQogICAgICAgICAgbGlzdC5wdXNoKGMpOw0KICAgICAgICB9DQogICAgICAgIG9wZW5zQnlHb2FsLnNldChvd25lciwgbGlzdCk7DQogICAgICAgIGlmIChyZWFjaE1hcC5zaXplID4gMCAmJiBtaW5lLmxlbmd0aCA+IDEpIHsNCiAgICAgICAgICBub3Rlcy5wdXNoKA0KICAgICAgICAgICAgYFN0ZXAgJHtldi5zdGVwfSBhdHRhY2hlZCAke3VuY2xhaW1lZC5sZW5ndGh9IHN1YmdvYWwocykgdmlhIGZhbGxiYWNrIHRvIGdvYWwgJHtvd25lcn0uYCwNCiAgICAgICAgICApOw0KICAgICAgICB9DQogICAgICB9DQoNCiAgICAgIGZvciAoY29uc3QgZyBvZiBtaW5lKSB7DQogICAgICAgIGNvbnN0IG9wZW5zID0gb3BlbnNCeUdvYWwuZ2V0KGcpID8/IFtdOw0KICAgICAgICBjbG9zZXMuc2V0KGcsIHsgc3RlcDogZXYuc3RlcCwgb3BlbnMgfSk7DQogICAgICAgIGZvciAoY29uc3QgYyBvZiBvcGVucykgb3BlbmVkTm93LmFkZChjKTsNCiAgICAgIH0NCiAgICB9DQoNCiAgICBjb25zdCBjbG9zZWQgPSBuZXcgU2V0PEdvYWxJZD4oYmVsb3dDbG9zZWQpOw0KICAgIGZvciAoY29uc3QgZyBvZiBtaW5lKSBjbG9zZWQuYWRkKGcpOw0KDQogICAgY29uc3Qgb3BlbmVkID0gbmV3IFNldDxHb2FsSWQ+KGJlbG93T3BlbmVkKTsNCiAgICBmb3IgKGNvbnN0IGcgb2Ygb3BlbmVkTm93KSBvcGVuZWQuYWRkKGcpOw0KDQogICAgY29uc3QgZW50ZXJlZCA9IGRlZHVwZShbLi4ubWluZSwgLi4uY2hpbGRSb290cywgLi4uZXYuYmVmb3JlXSkuZmlsdGVyKA0KICAgICAgKGcpID0+ICFvcGVuZWQuaGFzKGcpICYmIChhc3NpZ25lZFNldC5oYXMoZykgfHwgY2xvc2VkLmhhcyhnKSB8fCBldi5iZWZvcmUuaW5jbHVkZXMoZykpLA0KICAgICk7DQoNCiAgICByZXR1cm4geyBjbG9zZWQsIG9wZW5lZCwgZW50ZXJlZCB9Ow0KICB9Ow0KDQogIGZvciAoY29uc3QgZXYgb2Ygc2NyaXB0LmV2ZW50cykgd2Fsayhldik7DQoNCiAgcmV0dXJuIHsgcm9vdHM6IHNjcmlwdC5yb290cywgY2xvc2VzLCBub3RlcyB9Ow0KfQ0K
+import type { Close, Event, Goal, GoalId, ProofTree, Script } from "../ir.ts";
+
+type WalkResult = {
+  closed: Set<GoalId>;
+  opened: Set<GoalId>;
+  entered: GoalId[];
+};
+
+const dedupe = (items: readonly GoalId[]): GoalId[] => {
+  const seen = new Set<GoalId>();
+  const out: GoalId[] = [];
+  for (const id of items) {
+    if (seen.has(id)) continue;
+    seen.add(id);
+    out.push(id);
+  }
+  return out;
+};
+
+export function attribute(script: Script): ProofTree {
+  const goalById = new Map<GoalId, Goal>();
+  for (const g of script.goals) goalById.set(g.id, g);
+
+  const rootSet = new Set<GoalId>(script.roots.map((r) => r.goal));
+  const closes = new Map<GoalId, Close>();
+  const notes: string[] = [];
+
+  const isGone = (id: GoalId): boolean => goalById.get(id)?.final === "gone";
+
+  const walk = (ev: Event): WalkResult => {
+    const belowClosed = new Set<GoalId>();
+    const belowOpened = new Set<GoalId>();
+    const childEnteredRaw: GoalId[] = [];
+
+    for (const child of ev.children) {
+      const sub = walk(child);
+      for (const g of sub.closed) belowClosed.add(g);
+      for (const g of sub.opened) belowOpened.add(g);
+      for (const g of sub.entered) childEnteredRaw.push(g);
+    }
+
+    const afterSet = new Set<GoalId>(ev.after);
+    for (const g of ev.after) {
+      if (belowClosed.has(g)) {
+        belowClosed.delete(g);
+        closes.delete(g);
+      }
+    }
+
+    const childRoots = dedupe(childEnteredRaw).filter(
+      (g) => !belowOpened.has(g) && !isGone(g) && !afterSet.has(g),
+    );
+
+    const assignedSet = new Set<GoalId>(ev.assigned);
+    const beforeRank = new Map<GoalId, number>();
+    for (const [i, g] of ev.before.entries()) {
+      if (!beforeRank.has(g)) beforeRank.set(g, i);
+    }
+
+    const declaredSet = new Set<GoalId>(ev.declared);
+    const reachMap = new Map<GoalId, GoalId[]>();
+    for (const [from, tos] of ev.reach) reachMap.set(from, tos);
+
+    const hasGoneReach = (g: GoalId): boolean => (reachMap.get(g) ?? []).some(isGone);
+
+    const mine = dedupe(ev.assigned)
+      .filter(
+        (g) =>
+          !declaredSet.has(g) &&
+          !belowClosed.has(g) &&
+          !afterSet.has(g) &&
+          !isGone(g) &&
+          !hasGoneReach(g),
+      )
+      .sort((a, b) => {
+        const ra = beforeRank.get(a) ?? Number.MAX_SAFE_INTEGER;
+        const rb = beforeRank.get(b) ?? Number.MAX_SAFE_INTEGER;
+        return ra - rb;
+      });
+
+    const mineSet = new Set<GoalId>(mine);
+
+    const openedNow = new Set<GoalId>();
+
+    if (mine.length > 0) {
+      const poolRaw: GoalId[] = [...childRoots, ...ev.after];
+      for (const g of mine) {
+        const rs = reachMap.get(g);
+        if (rs) {
+          for (const c of rs) poolRaw.push(c);
+        }
+      }
+      const pool = dedupe(poolRaw).filter(
+        (c) =>
+          declaredSet.has(c) &&
+          !mineSet.has(c) &&
+          !rootSet.has(c) &&
+          !belowOpened.has(c) &&
+          !isGone(c),
+      );
+
+      const claimed = new Set<GoalId>();
+      const opensByGoal = new Map<GoalId, GoalId[]>();
+
+      for (const g of mine) {
+        const reach = reachMap.get(g);
+        const opens: GoalId[] = [];
+        if (reach !== undefined) {
+          const reachSet = new Set<GoalId>(reach);
+          for (const c of pool) {
+            if (reachSet.has(c) && !claimed.has(c) && c !== g) {
+              claimed.add(c);
+              opens.push(c);
+            }
+          }
+        } else if (mine.length === 1) {
+          for (const c of pool) {
+            if (!claimed.has(c) && c !== g) {
+              claimed.add(c);
+              opens.push(c);
+            }
+          }
+        }
+        opensByGoal.set(g, opens);
+      }
+
+      const unclaimed = pool.filter((c) => !claimed.has(c));
+      if (unclaimed.length > 0) {
+        const owner = mine[0];
+        const list = opensByGoal.get(owner) ?? [];
+        for (const c of unclaimed) {
+          if (c === owner) continue;
+          claimed.add(c);
+          list.push(c);
+        }
+        opensByGoal.set(owner, list);
+        if (reachMap.size > 0 && mine.length > 1) {
+          notes.push(
+            `Step ${ev.step} attached ${unclaimed.length} subgoal(s) via fallback to goal ${owner}.`,
+          );
+        }
+      }
+
+      for (const g of mine) {
+        const opens = opensByGoal.get(g) ?? [];
+        closes.set(g, { step: ev.step, opens });
+        for (const c of opens) openedNow.add(c);
+      }
+    }
+
+    const closed = new Set<GoalId>(belowClosed);
+    for (const g of mine) closed.add(g);
+
+    const opened = new Set<GoalId>(belowOpened);
+    for (const g of openedNow) opened.add(g);
+
+    const entered = dedupe([...mine, ...childRoots, ...ev.before]).filter(
+      (g) => !opened.has(g) && (assignedSet.has(g) || closed.has(g) || ev.before.includes(g)),
+    );
+
+    return { closed, opened, entered };
+  };
+
+  for (const ev of script.events) walk(ev);
+
+  return { roots: script.roots, closes, notes };
+}

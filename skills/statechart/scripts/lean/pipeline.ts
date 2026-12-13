@@ -1,1 +1,144 @@
-aW1wb3J0IHsgYnVpbGRMZW1tYUNoYXJ0IH0gZnJvbSAiLi9iYWNrZW5kcy9sZW1tYS1jaGFydC50cyI7DQppbXBvcnQgeyByZW5kZXJGbG93IH0gZnJvbSAiLi9iYWNrZW5kcy9tZXJtYWlkLnRzIjsNCmltcG9ydCB7IGJ1aWxkUHJvb2ZDaGFydCB9IGZyb20gIi4vYmFja2VuZHMvcHJvb2YtY2hhcnQudHMiOw0KaW1wb3J0IHsgYnVpbGRSZXBvcnQgfSBmcm9tICIuL2JhY2tlbmRzL3JlcG9ydC50cyI7DQppbXBvcnQgew0KICB0eXBlIEJ1ZGdldGVkQmxvY2tzLA0KICB0eXBlIENvbXBpbGVPdXRwdXQsDQogIHR5cGUgRHJhd24sDQogIHR5cGUgRmFjdHMsDQogIHR5cGUgTGVhbkNvbXBpbGVPcHRpb25zLA0KICB0eXBlIFByb29mVHJlZSwNCiAgdHlwZSBSb290RHJhd24sDQogIHNwYW5Db250YWluc1BsYWNlLA0KICB0eXBlIFZlcmRpY3QsDQp9IGZyb20gIi4vaXIudHMiOw0KaW1wb3J0IHsgYXR0cmlidXRlIH0gZnJvbSAiLi9wYXNzZXMvYXR0cmlidXRlLnRzIjsNCmltcG9ydCB7IGJ1aWxkQmxvY2tzIH0gZnJvbSAiLi9wYXNzZXMvYmxvY2tzLnRzIjsNCmltcG9ydCB7IGJ1ZGdldEJsb2NrcywgYnVkZ2V0TGVtbWFzIH0gZnJvbSAiLi9wYXNzZXMvYnVkZ2V0LnRzIjsNCmltcG9ydCB7IGNoZWNrQXhpb21zLCBjaGVja1RyZWUgfSBmcm9tICIuL3Bhc3Nlcy9jaGVjay50cyI7DQppbXBvcnQgeyBjb250cmFjdCB9IGZyb20gIi4vcGFzc2VzL2NvbnRyYWN0LnRzIjsNCmltcG9ydCB7IGZvbGRTaWJsaW5ncyB9IGZyb20gIi4vcGFzc2VzL2ZvbGQudHMiOw0KaW1wb3J0IHsgaW5saW5lQmxvY2tzIH0gZnJvbSAiLi9wYXNzZXMvaW5saW5lLnRzIjsNCmltcG9ydCB7IGFuYWx5emVQcm9vZk1hcmtzIH0gZnJvbSAiLi9wYXNzZXMvbWFyay50cyI7DQppbXBvcnQgeyByZWR1Y2VMZW1tYXMgfSBmcm9tICIuL3Bhc3Nlcy9yZWR1Y2UudHMiOw0KaW1wb3J0IHsgYW5hbHl6ZVRydXN0IH0gZnJvbSAiLi9wYXNzZXMvdHJ1c3QudHMiOw0KaW1wb3J0IHsgYXBwbHlMZW1tYVZpZXcgfSBmcm9tICIuL3Bhc3Nlcy92aWV3LWxlbW1hcy50cyI7DQoNCmZ1bmN0aW9uIGhhc01hcmtJbkJsb2NrKGJsb2NrOiBEcmF3biwgbWFyazogIm9wZW4iIHwgInNvcnJ5IiB8ICJlcnJvciIgfCAicmVzdHNPbiIpOiBib29sZWFuIHsNCiAgaWYgKGJsb2NrLm1hcmtzLmhhcyhtYXJrKSkgcmV0dXJuIHRydWU7DQogIHJldHVybiBibG9jay5pbnRvLnNvbWUoKGNoaWxkKSA9PiBoYXNNYXJrSW5CbG9jayhjaGlsZCwgbWFyaykpOw0KfQ0KDQpleHBvcnQgZnVuY3Rpb24gY29tcGlsZUxlYW4oZmFjdHM6IEZhY3RzLCBvcHRpb25zOiBMZWFuQ29tcGlsZU9wdGlvbnMgPSB7fSk6IENvbXBpbGVPdXRwdXQgew0KICBjb25zdCB7IHZpZXcsIHRhY3RpY3MgPSBmYWxzZSB9ID0gb3B0aW9uczsNCg0KICBjb25zdCBjb250cmFjdGVkID0gY29udHJhY3QoZmFjdHMpOw0KICBjaGVja0F4aW9tcyh7IGZhY3RzLCBncmFwaDogY29udHJhY3RlZCB9KTsNCiAgY29uc3QgaW5pdGlhbFRydXN0ID0gYW5hbHl6ZVRydXN0KGNvbnRyYWN0ZWQpOw0KDQogIGNvbnN0IGFwcGxpZWQgPSBhcHBseUxlbW1hVmlldyh7IGdyYXBoOiBjb250cmFjdGVkLCB0cnVzdDogaW5pdGlhbFRydXN0LCB2aWV3IH0pOw0KICBpZiAoYXBwbGllZC5oaWRkZW5Db3VudCA+IDApIGNoZWNrQXhpb21zKHsgZmFjdHMsIGdyYXBoOiBhcHBsaWVkLmdyYXBoIH0pOw0KICBjb25zdCB0cnVzdCA9IGFwcGxpZWQuaGlkZGVuQ291bnQgPiAwID8gYW5hbHl6ZVRydXN0KGFwcGxpZWQuZ3JhcGgpIDogaW5pdGlhbFRydXN0Ow0KDQogIGNvbnN0IHJlZHVjZWQgPSByZWR1Y2VMZW1tYXMoeyBncmFwaDogYXBwbGllZC5ncmFwaCwgdHJ1c3QgfSk7DQogIGNoZWNrQXhpb21zKHsgZmFjdHMsIGdyYXBoOiByZWR1Y2VkIH0pOw0KICBjb25zdCBidWRnZXRlZExlbW1hcyA9IGJ1ZGdldExlbW1hcyh7IGdyYXBoOiByZWR1Y2VkLCB0cnVzdCB9KTsNCg0KICBjb25zdCBsZW1tYUZsb3cgPSBidWlsZExlbW1hQ2hhcnQoew0KICAgIGJ1ZGdldGVkOiBidWRnZXRlZExlbW1hcywNCiAgICB0cnVzdCwNCiAgICBmYWN0cywNCiAgICBoaWRkZW5CeVZpZXc6IGFwcGxpZWQuaGlkZGVuQ291bnQsDQogICAgdmlldywNCiAgICB2aWV3TGFiZWxzOiBhcHBsaWVkLmxhYmVscywNCiAgICB2aWV3R3JvdXBzOiBhcHBsaWVkLmdyb3VwcywNCiAgfSk7DQogIGNvbnN0IGxlbW1hc01tZCA9IHJlbmRlckZsb3cobGVtbWFGbG93KTsNCg0KICBsZXQgdHJlZTogUHJvb2ZUcmVlIHwgdW5kZWZpbmVkOw0KICBsZXQgYWxsQmxvY2tzOiBSb290RHJhd25bXSB8IHVuZGVmaW5lZDsNCiAgbGV0IGJ1ZGdldGVkUHJvb2Y6IEJ1ZGdldGVkQmxvY2tzIHwgdW5kZWZpbmVkOw0KICBsZXQgcHJvb2ZNbWQ6IHN0cmluZyB8IHVuZGVmaW5lZDsNCiAgbGV0IGhhc09wZW5Hb2FscyA9IGZhbHNlOw0KICBsZXQgaGFzUHJvb2ZGaW5kaW5ncyA9IGZhbHNlOw0KDQogIGNvbnN0IGhhc0Vycm9ycyA9IGZhY3RzLm1lc3NhZ2VzLnNvbWUoDQogICAgKG0pID0+IG0uc2V2ZXJpdHkgPT09ICJlcnJvciIgJiYgc3BhbkNvbnRhaW5zUGxhY2UoZmFjdHMudGFyZ2V0U3BhbiwgbS5hdCksDQogICk7DQogIGNvbnN0IHRhcmdldEhhc0RvdWJ0ID0gdHJ1c3QucGF0aHMubGVuZ3RoID4gMCB8fCAodHJ1c3QuYmVsb3cuZ2V0KGZhY3RzLnRhcmdldCk/Lmxlbmd0aCA/PyAwKSA+IDA7DQoNCiAgaWYgKGZhY3RzLnNjcmlwdCAmJiBmYWN0cy5zY3JpcHQucm9vdHMubGVuZ3RoID4gMCAmJiBmYWN0cy5zY3JpcHQuc3RlcHMubGVuZ3RoID4gMCkgew0KICAgIHRyZWUgPSBhdHRyaWJ1dGUoZmFjdHMuc2NyaXB0KTsNCiAgICBjaGVja1RyZWUoeyBzY3JpcHQ6IGZhY3RzLnNjcmlwdCwgdHJlZSB9KTsNCiAgICBjb25zdCByYXdCbG9ja3MgPSBidWlsZEJsb2Nrcyh0cmVlKTsNCiAgICBjb25zdCB7IHJvb3RzOiBtYXJrZWQsIHVuYXR0cmlidXRlZERvdWJ0IH0gPSBhbmFseXplUHJvb2ZNYXJrcyh7DQogICAgICByb290czogcmF3QmxvY2tzLA0KICAgICAgc2NyaXB0OiBmYWN0cy5zY3JpcHQsDQogICAgICB0cmVlLA0KICAgICAgZmFjdHMsDQogICAgICB0cnVzdDogaW5pdGlhbFRydXN0LA0KICAgIH0pOw0KICAgIGNvbnN0IGlubGluZWQgPSBpbmxpbmVCbG9ja3MoeyByb290czogbWFya2VkLCBzY3JpcHQ6IGZhY3RzLnNjcmlwdCB9KTsNCiAgICBhbGxCbG9ja3MgPSBmb2xkU2libGluZ3MoeyByb290czogaW5saW5lZCwgc2NyaXB0OiBmYWN0cy5zY3JpcHQgfSk7DQogICAgYnVkZ2V0ZWRQcm9vZiA9IGJ1ZGdldEJsb2Nrcyh7IHJvb3RzOiBhbGxCbG9ja3MgfSk7DQoNCiAgICBoYXNPcGVuR29hbHMgPSBidWRnZXRlZFByb29mLnJvb3RzLnNvbWUoKHIpID0+IGhhc01hcmtJbkJsb2NrKHIuYmxvY2ssICJvcGVuIikpOw0KICAgIGhhc1Byb29mRmluZGluZ3MgPSBidWRnZXRlZFByb29mLnJvb3RzLnNvbWUoDQogICAgICAocikgPT4NCiAgICAgICAgaGFzTWFya0luQmxvY2soci5ibG9jaywgIm9wZW4iKSB8fA0KICAgICAgICBoYXNNYXJrSW5CbG9jayhyLmJsb2NrLCAic29ycnkiKSB8fA0KICAgICAgICBoYXNNYXJrSW5CbG9jayhyLmJsb2NrLCAiZXJyb3IiKSB8fA0KICAgICAgICBoYXNNYXJrSW5CbG9jayhyLmJsb2NrLCAicmVzdHNPbiIpLA0KICAgICk7DQoNCiAgICBjb25zdCB0YXJnZXRDbGVhbiA9ICF0YXJnZXRIYXNEb3VidCAmJiAhaGFzRXJyb3JzICYmICFoYXNPcGVuR29hbHMgJiYgIWhhc1Byb29mRmluZGluZ3M7DQogICAgY29uc3QgcHJvb2ZGbG93ID0gYnVpbGRQcm9vZkNoYXJ0KHsNCiAgICAgIGJ1ZGdldGVkOiBidWRnZXRlZFByb29mLA0KICAgICAgc2NyaXB0OiBmYWN0cy5zY3JpcHQsDQogICAgICBmYWN0cywNCiAgICAgIGdyYXBoOiBjb250cmFjdGVkLA0KICAgICAgdGFyZ2V0Q2xlYW4sDQogICAgICBhbGxvd1Byb3ZlbjogIXVuYXR0cmlidXRlZERvdWJ0LA0KICAgICAgdGFjdGljcywNCiAgICAgIHZpZXcsDQogICAgfSk7DQogICAgcHJvb2ZNbWQgPSByZW5kZXJGbG93KHByb29mRmxvdyk7DQogIH0NCg0KICBjb25zdCByZWFzb25zOiBzdHJpbmdbXSA9IFtdOw0KICBpZiAodHJ1c3QucGF0aHMubGVuZ3RoID4gMCkgew0KICAgIHJlYXNvbnMucHVzaChgJHt0cnVzdC5wYXRocy5sZW5ndGh9IHVucHJvdmVuICR7dHJ1c3QucGF0aHMubGVuZ3RoID09PSAxID8gInBhdGgiIDogInBhdGhzIn1gKTsNCiAgfQ0KICBpZiAoaGFzT3BlbkdvYWxzKSByZWFzb25zLnB1c2goIm9wZW4gZ29hbHMiKTsNCiAgaWYgKGhhc0Vycm9ycykgcmVhc29ucy5wdXNoKCJmYWlsaW5nIHN0ZXBzIik7DQogIGlmIChoYXNQcm9vZkZpbmRpbmdzICYmIHJlYXNvbnMubGVuZ3RoID09PSAwKSByZWFzb25zLnB1c2goInVucHJvdmVuIHByb29mIHN0ZXBzIik7DQoNCiAgY29uc3QgdmVyZGljdDogVmVyZGljdCA9IHsNCiAgICBjbGVhbjogIXRhcmdldEhhc0RvdWJ0ICYmICFoYXNFcnJvcnMgJiYgIWhhc09wZW5Hb2FscyAmJiAhaGFzUHJvb2ZGaW5kaW5ncywNCiAgICByZWFzb25zLA0KICB9Ow0KDQogIGNvbnN0IHJlcG9ydCA9IGJ1aWxkUmVwb3J0KHsNCiAgICBmYWN0cywNCiAgICBncmFwaDogcmVkdWNlZCwNCiAgICBidWRnZXRlZExlbW1hcywNCiAgICB0cnVzdCwNCiAgICB2ZXJkaWN0LA0KICAgIGhpZGRlbkJ5VmlldzogYXBwbGllZC5oaWRkZW5Db3VudCwNCiAgICBzY3JpcHQ6IGZhY3RzLnNjcmlwdCwNCiAgICB0cmVlLA0KICAgIGFsbEJsb2NrcywNCiAgICBidWRnZXRlZEJsb2NrczogYnVkZ2V0ZWRQcm9vZiwNCiAgfSk7DQoNCiAgY29uc3QgZXhpdDogMCB8IDEgPSB2ZXJkaWN0LmNsZWFuID8gMCA6IDE7DQoNCiAgY29uc3QgZmlsZXMgPSBuZXcgTWFwPHN0cmluZywgc3RyaW5nPigpOw0KICBmaWxlcy5zZXQoInJlcG9ydC5tZCIsIHJlcG9ydCk7DQogIGZpbGVzLnNldCgibGVtbWFzLm1tZCIsIGxlbW1hc01tZCk7DQogIGlmIChwcm9vZk1tZCAhPT0gdW5kZWZpbmVkKSBmaWxlcy5zZXQoInByb29mLm1tZCIsIHByb29mTW1kKTsNCiAgZmlsZXMuc2V0KCJmYWN0cy5qc29uIiwgSlNPTi5zdHJpbmdpZnkoZmFjdHMsIG51bGwsIDIpKTsNCg0KICByZXR1cm4geyByZXBvcnQsIGZpbGVzLCBleGl0IH07DQp9DQo=
+import { buildLemmaChart } from "./backends/lemma-chart.ts";
+import { renderFlow } from "./backends/mermaid.ts";
+import { buildProofChart } from "./backends/proof-chart.ts";
+import { buildReport } from "./backends/report.ts";
+import {
+  type BudgetedBlocks,
+  type CompileOutput,
+  type Drawn,
+  type Facts,
+  type LeanCompileOptions,
+  type ProofTree,
+  type RootDrawn,
+  spanContainsPlace,
+  type Verdict,
+} from "./ir.ts";
+import { attribute } from "./passes/attribute.ts";
+import { buildBlocks } from "./passes/blocks.ts";
+import { budgetBlocks, budgetLemmas } from "./passes/budget.ts";
+import { checkAxioms, checkTree } from "./passes/check.ts";
+import { contract } from "./passes/contract.ts";
+import { foldSiblings } from "./passes/fold.ts";
+import { inlineBlocks } from "./passes/inline.ts";
+import { analyzeProofMarks } from "./passes/mark.ts";
+import { reduceLemmas } from "./passes/reduce.ts";
+import { analyzeTrust } from "./passes/trust.ts";
+import { applyLemmaView } from "./passes/view-lemmas.ts";
+
+function hasMarkInBlock(block: Drawn, mark: "open" | "sorry" | "error" | "restsOn"): boolean {
+  if (block.marks.has(mark)) return true;
+  return block.into.some((child) => hasMarkInBlock(child, mark));
+}
+
+export function compileLean(facts: Facts, options: LeanCompileOptions = {}): CompileOutput {
+  const { view, tactics = false } = options;
+
+  const contracted = contract(facts);
+  checkAxioms({ facts, graph: contracted });
+  const initialTrust = analyzeTrust(contracted);
+
+  const applied = applyLemmaView({ graph: contracted, trust: initialTrust, view });
+  if (applied.hiddenCount > 0) checkAxioms({ facts, graph: applied.graph });
+  const trust = applied.hiddenCount > 0 ? analyzeTrust(applied.graph) : initialTrust;
+
+  const reduced = reduceLemmas({ graph: applied.graph, trust });
+  checkAxioms({ facts, graph: reduced });
+  const budgetedLemmas = budgetLemmas({ graph: reduced, trust });
+
+  const lemmaFlow = buildLemmaChart({
+    budgeted: budgetedLemmas,
+    trust,
+    facts,
+    hiddenByView: applied.hiddenCount,
+    view,
+    viewLabels: applied.labels,
+    viewGroups: applied.groups,
+  });
+  const lemmasMmd = renderFlow(lemmaFlow);
+
+  let tree: ProofTree | undefined;
+  let allBlocks: RootDrawn[] | undefined;
+  let budgetedProof: BudgetedBlocks | undefined;
+  let proofMmd: string | undefined;
+  let hasOpenGoals = false;
+  let hasProofFindings = false;
+
+  const hasErrors = facts.messages.some(
+    (m) => m.severity === "error" && spanContainsPlace(facts.targetSpan, m.at),
+  );
+  const targetHasDoubt = trust.paths.length > 0 || (trust.below.get(facts.target)?.length ?? 0) > 0;
+
+  if (facts.script && facts.script.roots.length > 0 && facts.script.steps.length > 0) {
+    tree = attribute(facts.script);
+    checkTree({ script: facts.script, tree });
+    const rawBlocks = buildBlocks(tree);
+    const { roots: marked, unattributedDoubt } = analyzeProofMarks({
+      roots: rawBlocks,
+      script: facts.script,
+      tree,
+      facts,
+      trust: initialTrust,
+    });
+    const inlined = inlineBlocks({ roots: marked, script: facts.script });
+    allBlocks = foldSiblings({ roots: inlined, script: facts.script });
+    budgetedProof = budgetBlocks({ roots: allBlocks });
+
+    hasOpenGoals = budgetedProof.roots.some((r) => hasMarkInBlock(r.block, "open"));
+    hasProofFindings = budgetedProof.roots.some(
+      (r) =>
+        hasMarkInBlock(r.block, "open") ||
+        hasMarkInBlock(r.block, "sorry") ||
+        hasMarkInBlock(r.block, "error") ||
+        hasMarkInBlock(r.block, "restsOn"),
+    );
+
+    const targetClean = !targetHasDoubt && !hasErrors && !hasOpenGoals && !hasProofFindings;
+    const proofFlow = buildProofChart({
+      budgeted: budgetedProof,
+      script: facts.script,
+      facts,
+      graph: contracted,
+      targetClean,
+      allowProven: !unattributedDoubt,
+      tactics,
+      view,
+    });
+    proofMmd = renderFlow(proofFlow);
+  }
+
+  const reasons: string[] = [];
+  if (trust.paths.length > 0) {
+    reasons.push(`${trust.paths.length} unproven ${trust.paths.length === 1 ? "path" : "paths"}`);
+  }
+  if (hasOpenGoals) reasons.push("open goals");
+  if (hasErrors) reasons.push("failing steps");
+  if (hasProofFindings && reasons.length === 0) reasons.push("unproven proof steps");
+
+  const verdict: Verdict = {
+    clean: !targetHasDoubt && !hasErrors && !hasOpenGoals && !hasProofFindings,
+    reasons,
+  };
+
+  const report = buildReport({
+    facts,
+    graph: reduced,
+    budgetedLemmas,
+    trust,
+    verdict,
+    hiddenByView: applied.hiddenCount,
+    script: facts.script,
+    tree,
+    allBlocks,
+    budgetedBlocks: budgetedProof,
+  });
+
+  const exit: 0 | 1 = verdict.clean ? 0 : 1;
+
+  const files = new Map<string, string>();
+  files.set("report.md", report);
+  files.set("lemmas.mmd", lemmasMmd);
+  if (proofMmd !== undefined) files.set("proof.mmd", proofMmd);
+  files.set("facts.json", JSON.stringify(facts, null, 2));
+
+  return { report, files, exit };
+}

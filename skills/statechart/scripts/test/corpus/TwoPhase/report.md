@@ -1,1 +1,20 @@
-IyBUd29QaGFzZQ0KDQpUTEMgcmVhY2hlZCA3NiBzdGF0ZXMgYW5kIDE5MiBzdGVwcy4gVGhlIGNoYXJ0IGRyYXdzIDEwIHN0YXRlcyBhbmQgMTYgYXJyb3dzLg0KVGhlIGNoYXJ0IGRvZXMgbm90IGRyYXcgNTkgc3RlcHMgdGhhdCBzdGF5IGluIG9uZSBjaGFydCBzdGF0ZS4NClRoZSBzdGVwIFJNUHJlcGFyZSBjaGFuZ2VzIG9ubHkgb25lIG9mIHIxIGFuZCByMiBhdCBhIHRpbWUuDQpUaGUgc3RlcCBSTUNob29zZVRvQWJvcnQgY2hhbmdlcyBvbmx5IG9uZSBvZiByMSBhbmQgcjIgYXQgYSB0aW1lLg0KVGhlIHN0ZXAgUk1SY3ZBYm9ydE1zZyBjaGFuZ2VzIG9ubHkgb25lIG9mIHIxIGFuZCByMiBhdCBhIHRpbWUuDQpUaGUgc3RlcCBSTVJjdkNvbW1pdE1zZyBjaGFuZ2VzIG9ubHkgb25lIG9mIHIxIGFuZCByMiBhdCBhIHRpbWUuDQoNCiMjIFRDQ29uc2lzdGVudCBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyA1IHN0ZXBzOg0KMC4gTWFuYWdlciBpbml0LCByMSB3b3JraW5nLCByMiB3b3JraW5nDQoxLiBSTUNob29zZVRvQWJvcnQ6IE1hbmFnZXIgaW5pdCwgcjEgd29ya2luZywgcjIgYWJvcnRlZA0KMi4gUk1QcmVwYXJlOiBNYW5hZ2VyIGluaXQsIHIxIHByZXBhcmVkLCByMiBhYm9ydGVkDQozLiBUTVJjdlByZXBhcmVkOiBNYW5hZ2VyIGluaXQsIHIxIHByZXBhcmVkLCByMiBhYm9ydGVkDQo0LiBUTUNvbW1pdDogTWFuYWdlciBkb25lLCByMSBwcmVwYXJlZCwgcjIgYWJvcnRlZA0KNS4gUk1SY3ZDb21taXRNc2c6IE1hbmFnZXIgZG9uZSwgcjEgY29tbWl0dGVkLCByMiBhYm9ydGVkDQoNCiMjIFJ1bGVzIHRoYXQgaG9sZA0KVFBUeXBlT0ssIE5vRGVhZGxvY2sNCg==
+# TwoPhase
+
+TLC reached 76 states and 192 steps. The chart draws 10 states and 16 arrows.
+The chart does not draw 59 steps that stay in one chart state.
+The step RMPrepare changes only one of r1 and r2 at a time.
+The step RMChooseToAbort changes only one of r1 and r2 at a time.
+The step RMRcvAbortMsg changes only one of r1 and r2 at a time.
+The step RMRcvCommitMsg changes only one of r1 and r2 at a time.
+
+## TCConsistent breaks
+The shortest path has 5 steps:
+0. Manager init, r1 working, r2 working
+1. RMChooseToAbort: Manager init, r1 working, r2 aborted
+2. RMPrepare: Manager init, r1 prepared, r2 aborted
+3. TMRcvPrepared: Manager init, r1 prepared, r2 aborted
+4. TMCommit: Manager done, r1 prepared, r2 aborted
+5. RMRcvCommitMsg: Manager done, r1 committed, r2 aborted
+
+## Rules that hold
+TPTypeOK, NoDeadlock

@@ -1,1 +1,26 @@
-LS0tDQp0aXRsZTogIm1haW4gLSBsZW1tYXMiDQotLS0NCmZsb3djaGFydCBURA0KICBuMCgibWFpbiIpDQogIG4xWyJoZWxwZXIiXQ0KICBuMnt7Im9yYWNsZTxici8+Q3VzdG9tIGF4aW9tIn19DQogIG4wID09PiBuMQ0KICBuMSA9PT4gbjINCiAgc3ViZ3JhcGggbGcgWyJMZWdlbmQiXQ0KICAgIGxnMFsiVGhlb3JlbSJdDQogICAgbGcxWyJDdXN0b20gYXhpb20iXQ0KICAgIGxnMlsiRGVwZW5kcyBvbiBjdXN0b20gYXhpb20iXQ0KICAgIGxnM1siQXJyb3dzIG1lYW4gdXNlcyJdDQogIGVuZA0KICBjbGFzc0RlZiB0YXJnZXQgZmlsbDojZThmMmZmLHN0cm9rZTojMTY4MGYzLHN0cm9rZS13aWR0aDoyLjVweCxjb2xvcjojMGQ0ZWE2DQogIGNsYXNzRGVmIGF4aW9tIGZpbGw6I2ZmZjNlNixzdHJva2U6I2U4NzMwYyxzdHJva2Utd2lkdGg6Mi41cHgsY29sb3I6I2I4NWEwNg0KICBjbGFzc0RlZiBkb3VidFBhdGggc3Ryb2tlOiNlNzJlM2Isc3Ryb2tlLXdpZHRoOjIuNXB4DQogIGNsYXNzRGVmIG5vdGUgZmlsbDojZmFmYWZhLHN0cm9rZTojZDRkNGQ4LHN0cm9rZS13aWR0aDoxcHgsY29sb3I6IzUyNTI1Yg0KICBjbGFzcyBuMCB0YXJnZXQNCiAgY2xhc3MgbjEgZG91YnRQYXRoDQogIGNsYXNzIG4yIGF4aW9tDQogIGNsYXNzIGxnMCB0YXJnZXQNCiAgY2xhc3MgbGcxIGF4aW9tDQogIGNsYXNzIGxnMiBkb3VidFBhdGgNCiAgY2xhc3MgbGczIG5vdGUNCg==
+---
+title: "main - lemmas"
+---
+flowchart TD
+  n0("main")
+  n1["helper"]
+  n2{{"oracle<br/>Custom axiom"}}
+  n0 ==> n1
+  n1 ==> n2
+  subgraph lg ["Legend"]
+    lg0["Theorem"]
+    lg1["Custom axiom"]
+    lg2["Depends on custom axiom"]
+    lg3["Arrows mean uses"]
+  end
+  classDef target fill:#e8f2ff,stroke:#1680f3,stroke-width:2.5px,color:#0d4ea6
+  classDef axiom fill:#fff3e6,stroke:#e8730c,stroke-width:2.5px,color:#b85a06
+  classDef doubtPath stroke:#e72e3b,stroke-width:2.5px
+  classDef note fill:#fafafa,stroke:#d4d4d8,stroke-width:1px,color:#52525b
+  class n0 target
+  class n1 doubtPath
+  class n2 axiom
+  class lg0 target
+  class lg1 axiom
+  class lg2 doubtPath
+  class lg3 note

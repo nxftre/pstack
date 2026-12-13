@@ -1,1 +1,15 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtYXR0YWNrLXRoZS1wcmVtaXNlDQpkZXNjcmlwdGlvbjogIkFwcGx5IHdoZW4gdHdvIG9yIG1vcmUgZml4ZXMgdGhhdCBzaGFyZSBvbmUgcHJlbWlzZSBoYXZlIGZhaWxlZCB0aGUgc2FtZSBnYXRlLiBXcml0ZSB0aGUgcHJlbWlzZSBkb3duIGFuZCB0ZXN0IGl0IGRpcmVjdGx5IGJlZm9yZSB5b3Ugd3JpdGUgYW5vdGhlciBmaXggdGhhdCBhc3N1bWVzIGl0LiINCmRpc2FibGUtbW9kZWwtaW52b2NhdGlvbjogdHJ1ZQ0KLS0tDQoNCiMgQXR0YWNrIHRoZSBQcmVtaXNlDQoNCldoZW4gdHdvIG9yIG1vcmUgZml4ZXMgdGhhdCBzaGFyZSBvbmUgcHJlbWlzZSBoYXZlIGZhaWxlZCB0aGUgc2FtZSBnYXRlLCBzdXNwZWN0IHRoZSBwcmVtaXNlLCBub3QgdGhlIGZpeGVzLg0KDQotIFdyaXRlIHRoZSBwcmVtaXNlIGRvd246IHRoZSBvbmUgc2VudGVuY2UgZXZlcnkgZmFpbGVkIGZpeCBhc3N1bWVkLg0KLSBUZXN0IGl0IGJlZm9yZSB0aGUgbmV4dCBmaXguIEZpbmQgYW4gb2JzZXJ2YXRpb24gdGhhdCB3b3VsZCBjb21lIG91dCBkaWZmZXJlbnRseSBpZiB0aGUgcHJlbWlzZSB3ZXJlIGZhbHNlLCBhbmQgbWFrZSBpdC4gTG9vayBhdCBob3cgdGhlIGZhaWx1cmVzIGFyZSBkaXN0cmlidXRlZCwgbm90IG9ubHkgYXQgaG93IGxhcmdlIHRoZXkgYXJlLg0KLSBJZiB0aGUgZXZpZGVuY2UgY29udHJhZGljdHMgdGhlIHByZW1pc2UsIGxvb2sgZm9yIHdoYXQgdGhlIGZhaWx1cmVzIHNoYXJlIHRoYXQgaXQgZGlkIG5vdCBwcmVkaWN0LiBJZiBvbmUgcGFydCBhbHdheXMgbGFuZHMgb24gdGhlIGxvc2luZyBzaWRlLCBjaGFuZ2Ugd2hhdCBwdXRzIGl0IHRoZXJlIGluc3RlYWQgb2YgYWRkaW5nIGEgbWVjaGFuaXNtIHRoYXQgY2xlYW5zIHVwIGFmdGVyIGl0Lg0KDQpEbyBub3Qgc3RhcnQgdGhlIG5leHQgZml4IGJlZm9yZSB0aGUgcHJlbWlzZSBpcyB3cml0dGVuIGRvd24gYW5kIHRlc3RlZC4NCg==
+---
+name: principle-attack-the-premise
+description: "Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it."
+disable-model-invocation: true
+---
+
+# Attack the Premise
+
+When two or more fixes that share one premise have failed the same gate, suspect the premise, not the fixes.
+
+- Write the premise down: the one sentence every failed fix assumed.
+- Test it before the next fix. Find an observation that would come out differently if the premise were false, and make it. Look at how the failures are distributed, not only at how large they are.
+- If the evidence contradicts the premise, look for what the failures share that it did not predict. If one part always lands on the losing side, change what puts it there instead of adding a mechanism that cleans up after it.
+
+Do not start the next fix before the premise is written down and tested.

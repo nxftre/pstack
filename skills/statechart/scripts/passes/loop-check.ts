@@ -1,1 +1,68 @@
-aW1wb3J0IHsNCiAgYXBwZW5kLA0KICB0eXBlIEFycm93LA0KICB0eXBlIEJ1ZywNCiAgdHlwZSBDaGFydCwNCiAgaG9sZHMsDQogIHR5cGUgTGFiZWxzLA0KICBsb29wT2YsDQogIG11c3QsDQogIHR1cGxlS2V5LA0KICB1bmtleSwNCiAgdHlwZSBXYWxrLA0KfSBmcm9tICIuLi9pci50cyI7DQoNCmV4cG9ydCBmdW5jdGlvbiBsb29wQ2hlY2soDQogIHsgcmVnaW9ucywgbG9vcHMgfTogQ2hhcnQsDQogIHsgbmFtZXMsIGtleXMsIGRyYXduTGFiZWxzLCBzb3J0ZWQgfTogTGFiZWxzLA0KICB7IGluZGV4LCBmcm9tLCB0byB9OiBXYWxrLA0KICBmb3VuZDogQnVnW10sDQopIHsNCiAgY29uc3QgUiA9IG5hbWVzLmxlbmd0aDsNCiAgY29uc3QgY29tYm8gPSAoaTogbnVtYmVyKSA9PiB7DQogICAgY29uc3QgcGFydHM6IHN0cmluZ1tdID0gW107DQogICAgZm9yIChsZXQgciA9IDA7IHIgPCBSOyByKyspIHBhcnRzLnB1c2goa2V5c1tyXVtpXSk7DQogICAgcmV0dXJuIHR1cGxlS2V5KHBhcnRzKTsNCiAgfTsNCiAgY29uc3Qgc3RlcHNGcm9tID0gbmV3IE1hcDxudW1iZXIsIG51bWJlcltdPigpOw0KICBjb25zdCBhcnJvd3NGcm9tOiBNYXA8c3RyaW5nLCBBcnJvd1tdPltdID0gW107DQogIGlmIChsb29wcy5sZW5ndGgpIHsNCiAgICBmb3IgKGNvbnN0IGogb2Ygc29ydGVkKSBhcHBlbmQoc3RlcHNGcm9tLCBmcm9tW2pdLCBqKTsNCiAgICBmb3IgKGNvbnN0IHsgYXJyb3dzIH0gb2YgcmVnaW9ucykgew0KICAgICAgY29uc3Qgb3V0ID0gbmV3IE1hcDxzdHJpbmcsIEFycm93W10+KCk7DQogICAgICBmb3IgKGNvbnN0IGEgb2YgYXJyb3dzKSBhcHBlbmQob3V0LCBhLmZyb20sIGEpOw0KICAgICAgYXJyb3dzRnJvbS5wdXNoKG91dCk7DQogICAgfQ0KICB9DQogIGZvciAoY29uc3QgYiBvZiBmb3VuZCkgew0KICAgIGlmIChiLmxvb3AgPT09IHVuZGVmaW5lZCkgY29udGludWU7DQogICAgY29uc3QgaW5Mb29wID0gbmV3IFNldDxzdHJpbmc+KCk7DQogICAgY29uc3QgdHdpbnNPZiA9IG5ldyBNYXA8c3RyaW5nLCBudW1iZXJbXT4oKTsNCiAgICBmb3IgKGNvbnN0IGkgb2YgbG9vcE9mKGIsIGluZGV4KSkgew0KICAgICAgaW5Mb29wLmFkZChjb21ibyhpKSk7DQogICAgICBhcHBlbmQodHdpbnNPZiwgY29tYm8oaSksIGkpOw0KICAgIH0NCiAgICBmb3IgKGNvbnN0IGkgb2YgbG9vcE9mKGIsIGluZGV4KSkgew0KICAgICAgY29uc3QgdHdpbnMgPSBtdXN0KHR3aW5zT2YsIGNvbWJvKGkpKTsNCiAgICAgIGZvciAoY29uc3QgW3IsIG5hbWVdIG9mIG5hbWVzLmVudHJpZXMoKSkgew0KICAgICAgICBjb25zdCB0YWtlcyA9IChhOiBBcnJvdykgPT4gew0KICAgICAgICAgIGZvciAoY29uc3QgcyBvZiB0d2lucykNCiAgICAgICAgICAgIGZvciAoY29uc3QgaiBvZiBzdGVwc0Zyb20uZ2V0KHMpID8/IFtdKQ0KICAgICAgICAgICAgICBpZiAoZHJhd25MYWJlbHNbal0gPT09IGEubGFiZWwgJiYga2V5c1tyXVt0b1tqXV0gPT09IGEudG8pIHJldHVybiB0cnVlOw0KICAgICAgICAgIHJldHVybiBmYWxzZTsNCiAgICAgICAgfTsNCiAgICAgICAgY29uc3QgcmVzdDogc3RyaW5nW10gPSBbXTsNCiAgICAgICAgZm9yIChsZXQgbyA9IDA7IG8gPCBSOyBvKyspIGlmIChvICE9PSByKSByZXN0LnB1c2goa2V5c1tvXVtpXSk7DQogICAgICAgIGZvciAoY29uc3QgYSBvZiBhcnJvd3NGcm9tW3JdLmdldChrZXlzW3JdW2ldKSA/PyBbXSkgew0KICAgICAgICAgIGlmICghaG9sZHMoYS5jb25kaXRpb24sIHJlc3QpKSBjb250aW51ZTsNCiAgICAgICAgICBjb25zdCBuZXh0OiBzdHJpbmdbXSA9IFtdOw0KICAgICAgICAgIGZvciAobGV0IG8gPSAwOyBvIDwgUjsgbysrKSBuZXh0LnB1c2gobyA9PT0gciA/IGEudG8gOiBrZXlzW29dW2ldKTsNCiAgICAgICAgICBpZiAoIWluTG9vcC5oYXModHVwbGVLZXkobmV4dCkpICYmICF0YWtlcyhhKSkNCiAgICAgICAgICAgIHRocm93IG5ldyBFcnJvcigNCiAgICAgICAgICAgICAgYFRoZSBjaGFydCBkcmF3cyB0aGUgc3RlcCAke2EubGFiZWx9IG91dCBvZiAke25hbWUgPyBgJHtuYW1lfSBgIDogIiJ9JHt1bmtleShhLmZyb20pLmpvaW4oIiAvICIpfSwgYnV0IHRoZSAke2IucnVsZS5uYW1lfSBsb29wIGNhbm5vdCB0YWtlIGl0IHRoZXJlLiBTaG93IGluIGEgbGFiZWwgd2hhdCBzdG9wcyBpdC5gLA0KICAgICAgICAgICAgKTsNCiAgICAgICAgfQ0KICAgICAgfQ0KICAgIH0NCiAgfQ0KfQ0K
+import {
+  append,
+  type Arrow,
+  type Bug,
+  type Chart,
+  holds,
+  type Labels,
+  loopOf,
+  must,
+  tupleKey,
+  unkey,
+  type Walk,
+} from "../ir.ts";
+
+export function loopCheck(
+  { regions, loops }: Chart,
+  { names, keys, drawnLabels, sorted }: Labels,
+  { index, from, to }: Walk,
+  found: Bug[],
+) {
+  const R = names.length;
+  const combo = (i: number) => {
+    const parts: string[] = [];
+    for (let r = 0; r < R; r++) parts.push(keys[r][i]);
+    return tupleKey(parts);
+  };
+  const stepsFrom = new Map<number, number[]>();
+  const arrowsFrom: Map<string, Arrow[]>[] = [];
+  if (loops.length) {
+    for (const j of sorted) append(stepsFrom, from[j], j);
+    for (const { arrows } of regions) {
+      const out = new Map<string, Arrow[]>();
+      for (const a of arrows) append(out, a.from, a);
+      arrowsFrom.push(out);
+    }
+  }
+  for (const b of found) {
+    if (b.loop === undefined) continue;
+    const inLoop = new Set<string>();
+    const twinsOf = new Map<string, number[]>();
+    for (const i of loopOf(b, index)) {
+      inLoop.add(combo(i));
+      append(twinsOf, combo(i), i);
+    }
+    for (const i of loopOf(b, index)) {
+      const twins = must(twinsOf, combo(i));
+      for (const [r, name] of names.entries()) {
+        const takes = (a: Arrow) => {
+          for (const s of twins)
+            for (const j of stepsFrom.get(s) ?? [])
+              if (drawnLabels[j] === a.label && keys[r][to[j]] === a.to) return true;
+          return false;
+        };
+        const rest: string[] = [];
+        for (let o = 0; o < R; o++) if (o !== r) rest.push(keys[o][i]);
+        for (const a of arrowsFrom[r].get(keys[r][i]) ?? []) {
+          if (!holds(a.condition, rest)) continue;
+          const next: string[] = [];
+          for (let o = 0; o < R; o++) next.push(o === r ? a.to : keys[o][i]);
+          if (!inLoop.has(tupleKey(next)) && !takes(a))
+            throw new Error(
+              `The chart draws the step ${a.label} out of ${name ? `${name} ` : ""}${unkey(a.from).join(" / ")}, but the ${b.rule.name} loop cannot take it there. Show in a label what stops it.`,
+            );
+        }
+      }
+    }
+  }
+}

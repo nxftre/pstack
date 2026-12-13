@@ -1,1 +1,26 @@
-c3RhdGVEaWFncmFtLXYyDQogIHN0YXRlICJMZWdlbmQiIGFzIGxlZ2VuZCB7DQogICAgbGcwOiBCcmVha3MgTm90VGhyZWUNCiAgICBsZzE6IFBhdGggdG8gdGhlIE5vdFRocmVlIGJ1Zw0KICB9DQogIGNsYXNzIGxnMCBicmVha3MNCiAgY2xhc3MgbGcxIGJ1Z1BhdGgNCiAgczA6IGp1bXBzPTAgeD0wDQogIHMxOiBqdW1wcz0wIHg9MQ0KICBzMjoganVtcHM9MSB4PTMNCiAgczM6IGp1bXBzPTAgeD0yDQogIHM0OiBqdW1wcz0wIHg9Mw0KICBzNToganVtcHM9MCB4PTQNCiAgczY6IGp1bXBzPTAgeD01DQogIFsqXSAtLT4gczANCiAgczAgLS0+IHMxOiBTdGVwDQogIHMwIC0tPiBzMjogSnVtcA0KICBzMSAtLT4gczM6IFN0ZXANCiAgczMgLS0+IHM0OiBTdGVwDQogIHM0IC0tPiBzNTogU3RlcA0KICBzNSAtLT4gczY6IFN0ZXANCiAgY2xhc3NEZWYgYnJlYWtzIGZpbGw6I2ZmZWNlZSxzdHJva2U6I2U3MmUzYixzdHJva2Utd2lkdGg6Mi41cHgsY29sb3I6I2NkMjgzNA0KICBjbGFzcyBzMCBidWdQYXRoDQogIGNsYXNzIHMyIGJyZWFrcw0KICBjbGFzcyBzMiBidWdQYXRoDQogIGNsYXNzIHM0IGJyZWFrcw0K
+stateDiagram-v2
+  state "Legend" as legend {
+    lg0: Breaks NotThree
+    lg1: Path to the NotThree bug
+  }
+  class lg0 breaks
+  class lg1 bugPath
+  s0: jumps=0 x=0
+  s1: jumps=0 x=1
+  s2: jumps=1 x=3
+  s3: jumps=0 x=2
+  s4: jumps=0 x=3
+  s5: jumps=0 x=4
+  s6: jumps=0 x=5
+  [*] --> s0
+  s0 --> s1: Step
+  s0 --> s2: Jump
+  s1 --> s3: Step
+  s3 --> s4: Step
+  s4 --> s5: Step
+  s5 --> s6: Step
+  classDef breaks fill:#ffecee,stroke:#e72e3b,stroke-width:2.5px,color:#cd2834
+  class s0 bugPath
+  class s2 breaks
+  class s2 bugPath
+  class s4 breaks

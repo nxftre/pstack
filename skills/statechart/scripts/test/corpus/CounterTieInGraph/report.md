@@ -1,1 +1,11 @@
-IyBDb3VudGVyVGllSW5HcmFwaA0KDQpUTEMgcmVhY2hlZCA0IHN0YXRlcyBhbmQgNiBzdGVwcy4gVGhlIGNoYXJ0IGRyYXdzIDQgc3RhdGVzIGFuZCA2IGFycm93cy4NCg0KIyMgT25lT3JUaHJlZSBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyAxIHN0ZXA6DQowLiAwDQoxLiBJbmM6IDENCg0KIyMgUnVsZXMgdGhhdCBob2xkDQpOb0RlYWRsb2NrDQo=
+# CounterTieInGraph
+
+TLC reached 4 states and 6 steps. The chart draws 4 states and 6 arrows.
+
+## OneOrThree breaks
+The shortest path has 1 step:
+0. 0
+1. Inc: 1
+
+## Rules that hold
+NoDeadlock

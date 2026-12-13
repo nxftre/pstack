@@ -1,1 +1,78 @@
-QCFAIUBTVEFSVE1TRyAyMjYyOjAgQCFAIUANClRMQzIgVmVyc2lvbiAyLjE5IG9mIDA4IEF1Z3VzdCAyMDI0IChyZXY6IDVhNDc4MDIpDQpAIUAhQEVORE1TRyAyMjYyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDI0MDE6MyBAIUAhQA0KUGxlYXNlIHJ1biB0aGUgSmF2YSBWTSB3aGljaCBleGVjdXRlcyBUTEMgd2l0aCBhIHRocm91Z2hwdXQgb3B0aW1pemVkIGdhcmJhZ2UgY29sbGVjdG9yIGJ5IHBhc3NpbmcgdGhlICItWFg6K1VzZVBhcmFsbGVsR0MiIHByb3BlcnR5Lg0KQCFAIUBFTkRNU0cgMjQwMSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg3OjAgQCFAIUANClJ1bm5pbmcgYnJlYWR0aC1maXJzdCBzZWFyY2ggTW9kZWwtQ2hlY2tpbmcgd2l0aCBmcCAwIGFuZCBzZWVkIDg3MDY4ODAyNTA1Mjk3MDg5NzUgd2l0aCAxIHdvcmtlciBvbiA4IGNvcmVzIHdpdGggMTE3OTJNQiBoZWFwIGFuZCA2NE1CIG9mZmhlYXAgbWVtb3J5IFtwaWQ6IDMzMDM1XSAoTGludXggNi4xMi45NCsgYW1kNjQsIFVidW50dSAyMS4wLjEyLjEgeDg2XzY0LCBNU0JEaXNrRlBTZXQsIERpc2tTdGF0ZVF1ZXVlKS4NCkAhQCFARU5ETVNHIDIxODcgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIyMDowIEAhQCFADQpTdGFydGluZyBTQU5ZLi4uDQpAIUAhQEVORE1TRyAyMjIwIEAhQCFADQpQYXJzaW5nIGZpbGUgL2FnZW50L3JlcG9zL3BsdWdpbnMvcHN0YWNrL3NraWxscy9zdGF0ZWNoYXJ0L3NjcmlwdHMvdGVzdC9jb3JwdXMvQ291bnRlckluc3RhbmNlL0NvdW50ZXJJbnN0YW5jZS50bGENClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtQm9UMENWL3N0YXRlY2hhcnQtdGZRM3piL3RtcC12ZXJkaWN0LTEvTmF0dXJhbHMudGxhDQpQYXJzaW5nIGZpbGUgL2FnZW50L3JlcG9zL3BsdWdpbnMvcHN0YWNrL3NraWxscy9zdGF0ZWNoYXJ0L3NjcmlwdHMvdGVzdC9jb3JwdXMvQ291bnRlckluc3RhbmNlL0NvdW50ZXJTdGVwcy50bGENClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIE5hdHVyYWxzDQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBDb3VudGVyU3RlcHMNClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIENvdW50ZXJJbnN0YW5jZQ0KQCFAIUBTVEFSVE1TRyAyMjE5OjAgQCFAIUANClNBTlkgZmluaXNoZWQuDQpAIUAhQEVORE1TRyAyMjE5IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxODU6MCBAIUAhQA0KU3RhcnRpbmcuLi4gKDIwMjYtMTAtMjcgMDQ6MTc6MjQpDQpAIUAhQEVORE1TRyAyMTg1IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyMTI6MCBAIUAhQA0KSW1wbGllZC10ZW1wb3JhbCBjaGVja2luZy0tc2F0aXNmaWFiaWxpdHkgcHJvYmxlbSBoYXMgMSBicmFuY2hlcy4NCkAhQCFARU5ETVNHIDIyMTIgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4OTowIEAhQCFADQpDb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXMuLi4NCkAhQCFARU5ETVNHIDIxODkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5MDowIEAhQCFADQpGaW5pc2hlZCBjb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXM6IDEgZGlzdGluY3Qgc3RhdGUgZ2VuZXJhdGVkIGF0IDIwMjYtMTAtMjcgMDQ6MTc6MjQuDQpAIUAhQEVORE1TRyAyMTkwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyMDA6MCBAIUAhQA0KUHJvZ3Jlc3MoMykgYXQgMjAyNi0xMC0yNyAwNDoxNzoyNDogNCBzdGF0ZXMgZ2VuZXJhdGVkLCAzIGRpc3RpbmN0IHN0YXRlcyBmb3VuZCwgMCBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4NCkAhQCFARU5ETVNHIDIyMDAgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5MjowIEAhQCFADQpDaGVja2luZyB0ZW1wb3JhbCBwcm9wZXJ0aWVzIGZvciB0aGUgY29tcGxldGUgc3RhdGUgc3BhY2Ugd2l0aCAzIHRvdGFsIGRpc3RpbmN0IHN0YXRlcyBhdCAoMjAyNi0xMC0yNyAwNDoxNzoyNCkNCkAhQCFARU5ETVNHIDIxOTIgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjExNjoxIEAhQCFADQpUZW1wb3JhbCBwcm9wZXJ0aWVzIHdlcmUgdmlvbGF0ZWQuDQoNCkAhQCFARU5ETVNHIDIxMTYgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjI2NDoxIEAhQCFADQpUaGUgZm9sbG93aW5nIGJlaGF2aW9yIGNvbnN0aXR1dGVzIGEgY291bnRlci1leGFtcGxlOg0KDQpAIUAhQEVORE1TRyAyMjY0IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyMTc6NCBAIUAhQA0KMTogPEluaXRpYWwgcHJlZGljYXRlPg0KeCA9IDANCg0KQCFAIUBFTkRNU0cgMjIxNyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjE3OjQgQCFAIUANCjI6IDxDIVVwIGxpbmUgNSwgY29sIDEgdG8gbGluZSA1LCBjb2wgMjYgb2YgbW9kdWxlIENvdW50ZXJJbnN0YW5jZT4NCnggPSAxDQoNCkAhQCFARU5ETVNHIDIyMTcgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIxNzo0IEAhQCFADQozOiA8QyFVcCBsaW5lIDUsIGNvbCAxIHRvIGxpbmUgNSwgY29sIDI2IG9mIG1vZHVsZSBDb3VudGVySW5zdGFuY2U+DQp4ID0gMg0KDQpAIUAhQEVORE1TRyAyMjE3IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxMjI6NCBAIUAhQA0KMjogQmFjayB0byBzdGF0ZTogPEMhQmFjayBsaW5lIDUsIGNvbCAxIHRvIGxpbmUgNSwgY29sIDI2IG9mIG1vZHVsZSBDb3VudGVySW5zdGFuY2U+DQoNCkAhQCFARU5ETVNHIDIxMjIgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjI2NzowIEAhQCFADQpGaW5pc2hlZCBjaGVja2luZyB0ZW1wb3JhbCBwcm9wZXJ0aWVzIGluIDAwcyBhdCAyMDI2LTEwLTI3IDA0OjE3OjI0DQpAIUAhQEVORE1TRyAyMjY3IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyMDA6MCBAIUAhQA0KUHJvZ3Jlc3MoMykgYXQgMjAyNi0xMC0yNyAwNDoxNzoyNDogNCBzdGF0ZXMgZ2VuZXJhdGVkICg3NTIgcy9taW4pLCAzIGRpc3RpbmN0IHN0YXRlcyBmb3VuZCAoNTY0IGRzL21pbiksIDAgc3RhdGVzIGxlZnQgb24gcXVldWUuDQpAIUAhQEVORE1TRyAyMjAwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxOTk6MCBAIUAhQA0KNCBzdGF0ZXMgZ2VuZXJhdGVkLCAzIGRpc3RpbmN0IHN0YXRlcyBmb3VuZCwgMCBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4NCkAhQCFARU5ETVNHIDIxOTkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4NjowIEAhQCFADQpGaW5pc2hlZCBpbiAzMjJtcyBhdCAoMjAyNi0xMC0yNyAwNDoxNzoyNCkNCkAhQCFARU5ETVNHIDIxODYgQCFAIUANCg==
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2401:3 @!@!@
+Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+@!@!@ENDMSG 2401 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 0 and seed 8706880250529708975 with 1 worker on 8 cores with 11792MB heap and 64MB offheap memory [pid: 33035] (Linux 6.12.94+ amd64, Ubuntu 21.0.12.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/CounterInstance/CounterInstance.tla
+Parsing file /tmp/statechart-BoT0CV/statechart-tfQ3zb/tmp-verdict-1/Naturals.tla
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/CounterInstance/CounterSteps.tla
+Semantic processing of module Naturals
+Semantic processing of module CounterSteps
+Semantic processing of module CounterInstance
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-10-27 04:17:24)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2212:0 @!@!@
+Implied-temporal checking--satisfiability problem has 1 branches.
+@!@!@ENDMSG 2212 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-10-27 04:17:24.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(3) at 2026-10-27 04:17:24: 4 states generated, 3 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2192:0 @!@!@
+Checking temporal properties for the complete state space with 3 total distinct states at (2026-10-27 04:17:24)
+@!@!@ENDMSG 2192 @!@!@
+@!@!@STARTMSG 2116:1 @!@!@
+Temporal properties were violated.
+
+@!@!@ENDMSG 2116 @!@!@
+@!@!@STARTMSG 2264:1 @!@!@
+The following behavior constitutes a counter-example:
+
+@!@!@ENDMSG 2264 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+1: <Initial predicate>
+x = 0
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+2: <C!Up line 5, col 1 to line 5, col 26 of module CounterInstance>
+x = 1
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+3: <C!Up line 5, col 1 to line 5, col 26 of module CounterInstance>
+x = 2
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2122:4 @!@!@
+2: Back to state: <C!Back line 5, col 1 to line 5, col 26 of module CounterInstance>
+
+@!@!@ENDMSG 2122 @!@!@
+@!@!@STARTMSG 2267:0 @!@!@
+Finished checking temporal properties in 00s at 2026-10-27 04:17:24
+@!@!@ENDMSG 2267 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(3) at 2026-10-27 04:17:24: 4 states generated (752 s/min), 3 distinct states found (564 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+4 states generated, 3 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 322ms at (2026-10-27 04:17:24)
+@!@!@ENDMSG 2186 @!@!@

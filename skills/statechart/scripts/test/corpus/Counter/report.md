@@ -1,1 +1,7 @@
-IyBDb3VudGVyDQoNClRMQyByZWFjaGVkIDQgc3RhdGVzIGFuZCAzIHN0ZXBzLiBUaGUgY2hhcnQgZHJhd3MgNCBzdGF0ZXMgYW5kIDMgYXJyb3dzLg0KDQojIyBSdWxlcyB0aGF0IGhvbGQNCkxvdywgU3RheXNTbWFsbA0KVExDIGNoZWNrZWQgTG93IG9ubHkgaW4gdGhlIGluaXRpYWwgc3RhdGVzLCBiZWNhdXNlIGl0IGhhcyBubyBbXSwgPD4sIG9yIH4+LiBMaXN0IGl0IGFzIGFuIElOVkFSSUFOVCB0byBjaGVjayBldmVyeSBzdGF0ZS4NCg==
+# Counter
+
+TLC reached 4 states and 3 steps. The chart draws 4 states and 3 arrows.
+
+## Rules that hold
+Low, StaysSmall
+TLC checked Low only in the initial states, because it has no [], <>, or ~>. List it as an INVARIANT to check every state.

@@ -1,1 +1,7 @@
-IyBMb2dpbg0KDQpUTEMgcmVhY2hlZCA5IHN0YXRlcyBhbmQgMTggc3RlcHMuIFRoZSBjaGFydCBkcmF3cyA5IHN0YXRlcyBhbmQgMTQgYXJyb3dzLg0KV2l0aCBWSUVXLCBUTEMga2VlcHMgb25lIHJlcHJlc2VudGF0aXZlIGZvciBlYWNoIGdyb3VwIG9mIHN0YXRlcyB0aGF0IGl0IGNvdW50cyBhcyB0aGUgc2FtZS4gQW4gYXJyb3cgY2FuIGxlYWQgdG8gdGhlIHJlcHJlc2VudGF0aXZlIHJhdGhlciB0aGFuIHRvIHRoZSBzdGF0ZSB0aGF0IHRoZSBzdGVwIHJlYWNoZXMuDQoNCiMjIFJ1bGVzIHRoYXQgaG9sZA0KVHlwZU9LLCBOb0RlYWRsb2NrDQo=
+# Login
+
+TLC reached 9 states and 18 steps. The chart draws 9 states and 14 arrows.
+With VIEW, TLC keeps one representative for each group of states that it counts as the same. An arrow can lead to the representative rather than to the state that the step reaches.
+
+## Rules that hold
+TypeOK, NoDeadlock

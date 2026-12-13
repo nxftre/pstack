@@ -1,1 +1,12 @@
-c3RhdGVEaWFncmFtLXYyDQogIHN0YXRlICJMZWdlbmQiIGFzIGxlZ2VuZCB7DQogICAgbGcwOiBCcmVha3MgTm90TmluZQ0KICAgIGxnMTogUGF0aCB0byB0aGUgTm90TmluZSBidWcNCiAgfQ0KICBjbGFzcyBsZzAgYnJlYWtzDQogIGNsYXNzIGxnMSBidWdQYXRoDQogIHMwOiA5DQogIFsqXSAtLT4gczANCiAgY2xhc3NEZWYgYnJlYWtzIGZpbGw6I2ZmZWNlZSxzdHJva2U6I2U3MmUzYixzdHJva2Utd2lkdGg6Mi41cHgsY29sb3I6I2NkMjgzNA0KICBjbGFzcyBzMCBicmVha3MNCiAgY2xhc3MgczAgYnVnUGF0aA0K
+stateDiagram-v2
+  state "Legend" as legend {
+    lg0: Breaks NotNine
+    lg1: Path to the NotNine bug
+  }
+  class lg0 breaks
+  class lg1 bugPath
+  s0: 9
+  [*] --> s0
+  classDef breaks fill:#ffecee,stroke:#e72e3b,stroke-width:2.5px,color:#cd2834
+  class s0 breaks
+  class s0 bugPath

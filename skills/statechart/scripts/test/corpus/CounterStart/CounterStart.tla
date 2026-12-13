@@ -1,1 +1,15 @@
-LS0tLSBNT0RVTEUgQ291bnRlclN0YXJ0IC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNCg0KVkFSSUFCTEVTIHgNCg0KSW5pdCA9PSB4IFxpbiB7MCwgN30NCg0KSW5jID09IHggPCAzIC9cIHgnID0geCArIDENCg0KU3BlYyA9PSBJbml0IC9cIFtdW0luY11feA0KDQpTbWFsbCA9PSB4IDwgMw0KDQpUeXBlT0sgPT0geCBcaW4gMC4uMw0KPT09PQ0K
+---- MODULE CounterStart ----
+EXTENDS Naturals
+
+VARIABLES x
+
+Init == x \in {0, 7}
+
+Inc == x < 3 /\ x' = x + 1
+
+Spec == Init /\ [][Inc]_x
+
+Small == x < 3
+
+TypeOK == x \in 0..3
+====

@@ -1,1 +1,14 @@
-IyBNZWRpYVBsYXllcg0KDQpUTEMgcmVhY2hlZCAxMiBzdGF0ZXMgYW5kIDY0IHN0ZXBzLiBUaGUgY2hhcnQgZHJhd3MgNyBzdGF0ZXMgYW5kIDEzIGFycm93cy4NClRoZSBzdGVwIGEgY2FsbCBjb21lcyBpbiBjaGFuZ2VzIFBsYXliYWNrIGFuZCBWb2x1bWUgYXQgdGhlIHNhbWUgdGltZS4NClRoZSBzdGVwIHRoZSB0cmFjayBlbmRzIGNoYW5nZXMgUGxheWJhY2sgYW5kIFZvbHVtZSBhdCB0aGUgc2FtZSB0aW1lLg0KVGhlIHN0ZXAgeW91IHByZXNzIHN0b3AgY2hhbmdlcyBQbGF5YmFjayBhbmQgVm9sdW1lIGF0IHRoZSBzYW1lIHRpbWUuDQoNCiMjIExvdWRXaGVuU3RvcHBlZCBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyAxIHN0ZXA6DQowLiBQbGF5YmFjayBTdG9wcGVkLCBWb2x1bWUgTm9ybWFsIHZvbHVtZQ0KMS4geW91IHR1cm4gaXQgdXA6IFBsYXliYWNrIFN0b3BwZWQsIFZvbHVtZSBMb3VkDQoNCiMjIFJ1bGVzIHRoYXQgaG9sZA0KVHlwZU9LLCBOb0RlYWRsb2NrLCBFdmVudHVhbGx5U3RvcHMNCg==
+# MediaPlayer
+
+TLC reached 12 states and 64 steps. The chart draws 7 states and 13 arrows.
+The step a call comes in changes Playback and Volume at the same time.
+The step the track ends changes Playback and Volume at the same time.
+The step you press stop changes Playback and Volume at the same time.
+
+## LoudWhenStopped breaks
+The shortest path has 1 step:
+0. Playback Stopped, Volume Normal volume
+1. you turn it up: Playback Stopped, Volume Loud
+
+## Rules that hold
+TypeOK, NoDeadlock, EventuallyStops

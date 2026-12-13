@@ -1,1 +1,7 @@
-LS0tDQpuYW1lOiBpbi15b3VyLW93bi13b3Jkcw0KZGVzY3JpcHRpb246ICJSZXN0YXRlIGluIHlvdXIgb3duIHdvcmRzIHdoYXQgeW91IHRoaW5rIHRoZSB1c2VyJ3MgZ29hbHMgYXJlIGFuZCB3aGF0IHByb2JsZW0gdGhleSdyZSB0cnlpbmcgdG8gc29sdmUuIFVzZSBmb3IgL2luLXlvdXItb3duLXdvcmRzLiINCmRpc2FibGUtbW9kZWwtaW52b2NhdGlvbjogdHJ1ZQ0KLS0tDQoNClJlc3RhdGUgaW4geW91ciBvd24gd29yZHMgd2hhdCB5b3UgdGhpbmsgdGhlIHVzZXIncyBnb2FscyBhcmUgYW5kIHdoYXQgcHJvYmxlbSB0aGV5J3JlIHRyeWluZyB0byBzb2x2ZS4NCg==
+---
+name: in-your-own-words
+description: "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words."
+disable-model-invocation: true
+---
+
+Restate in your own words what you think the user's goals are and what problem they're trying to solve.

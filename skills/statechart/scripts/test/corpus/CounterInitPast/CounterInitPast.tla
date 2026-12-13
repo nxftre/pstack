@@ -1,1 +1,10 @@
-LS0tLSBNT0RVTEUgQ291bnRlckluaXRQYXN0IC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNClZBUklBQkxFIHgNCkluaXQgPT0geCA9IDkNCkluYyA9PSB4JyA9IHggKyAxDQpOZXh0ID09IEluYw0KU3BlYyA9PSBJbml0IC9cIFtdW05leHRdX3gNClNtYWxsID09IHggPCA1DQpOb3ROaW5lID09IHggIyA5DQo9PT09DQo=
+---- MODULE CounterInitPast ----
+EXTENDS Naturals
+VARIABLE x
+Init == x = 9
+Inc == x' = x + 1
+Next == Inc
+Spec == Init /\ [][Next]_x
+Small == x < 5
+NotNine == x # 9
+====

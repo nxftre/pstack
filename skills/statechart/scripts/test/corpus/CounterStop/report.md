@@ -1,1 +1,6 @@
-IyBDb3VudGVyU3RvcA0KDQpUTEMgcmVhY2hlZCAzIHN0YXRlcyBhbmQgMiBzdGVwcy4gVGhlIGNoYXJ0IGRyYXdzIDMgc3RhdGVzIGFuZCAyIGFycm93cy4NCg0KIyMgUnVsZXMgdGhhdCBob2xkDQpUeXBlT0ssIE5vRGVhZGxvY2sNCg==
+# CounterStop
+
+TLC reached 3 states and 2 steps. The chart draws 3 states and 2 arrows.
+
+## Rules that hold
+TypeOK, NoDeadlock

@@ -1,1 +1,12 @@
-IyBDb3VudGVySW5pdFBhc3QNCg0KVExDIHJlYWNoZWQgMCBzdGF0ZXMgYW5kIDAgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyAxIHN0YXRlcyBhbmQgMCBhcnJvd3MuDQpFdmVyeSBpbml0aWFsIHN0YXRlIGlzIG91dHNpZGUgdGhlIGNvbnN0cmFpbnRzLCBzbyBUTEMgZXhwbG9yZXMgbm9uZSBvZiB0aGVtLg0KMSBzdGF0ZSBvdXRzaWRlIHRoZSBjb25zdHJhaW50cyBlbmRzIGEgcnVsZSdzIHBhdGgsIGFuZCB0aGUgY2hhcnQgaW5jbHVkZXMgaXQuIFRMQyBjaGVja3MgdGhlIHJ1bGVzIGluIGEgc3RhdGUgb3V0c2lkZSB0aGUgY29uc3RyYWludHMsIGJ1dCBpdCBkb2VzIG5vdCBleHBsb3JlIHBhc3QgaXQuDQoNCiMjIE5vdE5pbmUgYnJlYWtzDQpUaGUgc2hvcnRlc3QgcGF0aCBoYXMgMCBzdGVwczoNCjAuIDkNCg0KIyMgUnVsZXMgdGhhdCBob2xkDQpOb0RlYWRsb2NrDQo=
+# CounterInitPast
+
+TLC reached 0 states and 0 steps. The chart draws 1 states and 0 arrows.
+Every initial state is outside the constraints, so TLC explores none of them.
+1 state outside the constraints ends a rule's path, and the chart includes it. TLC checks the rules in a state outside the constraints, but it does not explore past it.
+
+## NotNine breaks
+The shortest path has 0 steps:
+0. 9
+
+## Rules that hold
+NoDeadlock

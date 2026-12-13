@@ -1,1 +1,63 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQ0KaW1wb3J0IHsgc3Bhd25TeW5jIH0gZnJvbSAibm9kZTpjaGlsZF9wcm9jZXNzIjsNCmltcG9ydCBmcyBmcm9tICJub2RlOmZzIjsNCmltcG9ydCBwYXRoIGZyb20gIm5vZGU6cGF0aCI7DQppbXBvcnQgeyBwbGFpblRleHQgfSBmcm9tICIuLi9iYWNrZW5kcy9wbGFpbi10ZXh0LnRzIjsNCmltcG9ydCB7IHJlYWRNZXNzYWdlcyB9IGZyb20gIi4uL2Zyb250ZW5kcy9tZXNzYWdlcy50cyI7DQoNCmNvbnN0IGFyZ3MgPSBwcm9jZXNzLmFyZ3Yuc2xpY2UoMik7DQpjb25zdCBjb25maWcgPSBhcmdzLmluY2x1ZGVzKCItY29uZmlnIikgPyBhcmdzW2FyZ3MuaW5kZXhPZigiLWNvbmZpZyIpICsgMV0gOiB1bmRlZmluZWQ7DQpjb25zdCBuYW1lID0gY29uZmlnID8gcGF0aC5iYXNlbmFtZShjb25maWcsICIuY2ZnIikgOiAic2FueSI7DQpjb25zdCBkdW1wID0gYXJncy5pbmNsdWRlcygiLWR1bXAiKSA/IGAke2FyZ3NbYXJncy5pbmRleE9mKCItZHVtcCIpICsgMl19LmRvdGAgOiB1bmRlZmluZWQ7DQpjb25zdCB7DQogIFNUQVRFQ0hBUlRfUkVDT1JEOiByZWNvcmQsDQogIFNUQVRFQ0hBUlRfUkVQTEFZOiByZXBsYXksDQogIFNUQVRFQ0hBUlRfTE9HOiBsb2csDQogIFNUQVRFQ0hBUlRfUExBSU46IHBsYWluLA0KfSA9IHByb2Nlc3MuZW52Ow0KaWYgKGxvZyAmJiBjb25maWcpIGZzLmFwcGVuZEZpbGVTeW5jKGxvZywgYCMjICR7bmFtZX1cbiR7ZnMucmVhZEZpbGVTeW5jKGNvbmZpZywgInV0ZjgiKX1cbmApOw0KDQpjb25zdCBUQUcgPSAvImNoYXJ0LVswLTlhLWZdezMyfSIvZzsNCg0KY29uc3QgamF2YSA9IChmb2xkZXI6IHN0cmluZywgYXJnczogc3RyaW5nW10pID0+IHsNCiAgY29uc3QgciA9IHNwYXduU3luYyhwcm9jZXNzLmVudi5TVEFURUNIQVJUX0pBVkEgPz8gImphdmEiLCBhcmdzLCB7DQogICAgZW5jb2Rpbmc6ICJ1dGY4IiwNCiAgICBtYXhCdWZmZXI6IDEgPDwgMzAsDQogIH0pOw0KICBmcy53cml0ZUZpbGVTeW5jKHBhdGguam9pbihmb2xkZXIsIGAke25hbWV9Lm91dGApLCAoci5zdGRvdXQgKyByLnN0ZGVycikucmVwbGFjZShUQUcsICciY2hhcnQiJykpOw0KICBpZiAoci5zdGF0dXMpIGZzLndyaXRlRmlsZVN5bmMocGF0aC5qb2luKGZvbGRlciwgYCR7bmFtZX0uZXhpdGApLCBgJHtyLnN0YXR1c31cbmApOw0KICByZXR1cm4gcjsNCn07DQoNCmlmIChyZWNvcmQpIHsNCiAgbGV0IHRvb2wgPSBwbGFpbiA/IGFyZ3MubWFwKChhLCBpKSA9PiAoYXJnc1tpIC0gMV0gPT09ICItd29ya2VycyIgPyAiMSIgOiBhKSkgOiBhcmdzOw0KICBjb25zdCB3YW50c1BsYWluVGV4dCA9IHRvb2wuaW5jbHVkZXMoInRsYzIuVExDIikgJiYgIXRvb2wuaW5jbHVkZXMoIi10b29sIik7DQogIGlmICh3YW50c1BsYWluVGV4dCkgdG9vbCA9IHRvb2wuZmxhdE1hcCgoYSkgPT4gKGEgPT09ICJ0bGMyLlRMQyIgPyBbYSwgIi10b29sIl0gOiBbYV0pKTsNCiAgY29uc3QgciA9IGphdmEocmVjb3JkLCB0b29sKTsNCiAgaWYgKGR1bXAgJiYgZnMuZXhpc3RzU3luYyhkdW1wKSkgZnMuY29weUZpbGVTeW5jKGR1bXAsIHBhdGguam9pbihyZWNvcmQsICJncmFwaC5kb3QiKSk7DQogIGlmIChwbGFpbiAmJiB0b29sLmluY2x1ZGVzKCItdG9vbCIpKQ0KICAgIGphdmEoDQogICAgICBwbGFpbiwNCiAgICAgIHRvb2wNCiAgICAgICAgLmZpbHRlcigoYSkgPT4gYSAhPT0gIi10b29sIikNCiAgICAgICAgLm1hcCgoYSwgaSwgYWxsKSA9Pg0KICAgICAgICAgIGFsbFtpIC0gMV0gPT09ICItbWV0YWRpciIgfHwgYWxsW2kgLSAyXSA9PT0gIi1kdW1wIiA/IGAke2F9LXBsYWluYCA6IGEsDQogICAgICAgICksDQogICAgKTsNCiAgY29uc3Qgc2hvd24gPSAodGV4dDogc3RyaW5nKSA9Pg0KICAgIHdhbnRzUGxhaW5UZXh0ID8gWy4uLnBsYWluVGV4dChyZWFkTWVzc2FnZXModGV4dCkpXS5qb2luKCIiKSA6IHRleHQ7DQogIHByb2Nlc3Muc3Rkb3V0LndyaXRlKHNob3duKHIuc3Rkb3V0KSk7DQogIHByb2Nlc3Muc3RkZXJyLndyaXRlKHNob3duKHIuc3RkZXJyKSk7DQogIHByb2Nlc3MuZXhpdChyLnN0YXR1cyA/PyAxKTsNCn0NCg0KaWYgKCFyZXBsYXkpIHRocm93IG5ldyBFcnJvcigiU2V0IFNUQVRFQ0hBUlRfUkVDT1JEIG9yIFNUQVRFQ0hBUlRfUkVQTEFZIHRvIGEgZm9sZGVyLiIpOw0KY29uc3QgZmlsZSA9IChleHQ6IHN0cmluZykgPT4gcGF0aC5qb2luKHJlcGxheSwgYCR7bmFtZX0ke2V4dH1gKTsNCmlmIChkdW1wICYmIGZzLmV4aXN0c1N5bmMocGF0aC5qb2luKHJlcGxheSwgImdyYXBoLmRvdCIpKSkNCiAgZnMuY29weUZpbGVTeW5jKHBhdGguam9pbihyZXBsYXksICJncmFwaC5kb3QiKSwgZHVtcCk7DQpjb25zdCB0YWcgPSBmcy5leGlzdHNTeW5jKCJDaGFydFJ1bi50bGEiKQ0KICA/IGZzLnJlYWRGaWxlU3luYygiQ2hhcnRSdW4udGxhIiwgInV0ZjgiKS5tYXRjaChUQUcpPy5bMF0NCiAgOiB1bmRlZmluZWQ7DQpjb25zdCBzYXZlZCA9IGZzLnJlYWRGaWxlU3luYyhmaWxlKCIub3V0IiksICJ1dGY4Iik7DQpwcm9jZXNzLnN0ZG91dC53cml0ZSh0YWcgPyBzYXZlZC5yZXBsYWNlKC8oPDxccyopImNoYXJ0Iig/PSwpL2csIGAkMSR7dGFnfWApIDogc2F2ZWQpOw0KcHJvY2Vzcy5leGl0KGZzLmV4aXN0c1N5bmMoZmlsZSgiLmV4aXQiKSkgPyBOdW1iZXIoZnMucmVhZEZpbGVTeW5jKGZpbGUoIi5leGl0IiksICJ1dGY4IikpIDogMCk7DQo=
+#!/usr/bin/env node
+import { spawnSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+import { plainText } from "../backends/plain-text.ts";
+import { readMessages } from "../frontends/messages.ts";
+
+const args = process.argv.slice(2);
+const config = args.includes("-config") ? args[args.indexOf("-config") + 1] : undefined;
+const name = config ? path.basename(config, ".cfg") : "sany";
+const dump = args.includes("-dump") ? `${args[args.indexOf("-dump") + 2]}.dot` : undefined;
+const {
+  STATECHART_RECORD: record,
+  STATECHART_REPLAY: replay,
+  STATECHART_LOG: log,
+  STATECHART_PLAIN: plain,
+} = process.env;
+if (log && config) fs.appendFileSync(log, `## ${name}\n${fs.readFileSync(config, "utf8")}\n`);
+
+const TAG = /"chart-[0-9a-f]{32}"/g;
+
+const java = (folder: string, args: string[]) => {
+  const r = spawnSync(process.env.STATECHART_JAVA ?? "java", args, {
+    encoding: "utf8",
+    maxBuffer: 1 << 30,
+  });
+  fs.writeFileSync(path.join(folder, `${name}.out`), (r.stdout + r.stderr).replace(TAG, '"chart"'));
+  if (r.status) fs.writeFileSync(path.join(folder, `${name}.exit`), `${r.status}\n`);
+  return r;
+};
+
+if (record) {
+  let tool = plain ? args.map((a, i) => (args[i - 1] === "-workers" ? "1" : a)) : args;
+  const wantsPlainText = tool.includes("tlc2.TLC") && !tool.includes("-tool");
+  if (wantsPlainText) tool = tool.flatMap((a) => (a === "tlc2.TLC" ? [a, "-tool"] : [a]));
+  const r = java(record, tool);
+  if (dump && fs.existsSync(dump)) fs.copyFileSync(dump, path.join(record, "graph.dot"));
+  if (plain && tool.includes("-tool"))
+    java(
+      plain,
+      tool
+        .filter((a) => a !== "-tool")
+        .map((a, i, all) =>
+          all[i - 1] === "-metadir" || all[i - 2] === "-dump" ? `${a}-plain` : a,
+        ),
+    );
+  const shown = (text: string) =>
+    wantsPlainText ? [...plainText(readMessages(text))].join("") : text;
+  process.stdout.write(shown(r.stdout));
+  process.stderr.write(shown(r.stderr));
+  process.exit(r.status ?? 1);
+}
+
+if (!replay) throw new Error("Set STATECHART_RECORD or STATECHART_REPLAY to a folder.");
+const file = (ext: string) => path.join(replay, `${name}${ext}`);
+if (dump && fs.existsSync(path.join(replay, "graph.dot")))
+  fs.copyFileSync(path.join(replay, "graph.dot"), dump);
+const tag = fs.existsSync("ChartRun.tla")
+  ? fs.readFileSync("ChartRun.tla", "utf8").match(TAG)?.[0]
+  : undefined;
+const saved = fs.readFileSync(file(".out"), "utf8");
+process.stdout.write(tag ? saved.replace(/(<<\s*)"chart"(?=,)/g, `$1${tag}`) : saved);
+process.exit(fs.existsSync(file(".exit")) ? Number(fs.readFileSync(file(".exit"), "utf8")) : 0);

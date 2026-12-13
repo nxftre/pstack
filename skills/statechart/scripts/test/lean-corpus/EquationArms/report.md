@@ -1,1 +1,24 @@
-IyBFcXVhdGlvbkFybXMubWFpbg0KDQpDbGVhbi4gQ2xvc2VkIHByb29mIHJlc3Rpbmcgb24gc3RhbmRhcmQgYXhpb21zIGF0IG1vc3QgKFF1b3Quc291bmQsIHByb3BleHQpLg0KDQpGaWxlOiBgRXF1YXRpb25Bcm1zLmxlYW5gIMK3IE1vZHVsZTogYEVxdWF0aW9uQXJtc2AgwrcgTGVhbjogYHY0LjM0LjFgDQpMZW1tYXM6IDEgZHJhd24gb2YgMSDCtyBQcm9vZiBibG9ja3M6IDIgZHJhd24gb2YgMi4NCg0KIyMgQXhpb21zDQotIGBRdW90LnNvdW5kYCAoc3RhbmRhcmQpDQotIGBwcm9wZXh0YCAoc3RhbmRhcmQpDQoNCiMjIEdvYWxzDQotICoqcm9vdDAqKiAoY2xlYW4sIGFzc2lnbmVkLCBwcm9vZikNCiAgYOKKoiAwICsgMCA9IDBgDQogIFRhY3RpY3M6IGByZmxgDQotICoqcm9vdDEqKiAoY2xlYW4sIGFzc2lnbmVkLCBwcm9vZikNCiAgYGsgOiBOYXRgDQogIGDiiqIgayArIDEgKyAwID0gayArIDFgDQogIFRhY3RpY3M6IGBoYXZlIGloIDo9IG1haW4ga2A7IGBvbWVnYWANCg0KIyMgTGVtbWFzDQotIGBFcXVhdGlvbkFybXMubWFpbmAgKHRoZW9yZW0sIEVxdWF0aW9uQXJtczozKQ0KICBg4oiAIChuIDogTmF0KSwgbiArIDAgPSBuYA0KICBMaWJyYXJ5OiBEZWNpZGFibGUuYnlDb250cmFkaWN0aW9uLCBFcS5zeW1tLCBFcS50cmFucywgSW50LmFkZF9vbmVfbGVfb2ZfbHQsIEludC5uYXRDYXN0X2FkZCwgSW50LnN1Yl9ub25uZWdfb2ZfbGUsIExlYW4uT21lZ2EuQ29uc3RyYWludC5hZGRJbmVxdWFsaXR5X3NhdCwgTGVhbi5PbWVnYS5Db25zdHJhaW50Lm5vdF9zYXQnX29mX2lzSW1wb3NzaWJsZSwgTGVhbi5PbWVnYS5JbnQuYWRkX2NvbmdyLCBMZWFuLk9tZWdhLkludC5vZk5hdF9sdF9vZl9sdCwgTGVhbi5PbWVnYS5JbnQuc3ViX2NvbmdyLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLmFkZF9ldmFsLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLmNvb3JkaW5hdGVfZXZhbF8wLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLnN1Yl9ldmFsLCBMZWFuLk9tZWdhLnRpZHlfc2F0LCBOYXQubHRfb3JfZ3Rfb2ZfbmUsIE9yLmVsaW0sIGxlX29mX2xlX29mX2VxLCBvZl9kZWNpZGVfZXFfdHJ1ZQ0K
+# EquationArms.main
+
+Clean. Closed proof resting on standard axioms at most (Quot.sound, propext).
+
+File: `EquationArms.lean` · Module: `EquationArms` · Lean: `v4.34.1`
+Lemmas: 1 drawn of 1 · Proof blocks: 2 drawn of 2.
+
+## Axioms
+- `Quot.sound` (standard)
+- `propext` (standard)
+
+## Goals
+- **root0** (clean, assigned, proof)
+  `⊢ 0 + 0 = 0`
+  Tactics: `rfl`
+- **root1** (clean, assigned, proof)
+  `k : Nat`
+  `⊢ k + 1 + 0 = k + 1`
+  Tactics: `have ih := main k`; `omega`
+
+## Lemmas
+- `EquationArms.main` (theorem, EquationArms:3)
+  `∀ (n : Nat), n + 0 = n`
+  Library: Decidable.byContradiction, Eq.symm, Eq.trans, Int.add_one_le_of_lt, Int.natCast_add, Int.sub_nonneg_of_le, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.not_sat'_of_isImpossible, Lean.Omega.Int.add_congr, Lean.Omega.Int.ofNat_lt_of_lt, Lean.Omega.Int.sub_congr, Lean.Omega.LinearCombo.add_eval, Lean.Omega.LinearCombo.coordinate_eval_0, Lean.Omega.LinearCombo.sub_eval, Lean.Omega.tidy_sat, Nat.lt_or_gt_of_ne, Or.elim, le_of_le_of_eq, of_decide_eq_true

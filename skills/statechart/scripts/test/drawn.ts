@@ -1,1 +1,20 @@
-Y29uc3Qgc2hvd24gPSAodGV4dDogc3RyaW5nKSA9PiB0ZXh0LnJlcGxhY2UoLyMoXGQrKTsvZywgKF8sIG4pID0+IFN0cmluZy5mcm9tQ29kZVBvaW50KE51bWJlcihuKSkpOw0KDQpleHBvcnQgY29uc3QgZHJhd24gPSAoY2hhcnQ6IHN0cmluZykgPT4gew0KICBjb25zdCBuYW1lcyA9IG5ldyBNYXA8c3RyaW5nLCBzdHJpbmc+KCk7DQogIGZvciAoY29uc3QgbSBvZiBjaGFydC5tYXRjaEFsbCgvXiAqKD86c3RhdGUgIiguKikiIGFzIChzXGQrKSBce3woc1xkKyk6ICguKikpJC9nbSkpDQogICAgbmFtZXMuc2V0KG1bMl0gPz8gbVszXSwgc2hvd24obVsxXSA/PyBtWzRdKSk7DQogIGNvbnN0IGFycm93czogc3RyaW5nW10gPSBbXTsNCiAgY29uc3QgYmxvY2tzOiBzdHJpbmdbXSA9IFtdOw0KICBmb3IgKGNvbnN0IGxpbmUgb2YgY2hhcnQuc3BsaXQoIlxuIikpIHsNCiAgICBjb25zdCBibG9jayA9IGxpbmUubWF0Y2goL14gKnN0YXRlICIuKiIgYXMgKFx3KykgXHskLyk7DQogICAgaWYgKGJsb2NrKSBibG9ja3MucHVzaChibG9ja1sxXSk7DQogICAgaWYgKC9eICpcfSQvLnRlc3QobGluZSkpIGJsb2Nrcy5wb3AoKTsNCiAgICBjb25zdCBtID0gbGluZS5tYXRjaCgvXiAqKHNcZCt8XFtcKlxdKSAtLT4gKHNcZCspKD86OiAoLiopKT8kLyk7DQogICAgY29uc3QgcGFyZW50ID0gbmFtZXMuZ2V0KGJsb2Nrcy5hdCgtMSkgPz8gIiIpOw0KICAgIGlmICghbSB8fCAobVsxXSA9PT0gIlsqXSIgJiYgcGFyZW50ID09PSB1bmRlZmluZWQpKSBjb250aW51ZTsNCiAgICBjb25zdCBmcm9tID0gbVsxXSA9PT0gIlsqXSIgPyBgJHtwYXJlbnR9IHN0YXJ0YCA6IG5hbWVzLmdldChtWzFdKTsNCiAgICBhcnJvd3MucHVzaChgJHtmcm9tfSAtLT4gJHtuYW1lcy5nZXQobVsyXSl9JHttWzNdID09PSB1bmRlZmluZWQgPyAiIiA6IGA6ICR7c2hvd24obVszXSl9YH1gKTsNCiAgfQ0KICByZXR1cm4geyBzdGF0ZXM6IFsuLi5uYW1lcy52YWx1ZXMoKV0sIGFycm93cyB9Ow0KfTsNCg==
+const shown = (text: string) => text.replace(/#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)));
+
+export const drawn = (chart: string) => {
+  const names = new Map<string, string>();
+  for (const m of chart.matchAll(/^ *(?:state "(.*)" as (s\d+) \{|(s\d+): (.*))$/gm))
+    names.set(m[2] ?? m[3], shown(m[1] ?? m[4]));
+  const arrows: string[] = [];
+  const blocks: string[] = [];
+  for (const line of chart.split("\n")) {
+    const block = line.match(/^ *state ".*" as (\w+) \{$/);
+    if (block) blocks.push(block[1]);
+    if (/^ *\}$/.test(line)) blocks.pop();
+    const m = line.match(/^ *(s\d+|\[\*\]) --> (s\d+)(?:: (.*))?$/);
+    const parent = names.get(blocks.at(-1) ?? "");
+    if (!m || (m[1] === "[*]" && parent === undefined)) continue;
+    const from = m[1] === "[*]" ? `${parent} start` : names.get(m[1]);
+    arrows.push(`${from} --> ${names.get(m[2])}${m[3] === undefined ? "" : `: ${shown(m[3])}`}`);
+  }
+  return { states: [...names.values()], arrows };
+};

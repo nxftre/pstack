@@ -1,1 +1,8 @@
-bmFtZXNwYWNlIEVycm9yVGFjdGljDQoNCnRoZW9yZW0gbWFpbiAoYiA6IEJvb2wpIChuIDogTmF0KSA6IG4gKyAxID0gMCA6PSBieQ0KICBjYXNlcyBiIHdpdGgNCiAgfCB0cnVlID0+IHJmbA0KICB8IGZhbHNlID0+IG9tZWdhDQoNCmVuZCBFcnJvclRhY3RpYw0K
+namespace ErrorTactic
+
+theorem main (b : Bool) (n : Nat) : n + 1 = 0 := by
+  cases b with
+  | true => rfl
+  | false => omega
+
+end ErrorTactic

@@ -1,1 +1,20 @@
-LS0tDQp0aXRsZTogIm1haW4gLSBsZW1tYXMiDQotLS0NCmZsb3djaGFydCBURA0KICBzdWJncmFwaCBnMCBbIk11dHVhbCBkZWZpbml0aW9ucyJdDQogICAgbjFbIkV2ZXJ5IGV2ZW4gc3RlcCBpcyByZWZsZXhpdmUuPGJyLz5ldmVuX2dlIl0NCiAgICBuMlsiRXZlcnkgb2RkIHN0ZXAgaXMgcmVmbGV4aXZlLjxici8+b2RkX2dlIl0NCiAgZW5kDQogIG4wKCJDb21iaW5lcyBib3RoIG11dHVhbCB0aGVvcmVtcy48YnIvPm1haW4iKQ0KICBuMCAtLT4gbjENCiAgbjAgLS0+IG4yDQogIHN1YmdyYXBoIGxnIFsiTGVnZW5kIl0NCiAgICBsZzBbIlRoZW9yZW0iXQ0KICAgIGxnMVsiQXJyb3dzIG1lYW4gdXNlcyJdDQogIGVuZA0KICBjbGFzc0RlZiB0YXJnZXQgZmlsbDojZThmMmZmLHN0cm9rZTojMTY4MGYzLHN0cm9rZS13aWR0aDoyLjVweCxjb2xvcjojMGQ0ZWE2DQogIGNsYXNzRGVmIG5vdGUgZmlsbDojZmFmYWZhLHN0cm9rZTojZDRkNGQ4LHN0cm9rZS13aWR0aDoxcHgsY29sb3I6IzUyNTI1Yg0KICBjbGFzcyBuMCB0YXJnZXQNCiAgY2xhc3MgbGcwIHRhcmdldA0KICBjbGFzcyBsZzEgbm90ZQ0K
+---
+title: "main - lemmas"
+---
+flowchart TD
+  subgraph g0 ["Mutual definitions"]
+    n1["Every even step is reflexive.<br/>even_ge"]
+    n2["Every odd step is reflexive.<br/>odd_ge"]
+  end
+  n0("Combines both mutual theorems.<br/>main")
+  n0 --> n1
+  n0 --> n2
+  subgraph lg ["Legend"]
+    lg0["Theorem"]
+    lg1["Arrows mean uses"]
+  end
+  classDef target fill:#e8f2ff,stroke:#1680f3,stroke-width:2.5px,color:#0d4ea6
+  classDef note fill:#fafafa,stroke:#d4d4d8,stroke-width:1px,color:#52525b
+  class n0 target
+  class lg0 target
+  class lg1 note

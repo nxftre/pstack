@@ -1,1 +1,26 @@
-IyBNdXR1YWwubWFpbg0KDQpDbGVhbi4gQ2xvc2VkIHByb29mIHJlc3Rpbmcgb24gc3RhbmRhcmQgYXhpb21zIGF0IG1vc3QgKFF1b3Quc291bmQsIHByb3BleHQpLg0KDQpGaWxlOiBgTXV0dWFsLmxlYW5gIMK3IE1vZHVsZTogYE11dHVhbGAgwrcgTGVhbjogYHY0LjM0LjFgDQpMZW1tYXM6IDMgZHJhd24gb2YgMyDCtyBQcm9vZiBibG9ja3M6IDEgZHJhd24gb2YgMS4NCg0KIyMgQXhpb21zDQotIGBRdW90LnNvdW5kYCAoc3RhbmRhcmQpDQotIGBwcm9wZXh0YCAoc3RhbmRhcmQpDQoNCiMjIEdvYWxzDQotICoqcm9vdCoqIChjbGVhbiwgYXNzaWduZWQsIHByb29mKQ0KICBgbiA6IE5hdGANCiAgYOKKoiBuIOKJpSAwIOKIpyBuIOKJpSAwYA0KICBUYWN0aWNzOiBgZXhhY3Qg4p+oZXZlbl9nZSBuLCBvZGRfZ2UgbuKfqWANCg0KIyMgTGVtbWFzDQotIGBNdXR1YWwubWFpbmAgKHRoZW9yZW0sIE11dHVhbDoyMCkg4oCUIENvbWJpbmVzIGJvdGggbXV0dWFsIHRoZW9yZW1zLg0KICBg4oiAIChuIDogTmF0KSwgbiDiiaUgMCDiiKcgbiDiiaUgMGANCi0gYE11dHVhbC5ldmVuX2dlYCAodGhlb3JlbSwgTXV0dWFsOjUpIOKAlCBFdmVyeSBldmVuIHN0ZXAgaXMgcmVmbGV4aXZlLg0KICBg4oiAIChuIDogTmF0KSwgbiDiiaUgMGANCiAgTGlicmFyeTogRGVjaWRhYmxlLmJ5Q29udHJhZGljdGlvbiwgRXEuc3ltbSwgRXEudHJhbnMsIEludC5hZGRfb25lX2xlX29mX2x0LCBJbnQubmF0Q2FzdF9hZGQsIEludC5zdWJfbm9ubmVnX29mX2xlLCBMZWFuLk9tZWdhLkNvbnN0cmFpbnQuYWRkSW5lcXVhbGl0eV9zYXQsIExlYW4uT21lZ2EuQ29uc3RyYWludC5jb21iaW5lX3NhdCcsIExlYW4uT21lZ2EuQ29uc3RyYWludC5ub3Rfc2F0J19vZl9pc0ltcG9zc2libGUsIExlYW4uT21lZ2EuSW50LmFkZF9jb25nciwgTGVhbi5PbWVnYS5JbnQub2ZOYXRfbGVfb2ZfbGUsIExlYW4uT21lZ2EuSW50Lm9mTmF0X2x0X29mX2x0LCBMZWFuLk9tZWdhLkludC5zdWJfY29uZ3IsIExlYW4uT21lZ2EuTGluZWFyQ29tYm8uYWRkX2V2YWwsIExlYW4uT21lZ2EuTGluZWFyQ29tYm8uY29vcmRpbmF0ZV9ldmFsXzAsIExlYW4uT21lZ2EuTGluZWFyQ29tYm8uc3ViX2V2YWwsIExlYW4uT21lZ2EudGlkeV9zYXQsIE5hdC5sdF9vZl9ub3RfbGUsIGxlX29mX2xlX29mX2VxLCBvZl9kZWNpZGVfZXFfdHJ1ZQ0KLSBgTXV0dWFsLm9kZF9nZWAgKHRoZW9yZW0sIE11dHVhbDoxMikg4oCUIEV2ZXJ5IG9kZCBzdGVwIGlzIHJlZmxleGl2ZS4NCiAgYOKIgCAobiA6IE5hdCksIG4g4omlIDBgDQogIExpYnJhcnk6IERlY2lkYWJsZS5ieUNvbnRyYWRpY3Rpb24sIEVxLnN5bW0sIEVxLnRyYW5zLCBJbnQuYWRkX29uZV9sZV9vZl9sdCwgSW50Lm5hdENhc3RfYWRkLCBJbnQuc3ViX25vbm5lZ19vZl9sZSwgTGVhbi5PbWVnYS5Db25zdHJhaW50LmFkZEluZXF1YWxpdHlfc2F0LCBMZWFuLk9tZWdhLkNvbnN0cmFpbnQuY29tYmluZV9zYXQnLCBMZWFuLk9tZWdhLkNvbnN0cmFpbnQubm90X3NhdCdfb2ZfaXNJbXBvc3NpYmxlLCBMZWFuLk9tZWdhLkludC5hZGRfY29uZ3IsIExlYW4uT21lZ2EuSW50Lm9mTmF0X2xlX29mX2xlLCBMZWFuLk9tZWdhLkludC5vZk5hdF9sdF9vZl9sdCwgTGVhbi5PbWVnYS5JbnQuc3ViX2NvbmdyLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLmFkZF9ldmFsLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLmNvb3JkaW5hdGVfZXZhbF8wLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLnN1Yl9ldmFsLCBMZWFuLk9tZWdhLnRpZHlfc2F0LCBOYXQubHRfb2Zfbm90X2xlLCBsZV9vZl9sZV9vZl9lcSwgb2ZfZGVjaWRlX2VxX3RydWUNCg==
+# Mutual.main
+
+Clean. Closed proof resting on standard axioms at most (Quot.sound, propext).
+
+File: `Mutual.lean` · Module: `Mutual` · Lean: `v4.34.1`
+Lemmas: 3 drawn of 3 · Proof blocks: 1 drawn of 1.
+
+## Axioms
+- `Quot.sound` (standard)
+- `propext` (standard)
+
+## Goals
+- **root** (clean, assigned, proof)
+  `n : Nat`
+  `⊢ n ≥ 0 ∧ n ≥ 0`
+  Tactics: `exact ⟨even_ge n, odd_ge n⟩`
+
+## Lemmas
+- `Mutual.main` (theorem, Mutual:20) — Combines both mutual theorems.
+  `∀ (n : Nat), n ≥ 0 ∧ n ≥ 0`
+- `Mutual.even_ge` (theorem, Mutual:5) — Every even step is reflexive.
+  `∀ (n : Nat), n ≥ 0`
+  Library: Decidable.byContradiction, Eq.symm, Eq.trans, Int.add_one_le_of_lt, Int.natCast_add, Int.sub_nonneg_of_le, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat', Lean.Omega.Constraint.not_sat'_of_isImpossible, Lean.Omega.Int.add_congr, Lean.Omega.Int.ofNat_le_of_le, Lean.Omega.Int.ofNat_lt_of_lt, Lean.Omega.Int.sub_congr, Lean.Omega.LinearCombo.add_eval, Lean.Omega.LinearCombo.coordinate_eval_0, Lean.Omega.LinearCombo.sub_eval, Lean.Omega.tidy_sat, Nat.lt_of_not_le, le_of_le_of_eq, of_decide_eq_true
+- `Mutual.odd_ge` (theorem, Mutual:12) — Every odd step is reflexive.
+  `∀ (n : Nat), n ≥ 0`
+  Library: Decidable.byContradiction, Eq.symm, Eq.trans, Int.add_one_le_of_lt, Int.natCast_add, Int.sub_nonneg_of_le, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat', Lean.Omega.Constraint.not_sat'_of_isImpossible, Lean.Omega.Int.add_congr, Lean.Omega.Int.ofNat_le_of_le, Lean.Omega.Int.ofNat_lt_of_lt, Lean.Omega.Int.sub_congr, Lean.Omega.LinearCombo.add_eval, Lean.Omega.LinearCombo.coordinate_eval_0, Lean.Omega.LinearCombo.sub_eval, Lean.Omega.tidy_sat, Nat.lt_of_not_le, le_of_le_of_eq, of_decide_eq_true

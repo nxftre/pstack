@@ -1,1 +1,93 @@
-aW1wb3J0IHsgcGFyc2VQck51bWJlciB9IGZyb20gIi4vdHlwZXMudHMiOw0KaW1wb3J0IHR5cGUgew0KICBDaUNsZWFuLA0KICBHaXRIdWJNZXJnZUFsbG93ZWQsDQogIFByQ29udGV4dCwNCiAgUmVhZHlQciwNCiAgVGVybWluYWxWZXJkaWN0LA0KfSBmcm9tICIuL3R5cGVzLnRzIjsNCg0KdHlwZSBSZWFkeVZlcmRpY3QgPSBFeHRyYWN0PFRlcm1pbmFsVmVyZGljdCwgeyByZWFkb25seSBraW5kOiAiUkVBRFkiIH0+Ow0KDQpjb25zdCBjb250ZXh0ID0gew0KICBvd25lcjogIm9jdG9jYXQiLA0KICByZXBvOiAiaGVsbG8td29ybGQiLA0KICBudW1iZXI6IHBhcnNlUHJOdW1iZXIoMTIzKSwNCn0gc2F0aXNmaWVzIFByQ29udGV4dDsNCmNvbnN0IGNsZWFuQ2kgPSB7DQogIGtpbmQ6ICJjaS1jbGVhbiIsDQogIHNvdXJjZTogImdoLXByLWNoZWNrcyIsDQogIGFsbDogWw0KICAgIHsNCiAgICAgIGtpbmQ6ICJwYXNzZWQiLA0KICAgICAgbmFtZTogImNpIiwNCiAgICAgIHJlcG9ydGVkU3RhdGU6ICJTVUNDRVNTIiwNCiAgICAgIGRlc2NyaXB0aW9uOiAiIiwNCiAgICAgIGxpbms6ICIiLA0KICAgICAgd29ya2Zsb3c6ICIiLA0KICAgIH0sDQogIF0sDQogIGZhaWxlZDogW10sDQogIHBlbmRpbmc6IFtdLA0KICBoYWRQcmV2aW91c1Bhc3NpbmdDaTogZmFsc2UsDQogIGdpdGh1Yjogew0KICAgIGtpbmQ6ICJhbGxvd2VkIiwNCiAgICBiYXNpczogIm1lcmdlLXN0YXRlIiwNCiAgICBtZXJnZVN0YXRlU3RhdHVzOiAiQ0xFQU4iLA0KICAgIGhlYWRSb2xsdXBTdGF0ZTogIlNVQ0NFU1MiLA0KICB9LA0KfSBzYXRpc2ZpZXMgQ2lDbGVhbjsNCmNvbnN0IHJlYWR5UHIgPSB7DQogIGtpbmQ6ICJyZWFkeS1wciIsDQogIGNvbnRleHQsDQogIHByb29mOiB7DQogICAgbWVyZ2VhYmlsaXR5OiAiY2xlYXIiLA0KICAgIHRocmVhZHM6IFtdLA0KICAgIGNpOiBjbGVhbkNpLA0KICAgIGdhdGU6IHsNCiAgICAgIHN0YXRlOiAiT1BFTiIsDQogICAgICByZXZpZXdEZWNpc2lvbjogIkFQUFJPVkVEIiwNCiAgICAgIGRyYWZ0OiAibm90LWRyYWZ0IiwNCiAgICB9LA0KICB9LA0KfSBzYXRpc2ZpZXMgUmVhZHlQcjsNCmNvbnN0IHJlYWR5ID0gew0KICBzY2hlbWFWZXJzaW9uOiAxLA0KICBzZXF1ZW5jZTogMSwNCiAgb2JzZXJ2ZWRBdDogIjIwMjYtMDctMjZUMDA6MDA6MDAuMDAwWiIsDQogIG1vZGU6ICJzaW5nbGUiLA0KICBraW5kOiAiUkVBRFkiLA0KICB0ZXJtaW5hbDogdHJ1ZSwNCiAgZXhpdENvZGU6IDAsDQogIHNjb3BlOiB7IGtpbmQ6ICJzaW5nbGUiLCBwcjogcmVhZHlQciB9LA0KfSBzYXRpc2ZpZXMgUmVhZHlWZXJkaWN0Ow0KDQp2b2lkIHJlYWR5Ow0KDQovLyBQUiAxNzk5MjkncyBzaGFwZS4gRWFjaCBhc3NlcnRpb24gYmVsb3cgc3RheXMgYSBzaW5nbGUgc2hvcnQgc3RhdGVtZW50IHNvIGENCi8vIHJlZm9ybWF0IGNhbm5vdCBkcmlmdCB0aGUgZGlyZWN0aXZlIGF3YXkgZnJvbSB0aGUgbGluZSB0aGF0IGFjdHVhbGx5IGVycm9ycy4NCmNvbnN0IHJlZnVzZWQgPSB7DQogIGtpbmQ6ICJhbGxvd2VkIiwNCiAgYmFzaXM6ICJyb2xsdXAiLA0KICBtZXJnZVN0YXRlU3RhdHVzOiAiQkxPQ0tFRCIsDQogIGhlYWRSb2xsdXBTdGF0ZTogIkZBSUxVUkUiLA0KfSBhcyBjb25zdDsNCg0KLy8gQHRzLWV4cGVjdC1lcnJvciBCTE9DS0VEIHdpdGggYSBmYWlsaW5nIHJvbGx1cCBpcyBhIHJlZnVzYWwsIG5vdCBhbiBhbGxvd2FuY2UuDQpjb25zdCByZWZ1c2FsSXNOb3RBbGxvd2VkOiBHaXRIdWJNZXJnZUFsbG93ZWQgPSByZWZ1c2VkOw0KDQovLyBAdHMtZXhwZWN0LWVycm9yIENJIGNhbm5vdCBiZSBjbGVhbiB3aGlsZSBHaXRIdWIgcmVmdXNlcyB0aGUgbWVyZ2UuDQpjb25zdCByZWZ1c2FsSXNOb3RDbGVhbjogQ2lDbGVhbiA9IHsgLi4uY2xlYW5DaSwgZ2l0aHViOiByZWZ1c2VkIH07DQoNCi8vIEB0cy1leHBlY3QtZXJyb3IgUkVBRFkgY2Fubm90IGNhcnJ5IHRoZSBmYWlsaW5nLWNoZWNrcyBleGl0IGNvZGUuDQpjb25zdCByZWFkeVdpdGhCbG9ja2VyRXhpdDogUmVhZHlWZXJkaWN0ID0geyAuLi5yZWFkeSwgZXhpdENvZGU6IDQgfTsNCg0KY29uc3QgdW5wcm92ZW5QciA9IHsga2luZDogInJlYWR5LXByIiwgY29udGV4dCB9IGFzIGNvbnN0Ow0KDQovLyBAdHMtZXhwZWN0LWVycm9yIEFuIG9wZW4gUkVBRFkgcm93IG11c3QgY2FycnkgcG9zaXRpdmUgcmVhZGluZXNzIHByb29mLg0KY29uc3QgcmVhZHlXaXRob3V0UHJvb2Y6IFJlYWR5UHIgPSB1bnByb3ZlblByOw0KDQp2b2lkIHJlZnVzYWxJc05vdEFsbG93ZWQ7DQp2b2lkIHJlZnVzYWxJc05vdENsZWFuOw0Kdm9pZCByZWFkeVdpdGhCbG9ja2VyRXhpdDsNCnZvaWQgcmVhZHlXaXRob3V0UHJvb2Y7DQo=
+import { parsePrNumber } from "./types.ts";
+import type {
+  CiClean,
+  GitHubMergeAllowed,
+  PrContext,
+  ReadyPr,
+  TerminalVerdict,
+} from "./types.ts";
+
+type ReadyVerdict = Extract<TerminalVerdict, { readonly kind: "READY" }>;
+
+const context = {
+  owner: "octocat",
+  repo: "hello-world",
+  number: parsePrNumber(123),
+} satisfies PrContext;
+const cleanCi = {
+  kind: "ci-clean",
+  source: "gh-pr-checks",
+  all: [
+    {
+      kind: "passed",
+      name: "ci",
+      reportedState: "SUCCESS",
+      description: "",
+      link: "",
+      workflow: "",
+    },
+  ],
+  failed: [],
+  pending: [],
+  hadPreviousPassingCi: false,
+  github: {
+    kind: "allowed",
+    basis: "merge-state",
+    mergeStateStatus: "CLEAN",
+    headRollupState: "SUCCESS",
+  },
+} satisfies CiClean;
+const readyPr = {
+  kind: "ready-pr",
+  context,
+  proof: {
+    mergeability: "clear",
+    threads: [],
+    ci: cleanCi,
+    gate: {
+      state: "OPEN",
+      reviewDecision: "APPROVED",
+      draft: "not-draft",
+    },
+  },
+} satisfies ReadyPr;
+const ready = {
+  schemaVersion: 1,
+  sequence: 1,
+  observedAt: "2026-07-26T00:00:00.000Z",
+  mode: "single",
+  kind: "READY",
+  terminal: true,
+  exitCode: 0,
+  scope: { kind: "single", pr: readyPr },
+} satisfies ReadyVerdict;
+
+void ready;
+
+// PR 179929's shape. Each assertion below stays a single short statement so a
+// reformat cannot drift the directive away from the line that actually errors.
+const refused = {
+  kind: "allowed",
+  basis: "rollup",
+  mergeStateStatus: "BLOCKED",
+  headRollupState: "FAILURE",
+} as const;
+
+// @ts-expect-error BLOCKED with a failing rollup is a refusal, not an allowance.
+const refusalIsNotAllowed: GitHubMergeAllowed = refused;
+
+// @ts-expect-error CI cannot be clean while GitHub refuses the merge.
+const refusalIsNotClean: CiClean = { ...cleanCi, github: refused };
+
+// @ts-expect-error READY cannot carry the failing-checks exit code.
+const readyWithBlockerExit: ReadyVerdict = { ...ready, exitCode: 4 };
+
+const unprovenPr = { kind: "ready-pr", context } as const;
+
+// @ts-expect-error An open READY row must carry positive readiness proof.
+const readyWithoutProof: ReadyPr = unprovenPr;
+
+void refusalIsNotAllowed;
+void refusalIsNotClean;
+void readyWithBlockerExit;
+void readyWithoutProof;

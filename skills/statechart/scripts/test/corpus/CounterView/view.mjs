@@ -1,1 +1,1 @@
-ZXhwb3J0IGNvbnN0IHN0YXRlID0gKHsgeCB9KSA9PiAoeCAlIDIgPT09IDEgPyAib2RkIiA6IFN0cmluZyh4KSk7DQo=
+export const state = ({ x }) => (x % 2 === 1 ? "odd" : String(x));

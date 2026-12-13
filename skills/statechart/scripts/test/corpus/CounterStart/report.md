@@ -1,1 +1,11 @@
-IyBDb3VudGVyU3RhcnQNCg0KVExDIHJlYWNoZWQgMyBzdGF0ZXMgYW5kIDIgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyA0IHN0YXRlcyBhbmQgMiBhcnJvd3MuDQoxIHN0YXRlIG91dHNpZGUgdGhlIGNvbnN0cmFpbnRzIGVuZHMgYSBydWxlJ3MgcGF0aCwgYW5kIHRoZSBjaGFydCBpbmNsdWRlcyBpdC4gVExDIGNoZWNrcyB0aGUgcnVsZXMgaW4gYSBzdGF0ZSBvdXRzaWRlIHRoZSBjb25zdHJhaW50cywgYnV0IGl0IGRvZXMgbm90IGV4cGxvcmUgcGFzdCBpdC4NCg0KIyMgVHlwZU9LIGJyZWFrcw0KVGhlIHNob3J0ZXN0IHBhdGggaGFzIDAgc3RlcHM6DQowLiA3DQoNCiMjIFJ1bGVzIHRoYXQgaG9sZA0KTm9EZWFkbG9jaw0K
+# CounterStart
+
+TLC reached 3 states and 2 steps. The chart draws 4 states and 2 arrows.
+1 state outside the constraints ends a rule's path, and the chart includes it. TLC checks the rules in a state outside the constraints, but it does not explore past it.
+
+## TypeOK breaks
+The shortest path has 0 steps:
+0. 7
+
+## Rules that hold
+NoDeadlock

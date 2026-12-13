@@ -1,1 +1,14 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtZXhwbGFpbi10aGUtbnVtYmVyDQpkZXNjcmlwdGlvbjogIkFwcGx5IGJlZm9yZSB5b3UgbWVhc3VyZSwgYW5kIGJlZm9yZSB5b3UgdHJ1c3QsIHJlcG9ydCwgb3IgYWN0IG9uIGEgbnVtYmVyIHlvdSBtZWFzdXJlZDogYSBzcGVlZHVwLCBhIHJlZ3Jlc3Npb24sIGEgdGhyb3VnaHB1dCwgYSBsYXRlbmN5LCBvciBhbiBldmFsIHJlc3VsdC4gRmluZCB3aGF0IGxpbWl0cyBpdCwgYW5kIHJ1bGUgb3V0IHRoYXQgaXQgbWVhc3VyZWQgc29tZXRoaW5nIG90aGVyIHRoYW4gdGhlIHdvcmsgeW91IHRoaW5rLiINCmRpc2FibGUtbW9kZWwtaW52b2NhdGlvbjogdHJ1ZQ0KLS0tDQoNCiMgRXhwbGFpbiB0aGUgTnVtYmVyDQoNCi0gKipXcml0ZSB0aGUgZGVjaXNpb24gYmVmb3JlIHlvdSBydW4uKiogTmFtZSB0aGUgcmVzdWx0IHRoYXQgd291bGQgY2hhbmdlIGl0LCBhbmQgdGhlIG5vaXNlIGZsb29yLiBTdG9wIHdoZW4gdGhlIHJ1bi10by1ydW4gc3ByZWFkIGlzIGxhcmdlciB0aGFuIHRoZSBlZmZlY3QuDQotICoqQXNrICJ3aHkgbm90IGRvdWJsZT8iKiogTmFtZSB0aGUgcmVzb3VyY2Ugb3IgY29kZSBwYXRoIHRoYXQgYm91bmRzIHRoZSByZXN1bHQsIGZyb20gYSBwcm9maWxlIG9yIGNvdW50ZXJzIHRha2VuIGR1cmluZyBhIHJ1bi4gQSBndWVzcyBmcm9tIHJlYWRpbmcgdGhlIGNvZGUgaXMgbm90IGEgbGltaXRlci4NCi0gKipMaXN0IHdoYXQgZWxzZSB0aGUgbnVtYmVyIGNvdWxkIGJlIG1lYXN1cmluZyoqIChlcnJvcnMsIHNraXBwZWQgb3IgY2FjaGVkIHdvcmssIGNvZGUgdGhhdCBuZXZlciByYW4sIGFuIHVudHVuZWQgc2lkZSwgbm9pc2UsIGEgcGllY2UgdG9vIHNtYWxsIHRvIG1hdHRlcikgYW5kIHJ1bGUgb3V0IGVhY2ggb25lIHdpdGggZXZpZGVuY2UuDQotICoqS2VlcCB0aGUgcnVuIGNvdW50LCB0aGUgc3ByZWFkLCBhbmQgdGhlIGxpbWl0ZXIgd2l0aCB0aGUgbnVtYmVyLioqDQoNCkZvciBhIHBlcmZvcm1hbmNlIG51bWJlciwgcnVuIHRoZSBbYmVuY2htYXJrLWNoZWNrbGlzdF0oLi4vYmVuY2htYXJrLWNoZWNrbGlzdC9TS0lMTC5tZCkgc2tpbGwuIEZvciBhbiBldmFsIHJlc3VsdCwgYXNrIHdoZXRoZXIgZXZlcnkgcnVuIGRpZCB0aGUgdGFzaywgd2hldGhlciB0aGUgZ2FwIGhvbGRzIGFjcm9zcyB0cmlhbHMgYW5kIG1vZGVscywgYW5kIHdoZXRoZXIgdGhlIHNjZW5hcmlvIG1hdHRlcnMuDQo=
+---
+name: principle-explain-the-number
+description: "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think."
+disable-model-invocation: true
+---
+
+# Explain the Number
+
+- **Write the decision before you run.** Name the result that would change it, and the noise floor. Stop when the run-to-run spread is larger than the effect.
+- **Ask "why not double?"** Name the resource or code path that bounds the result, from a profile or counters taken during a run. A guess from reading the code is not a limiter.
+- **List what else the number could be measuring** (errors, skipped or cached work, code that never ran, an untuned side, noise, a piece too small to matter) and rule out each one with evidence.
+- **Keep the run count, the spread, and the limiter with the number.**
+
+For a performance number, run the [benchmark-checklist](../benchmark-checklist/SKILL.md) skill. For an eval result, ask whether every run did the task, whether the gap holds across trials and models, and whether the scenario matters.

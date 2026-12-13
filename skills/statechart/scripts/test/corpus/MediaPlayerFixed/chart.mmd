@@ -1,1 +1,31 @@
-c3RhdGVEaWFncmFtLXYyDQogIGRpcmVjdGlvbiBMUg0KICBzdGF0ZSAiQXQgdGhlIHNhbWUgdGltZSIgYXMgYWxsIHsNCiAgICBzdGF0ZSAiUGxheWJhY2siIGFzIHIwIHsNCiAgICAgIHMwOiBTdG9wcGVkDQogICAgICBzMTogQnVmZmVyaW5nDQogICAgICBzMjogUGxheWluZw0KICAgICAgczM6IFBhdXNlZA0KICAgICAgWypdIC0tPiBzMA0KICAgICAgczAgLS0+IHMxOiB5b3UgcHJlc3MgcGxheQ0KICAgICAgczEgLS0+IHMwOiB5b3UgcHJlc3Mgc3RvcA0KICAgICAgczEgLS0+IHMyOiBlbm91Z2ggZGF0YSBhcnJpdmVzDQogICAgICBzMiAtLT4gczA6IHRoZSB0cmFjayBlbmRzIG9yIHlvdSBwcmVzcyBzdG9wDQogICAgICBzMiAtLT4gczE6IHRoZSBuZXR3b3JrIHNsb3dzDQogICAgICBzMiAtLT4gczM6IGEgY2FsbCBjb21lcyBpbiBvciB5b3UgcHJlc3MgcGF1c2UNCiAgICAgIHMzIC0tPiBzMDogeW91IHByZXNzIHN0b3ANCiAgICAgIHMzIC0tPiBzMjogeW91IHByZXNzIHBsYXkNCiAgICB9DQogICAgLS0NCiAgICBzdGF0ZSAiVm9sdW1lIiBhcyByMSB7DQogICAgICBzNDogTm9ybWFsIHZvbHVtZQ0KICAgICAgczU6IE11dGVkDQogICAgICBzNjogTG91ZA0KICAgICAgWypdIC0tPiBzNA0KICAgICAgczQgLS0+IHM1OiBhIGNhbGwgY29tZXMgaW4gb3IgeW91IHByZXNzIG11dGUNCiAgICAgIHM1IC0tPiBzNDogdGhlIGNhbGwgZW5kcyBvciB5b3UgcHJlc3MgbXV0ZQ0KICAgICAgczQgLS0+IHM2OiB5b3UgdHVybiBpdCB1cCBbdW5sZXNzIFN0b3BwZWRdDQogICAgICBzNiAtLT4gczQ6IHlvdSBwcmVzcyBzdG9wIG9yIHRoZSB0cmFjayBlbmRzIG9yIHlvdSB0dXJuIGl0IGRvd24NCiAgICAgIHM2IC0tPiBzNTogYSBjYWxsIGNvbWVzIGluIG9yIHlvdSBwcmVzcyBtdXRlDQogICAgfQ0KICB9DQo=
+stateDiagram-v2
+  direction LR
+  state "At the same time" as all {
+    state "Playback" as r0 {
+      s0: Stopped
+      s1: Buffering
+      s2: Playing
+      s3: Paused
+      [*] --> s0
+      s0 --> s1: you press play
+      s1 --> s0: you press stop
+      s1 --> s2: enough data arrives
+      s2 --> s0: the track ends or you press stop
+      s2 --> s1: the network slows
+      s2 --> s3: a call comes in or you press pause
+      s3 --> s0: you press stop
+      s3 --> s2: you press play
+    }
+    --
+    state "Volume" as r1 {
+      s4: Normal volume
+      s5: Muted
+      s6: Loud
+      [*] --> s4
+      s4 --> s5: a call comes in or you press mute
+      s5 --> s4: the call ends or you press mute
+      s4 --> s6: you turn it up [unless Stopped]
+      s6 --> s4: you press stop or the track ends or you turn it down
+      s6 --> s5: a call comes in or you press mute
+    }
+  }

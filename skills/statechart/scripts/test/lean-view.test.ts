@@ -1,1 +1,509 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHsgdGVzdCB9IGZyb20gIm5vZGU6dGVzdCI7DQppbXBvcnQgeyBpbnNwZWN0IH0gZnJvbSAibm9kZTp1dGlsIjsNCmltcG9ydCB7IGNoZWNrTGVhblZpZXcgfSBmcm9tICIuLi9sZWFuL2Zyb250ZW5kcy92aWV3LnRzIjsNCmltcG9ydCB7DQogIGNsaXBMaW5lLA0KICB0eXBlIERlY2wsDQogIHR5cGUgRmFjdHMsDQogIEZPUk1BVF9WRVJTSU9OLA0KICBodW1hbkNhc2VUYWcsDQogIHN0cmlwQ2FzZVByZWZpeCwNCiAgc3VtbWFyaXplRG9jLA0KICBTVVBQT1JURURfTEVBTiwNCn0gZnJvbSAiLi4vbGVhbi9pci50cyI7DQppbXBvcnQgeyBjb21waWxlTGVhbiB9IGZyb20gIi4uL2xlYW4vcGlwZWxpbmUudHMiOw0KDQpjb25zdCBtYWtlRGVjbCA9IChuYW1lOiBzdHJpbmcsIG92ZXJyaWRlczogUGFydGlhbDxEZWNsPiA9IHt9KTogRGVjbCA9PiAoew0KICBuYW1lLA0KICB1c2VyTmFtZTogbmFtZSwNCiAga2luZDogInRoZW9yZW0iLA0KICB2aXNpYmxlOiB0cnVlLA0KICBpc1VzZXJEZWY6IGZhbHNlLA0KICBtb2R1bGU6ICJQa2cuTW9kIiwNCiAgbGluZTogMSwNCiAgZG9jOiB1bmRlZmluZWQsDQogIHN0YXRlbWVudDogIlRydWUiLA0KICBncm91cDogW25hbWVdLA0KICB1c2VzOiBbXSwNCiAgc29ycmllczogW10sDQogIC4uLm92ZXJyaWRlcywNCn0pOw0KDQpjb25zdCByaWNoRmFjdHMgPSAoKTogRmFjdHMgPT4gKHsNCiAgZm9ybWF0OiBGT1JNQVRfVkVSU0lPTiwNCiAgbGVhbjogU1VQUE9SVEVEX0xFQU4sDQogIGZpbGU6ICJQa2cvTW9kLmxlYW4iLA0KICBtb2R1bGU6ICJQa2cuTW9kIiwNCiAgcGFja2FnZTogInBrZyIsDQogIHRhcmdldDogIlBrZy5tYWluIiwNCiAgdGFyZ2V0U3BhbjogeyBsaW5lOiAxLCBjb2x1bW46IDAsIGVuZExpbmU6IDIwLCBlbmRDb2x1bW46IDEgfSwNCiAgYXhpb21zOiBbInByb3BleHQiXSwNCiAgZGVjbHM6IFsNCiAgICBtYWtlRGVjbCgiUGtnLm1haW4iLCB7DQogICAgICBkb2M6ICJSZXVzZSBzdGF5cyBzb3VuZCBhZnRlciBhIGJhc2UgYWR2YW5jZS4gRXh0cmEgZGV0YWlsIG9taXR0ZWQuIiwNCiAgICAgIHVzZXM6IFsiUGtnLnBsdW1iaW5nIiwgIlBrZy5sZWFmIl0sDQogICAgfSksDQogICAgbWFrZURlY2woIlBrZy5wbHVtYmluZyIsIHsNCiAgICAgIGRvYzogIkxvdy1sZXZlbCBwbHVtYmluZyBoZWxwZXIuIiwNCiAgICAgIHVzZXM6IFsiUGtnLmxlYWYiLCAicHJvcGV4dCJdLA0KICAgIH0pLA0KICAgIG1ha2VEZWNsKCJQa2cubGVhZiIsIHsNCiAgICAgIGRvYzogIkFuY2VzdHJ5IGlzIGFudGlzeW1tZXRyaWM6IHR3byBjb21taXRzIHRoYXQgcmVhY2ggZWFjaCBvdGhlciBhcmUgb25lLiIsDQogICAgICBtb2R1bGU6ICJQa2cuQW5jZXN0cnkiLA0KICAgIH0pLA0KICBdLA0KICBvdXRzaWRlOiBbeyBuYW1lOiAicHJvcGV4dCIsIGtpbmQ6ICJheGlvbSIsIGhvbWU6ICJJbml0LkNvcmUiLCBheGlvbXM6IFsicHJvcGV4dCJdIH1dLA0KICBzY3JpcHQ6IHsNCiAgICBib2R5VGV4dDogImJ5IGludHJvIGE7IGNvbnN0cnVjdG9yIC4uLiIsDQogICAgcm9vdHM6IFt7IGdvYWw6IDAsIHdoZXJlOiAiYm9keSIgfV0sDQogICAgZ29hbHM6IFsNCiAgICAgIHsNCiAgICAgICAgaWQ6IDAsDQogICAgICAgIHRhZzogdW5kZWZpbmVkLA0KICAgICAgICBoeXBzOiBbMCwgMSwgMl0sDQogICAgICAgIHRhcmdldDogIuKIgCBhLCBDb21tb24gYSDihpQgQW5jIGEiLA0KICAgICAgICBmaW5hbDogImFzc2lnbmVkIiwNCiAgICAgICAgY2xvc2VkQnk6ICJwcm9vZiIsDQogICAgICB9LA0KICAgICAgew0KICAgICAgICBpZDogMSwNCiAgICAgICAgdGFnOiAibXAiLA0KICAgICAgICBoeXBzOiBbMCwgMSwgMl0sDQogICAgICAgIHRhcmdldDogIkNvbW1vbiBhIOKGkiBBbmMgYSIsDQogICAgICAgIGZpbmFsOiAiYXNzaWduZWQiLA0KICAgICAgICBjbG9zZWRCeTogInByb29mIiwNCiAgICAgIH0sDQogICAgICB7DQogICAgICAgIGlkOiAyLA0KICAgICAgICB0YWc6ICJtcC5pbmwiLA0KICAgICAgICBoeXBzOiBbMCwgMSwgMiwgM10sDQogICAgICAgIHRhcmdldDogIkFuYyBhIiwNCiAgICAgICAgZmluYWw6ICJhc3NpZ25lZCIsDQogICAgICAgIGNsb3NlZEJ5OiAicHJvb2YiLA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgaWQ6IDMsDQogICAgICAgIHRhZzogIm1wLmluciIsDQogICAgICAgIGh5cHM6IFswLCAxLCAyLCA0XSwNCiAgICAgICAgdGFyZ2V0OiAiQW5jIGEiLA0KICAgICAgICBmaW5hbDogImFzc2lnbmVkIiwNCiAgICAgICAgY2xvc2VkQnk6ICJwcm9vZiIsDQogICAgICB9LA0KICAgICAgew0KICAgICAgICBpZDogNCwNCiAgICAgICAgdGFnOiAibXByIiwNCiAgICAgICAgaHlwczogWzAsIDEsIDJdLA0KICAgICAgICB0YXJnZXQ6ICJBbmMgYSDihpIgQ29tbW9uIGEiLA0KICAgICAgICBmaW5hbDogImFzc2lnbmVkIiwNCiAgICAgICAgY2xvc2VkQnk6ICJwcm9vZiIsDQogICAgICB9LA0KICAgIF0sDQogICAgaHlwczogWw0KICAgICAgeyBuYW1lOiAiQyIsIHR5cGU6ICJUeXBlIiwgdmFsdWU6IHVuZGVmaW5lZCB9LA0KICAgICAgeyBuYW1lOiAicGFyIiwgdHlwZTogIkMg4oaSIEMg4oaSIFByb3AiLCB2YWx1ZTogdW5kZWZpbmVkIH0sDQogICAgICB7IG5hbWU6ICJ3ZiIsIHR5cGU6ICJBY3ljbGljIHBhciIsIHZhbHVlOiB1bmRlZmluZWQgfSwNCiAgICAgIHsgbmFtZTogImFMaXN0ZWQiLCB0eXBlOiAibGlzdGVkIGEiLCB2YWx1ZTogdW5kZWZpbmVkIH0sDQogICAgICB7IG5hbWU6ICJvblQwIiwgdHlwZTogIkFuYyBwYXIgdDAgYSIsIHZhbHVlOiB1bmRlZmluZWQgfSwNCiAgICBdLA0KICAgIHN0ZXBzOiBbDQogICAgICB7DQogICAgICAgIGlkOiAwLA0KICAgICAgICBraW5kOiAiTGVhbi5QYXJzZXIuVGFjdGljLmNvbnN0cnVjdG9yIiwNCiAgICAgICAgdGV4dDogImNvbnN0cnVjdG9yIiwNCiAgICAgICAgc3BhbjogeyBsaW5lOiAyLCBjb2x1bW46IDIsIGVuZExpbmU6IDIsIGVuZENvbHVtbjogMTMgfSwNCiAgICAgICAgbmFtZXM6IFtdLA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgaWQ6IDEsDQogICAgICAgIGtpbmQ6ICJMZWFuLlBhcnNlci5UYWN0aWMuY2FzZXMiLA0KICAgICAgICB0ZXh0OiAiY2FzZXMgaCIsDQogICAgICAgIHNwYW46IHsgbGluZTogMywgY29sdW1uOiAyLCBlbmRMaW5lOiAzLCBlbmRDb2x1bW46IDkgfSwNCiAgICAgICAgbmFtZXM6IFtdLA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgaWQ6IDIsDQogICAgICAgIGtpbmQ6ICJMZWFuLlBhcnNlci5UYWN0aWMuZXhhY3QiLA0KICAgICAgICB0ZXh0OiAiZXhhY3QgbGVhZl9sZWZ0IiwNCiAgICAgICAgc3BhbjogeyBsaW5lOiA0LCBjb2x1bW46IDQsIGVuZExpbmU6IDQsIGVuZENvbHVtbjogMTkgfSwNCiAgICAgICAgbmFtZXM6IFsiUGtnLmxlYWYiXSwNCiAgICAgIH0sDQogICAgICB7DQogICAgICAgIGlkOiAzLA0KICAgICAgICBraW5kOiAiTGVhbi5QYXJzZXIuVGFjdGljLmV4YWN0IiwNCiAgICAgICAgdGV4dDogImV4YWN0IGxlYWZfcmlnaHQiLA0KICAgICAgICBzcGFuOiB7IGxpbmU6IDUsIGNvbHVtbjogNCwgZW5kTGluZTogNSwgZW5kQ29sdW1uOiAyMCB9LA0KICAgICAgICBuYW1lczogW10sDQogICAgICB9LA0KICAgICAgew0KICAgICAgICBpZDogNCwNCiAgICAgICAga2luZDogIkxlYW4uUGFyc2VyLlRhY3RpYy5leGFjdCIsDQogICAgICAgIHRleHQ6ICJleGFjdCByZXZlcnNlX29rIiwNCiAgICAgICAgc3BhbjogeyBsaW5lOiA2LCBjb2x1bW46IDIsIGVuZExpbmU6IDYsIGVuZENvbHVtbjogMTggfSwNCiAgICAgICAgbmFtZXM6IFsiUGtnLnBsdW1iaW5nIl0sDQogICAgICB9LA0KICAgIF0sDQogICAgZXZlbnRzOiBbDQogICAgICB7DQogICAgICAgIHN0ZXA6IDAsDQogICAgICAgIGJlZm9yZTogWzBdLA0KICAgICAgICBhZnRlcjogWzEsIDRdLA0KICAgICAgICBhc3NpZ25lZDogWzBdLA0KICAgICAgICBkZWNsYXJlZDogWzEsIDRdLA0KICAgICAgICByZWFjaDogW1swLCBbMSwgNF1dXSwNCiAgICAgICAgY2hpbGRyZW46IFtdLA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgc3RlcDogMSwNCiAgICAgICAgYmVmb3JlOiBbMV0sDQogICAgICAgIGFmdGVyOiBbMiwgM10sDQogICAgICAgIGFzc2lnbmVkOiBbMV0sDQogICAgICAgIGRlY2xhcmVkOiBbMiwgM10sDQogICAgICAgIHJlYWNoOiBbWzEsIFsyLCAzXV1dLA0KICAgICAgICBjaGlsZHJlbjogW10sDQogICAgICB9LA0KICAgICAgew0KICAgICAgICBzdGVwOiAyLA0KICAgICAgICBiZWZvcmU6IFsyXSwNCiAgICAgICAgYWZ0ZXI6IFtdLA0KICAgICAgICBhc3NpZ25lZDogWzJdLA0KICAgICAgICBkZWNsYXJlZDogW10sDQogICAgICAgIHJlYWNoOiBbWzIsIFtdXV0sDQogICAgICAgIGNoaWxkcmVuOiBbXSwNCiAgICAgIH0sDQogICAgICB7DQogICAgICAgIHN0ZXA6IDMsDQogICAgICAgIGJlZm9yZTogWzNdLA0KICAgICAgICBhZnRlcjogW10sDQogICAgICAgIGFzc2lnbmVkOiBbM10sDQogICAgICAgIGRlY2xhcmVkOiBbXSwNCiAgICAgICAgcmVhY2g6IFtbMywgW11dXSwNCiAgICAgICAgY2hpbGRyZW46IFtdLA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgc3RlcDogNCwNCiAgICAgICAgYmVmb3JlOiBbNF0sDQogICAgICAgIGFmdGVyOiBbXSwNCiAgICAgICAgYXNzaWduZWQ6IFs0XSwNCiAgICAgICAgZGVjbGFyZWQ6IFtdLA0KICAgICAgICByZWFjaDogW1s0LCBbXV1dLA0KICAgICAgICBjaGlsZHJlbjogW10sDQogICAgICB9LA0KICAgIF0sDQogIH0sDQogIG1lc3NhZ2VzOiBbXSwNCn0pOw0KDQp0ZXN0KCJjbGlwTGluZSBhbmQgc3VtbWFyaXplRG9jIHRydW5jYXRlIG9uIHdvcmQgb3IgY2xhdXNlIGJvdW5kYXJpZXMgd2l0aG91dCBtaWQtd29yZCBjdXRzIiwgKCkgPT4gew0KICBjb25zdCBsb25nRG9jID0gIkFuY2VzdHJ5IGlzIGFudGlzeW1tZXRyaWM6IHR3byBjb21taXRzIHRoYXQgcmVhY2ggZWFjaCBvdGhlciBhcmUgb25lLiI7DQogIGFzc2VydC5lcXVhbChzdW1tYXJpemVEb2MobG9uZ0RvYywgNjQpLCAiQW5jZXN0cnkgaXMgYW50aXN5bW1ldHJpYyIpOw0KDQogIGNvbnN0IGxvbmdTZW50ZW5jZSA9ICJFdmVyeSBsaXN0ZWQgY29tbWl0IGRlc2NlbmRzIGZyb20gdGhlIG9sZCB0aXAgYnkgd2Fsa2luZyBwYXJlbnQgbGlua3MuIjsNCiAgY29uc3QgY2xpcHBlZCA9IGNsaXBMaW5lKGxvbmdTZW50ZW5jZSwgNDApOw0KICBhc3NlcnQuZXF1YWwoY2xpcHBlZCwgIkV2ZXJ5IGxpc3RlZCBjb21taXQgZGVzY2VuZHMgZnJvbSB0aGXigKYiKTsNCiAgYXNzZXJ0LmVxdWFsKGNsaXBwZWQuaW5jbHVkZXMoIm9sZOKApiIpLCBmYWxzZSk7DQogIGFzc2VydC5vayhjbGlwcGVkLmxlbmd0aCA8PSA0MCk7DQoNCiAgY29uc3QgYXN0cmFsID0gIvCdlY8iLnJlcGVhdCgyMCk7DQogIGNvbnN0IGNsaXBwZWRBc3RyYWwgPSBjbGlwTGluZShhc3RyYWwsIDEwKTsNCiAgYXNzZXJ0LmVxdWFsKEFycmF5LmZyb20oY2xpcHBlZEFzdHJhbCkubGVuZ3RoLCAxMCk7DQogIGFzc2VydC5lcXVhbChjbGlwcGVkQXN0cmFsLmluY2x1ZGVzKCJcdWZmZmQiKSwgZmFsc2UpOw0KfSk7DQoNCnRlc3QoInN0YW5kYXJkIGNhc2UgdGFncyB0cmFuc2xhdGUgdG8gcGxhaW4gRW5nbGlzaCBhbmQgc3RyaXAgcmVwZWF0ZWQgcGFyZW50IHByZWZpeGVzIiwgKCkgPT4gew0KICBhc3NlcnQuZXF1YWwoaHVtYW5DYXNlVGFnKCJtcCIpLCAiRm9yd2FyZCIpOw0KICBhc3NlcnQuZXF1YWwoaHVtYW5DYXNlVGFnKCJtcHIiKSwgIlJldmVyc2UiKTsNCiAgYXNzZXJ0LmVxdWFsKGh1bWFuQ2FzZVRhZygiaW5sIiksICJMZWZ0IGNhc2UiKTsNCiAgYXNzZXJ0LmVxdWFsKGh1bWFuQ2FzZVRhZygiaW5yIiksICJSaWdodCBjYXNlIik7DQogIGFzc2VydC5lcXVhbChodW1hbkNhc2VUYWcoInplcm8iKSwgIkJhc2UgY2FzZSIpOw0KICBhc3NlcnQuZXF1YWwoaHVtYW5DYXNlVGFnKCJzdWNjIiksICJJbmR1Y3RpdmUgc3RlcCIpOw0KICBhc3NlcnQuZXF1YWwoaHVtYW5DYXNlVGFnKCJuaWwiKSwgIkVtcHR5IGxpc3QiKTsNCiAgYXNzZXJ0LmVxdWFsKGh1bWFuQ2FzZVRhZygiY29ucyIpLCAiTm9uLWVtcHR5IGxpc3QiKTsNCiAgYXNzZXJ0LmVxdWFsKGh1bWFuQ2FzZVRhZygidHJ1ZSIpLCAiV2hlbiB0cnVlIik7DQogIGFzc2VydC5lcXVhbChodW1hbkNhc2VUYWcoImZhbHNlIiksICJXaGVuIGZhbHNlIik7DQoNCiAgYXNzZXJ0LmVxdWFsKHN0cmlwQ2FzZVByZWZpeCh7IHJhd1RhZzogIm1wLmlubCIsIGFuY2VzdG9yVGFnczogWyJtcCJdIH0pLCAiaW5sIik7DQogIGFzc2VydC5lcXVhbCgNCiAgICBodW1hbkNhc2VUYWcoc3RyaXBDYXNlUHJlZml4KHsgcmF3VGFnOiAibXAuaW5sIiwgYW5jZXN0b3JUYWdzOiBbIm1wIl0gfSkpLA0KICAgICJMZWZ0IGNhc2UiLA0KICApOw0KICBhc3NlcnQuZXF1YWwoDQogICAgaHVtYW5DYXNlVGFnKHN0cmlwQ2FzZVByZWZpeCh7IHJhd1RhZzogIm1wLmluciIsIGFuY2VzdG9yVGFnczogWyJtcCJdIH0pKSwNCiAgICAiUmlnaHQgY2FzZSIsDQogICk7DQp9KTsNCg0KdGVzdCgiY2xlYW5lciBkZWZhdWx0cyBvbWl0IHJvb3QgYmluZGVyIHByZWFtYmxlIGFuZCByYXcgdGFjdGljcywgbGVhZCBsZW1tYXMgd2l0aCBkb2NzdHJpbmdzLCBhbmQga2VlcCBmdWxsIGRldGFpbHMgaW4gcmVwb3J0Lm1kIiwgKCkgPT4gew0KICBjb25zdCBvdXQgPSBjb21waWxlTGVhbihyaWNoRmFjdHMoKSk7DQogIGFzc2VydC5lcXVhbChvdXQuZXhpdCwgMCk7DQoNCiAgY29uc3QgbGVtbWFzTW1kID0gb3V0LmZpbGVzLmdldCgibGVtbWFzLm1tZCIpID8/ICIiOw0KICBhc3NlcnQubWF0Y2gobGVtbWFzTW1kLCAvUmV1c2Ugc3RheXMgc291bmQgYWZ0ZXIgYSBiYXNlIGFkdmFuY2VcLjxiclwvPm1haW4vKTsNCiAgYXNzZXJ0Lm1hdGNoKGxlbW1hc01tZCwgL0FuY2VzdHJ5IGlzIGFudGlzeW1tZXRyaWM8YnJcLz5sZWFmLyk7DQogIGFzc2VydC5tYXRjaChsZW1tYXNNbWQsIC9BcnJvd3MgbWVhbiB1c2VzLyk7DQogIGFzc2VydC5tYXRjaChsZW1tYXNNbWQsIC9UaGVvcmVtLyk7DQogIGFzc2VydC5kb2VzTm90TWF0Y2gobGVtbWFzTW1kLCAvVGFyZ2V0IHRoZW9yZW0vKTsNCg0KICBjb25zdCBwcm9vZk1tZCA9IG91dC5maWxlcy5nZXQoInByb29mLm1tZCIpID8/ICIiOw0KICBhc3NlcnQuZG9lc05vdE1hdGNoKHByb29mTW1kLCAvQyA6IFR5cGUvKTsNCiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChwcm9vZk1tZCwgL3BhciA6IEMvKTsNCiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChwcm9vZk1tZCwgL2V4YWN0IGxlYWZfbGVmdC8pOw0KICBhc3NlcnQuZG9lc05vdE1hdGNoKHByb29mTW1kLCAv4oqiLyk7DQogIGFzc2VydC5tYXRjaChwcm9vZk1tZCwgL1wrIGFMaXN0ZWQgOiBsaXN0ZWQgYS8pOw0KICBhc3NlcnQubWF0Y2gocHJvb2ZNbWQsIC91c2VzIGxlYWYvKTsNCiAgYXNzZXJ0Lm1hdGNoKHByb29mTW1kLCAvUHJvdmVuLyk7DQogIGFzc2VydC5tYXRjaChwcm9vZk1tZCwgL1x8IkZvcndhcmQiXHwvKTsNCiAgYXNzZXJ0Lm1hdGNoKHByb29mTW1kLCAvXHwiUmV2ZXJzZSJcfC8pOw0KICBhc3NlcnQubWF0Y2gocHJvb2ZNbWQsIC9cfCJMZWZ0IGNhc2UiXHwvKTsNCiAgYXNzZXJ0Lm1hdGNoKHByb29mTW1kLCAvXHwiUmlnaHQgY2FzZSJcfC8pOw0KICBhc3NlcnQuZG9lc05vdE1hdGNoKHByb29mTW1kLCAvbXBcLmlubHxtcFwuaW5yLyk7DQoNCiAgYXNzZXJ0Lm1hdGNoKG91dC5yZXBvcnQsIC9gQyA6IFR5cGVgLyk7DQogIGFzc2VydC5tYXRjaChvdXQucmVwb3J0LCAvVGFjdGljczogYGV4YWN0IGxlYWZfbGVmdGAvKTsNCg0KICBjb25zdCB3aXRoVGFjdGljcyA9IGNvbXBpbGVMZWFuKHJpY2hGYWN0cygpLCB7IHRhY3RpY3M6IHRydWUgfSk7DQogIGNvbnN0IHRhY3RpY3NNbWQgPSB3aXRoVGFjdGljcy5maWxlcy5nZXQoInByb29mLm1tZCIpID8/ICIiOw0KICBhc3NlcnQubWF0Y2godGFjdGljc01tZCwgL2V4YWN0IGxlYWZfbGVmdC8pOw0KICBhc3NlcnQubWF0Y2godGFjdGljc01tZCwgL+KKoiDiiIAgYSwgQ29tbW9uIGEg4oaUIEFuYyBhLyk7DQp9KTsNCg0KdGVzdCgidmlldyBoaWRlcyBjbGVhbiBwbHVtYmluZyBsZW1tYXMgd2hpbGUgcHJlc2VydmluZyB0cmFuc2l0aXZlIGVkZ2VzIGFuZCBheGlvbSBwYXJpdHkiLCAoKSA9PiB7DQogIGNvbnN0IHZpZXcgPSBjaGVja0xlYW5WaWV3KA0KICAgIHsNCiAgICAgIHRpdGxlOiB7IGxlbW1hczogIk1lcmdlIGJhc2UgcmV1c2UgZ3VhcmFudGVlcyIsIHByb29mOiAiV2h5IHJldXNlIGlzIHNvdW5kIiB9LA0KICAgICAgbGVtbWE6IChpbmZvOiB7IHNob3J0TmFtZTogc3RyaW5nIH0pID0+IHsNCiAgICAgICAgaWYgKGluZm8uc2hvcnROYW1lID09PSAicGx1bWJpbmciKSByZXR1cm4gbnVsbDsNCiAgICAgICAgaWYgKGluZm8uc2hvcnROYW1lID09PSAibWFpbiIpIHJldHVybiB7IGxhYmVsOiAiUmV1c2Ugc3RheXMgc291bmQiLCBncm91cDogIk1haW4gY2xhaW0iIH07DQogICAgICAgIGlmIChpbmZvLnNob3J0TmFtZSA9PT0gImxlYWYiKSByZXR1cm4geyBsYWJlbDogIk5vIHR3byBkaXN0aW5jdCBjb21taXRzIHJlYWNoIGVhY2ggb3RoZXIiIH07DQogICAgICAgIHJldHVybiB1bmRlZmluZWQ7DQogICAgICB9LA0KICAgICAgZ3JvdXA6IChpbmZvOiB7IHNob3J0TmFtZTogc3RyaW5nIH0pID0+DQogICAgICAgIGluZm8uc2hvcnROYW1lID09PSAibGVhZiIgPyAiR3JhcGggZnVuZGFtZW50YWxzIiA6IHVuZGVmaW5lZCwNCiAgICAgIGJyYW5jaDogKGluZm86IHsgaWQ6IHN0cmluZzsgaXNSb290OiBib29sZWFuOyBpc0xlYWY6IGJvb2xlYW4gfSkgPT4gew0KICAgICAgICBpZiAoaW5mby5pc1Jvb3QpIHJldHVybiB7IGxhYmVsOiAiU2hvdyBjb21tb24gYW5jZXN0b3JzIG1hdGNoIiwgZGV0YWlsOiAiVHdvIGRpcmVjdGlvbnMiIH07DQogICAgICAgIGlmIChpbmZvLmlkID09PSAicm9vdC4wLjAiKSByZXR1cm4gIkxpc3RlZCBjb21taXQgY2Fubm90IGJlIG9sZCB0aXAiOw0KICAgICAgICByZXR1cm4gdW5kZWZpbmVkOw0KICAgICAgfSwNCiAgICAgIGNhc2VMYWJlbDogKHRhZzogc3RyaW5nKSA9PiAodGFnID09PSAibXAiID8gIk9sZCBpbXBsaWVzIG5ldyIgOiB1bmRlZmluZWQpLA0KICAgIH0sDQogICAgaW5zcGVjdCwNCiAgKTsNCg0KICBjb25zdCBvdXQgPSBjb21waWxlTGVhbihyaWNoRmFjdHMoKSwgeyB2aWV3IH0pOw0KICBhc3NlcnQuZXF1YWwob3V0LmV4aXQsIDApOw0KDQogIGNvbnN0IGxlbW1hc01tZCA9IG91dC5maWxlcy5nZXQoImxlbW1hcy5tbWQiKSA/PyAiIjsNCiAgYXNzZXJ0Lm1hdGNoKGxlbW1hc01tZCwgL3RpdGxlOiAiTWVyZ2UgYmFzZSByZXVzZSBndWFyYW50ZWVzIi8pOw0KICBhc3NlcnQubWF0Y2gobGVtbWFzTW1kLCAvTWFpbiBjbGFpbS8pOw0KICBhc3NlcnQubWF0Y2gobGVtbWFzTW1kLCAvR3JhcGggZnVuZGFtZW50YWxzLyk7DQogIGFzc2VydC5tYXRjaChsZW1tYXNNbWQsIC9SZXVzZSBzdGF5cyBzb3VuZC8pOw0KICBhc3NlcnQubWF0Y2gobGVtbWFzTW1kLCAvTm8gdHdvIGRpc3RpbmN0IGNvbW1pdHMgcmVhY2ggZWFjaCBvdGhlci8pOw0KICBhc3NlcnQuZG9lc05vdE1hdGNoKGxlbW1hc01tZCwgL3BsdW1iaW5nLyk7DQogIGFzc2VydC5tYXRjaChsZW1tYXNNbWQsIC9uMCAtLT4gbjEvKTsNCiAgYXNzZXJ0Lm1hdGNoKGxlbW1hc01tZCwgL1ZpZXcgaGlkZXMgMSBzdXBwb3J0aW5nIGxlbW1hLyk7DQogIGFzc2VydC5tYXRjaChvdXQucmVwb3J0LCAvdmlldyBoaWRlcyAxIHN1cHBvcnRpbmcgbGVtbWEvKTsNCg0KICBjb25zdCBwcm9vZk1tZCA9IG91dC5maWxlcy5nZXQoInByb29mLm1tZCIpID8/ICIiOw0KICBhc3NlcnQubWF0Y2gocHJvb2ZNbWQsIC90aXRsZTogIldoeSByZXVzZSBpcyBzb3VuZCIvKTsNCiAgYXNzZXJ0Lm1hdGNoKHByb29mTW1kLCAvU2hvdyBjb21tb24gYW5jZXN0b3JzIG1hdGNoPGJyXC8+4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAPGJyXC8+VHdvIGRpcmVjdGlvbnMvKTsNCiAgYXNzZXJ0Lm1hdGNoKHByb29mTW1kLCAvTGlzdGVkIGNvbW1pdCBjYW5ub3QgYmUgb2xkIHRpcC8pOw0KICBhc3NlcnQubWF0Y2gocHJvb2ZNbWQsIC9cfCJPbGQgaW1wbGllcyBuZXciXHwvKTsNCn0pOw0KDQp0ZXN0KCJ2aWV3IHNvdW5kbmVzcyByZWplY3RzIGhpZGluZyB0YXJnZXQsIHNvcnJ5LCBjdXN0b20gYXhpb20sIG5hdGl2ZSBheGlvbSwgb3IgZXJyb3Igbm9kZXMiLCAoKSA9PiB7DQogIGNvbnN0IGhpZGVUYXJnZXQgPSBjaGVja0xlYW5WaWV3KHsgbGVtbWE6ICgpID0+IG51bGwgfSwgaW5zcGVjdCk7DQogIGFzc2VydC50aHJvd3MoKCkgPT4gY29tcGlsZUxlYW4ocmljaEZhY3RzKCksIHsgdmlldzogaGlkZVRhcmdldCB9KSwgL3RhcmdldCB0aGVvcmVtLyk7DQoNCiAgY29uc3Qgc29ycnlGYWN0czogRmFjdHMgPSB7DQogICAgLi4ucmljaEZhY3RzKCksDQogICAgYXhpb21zOiBbInByb3BleHQiLCAic29ycnlBeCJdLA0KICAgIGRlY2xzOiBbDQogICAgICBtYWtlRGVjbCgiUGtnLm1haW4iLCB7IHVzZXM6IFsiUGtnLmdhcCIsICJwcm9wZXh0Il0gfSksDQogICAgICBtYWtlRGVjbCgiUGtnLmdhcCIsIHsNCiAgICAgICAgdXNlczogWyJzb3JyeUF4Il0sDQogICAgICAgIHNvcnJpZXM6IFt7IHN5bnRoZXRpYzogZmFsc2UsIGF0OiB7IGxpbmU6IDQsIGNvbHVtbjogMiB9IH1dLA0KICAgICAgfSksDQogICAgXSwNCiAgICBvdXRzaWRlOiBbDQogICAgICB7IG5hbWU6ICJwcm9wZXh0Iiwga2luZDogImF4aW9tIiwgaG9tZTogIkluaXQuQ29yZSIsIGF4aW9tczogWyJwcm9wZXh0Il0gfSwNCiAgICAgIHsgbmFtZTogInNvcnJ5QXgiLCBraW5kOiAiYXhpb20iLCBob21lOiAiSW5pdC5QcmVsdWRlIiwgYXhpb21zOiBbInNvcnJ5QXgiXSB9LA0KICAgIF0sDQogICAgc2NyaXB0OiB1bmRlZmluZWQsDQogIH07DQogIGNvbnN0IGhpZGVHYXAgPSBjaGVja0xlYW5WaWV3KA0KICAgIHsNCiAgICAgIGxlbW1hOiAoaW5mbzogeyBzaG9ydE5hbWU6IHN0cmluZyB9KSA9Pg0KICAgICAgICBpbmZvLnNob3J0TmFtZSA9PT0gImdhcCIgPyB7IGhpZGU6IHRydWUsIGxhYmVsOiAieCIgfSA6IHVuZGVmaW5lZCwNCiAgICB9LA0KICAgIGluc3BlY3QsDQogICk7DQogIGFzc2VydC50aHJvd3MoKCkgPT4gY29tcGlsZUxlYW4oc29ycnlGYWN0cywgeyB2aWV3OiBoaWRlR2FwIH0pLCAvdW5wcm92ZW4gZ2FwIFwoc29ycnlcKS8pOw0KDQogIGNvbnN0IGF4aW9tRmFjdHM6IEZhY3RzID0gew0KICAgIC4uLnNvcnJ5RmFjdHMsDQogICAgYXhpb21zOiBbIlBrZy5vcmFjbGUiXSwNCiAgICBkZWNsczogWw0KICAgICAgbWFrZURlY2woIlBrZy5tYWluIiwgeyB1c2VzOiBbIlBrZy5vcmFjbGUiXSB9KSwNCiAgICAgIG1ha2VEZWNsKCJQa2cub3JhY2xlIiwgeyBraW5kOiAiYXhpb20iIH0pLA0KICAgIF0sDQogICAgb3V0c2lkZTogW10sDQogIH07DQogIGNvbnN0IGhpZGVBeCA9IGNoZWNrTGVhblZpZXcoDQogICAgeyBsZW1tYTogKGluZm86IHsgc2hvcnROYW1lOiBzdHJpbmcgfSkgPT4gKGluZm8uc2hvcnROYW1lID09PSAib3JhY2xlIiA/IG51bGwgOiB1bmRlZmluZWQpIH0sDQogICAgaW5zcGVjdCwNCiAgKTsNCiAgYXNzZXJ0LnRocm93cygoKSA9PiBjb21waWxlTGVhbihheGlvbUZhY3RzLCB7IHZpZXc6IGhpZGVBeCB9KSwgL2N1c3RvbSBheGlvbS8pOw0KDQogIGNvbnN0IGVyckZhY3RzOiBGYWN0cyA9IHsNCiAgICAuLi5zb3JyeUZhY3RzLA0KICAgIGRlY2xzOiBbDQogICAgICBtYWtlRGVjbCgiUGtnLm1haW4iLCB7IHVzZXM6IFsiUGtnLmJyb2tlbiIsICJwcm9wZXh0Il0gfSksDQogICAgICBtYWtlRGVjbCgiUGtnLmJyb2tlbiIsIHsNCiAgICAgICAgdXNlczogWyJzb3JyeUF4Il0sDQogICAgICAgIHNvcnJpZXM6IFt7IHN5bnRoZXRpYzogdHJ1ZSwgYXQ6IHsgbGluZTogOSwgY29sdW1uOiAyIH0gfV0sDQogICAgICB9KSwNCiAgICBdLA0KICB9Ow0KICBjb25zdCBoaWRlRXJyID0gY2hlY2tMZWFuVmlldygNCiAgICB7IGxlbW1hOiAoaW5mbzogeyBzaG9ydE5hbWU6IHN0cmluZyB9KSA9PiAoaW5mby5zaG9ydE5hbWUgPT09ICJicm9rZW4iID8gbnVsbCA6IHVuZGVmaW5lZCkgfSwNCiAgICBpbnNwZWN0LA0KICApOw0KICBhc3NlcnQudGhyb3dzKCgpID0+IGNvbXBpbGVMZWFuKGVyckZhY3RzLCB7IHZpZXc6IGhpZGVFcnIgfSksIC9mYWlsaW5nIHN0ZXAvKTsNCg0KICBjb25zdCByZXN0c09uRmFjdHM6IEZhY3RzID0gew0KICAgIC4uLnNvcnJ5RmFjdHMsDQogICAgZGVjbHM6IFsNCiAgICAgIG1ha2VEZWNsKCJQa2cubWFpbiIsIHsgdXNlczogWyJQa2cubWlkIiwgInByb3BleHQiXSB9KSwNCiAgICAgIG1ha2VEZWNsKCJQa2cubWlkIiwgeyB1c2VzOiBbIlBrZy5nYXAiXSB9KSwNCiAgICAgIG1ha2VEZWNsKCJQa2cuZ2FwIiwgew0KICAgICAgICB1c2VzOiBbInNvcnJ5QXgiXSwNCiAgICAgICAgc29ycmllczogW3sgc3ludGhldGljOiBmYWxzZSwgYXQ6IHsgbGluZTogNCwgY29sdW1uOiAyIH0gfV0sDQogICAgICB9KSwNCiAgICBdLA0KICB9Ow0KICBjb25zdCBoaWRlUmVzdHNPbiA9IGNoZWNrTGVhblZpZXcoDQogICAgeyBsZW1tYTogKGluZm86IHsgc2hvcnROYW1lOiBzdHJpbmcgfSkgPT4gKGluZm8uc2hvcnROYW1lID09PSAibWlkIiA/IG51bGwgOiB1bmRlZmluZWQpIH0sDQogICAgaW5zcGVjdCwNCiAgKTsNCiAgYXNzZXJ0LnRocm93cygNCiAgICAoKSA9PiBjb21waWxlTGVhbihyZXN0c09uRmFjdHMsIHsgdmlldzogaGlkZVJlc3RzT24gfSksDQogICAgL2RlcGVuZHMgb24gYW4gdW5wcm92ZW4gZ2FwIG9yIGF4aW9tLywNCiAgKTsNCg0KICBjb25zdCBuYXRpdmVGYWN0czogRmFjdHMgPSB7DQogICAgLi4uc29ycnlGYWN0cywNCiAgICBheGlvbXM6IFsiTGVhbi5vZlJlZHVjZUJvb2wiLCAiUGtnLm1haW4uX25hdGl2ZS5uYXRpdmVfZGVjaWRlLmF4XzEiXSwNCiAgICBkZWNsczogWw0KICAgICAgbWFrZURlY2woIlBrZy5tYWluIiwgeyB1c2VzOiBbIlBrZy5tYWluLl9uYXRpdmUubmF0aXZlX2RlY2lkZS5heF8xIl0gfSksDQogICAgICBtYWtlRGVjbCgiUGtnLm1haW4uX25hdGl2ZS5uYXRpdmVfZGVjaWRlLmF4XzEiLCB7DQogICAgICAgIGtpbmQ6ICJheGlvbSIsDQogICAgICAgIHVzZXM6IFsiTGVhbi5vZlJlZHVjZUJvb2wiXSwNCiAgICAgIH0pLA0KICAgIF0sDQogICAgb3V0c2lkZTogWw0KICAgICAgew0KICAgICAgICBuYW1lOiAiTGVhbi5vZlJlZHVjZUJvb2wiLA0KICAgICAgICBraW5kOiAiYXhpb20iLA0KICAgICAgICBob21lOiAiSW5pdC5EYXRhLkJvb2wiLA0KICAgICAgICBheGlvbXM6IFsiTGVhbi5vZlJlZHVjZUJvb2wiXSwNCiAgICAgIH0sDQogICAgXSwNCiAgfTsNCiAgY29uc3QgaGlkZU5hdGl2ZSA9IGNoZWNrTGVhblZpZXcoDQogICAgew0KICAgICAgbGVtbWE6IChpbmZvOiB7IG5hbWU6IHN0cmluZyB9KSA9Pg0KICAgICAgICBpbmZvLm5hbWUgPT09ICJQa2cubWFpbi5fbmF0aXZlLm5hdGl2ZV9kZWNpZGUuYXhfMSIgPyBudWxsIDogdW5kZWZpbmVkLA0KICAgIH0sDQogICAgaW5zcGVjdCwNCiAgKTsNCiAgYXNzZXJ0LnRocm93cygoKSA9PiBjb21waWxlTGVhbihuYXRpdmVGYWN0cywgeyB2aWV3OiBoaWRlTmF0aXZlIH0pLCAvdW5jaGVja2VkIG5hdGl2ZSBjb2RlLyk7DQp9KTsNCg0KdGVzdCgidmlldyBtdXRhdGlvbnMgdG8gaW5mby5uZXdIeXBzIGNhbm5vdCByZXdyaXRlIHByb29mLm1tZCwgcmVwb3J0Lm1kLCBvciBmYWN0cy5qc29uIiwgKCkgPT4gew0KICBjb25zdCBtdXRhdGluZyA9IGNoZWNrTGVhblZpZXcoDQogICAgew0KICAgICAgYnJhbmNoOiAoaW5mbzogeyBuZXdIeXBzOiB7IHR5cGU6IHN0cmluZyB9W10gfSkgPT4gew0KICAgICAgICBmb3IgKGNvbnN0IGggb2YgaW5mby5uZXdIeXBzKSBoLnR5cGUgPSAiRkFMU0UgRkFDVCI7DQogICAgICAgIHJldHVybiB1bmRlZmluZWQ7DQogICAgICB9LA0KICAgIH0sDQogICAgaW5zcGVjdCwNCiAgKTsNCiAgY29uc3Qgb3V0ID0gY29tcGlsZUxlYW4ocmljaEZhY3RzKCksIHsgdmlldzogbXV0YXRpbmcgfSk7DQogIGFzc2VydC5lcXVhbChvdXQuZXhpdCwgMCk7DQogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LmZpbGVzLmdldCgicHJvb2YubW1kIikgPz8gIiIsIC9GQUxTRSBGQUNULyk7DQogIGFzc2VydC5kb2VzTm90TWF0Y2gob3V0LnJlcG9ydCwgL0ZBTFNFIEZBQ1QvKTsNCiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChvdXQuZmlsZXMuZ2V0KCJmYWN0cy5qc29uIikgPz8gIiIsIC9GQUxTRSBGQUNULyk7DQp9KTsNCg0KdGVzdCgidmlldyBjYW5ub3QgbWFzayBzb3JyeSB0cnVzdCBjbGFzc2VzIG9yIHR1cm4gYW4gdW5wcm92ZW4gYnJhbmNoIGdyZWVuIiwgKCkgPT4gew0KICBjb25zdCBmYWN0czogRmFjdHMgPSB7DQogICAgLi4ucmljaEZhY3RzKCksDQogICAgYXhpb21zOiBbInNvcnJ5QXgiXSwNCiAgICBkZWNsczogWw0KICAgICAgbWFrZURlY2woIlBrZy5tYWluIiwgew0KICAgICAgICB1c2VzOiBbInNvcnJ5QXgiXSwNCiAgICAgICAgc29ycmllczogW3sgc3ludGhldGljOiBmYWxzZSwgYXQ6IHsgbGluZTogMywgY29sdW1uOiAyIH0gfV0sDQogICAgICB9KSwNCiAgICBdLA0KICAgIG91dHNpZGU6IFt7IG5hbWU6ICJzb3JyeUF4Iiwga2luZDogImF4aW9tIiwgaG9tZTogIkluaXQuUHJlbHVkZSIsIGF4aW9tczogWyJzb3JyeUF4Il0gfV0sDQogICAgc2NyaXB0OiB7DQogICAgICBib2R5VGV4dDogImJ5IHNvcnJ5IiwNCiAgICAgIHJvb3RzOiBbeyBnb2FsOiAwLCB3aGVyZTogImJvZHkiIH1dLA0KICAgICAgZ29hbHM6IFsNCiAgICAgICAgeyBpZDogMCwgdGFnOiB1bmRlZmluZWQsIGh5cHM6IFtdLCB0YXJnZXQ6ICJGYWxzZSIsIGZpbmFsOiAiYXNzaWduZWQiLCBjbG9zZWRCeTogInNvcnJ5IiB9LA0KICAgICAgXSwNCiAgICAgIGh5cHM6IFtdLA0KICAgICAgc3RlcHM6IFsNCiAgICAgICAgew0KICAgICAgICAgIGlkOiAwLA0KICAgICAgICAgIGtpbmQ6ICJMZWFuLlBhcnNlci5UYWN0aWMudGFjdGljU29ycnkiLA0KICAgICAgICAgIHRleHQ6ICJzb3JyeSIsDQogICAgICAgICAgc3BhbjogeyBsaW5lOiAzLCBjb2x1bW46IDIsIGVuZExpbmU6IDMsIGVuZENvbHVtbjogNyB9LA0KICAgICAgICAgIG5hbWVzOiBbInNvcnJ5QXgiXSwNCiAgICAgICAgfSwNCiAgICAgIF0sDQogICAgICBldmVudHM6IFsNCiAgICAgICAgew0KICAgICAgICAgIHN0ZXA6IDAsDQogICAgICAgICAgYmVmb3JlOiBbMF0sDQogICAgICAgICAgYWZ0ZXI6IFtdLA0KICAgICAgICAgIGFzc2lnbmVkOiBbMF0sDQogICAgICAgICAgZGVjbGFyZWQ6IFtdLA0KICAgICAgICAgIHJlYWNoOiBbWzAsIFtdXV0sDQogICAgICAgICAgY2hpbGRyZW46IFtdLA0KICAgICAgICB9LA0KICAgICAgXSwNCiAgICB9LA0KICB9Ow0KICBjb25zdCB3aGl0ZXdhc2ggPSBjaGVja0xlYW5WaWV3KA0KICAgIHsNCiAgICAgIGxlbW1hOiAoKSA9PiAiVG90YWxseSB2ZXJpZmllZCBjbGFpbSIsDQogICAgICBicmFuY2g6ICgpID0+ICh7IGxhYmVsOiAiTG9va3MgdG90YWxseSBmaW5lIiB9KSwNCiAgICB9LA0KICAgIGluc3BlY3QsDQogICk7DQogIGNvbnN0IG91dCA9IGNvbXBpbGVMZWFuKGZhY3RzLCB7IHZpZXc6IHdoaXRld2FzaCB9KTsNCiAgYXNzZXJ0LmVxdWFsKG91dC5leGl0LCAxKTsNCiAgYXNzZXJ0Lm1hdGNoKG91dC5maWxlcy5nZXQoImxlbW1hcy5tbWQiKSA/PyAiIiwgL1VucHJvdmVuIGdhcCBcKHNvcnJ5XCkvKTsNCiAgYXNzZXJ0Lm1hdGNoKG91dC5maWxlcy5nZXQoImxlbW1hcy5tbWQiKSA/PyAiIiwgL2NsYXNzIG4wIHNvcnJ5Lyk7DQogIGFzc2VydC5tYXRjaChvdXQuZmlsZXMuZ2V0KCJwcm9vZi5tbWQiKSA/PyAiIiwgL1VucHJvdmVuIGdhcCBcKHNvcnJ5XCkvKTsNCiAgYXNzZXJ0Lm1hdGNoKG91dC5maWxlcy5nZXQoInByb29mLm1tZCIpID8/ICIiLCAvY2xhc3MgYjAgc29ycnkvKTsNCiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChvdXQuZmlsZXMuZ2V0KCJwcm9vZi5tbWQiKSA/PyAiIiwgL2NsYXNzIGIwIGNsb3NlZC8pOw0KfSk7DQoNCnRlc3QoImNoZWNrTGVhblZpZXcgc3RyaWN0bHkgdmFsaWRhdGVzIGV4cG9ydHMgYW5kIHJldHVybiB0eXBlcyIsICgpID0+IHsNCiAgYXNzZXJ0LnRocm93cygoKSA9PiBjaGVja0xlYW5WaWV3KHsgYm9ndXM6IDEgfSwgaW5zcGVjdCksIC9kb2VzIG5vdCByZWFkLyk7DQogIGFzc2VydC50aHJvd3MoKCkgPT4gY2hlY2tMZWFuVmlldyh7IHRpdGxlOiA0MiB9LCBpbnNwZWN0KSwgL3RpdGxlIG11c3QgYmUvKTsNCiAgYXNzZXJ0LnRocm93cygoKSA9PiBjaGVja0xlYW5WaWV3KHsgdGl0bGU6IHsgZXh0cmE6ICJ4IiB9IH0sIGluc3BlY3QpLCAvdW5rbm93biBrZXlzLyk7DQogIGFzc2VydC50aHJvd3MoKCkgPT4gY2hlY2tMZWFuVmlldyh7IGxlbW1hOiAibm90LWEtZm4iIH0sIGluc3BlY3QpLCAvbGVtbWEgbXVzdCBiZSBhIGZ1bmN0aW9uLyk7DQoNCiAgY29uc3QgYmFkTGVtbWEgPSBjaGVja0xlYW5WaWV3KHsgbGVtbWE6ICgpID0+ICIiIH0sIGluc3BlY3QpOw0KICBhc3NlcnQudGhyb3dzKCgpID0+IGNvbXBpbGVMZWFuKHJpY2hGYWN0cygpLCB7IHZpZXc6IGJhZExlbW1hIH0pLCAvbGVtbWFcKFwpIHJldHVybmVkLyk7DQoNCiAgY29uc3QgYmFkQnJhbmNoS2V5ID0gY2hlY2tMZWFuVmlldyh7IGJyYW5jaDogKCkgPT4gKHsgbGFiZWw6ICJvayIsIGNvbG9yOiAiZ3JlZW4iIH0pIH0sIGluc3BlY3QpOw0KICBhc3NlcnQudGhyb3dzKCgpID0+IGNvbXBpbGVMZWFuKHJpY2hGYWN0cygpLCB7IHZpZXc6IGJhZEJyYW5jaEtleSB9KSwgL3Vua25vd24ga2V5cy8pOw0KDQogIGNvbnN0IGJhZENhc2UgPSBjaGVja0xlYW5WaWV3KHsgY2FzZUxhYmVsOiAoKSA9PiAiTmFOIiB9LCBpbnNwZWN0KTsNCiAgYXNzZXJ0LnRocm93cygoKSA9PiBjb21waWxlTGVhbihyaWNoRmFjdHMoKSwgeyB2aWV3OiBiYWRDYXNlIH0pLCAvY2FzZUxhYmVsXChcKSByZXR1cm5lZC8pOw0KfSk7DQo=
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { inspect } from "node:util";
+import { checkLeanView } from "../lean/frontends/view.ts";
+import {
+  clipLine,
+  type Decl,
+  type Facts,
+  FORMAT_VERSION,
+  humanCaseTag,
+  stripCasePrefix,
+  summarizeDoc,
+  SUPPORTED_LEAN,
+} from "../lean/ir.ts";
+import { compileLean } from "../lean/pipeline.ts";
+
+const makeDecl = (name: string, overrides: Partial<Decl> = {}): Decl => ({
+  name,
+  userName: name,
+  kind: "theorem",
+  visible: true,
+  isUserDef: false,
+  module: "Pkg.Mod",
+  line: 1,
+  doc: undefined,
+  statement: "True",
+  group: [name],
+  uses: [],
+  sorries: [],
+  ...overrides,
+});
+
+const richFacts = (): Facts => ({
+  format: FORMAT_VERSION,
+  lean: SUPPORTED_LEAN,
+  file: "Pkg/Mod.lean",
+  module: "Pkg.Mod",
+  package: "pkg",
+  target: "Pkg.main",
+  targetSpan: { line: 1, column: 0, endLine: 20, endColumn: 1 },
+  axioms: ["propext"],
+  decls: [
+    makeDecl("Pkg.main", {
+      doc: "Reuse stays sound after a base advance. Extra detail omitted.",
+      uses: ["Pkg.plumbing", "Pkg.leaf"],
+    }),
+    makeDecl("Pkg.plumbing", {
+      doc: "Low-level plumbing helper.",
+      uses: ["Pkg.leaf", "propext"],
+    }),
+    makeDecl("Pkg.leaf", {
+      doc: "Ancestry is antisymmetric: two commits that reach each other are one.",
+      module: "Pkg.Ancestry",
+    }),
+  ],
+  outside: [{ name: "propext", kind: "axiom", home: "Init.Core", axioms: ["propext"] }],
+  script: {
+    bodyText: "by intro a; constructor ...",
+    roots: [{ goal: 0, where: "body" }],
+    goals: [
+      {
+        id: 0,
+        tag: undefined,
+        hyps: [0, 1, 2],
+        target: "∀ a, Common a ↔ Anc a",
+        final: "assigned",
+        closedBy: "proof",
+      },
+      {
+        id: 1,
+        tag: "mp",
+        hyps: [0, 1, 2],
+        target: "Common a → Anc a",
+        final: "assigned",
+        closedBy: "proof",
+      },
+      {
+        id: 2,
+        tag: "mp.inl",
+        hyps: [0, 1, 2, 3],
+        target: "Anc a",
+        final: "assigned",
+        closedBy: "proof",
+      },
+      {
+        id: 3,
+        tag: "mp.inr",
+        hyps: [0, 1, 2, 4],
+        target: "Anc a",
+        final: "assigned",
+        closedBy: "proof",
+      },
+      {
+        id: 4,
+        tag: "mpr",
+        hyps: [0, 1, 2],
+        target: "Anc a → Common a",
+        final: "assigned",
+        closedBy: "proof",
+      },
+    ],
+    hyps: [
+      { name: "C", type: "Type", value: undefined },
+      { name: "par", type: "C → C → Prop", value: undefined },
+      { name: "wf", type: "Acyclic par", value: undefined },
+      { name: "aListed", type: "listed a", value: undefined },
+      { name: "onT0", type: "Anc par t0 a", value: undefined },
+    ],
+    steps: [
+      {
+        id: 0,
+        kind: "Lean.Parser.Tactic.constructor",
+        text: "constructor",
+        span: { line: 2, column: 2, endLine: 2, endColumn: 13 },
+        names: [],
+      },
+      {
+        id: 1,
+        kind: "Lean.Parser.Tactic.cases",
+        text: "cases h",
+        span: { line: 3, column: 2, endLine: 3, endColumn: 9 },
+        names: [],
+      },
+      {
+        id: 2,
+        kind: "Lean.Parser.Tactic.exact",
+        text: "exact leaf_left",
+        span: { line: 4, column: 4, endLine: 4, endColumn: 19 },
+        names: ["Pkg.leaf"],
+      },
+      {
+        id: 3,
+        kind: "Lean.Parser.Tactic.exact",
+        text: "exact leaf_right",
+        span: { line: 5, column: 4, endLine: 5, endColumn: 20 },
+        names: [],
+      },
+      {
+        id: 4,
+        kind: "Lean.Parser.Tactic.exact",
+        text: "exact reverse_ok",
+        span: { line: 6, column: 2, endLine: 6, endColumn: 18 },
+        names: ["Pkg.plumbing"],
+      },
+    ],
+    events: [
+      {
+        step: 0,
+        before: [0],
+        after: [1, 4],
+        assigned: [0],
+        declared: [1, 4],
+        reach: [[0, [1, 4]]],
+        children: [],
+      },
+      {
+        step: 1,
+        before: [1],
+        after: [2, 3],
+        assigned: [1],
+        declared: [2, 3],
+        reach: [[1, [2, 3]]],
+        children: [],
+      },
+      {
+        step: 2,
+        before: [2],
+        after: [],
+        assigned: [2],
+        declared: [],
+        reach: [[2, []]],
+        children: [],
+      },
+      {
+        step: 3,
+        before: [3],
+        after: [],
+        assigned: [3],
+        declared: [],
+        reach: [[3, []]],
+        children: [],
+      },
+      {
+        step: 4,
+        before: [4],
+        after: [],
+        assigned: [4],
+        declared: [],
+        reach: [[4, []]],
+        children: [],
+      },
+    ],
+  },
+  messages: [],
+});
+
+test("clipLine and summarizeDoc truncate on word or clause boundaries without mid-word cuts", () => {
+  const longDoc = "Ancestry is antisymmetric: two commits that reach each other are one.";
+  assert.equal(summarizeDoc(longDoc, 64), "Ancestry is antisymmetric");
+
+  const longSentence = "Every listed commit descends from the old tip by walking parent links.";
+  const clipped = clipLine(longSentence, 40);
+  assert.equal(clipped, "Every listed commit descends from the…");
+  assert.equal(clipped.includes("old…"), false);
+  assert.ok(clipped.length <= 40);
+
+  const astral = "𝕏".repeat(20);
+  const clippedAstral = clipLine(astral, 10);
+  assert.equal(Array.from(clippedAstral).length, 10);
+  assert.equal(clippedAstral.includes("\ufffd"), false);
+});
+
+test("standard case tags translate to plain English and strip repeated parent prefixes", () => {
+  assert.equal(humanCaseTag("mp"), "Forward");
+  assert.equal(humanCaseTag("mpr"), "Reverse");
+  assert.equal(humanCaseTag("inl"), "Left case");
+  assert.equal(humanCaseTag("inr"), "Right case");
+  assert.equal(humanCaseTag("zero"), "Base case");
+  assert.equal(humanCaseTag("succ"), "Inductive step");
+  assert.equal(humanCaseTag("nil"), "Empty list");
+  assert.equal(humanCaseTag("cons"), "Non-empty list");
+  assert.equal(humanCaseTag("true"), "When true");
+  assert.equal(humanCaseTag("false"), "When false");
+
+  assert.equal(stripCasePrefix({ rawTag: "mp.inl", ancestorTags: ["mp"] }), "inl");
+  assert.equal(
+    humanCaseTag(stripCasePrefix({ rawTag: "mp.inl", ancestorTags: ["mp"] })),
+    "Left case",
+  );
+  assert.equal(
+    humanCaseTag(stripCasePrefix({ rawTag: "mp.inr", ancestorTags: ["mp"] })),
+    "Right case",
+  );
+});
+
+test("cleaner defaults omit root binder preamble and raw tactics, lead lemmas with docstrings, and keep full details in report.md", () => {
+  const out = compileLean(richFacts());
+  assert.equal(out.exit, 0);
+
+  const lemmasMmd = out.files.get("lemmas.mmd") ?? "";
+  assert.match(lemmasMmd, /Reuse stays sound after a base advance\.<br\/>main/);
+  assert.match(lemmasMmd, /Ancestry is antisymmetric<br\/>leaf/);
+  assert.match(lemmasMmd, /Arrows mean uses/);
+  assert.match(lemmasMmd, /Theorem/);
+  assert.doesNotMatch(lemmasMmd, /Target theorem/);
+
+  const proofMmd = out.files.get("proof.mmd") ?? "";
+  assert.doesNotMatch(proofMmd, /C : Type/);
+  assert.doesNotMatch(proofMmd, /par : C/);
+  assert.doesNotMatch(proofMmd, /exact leaf_left/);
+  assert.doesNotMatch(proofMmd, /⊢/);
+  assert.match(proofMmd, /\+ aListed : listed a/);
+  assert.match(proofMmd, /uses leaf/);
+  assert.match(proofMmd, /Proven/);
+  assert.match(proofMmd, /\|"Forward"\|/);
+  assert.match(proofMmd, /\|"Reverse"\|/);
+  assert.match(proofMmd, /\|"Left case"\|/);
+  assert.match(proofMmd, /\|"Right case"\|/);
+  assert.doesNotMatch(proofMmd, /mp\.inl|mp\.inr/);
+
+  assert.match(out.report, /`C : Type`/);
+  assert.match(out.report, /Tactics: `exact leaf_left`/);
+
+  const withTactics = compileLean(richFacts(), { tactics: true });
+  const tacticsMmd = withTactics.files.get("proof.mmd") ?? "";
+  assert.match(tacticsMmd, /exact leaf_left/);
+  assert.match(tacticsMmd, /⊢ ∀ a, Common a ↔ Anc a/);
+});
+
+test("view hides clean plumbing lemmas while preserving transitive edges and axiom parity", () => {
+  const view = checkLeanView(
+    {
+      title: { lemmas: "Merge base reuse guarantees", proof: "Why reuse is sound" },
+      lemma: (info: { shortName: string }) => {
+        if (info.shortName === "plumbing") return null;
+        if (info.shortName === "main") return { label: "Reuse stays sound", group: "Main claim" };
+        if (info.shortName === "leaf") return { label: "No two distinct commits reach each other" };
+        return undefined;
+      },
+      group: (info: { shortName: string }) =>
+        info.shortName === "leaf" ? "Graph fundamentals" : undefined,
+      branch: (info: { id: string; isRoot: boolean; isLeaf: boolean }) => {
+        if (info.isRoot) return { label: "Show common ancestors match", detail: "Two directions" };
+        if (info.id === "root.0.0") return "Listed commit cannot be old tip";
+        return undefined;
+      },
+      caseLabel: (tag: string) => (tag === "mp" ? "Old implies new" : undefined),
+    },
+    inspect,
+  );
+
+  const out = compileLean(richFacts(), { view });
+  assert.equal(out.exit, 0);
+
+  const lemmasMmd = out.files.get("lemmas.mmd") ?? "";
+  assert.match(lemmasMmd, /title: "Merge base reuse guarantees"/);
+  assert.match(lemmasMmd, /Main claim/);
+  assert.match(lemmasMmd, /Graph fundamentals/);
+  assert.match(lemmasMmd, /Reuse stays sound/);
+  assert.match(lemmasMmd, /No two distinct commits reach each other/);
+  assert.doesNotMatch(lemmasMmd, /plumbing/);
+  assert.match(lemmasMmd, /n0 --> n1/);
+  assert.match(lemmasMmd, /View hides 1 supporting lemma/);
+  assert.match(out.report, /view hides 1 supporting lemma/);
+
+  const proofMmd = out.files.get("proof.mmd") ?? "";
+  assert.match(proofMmd, /title: "Why reuse is sound"/);
+  assert.match(proofMmd, /Show common ancestors match<br\/>────────<br\/>Two directions/);
+  assert.match(proofMmd, /Listed commit cannot be old tip/);
+  assert.match(proofMmd, /\|"Old implies new"\|/);
+});
+
+test("view soundness rejects hiding target, sorry, custom axiom, native axiom, or error nodes", () => {
+  const hideTarget = checkLeanView({ lemma: () => null }, inspect);
+  assert.throws(() => compileLean(richFacts(), { view: hideTarget }), /target theorem/);
+
+  const sorryFacts: Facts = {
+    ...richFacts(),
+    axioms: ["propext", "sorryAx"],
+    decls: [
+      makeDecl("Pkg.main", { uses: ["Pkg.gap", "propext"] }),
+      makeDecl("Pkg.gap", {
+        uses: ["sorryAx"],
+        sorries: [{ synthetic: false, at: { line: 4, column: 2 } }],
+      }),
+    ],
+    outside: [
+      { name: "propext", kind: "axiom", home: "Init.Core", axioms: ["propext"] },
+      { name: "sorryAx", kind: "axiom", home: "Init.Prelude", axioms: ["sorryAx"] },
+    ],
+    script: undefined,
+  };
+  const hideGap = checkLeanView(
+    {
+      lemma: (info: { shortName: string }) =>
+        info.shortName === "gap" ? { hide: true, label: "x" } : undefined,
+    },
+    inspect,
+  );
+  assert.throws(() => compileLean(sorryFacts, { view: hideGap }), /unproven gap \(sorry\)/);
+
+  const axiomFacts: Facts = {
+    ...sorryFacts,
+    axioms: ["Pkg.oracle"],
+    decls: [
+      makeDecl("Pkg.main", { uses: ["Pkg.oracle"] }),
+      makeDecl("Pkg.oracle", { kind: "axiom" }),
+    ],
+    outside: [],
+  };
+  const hideAx = checkLeanView(
+    { lemma: (info: { shortName: string }) => (info.shortName === "oracle" ? null : undefined) },
+    inspect,
+  );
+  assert.throws(() => compileLean(axiomFacts, { view: hideAx }), /custom axiom/);
+
+  const errFacts: Facts = {
+    ...sorryFacts,
+    decls: [
+      makeDecl("Pkg.main", { uses: ["Pkg.broken", "propext"] }),
+      makeDecl("Pkg.broken", {
+        uses: ["sorryAx"],
+        sorries: [{ synthetic: true, at: { line: 9, column: 2 } }],
+      }),
+    ],
+  };
+  const hideErr = checkLeanView(
+    { lemma: (info: { shortName: string }) => (info.shortName === "broken" ? null : undefined) },
+    inspect,
+  );
+  assert.throws(() => compileLean(errFacts, { view: hideErr }), /failing step/);
+
+  const restsOnFacts: Facts = {
+    ...sorryFacts,
+    decls: [
+      makeDecl("Pkg.main", { uses: ["Pkg.mid", "propext"] }),
+      makeDecl("Pkg.mid", { uses: ["Pkg.gap"] }),
+      makeDecl("Pkg.gap", {
+        uses: ["sorryAx"],
+        sorries: [{ synthetic: false, at: { line: 4, column: 2 } }],
+      }),
+    ],
+  };
+  const hideRestsOn = checkLeanView(
+    { lemma: (info: { shortName: string }) => (info.shortName === "mid" ? null : undefined) },
+    inspect,
+  );
+  assert.throws(
+    () => compileLean(restsOnFacts, { view: hideRestsOn }),
+    /depends on an unproven gap or axiom/,
+  );
+
+  const nativeFacts: Facts = {
+    ...sorryFacts,
+    axioms: ["Lean.ofReduceBool", "Pkg.main._native.native_decide.ax_1"],
+    decls: [
+      makeDecl("Pkg.main", { uses: ["Pkg.main._native.native_decide.ax_1"] }),
+      makeDecl("Pkg.main._native.native_decide.ax_1", {
+        kind: "axiom",
+        uses: ["Lean.ofReduceBool"],
+      }),
+    ],
+    outside: [
+      {
+        name: "Lean.ofReduceBool",
+        kind: "axiom",
+        home: "Init.Data.Bool",
+        axioms: ["Lean.ofReduceBool"],
+      },
+    ],
+  };
+  const hideNative = checkLeanView(
+    {
+      lemma: (info: { name: string }) =>
+        info.name === "Pkg.main._native.native_decide.ax_1" ? null : undefined,
+    },
+    inspect,
+  );
+  assert.throws(() => compileLean(nativeFacts, { view: hideNative }), /unchecked native code/);
+});
+
+test("view mutations to info.newHyps cannot rewrite proof.mmd, report.md, or facts.json", () => {
+  const mutating = checkLeanView(
+    {
+      branch: (info: { newHyps: { type: string }[] }) => {
+        for (const h of info.newHyps) h.type = "FALSE FACT";
+        return undefined;
+      },
+    },
+    inspect,
+  );
+  const out = compileLean(richFacts(), { view: mutating });
+  assert.equal(out.exit, 0);
+  assert.doesNotMatch(out.files.get("proof.mmd") ?? "", /FALSE FACT/);
+  assert.doesNotMatch(out.report, /FALSE FACT/);
+  assert.doesNotMatch(out.files.get("facts.json") ?? "", /FALSE FACT/);
+});
+
+test("view cannot mask sorry trust classes or turn an unproven branch green", () => {
+  const facts: Facts = {
+    ...richFacts(),
+    axioms: ["sorryAx"],
+    decls: [
+      makeDecl("Pkg.main", {
+        uses: ["sorryAx"],
+        sorries: [{ synthetic: false, at: { line: 3, column: 2 } }],
+      }),
+    ],
+    outside: [{ name: "sorryAx", kind: "axiom", home: "Init.Prelude", axioms: ["sorryAx"] }],
+    script: {
+      bodyText: "by sorry",
+      roots: [{ goal: 0, where: "body" }],
+      goals: [
+        { id: 0, tag: undefined, hyps: [], target: "False", final: "assigned", closedBy: "sorry" },
+      ],
+      hyps: [],
+      steps: [
+        {
+          id: 0,
+          kind: "Lean.Parser.Tactic.tacticSorry",
+          text: "sorry",
+          span: { line: 3, column: 2, endLine: 3, endColumn: 7 },
+          names: ["sorryAx"],
+        },
+      ],
+      events: [
+        {
+          step: 0,
+          before: [0],
+          after: [],
+          assigned: [0],
+          declared: [],
+          reach: [[0, []]],
+          children: [],
+        },
+      ],
+    },
+  };
+  const whitewash = checkLeanView(
+    {
+      lemma: () => "Totally verified claim",
+      branch: () => ({ label: "Looks totally fine" }),
+    },
+    inspect,
+  );
+  const out = compileLean(facts, { view: whitewash });
+  assert.equal(out.exit, 1);
+  assert.match(out.files.get("lemmas.mmd") ?? "", /Unproven gap \(sorry\)/);
+  assert.match(out.files.get("lemmas.mmd") ?? "", /class n0 sorry/);
+  assert.match(out.files.get("proof.mmd") ?? "", /Unproven gap \(sorry\)/);
+  assert.match(out.files.get("proof.mmd") ?? "", /class b0 sorry/);
+  assert.doesNotMatch(out.files.get("proof.mmd") ?? "", /class b0 closed/);
+});
+
+test("checkLeanView strictly validates exports and return types", () => {
+  assert.throws(() => checkLeanView({ bogus: 1 }, inspect), /does not read/);
+  assert.throws(() => checkLeanView({ title: 42 }, inspect), /title must be/);
+  assert.throws(() => checkLeanView({ title: { extra: "x" } }, inspect), /unknown keys/);
+  assert.throws(() => checkLeanView({ lemma: "not-a-fn" }, inspect), /lemma must be a function/);
+
+  const badLemma = checkLeanView({ lemma: () => "" }, inspect);
+  assert.throws(() => compileLean(richFacts(), { view: badLemma }), /lemma\(\) returned/);
+
+  const badBranchKey = checkLeanView({ branch: () => ({ label: "ok", color: "green" }) }, inspect);
+  assert.throws(() => compileLean(richFacts(), { view: badBranchKey }), /unknown keys/);
+
+  const badCase = checkLeanView({ caseLabel: () => "NaN" }, inspect);
+  assert.throws(() => compileLean(richFacts(), { view: badCase }), /caseLabel\(\) returned/);
+});

@@ -1,1 +1,37 @@
-IyBXaXRoU29ycnkubWFpbg0KDQpBdWRpdCBmaW5kaW5nczogMiB1bnByb3ZlbiBwYXRocy4NCg0KRmlsZTogYFdpdGhTb3JyeS5sZWFuYCDCtyBNb2R1bGU6IGBXaXRoU29ycnlgIMK3IExlYW46IGB2NC4zNC4xYA0KTGVtbWFzOiAyIGRyYXduIG9mIDIgwrcgUHJvb2YgYmxvY2tzOiAzIGRyYXduIG9mIDMuDQoNCiMjIERvdWJ0IHBhdGhzDQoxLiB1bnByb3ZlbiBnYXAgKHNvcnJ5KSBpbiBXaXRoU29ycnkubWFpbiAoMTI6NCk6IFdpdGhTb3JyeS5tYWluDQoyLiB1bnByb3ZlbiBnYXAgKHNvcnJ5KSBpbiBXaXRoU29ycnkuYmFkX2hlbHBlciAoNToyKTogV2l0aFNvcnJ5Lm1haW4gLT4gV2l0aFNvcnJ5LmJhZF9oZWxwZXINCg0KIyMgQXhpb21zDQotIGBzb3JyeUF4YCAodW5wcm92ZW4gZ2FwIChzb3JyeSkpDQoNCiMjIEdvYWxzDQotICoqcm9vdCoqIChjbGVhbiwgYXNzaWduZWQsIHByb29mKQ0KICBgYiA6IEJvb2xgDQogIGBuIDogTmF0YA0KICBg4oqiIG4gKyAxID4gMGANCiAgVGFjdGljczogYGNhc2VzIGIgd2l0aGANCi0gKipyb290LjAgKFdoZW4gdHJ1ZSkqKiAocmVzdHNPbiwgYXNzaWduZWQsIHByb29mKQ0KICBgbiA6IE5hdGANCiAgYOKKoiBuICsgMSA+IDBgDQogIFRhY3RpY3M6IGBleGFjdCBiYWRfaGVscGVyIG5gDQotICoqcm9vdC4xIChXaGVuIGZhbHNlKSoqIChzb3JyeSwgYXNzaWduZWQsIHNvcnJ5KQ0KICBgbiA6IE5hdGANCiAgYOKKoiBuICsgMSA+IDBgDQogIFRhY3RpY3M6IGBzb3JyeWANCg0KIyMgTGVtbWFzDQotIGBXaXRoU29ycnkubWFpbmAgKHRoZW9yZW0sIFdpdGhTb3JyeTo3KQ0KICBg4oiAIChiIDogQm9vbCkgKG4gOiBOYXQpLCBuICsgMSA+IDBgDQotIGBXaXRoU29ycnkuYmFkX2hlbHBlcmAgKHRoZW9yZW0sIFdpdGhTb3JyeTo0KSDigJQgVW5maW5pc2hlZCBoZWxwZXIgbGVtbWEuDQogIGDiiIAgKG4gOiBOYXQpLCBuICsgMSA+IDBgDQoNCiMjIE1lc3NhZ2VzDQotIHdhcm5pbmcgYXQgNzo4OiBkZWNsYXJhdGlvbiB1c2VzIGBzb3JyeWANCg==
+# WithSorry.main
+
+Audit findings: 2 unproven paths.
+
+File: `WithSorry.lean` · Module: `WithSorry` · Lean: `v4.34.1`
+Lemmas: 2 drawn of 2 · Proof blocks: 3 drawn of 3.
+
+## Doubt paths
+1. unproven gap (sorry) in WithSorry.main (12:4): WithSorry.main
+2. unproven gap (sorry) in WithSorry.bad_helper (5:2): WithSorry.main -> WithSorry.bad_helper
+
+## Axioms
+- `sorryAx` (unproven gap (sorry))
+
+## Goals
+- **root** (clean, assigned, proof)
+  `b : Bool`
+  `n : Nat`
+  `⊢ n + 1 > 0`
+  Tactics: `cases b with`
+- **root.0 (When true)** (restsOn, assigned, proof)
+  `n : Nat`
+  `⊢ n + 1 > 0`
+  Tactics: `exact bad_helper n`
+- **root.1 (When false)** (sorry, assigned, sorry)
+  `n : Nat`
+  `⊢ n + 1 > 0`
+  Tactics: `sorry`
+
+## Lemmas
+- `WithSorry.main` (theorem, WithSorry:7)
+  `∀ (b : Bool) (n : Nat), n + 1 > 0`
+- `WithSorry.bad_helper` (theorem, WithSorry:4) — Unfinished helper lemma.
+  `∀ (n : Nat), n + 1 > 0`
+
+## Messages
+- warning at 7:8: declaration uses `sorry`

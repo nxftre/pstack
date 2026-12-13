@@ -1,1 +1,20 @@
-LS0tDQp0aXRsZTogIm1haW4gLSBwcm9vZiINCi0tLQ0KZmxvd2NoYXJ0IFREDQogIGIwKCLiiIMgaywgZG91YmxlIG4gPSAyICM0MjsgayIpDQogIGIxKCLiiIMgaywgZG91YmxlIDAgPSAyICM0Mjsgazxici8+4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAPGJyLz51c2VzIGRvdWJsZV96ZXJvPGJyLz5Qcm92ZW4iKQ0KICBiMigiKyBtIDogTmF0PGJyLz4rIGloIDog4oiDIGssIGRvdWJsZSBtID0gMiAjNDI7IGs8YnIvPuKIgyBrLCBkb3VibGUgKG0gKyAxKSA9IDIgIzQyOyBrPGJyLz4rIGsgOiBOYXQ8YnIvPisxIG1vcmUgYXNzdW1wdGlvbjxici8+4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAPGJyLz51c2VzIGRvdWJsZV9zdWNjPGJyLz5Qcm92ZW4iKQ0KICBiMCAtLT58IkJhc2UgY2FzZSJ8IGIxDQogIGIwIC0tPnwiSW5kdWN0aXZlIHN0ZXAifCBiMg0KICBzdWJncmFwaCBsZyBbIkxlZ2VuZCJdDQogICAgbGcwWyJUaGVvcmVtIl0NCiAgICBsZzFbIlByb3ZlbiJdDQogIGVuZA0KICBjbGFzc0RlZiBnb2FsUm9vdCBmaWxsOiNlOGYyZmYsc3Ryb2tlOiMxNjgwZjMsc3Ryb2tlLXdpZHRoOjJweCxjb2xvcjojMGQ0ZWE2DQogIGNsYXNzRGVmIGNsb3NlZCBmaWxsOiNlOWY3ZWYsc3Ryb2tlOiMyMjk5NTQsc3Ryb2tlLXdpZHRoOjEuNXB4LGNvbG9yOiMxNDVhMzINCiAgY2xhc3MgYjAgZ29hbFJvb3QNCiAgY2xhc3MgYjEgY2xvc2VkDQogIGNsYXNzIGIyIGNsb3NlZA0KICBjbGFzcyBsZzAgZ29hbFJvb3QNCiAgY2xhc3MgbGcxIGNsb3NlZA0K
+---
+title: "main - proof"
+---
+flowchart TD
+  b0("∃ k, double n = 2 #42; k")
+  b1("∃ k, double 0 = 2 #42; k<br/>────────<br/>uses double_zero<br/>Proven")
+  b2("+ m : Nat<br/>+ ih : ∃ k, double m = 2 #42; k<br/>∃ k, double (m + 1) = 2 #42; k<br/>+ k : Nat<br/>+1 more assumption<br/>────────<br/>uses double_succ<br/>Proven")
+  b0 -->|"Base case"| b1
+  b0 -->|"Inductive step"| b2
+  subgraph lg ["Legend"]
+    lg0["Theorem"]
+    lg1["Proven"]
+  end
+  classDef goalRoot fill:#e8f2ff,stroke:#1680f3,stroke-width:2px,color:#0d4ea6
+  classDef closed fill:#e9f7ef,stroke:#229954,stroke-width:1.5px,color:#145a32
+  class b0 goalRoot
+  class b1 closed
+  class b2 closed
+  class lg0 goalRoot
+  class lg1 closed

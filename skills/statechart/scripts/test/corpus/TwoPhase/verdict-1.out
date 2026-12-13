@@ -1,1 +1,95 @@
-QCFAIUBTVEFSVE1TRyAyMjYyOjAgQCFAIUANClRMQzIgVmVyc2lvbiAyLjE5IG9mIDA4IEF1Z3VzdCAyMDI0IChyZXY6IDVhNDc4MDIpDQpAIUAhQEVORE1TRyAyMjYyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDI0MDE6MyBAIUAhQA0KUGxlYXNlIHJ1biB0aGUgSmF2YSBWTSB3aGljaCBleGVjdXRlcyBUTEMgd2l0aCBhIHRocm91Z2hwdXQgb3B0aW1pemVkIGdhcmJhZ2UgY29sbGVjdG9yIGJ5IHBhc3NpbmcgdGhlICItWFg6K1VzZVBhcmFsbGVsR0MiIHByb3BlcnR5Lg0KQCFAIUBFTkRNU0cgMjQwMSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg3OjAgQCFAIUANClJ1bm5pbmcgYnJlYWR0aC1maXJzdCBzZWFyY2ggTW9kZWwtQ2hlY2tpbmcgd2l0aCBmcCAwIGFuZCBzZWVkIDc0MzI3Mjk1MTIyMTE5MDk0Nzcgd2l0aCAxIHdvcmtlciBvbiA4IGNvcmVzIHdpdGggMjM4ODhNQiBoZWFwIGFuZCA2NE1CIG9mZmhlYXAgbWVtb3J5IFtwaWQ6IDU4MDU5Nl0gKExpbnV4IDYuMTIuOTQrIGFtZDY0LCBFY2xpcHNlIEFkb3B0aXVtIDI1LjAuNSB4ODZfNjQsIE1TQkRpc2tGUFNldCwgRGlza1N0YXRlUXVldWUpLg0KQCFAIUBFTkRNU0cgMjE4NyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjIwOjAgQCFAIUANClN0YXJ0aW5nIFNBTlkuLi4NCkAhQCFARU5ETVNHIDIyMjAgQCFAIUANClBhcnNpbmcgZmlsZSAvYWdlbnQvcmVwb3MvcGx1Z2lucy9wc3RhY2svc2tpbGxzL3N0YXRlY2hhcnQvc2NyaXB0cy90ZXN0L2NvcnB1cy9Ud29QaGFzZS9Ud29QaGFzZS50bGENClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIFR3b1BoYXNlDQpAIUAhQFNUQVJUTVNHIDIyMTk6MCBAIUAhQA0KU0FOWSBmaW5pc2hlZC4NCkAhQCFARU5ETVNHIDIyMTkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4NTowIEAhQCFADQpTdGFydGluZy4uLiAoMjAyNi0xMC0yNiAyMTo0NjozNSkNCkAhQCFARU5ETVNHIDIxODUgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4OTowIEAhQCFADQpDb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXMuLi4NCkAhQCFARU5ETVNHIDIxODkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5MDowIEAhQCFADQpGaW5pc2hlZCBjb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXM6IDEgZGlzdGluY3Qgc3RhdGUgZ2VuZXJhdGVkIGF0IDIwMjYtMTAtMjYgMjE6NDY6MzUuDQpAIUAhQEVORE1TRyAyMTkwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxMTA6MSBAIUAhQA0KSW52YXJpYW50IFRDQ29uc2lzdGVudCBpcyB2aW9sYXRlZC4NCkAhQCFARU5ETVNHIDIxMTAgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjEyMToxIEAhQCFADQpUaGUgYmVoYXZpb3IgdXAgdG8gdGhpcyBwb2ludCBpczoNCkAhQCFARU5ETVNHIDIxMjEgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIxNzo0IEAhQCFADQoxOiA8SW5pdGlhbCBwcmVkaWNhdGU+DQovXCBtc2dzID0ge30NCi9cIHJtU3RhdGUgPSAocjEgOj4gIndvcmtpbmciIEBAIHIyIDo+ICJ3b3JraW5nIikNCi9cIHRtU3RhdGUgPSAiaW5pdCINCi9cIHRtUHJlcGFyZWQgPSB7fQ0KDQpAIUAhQEVORE1TRyAyMjE3IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyMTc6NCBAIUAhQA0KMjogPFJNUHJlcGFyZSBsaW5lIDQzLCBjb2wgMyB0byBsaW5lIDQ2LCBjb2wgMzggb2YgbW9kdWxlIFR3b1BoYXNlPg0KL1wgbXNncyA9IHtbdHlwZSB8LT4gIlByZXBhcmVkIiwgcm0gfC0+IHIxXX0NCi9cIHJtU3RhdGUgPSAocjEgOj4gInByZXBhcmVkIiBAQCByMiA6PiAid29ya2luZyIpDQovXCB0bVN0YXRlID0gImluaXQiDQovXCB0bVByZXBhcmVkID0ge30NCg0KQCFAIUBFTkRNU0cgMjIxNyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjE3OjQgQCFAIUANCjM6IDxUTVJjdlByZXBhcmVkIGxpbmUgMjQsIGNvbCAzIHRvIGxpbmUgMjcsIGNvbCA0MSBvZiBtb2R1bGUgVHdvUGhhc2U+DQovXCBtc2dzID0ge1t0eXBlIHwtPiAiUHJlcGFyZWQiLCBybSB8LT4gcjFdfQ0KL1wgcm1TdGF0ZSA9IChyMSA6PiAicHJlcGFyZWQiIEBAIHIyIDo+ICJ3b3JraW5nIikNCi9cIHRtU3RhdGUgPSAiaW5pdCINCi9cIHRtUHJlcGFyZWQgPSB7cjF9DQoNCkAhQCFARU5ETVNHIDIyMTcgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIxNzo0IEAhQCFADQo0OiA8VE1Db21taXQgbGluZSAzMCwgY29sIDMgdG8gbGluZSAzNCwgY29sIDM4IG9mIG1vZHVsZSBUd29QaGFzZT4NCi9cIG1zZ3MgPSB7W3R5cGUgfC0+ICJDb21taXQiXSwgW3R5cGUgfC0+ICJQcmVwYXJlZCIsIHJtIHwtPiByMV19DQovXCBybVN0YXRlID0gKHIxIDo+ICJwcmVwYXJlZCIgQEAgcjIgOj4gIndvcmtpbmciKQ0KL1wgdG1TdGF0ZSA9ICJkb25lIg0KL1wgdG1QcmVwYXJlZCA9IHtyMX0NCg0KQCFAIUBFTkRNU0cgMjIxNyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjE3OjQgQCFAIUANCjU6IDxSTVJjdkNvbW1pdE1zZyBsaW5lIDU0LCBjb2wgMyB0byBsaW5lIDU2LCBjb2wgNDQgb2YgbW9kdWxlIFR3b1BoYXNlPg0KL1wgbXNncyA9IHtbdHlwZSB8LT4gIkNvbW1pdCJdLCBbdHlwZSB8LT4gIlByZXBhcmVkIiwgcm0gfC0+IHIxXX0NCi9cIHJtU3RhdGUgPSAocjEgOj4gImNvbW1pdHRlZCIgQEAgcjIgOj4gIndvcmtpbmciKQ0KL1wgdG1TdGF0ZSA9ICJkb25lIg0KL1wgdG1QcmVwYXJlZCA9IHtyMX0NCg0KQCFAIUBFTkRNU0cgMjIxNyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjE3OjQgQCFAIUANCjY6IDxSTUNob29zZVRvQWJvcnQgbGluZSA0OSwgY29sIDMgdG8gbGluZSA1MSwgY29sIDQ0IG9mIG1vZHVsZSBUd29QaGFzZT4NCi9cIG1zZ3MgPSB7W3R5cGUgfC0+ICJDb21taXQiXSwgW3R5cGUgfC0+ICJQcmVwYXJlZCIsIHJtIHwtPiByMV19DQovXCBybVN0YXRlID0gKHIxIDo+ICJjb21taXR0ZWQiIEBAIHIyIDo+ICJhYm9ydGVkIikNCi9cIHRtU3RhdGUgPSAiZG9uZSINCi9cIHRtUHJlcGFyZWQgPSB7cjF9DQoNCkAhQCFARU5ETVNHIDIyMTcgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIwMDowIEAhQCFADQpQcm9ncmVzcyg2KSBhdCAyMDI2LTEwLTI2IDIxOjQ2OjM1OiAxMTcgc3RhdGVzIGdlbmVyYXRlZCAoMTksOTQzIHMvbWluKSwgNTIgZGlzdGluY3Qgc3RhdGVzIGZvdW5kICg4LDg2MyBkcy9taW4pLCAxNiBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4NCkAhQCFARU5ETVNHIDIyMDAgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5OTowIEAhQCFADQoxMTcgc3RhdGVzIGdlbmVyYXRlZCwgNTIgZGlzdGluY3Qgc3RhdGVzIGZvdW5kLCAxNiBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4NCkAhQCFARU5ETVNHIDIxOTkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5NDowIEAhQCFADQpUaGUgZGVwdGggb2YgdGhlIGNvbXBsZXRlIHN0YXRlIGdyYXBoIHNlYXJjaCBpcyA2Lg0KQCFAIUBFTkRNU0cgMjE5NCBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjY4OjAgQCFAIUANClRoZSBhdmVyYWdlIG91dGRlZ3JlZSBvZiB0aGUgY29tcGxldGUgc3RhdGUgZ3JhcGggaXMgMSAobWluaW11bSBpcyAwLCB0aGUgbWF4aW11bSA1IGFuZCB0aGUgOTV0aCBwZXJjZW50aWxlIGlzIDQpLg0KQCFAIUBFTkRNU0cgMjI2OCBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg2OjAgQCFAIUANCkZpbmlzaGVkIGluIDM1Nm1zIGF0ICgyMDI2LTEwLTI2IDIxOjQ2OjM1KQ0KQCFAIUBFTkRNU0cgMjE4NiBAIUAhQA0K
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2401:3 @!@!@
+Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+@!@!@ENDMSG 2401 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 0 and seed 7432729512211909477 with 1 worker on 8 cores with 23888MB heap and 64MB offheap memory [pid: 580596] (Linux 6.12.94+ amd64, Eclipse Adoptium 25.0.5 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/TwoPhase/TwoPhase.tla
+Semantic processing of module TwoPhase
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-10-26 21:46:35)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-10-26 21:46:35.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2110:1 @!@!@
+Invariant TCConsistent is violated.
+@!@!@ENDMSG 2110 @!@!@
+@!@!@STARTMSG 2121:1 @!@!@
+The behavior up to this point is:
+@!@!@ENDMSG 2121 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+1: <Initial predicate>
+/\ msgs = {}
+/\ rmState = (r1 :> "working" @@ r2 :> "working")
+/\ tmState = "init"
+/\ tmPrepared = {}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+2: <RMPrepare line 43, col 3 to line 46, col 38 of module TwoPhase>
+/\ msgs = {[type |-> "Prepared", rm |-> r1]}
+/\ rmState = (r1 :> "prepared" @@ r2 :> "working")
+/\ tmState = "init"
+/\ tmPrepared = {}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+3: <TMRcvPrepared line 24, col 3 to line 27, col 41 of module TwoPhase>
+/\ msgs = {[type |-> "Prepared", rm |-> r1]}
+/\ rmState = (r1 :> "prepared" @@ r2 :> "working")
+/\ tmState = "init"
+/\ tmPrepared = {r1}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+4: <TMCommit line 30, col 3 to line 34, col 38 of module TwoPhase>
+/\ msgs = {[type |-> "Commit"], [type |-> "Prepared", rm |-> r1]}
+/\ rmState = (r1 :> "prepared" @@ r2 :> "working")
+/\ tmState = "done"
+/\ tmPrepared = {r1}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+5: <RMRcvCommitMsg line 54, col 3 to line 56, col 44 of module TwoPhase>
+/\ msgs = {[type |-> "Commit"], [type |-> "Prepared", rm |-> r1]}
+/\ rmState = (r1 :> "committed" @@ r2 :> "working")
+/\ tmState = "done"
+/\ tmPrepared = {r1}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+6: <RMChooseToAbort line 49, col 3 to line 51, col 44 of module TwoPhase>
+/\ msgs = {[type |-> "Commit"], [type |-> "Prepared", rm |-> r1]}
+/\ rmState = (r1 :> "committed" @@ r2 :> "aborted")
+/\ tmState = "done"
+/\ tmPrepared = {r1}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(6) at 2026-10-26 21:46:35: 117 states generated (19,943 s/min), 52 distinct states found (8,863 ds/min), 16 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+117 states generated, 52 distinct states found, 16 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 6.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2268:0 @!@!@
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 5 and the 95th percentile is 4).
+@!@!@ENDMSG 2268 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 356ms at (2026-10-26 21:46:35)
+@!@!@ENDMSG 2186 @!@!@

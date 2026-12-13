@@ -1,1 +1,57 @@
-QCFAIUBTVEFSVE1TRyAyMjYyOjAgQCFAIUANClRMQzIgVmVyc2lvbiAyLjE5IG9mIDA4IEF1Z3VzdCAyMDI0IChyZXY6IDVhNDc4MDIpDQpAIUAhQEVORE1TRyAyMjYyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDI0MDE6MyBAIUAhQA0KUGxlYXNlIHJ1biB0aGUgSmF2YSBWTSB3aGljaCBleGVjdXRlcyBUTEMgd2l0aCBhIHRocm91Z2hwdXQgb3B0aW1pemVkIGdhcmJhZ2UgY29sbGVjdG9yIGJ5IHBhc3NpbmcgdGhlICItWFg6K1VzZVBhcmFsbGVsR0MiIHByb3BlcnR5Lg0KQCFAIUBFTkRNU0cgMjQwMSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg3OjAgQCFAIUANClJ1bm5pbmcgYnJlYWR0aC1maXJzdCBzZWFyY2ggTW9kZWwtQ2hlY2tpbmcgd2l0aCBmcCAwIGFuZCBzZWVkIC00OTU4Mzk0OTk2MDgyNDczNzQgd2l0aCAxIHdvcmtlciBvbiA4IGNvcmVzIHdpdGggMjM4ODhNQiBoZWFwIGFuZCA2NE1CIG9mZmhlYXAgbWVtb3J5IFtwaWQ6IDU3MDM5Ml0gKExpbnV4IDYuMTIuOTQrIGFtZDY0LCBFY2xpcHNlIEFkb3B0aXVtIDI1LjAuNSB4ODZfNjQsIE1TQkRpc2tGUFNldCwgRGlza1N0YXRlUXVldWUpLg0KQCFAIUBFTkRNU0cgMjE4NyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjIwOjAgQCFAIUANClN0YXJ0aW5nIFNBTlkuLi4NCkAhQCFARU5ETVNHIDIyMjAgQCFAIUANClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtQlVIZlRTL3N0YXRlY2hhcnQtblNwY0dNL0NoYXJ0UnVuLnRsYQ0KUGFyc2luZyBmaWxlIC9hZ2VudC9yZXBvcy9wbHVnaW5zL3BzdGFjay9za2lsbHMvc3RhdGVjaGFydC9zY3JpcHRzL3Rlc3QvY29ycHVzL0NvdW50ZXIvQ291bnRlci50bGENClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtQlVIZlRTL3N0YXRlY2hhcnQtblNwY0dNL3RtcC1DaGFydFJ1bi9OYXR1cmFscy50bGENClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtQlVIZlRTL3N0YXRlY2hhcnQtblNwY0dNL3RtcC1DaGFydFJ1bi9UTEMudGxhDQpQYXJzaW5nIGZpbGUgL3RtcC9zdGF0ZWNoYXJ0LUJVSGZUUy9zdGF0ZWNoYXJ0LW5TcGNHTS90bXAtQ2hhcnRSdW4vU2VxdWVuY2VzLnRsYQ0KUGFyc2luZyBmaWxlIC90bXAvc3RhdGVjaGFydC1CVUhmVFMvc3RhdGVjaGFydC1uU3BjR00vdG1wLUNoYXJ0UnVuL0Zpbml0ZVNldHMudGxhDQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBOYXR1cmFscw0KU2VtYW50aWMgcHJvY2Vzc2luZyBvZiBtb2R1bGUgQ291bnRlcg0KU2VtYW50aWMgcHJvY2Vzc2luZyBvZiBtb2R1bGUgU2VxdWVuY2VzDQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBGaW5pdGVTZXRzDQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBUTEMNClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIENoYXJ0UnVuDQpAIUAhQFNUQVJUTVNHIDIyMTk6MCBAIUAhQA0KU0FOWSBmaW5pc2hlZC4NCkAhQCFARU5ETVNHIDIyMTkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4NTowIEAhQCFADQpTdGFydGluZy4uLiAoMjAyNi0xMC0yNiAyMTo0NToxMSkNCkAhQCFARU5ETVNHIDIxODUgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4OTowIEAhQCFADQpDb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXMuLi4NCkAhQCFARU5ETVNHIDIxODkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5MDowIEAhQCFADQpGaW5pc2hlZCBjb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXM6IDEgZGlzdGluY3Qgc3RhdGUgZ2VuZXJhdGVkIGF0IDIwMjYtMTAtMjYgMjE6NDU6MTEuDQpAIUAhQEVORE1TRyAyMTkwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxOTM6MCBAIUAhQA0KTW9kZWwgY2hlY2tpbmcgY29tcGxldGVkLiBObyBlcnJvciBoYXMgYmVlbiBmb3VuZC4NCiAgRXN0aW1hdGVzIG9mIHRoZSBwcm9iYWJpbGl0eSB0aGF0IFRMQyBkaWQgbm90IGNoZWNrIGFsbCByZWFjaGFibGUgc3RhdGVzDQogIGJlY2F1c2UgdHdvIGRpc3RpbmN0IHN0YXRlcyBoYWQgdGhlIHNhbWUgZmluZ2VycHJpbnQ6DQogIGNhbGN1bGF0ZWQgKG9wdGltaXN0aWMpOiAgdmFsID0gMC4wDQpAIUAhQEVORE1TRyAyMTkzIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyMDA6MCBAIUAhQA0KUHJvZ3Jlc3MoNCkgYXQgMjAyNi0xMC0yNiAyMTo0NToxMTogNCBzdGF0ZXMgZ2VuZXJhdGVkICg2ODMgcy9taW4pLCA0IGRpc3RpbmN0IHN0YXRlcyBmb3VuZCAoNjgzIGRzL21pbiksIDAgc3RhdGVzIGxlZnQgb24gcXVldWUuDQpAIUAhQEVORE1TRyAyMjAwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxOTk6MCBAIUAhQA0KNCBzdGF0ZXMgZ2VuZXJhdGVkLCA0IGRpc3RpbmN0IHN0YXRlcyBmb3VuZCwgMCBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4NCkAhQCFARU5ETVNHIDIxOTkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5NDowIEAhQCFADQpUaGUgZGVwdGggb2YgdGhlIGNvbXBsZXRlIHN0YXRlIGdyYXBoIHNlYXJjaCBpcyA0Lg0KQCFAIUBFTkRNU0cgMjE5NCBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjY4OjAgQCFAIUANClRoZSBhdmVyYWdlIG91dGRlZ3JlZSBvZiB0aGUgY29tcGxldGUgc3RhdGUgZ3JhcGggaXMgMSAobWluaW11bSBpcyAwLCB0aGUgbWF4aW11bSAxIGFuZCB0aGUgOTV0aCBwZXJjZW50aWxlIGlzIDEpLg0KQCFAIUBFTkRNU0cgMjI2OCBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg2OjAgQCFAIUANCkZpbmlzaGVkIGluIDM1NW1zIGF0ICgyMDI2LTEwLTI2IDIxOjQ1OjExKQ0KQCFAIUBFTkRNU0cgMjE4NiBAIUAhQA0K
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2401:3 @!@!@
+Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+@!@!@ENDMSG 2401 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 0 and seed -495839499608247374 with 1 worker on 8 cores with 23888MB heap and 64MB offheap memory [pid: 570392] (Linux 6.12.94+ amd64, Eclipse Adoptium 25.0.5 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /tmp/statechart-BUHfTS/statechart-nSpcGM/ChartRun.tla
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/Counter/Counter.tla
+Parsing file /tmp/statechart-BUHfTS/statechart-nSpcGM/tmp-ChartRun/Naturals.tla
+Parsing file /tmp/statechart-BUHfTS/statechart-nSpcGM/tmp-ChartRun/TLC.tla
+Parsing file /tmp/statechart-BUHfTS/statechart-nSpcGM/tmp-ChartRun/Sequences.tla
+Parsing file /tmp/statechart-BUHfTS/statechart-nSpcGM/tmp-ChartRun/FiniteSets.tla
+Semantic processing of module Naturals
+Semantic processing of module Counter
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module ChartRun
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-10-26 21:45:11)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-10-26 21:45:11.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2193:0 @!@!@
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 0.0
+@!@!@ENDMSG 2193 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(4) at 2026-10-26 21:45:11: 4 states generated (683 s/min), 4 distinct states found (683 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+4 states generated, 4 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 4.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2268:0 @!@!@
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 1 and the 95th percentile is 1).
+@!@!@ENDMSG 2268 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 355ms at (2026-10-26 21:45:11)
+@!@!@ENDMSG 2186 @!@!@

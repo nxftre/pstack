@@ -1,1 +1,25 @@
-bmFtZXNwYWNlIENsZWFuDQoNCi8tLSBEb3VibGluZyBhIG5hdHVyYWwgbnVtYmVyIHByZXNlcnZlcyB6ZXJvLiAtLw0KdGhlb3JlbSBkb3VibGVfemVybyA6IDAgKyAwID0gMCA6PSByZmwNCg0KZGVmIGRvdWJsZSAobiA6IE5hdCkgOiBOYXQgOj0gbiArIG4NCg0KLy0tIEhlbHBlciBmb3Igc3VjY2Vzc29yIGRvdWJsaW5nLiAtLw0KdGhlb3JlbSBkb3VibGVfc3VjYyAobiA6IE5hdCkgOiBkb3VibGUgKG4gKyAxKSA9IGRvdWJsZSBuICsgMiA6PSBieQ0KICBzaW1wIFtkb3VibGVdDQogIG9tZWdhDQoNCi8tLSBFdmVyeSBuYXR1cmFsIG51bWJlciBoYXMgYW4gZXZlbiBkb3VibGUuIC0vDQp0aGVvcmVtIG1haW4gKG4gOiBOYXQpIDog4oiDIGssIGRvdWJsZSBuID0gMiAqIGsgOj0gYnkNCiAgaW5kdWN0aW9uIG4gd2l0aA0KICB8IHplcm8gPT4NCiAgICByZWZpbmUg4p+oMCwgP1/in6kNCiAgICBleGFjdCBkb3VibGVfemVybw0KICB8IHN1Y2MgbSBpaCA9Pg0KICAgIG9idGFpbiDin6hrLCBoa+KfqSA6PSBpaA0KICAgIHJlZmluZSDin6hrICsgMSwgP1/in6kNCiAgICBydyBbZG91YmxlX3N1Y2MsIGhrXQ0KICAgIG9tZWdhDQoNCmVuZCBDbGVhbg0K
+namespace Clean
+
+/-- Doubling a natural number preserves zero. -/
+theorem double_zero : 0 + 0 = 0 := rfl
+
+def double (n : Nat) : Nat := n + n
+
+/-- Helper for successor doubling. -/
+theorem double_succ (n : Nat) : double (n + 1) = double n + 2 := by
+  simp [double]
+  omega
+
+/-- Every natural number has an even double. -/
+theorem main (n : Nat) : ∃ k, double n = 2 * k := by
+  induction n with
+  | zero =>
+    refine ⟨0, ?_⟩
+    exact double_zero
+  | succ m ih =>
+    obtain ⟨k, hk⟩ := ih
+    refine ⟨k + 1, ?_⟩
+    rw [double_succ, hk]
+    omega
+
+end Clean

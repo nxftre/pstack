@@ -1,1 +1,60 @@
-aW1wb3J0IHsNCiAgdHlwZSBCdWcsDQogIHR5cGUgR3JhcGgsDQogIGhhc1J1bGUsDQogIHR5cGUgTGFzc28sDQogIG11c3QsDQogIHR5cGUgUGF0aFN0ZXAsDQogIHR5cGUgUnVsZSwNCiAgc3RhdGVLZXksDQogIHR5cGUgU3RlcCwNCiAgdHlwZSBUcmFjZSwNCiAgdHlwZSBUcmFjZVN0YXRlLA0KICB0eXBlIFZhcnMsDQp9IGZyb20gIi4uL2lyLnRzIjsNCg0KZXhwb3J0IGZ1bmN0aW9uIHBhdGhHcmFwaChuYW1lczogc3RyaW5nW10pIHsNCiAgY29uc3QgZ3JhcGg6IEdyYXBoID0geyBzdGF0ZXM6IG5ldyBNYXAoKSwgc3RlcHM6IFtdIH07DQogIGNvbnN0IGlkcyA9IG5ldyBNYXA8c3RyaW5nLCBzdHJpbmc+KCk7DQogIGNvbnN0IHRha2VuID0gbmV3IE1hcDxzdHJpbmcsIFN0ZXA+KCk7DQogIGNvbnN0IGlkT2YgPSAodmFyczogVmFycyB8IHVuZGVmaW5lZCwgc3RhcnQ6IGJvb2xlYW4pID0+IHsNCiAgICBpZiAoIXZhcnMpIHRocm93IG5ldyBFcnJvcigiVExDJ3MgdHJhY2UgaGFzIGEgc3RhdGUgd2l0aCBubyB2YWx1ZXMuIik7DQogICAgY29uc3QgayA9IHN0YXRlS2V5KG5hbWVzLm1hcCgobmFtZSkgPT4gdmFyc1tuYW1lXSkpOw0KICAgIGxldCBpZCA9IGlkcy5nZXQoayk7DQogICAgaWYgKGlkID09PSB1bmRlZmluZWQpIHsNCiAgICAgIGlkcy5zZXQoaywgKGlkID0gU3RyaW5nKGlkcy5zaXplKSkpOw0KICAgICAgZ3JhcGguc3RhdGVzLnNldChpZCwgeyB2YXJzLCBzdGFydCwgYnJlYWtzOiBbXSB9KTsNCiAgICB9IGVsc2UgaWYgKHN0YXJ0KSBtdXN0KGdyYXBoLnN0YXRlcywgaWQpLnN0YXJ0ID0gdHJ1ZTsNCiAgICByZXR1cm4gaWQ7DQogIH07DQogIGNvbnN0IHJvdXRlID0gKHNlcTogeyBhY3Rpb246IHN0cmluZzsgdmFyczogVmFycyB8IHVuZGVmaW5lZCB9W10pID0+IHsNCiAgICBjb25zdCBzdGFydCA9IGlkT2Yoc2VxWzBdLnZhcnMsIHRydWUpOw0KICAgIGNvbnN0IHBhdGg6IFBhdGhTdGVwW10gPSBbXTsNCiAgICBsZXQgZnJvbSA9IHN0YXJ0Ow0KICAgIGZvciAobGV0IGkgPSAxOyBpIDwgc2VxLmxlbmd0aDsgaSsrKSB7DQogICAgICBjb25zdCB7IGFjdGlvbiB9ID0gc2VxW2ldOw0KICAgICAgY29uc3QgdG8gPSBpZE9mKHNlcVtpXS52YXJzLCBmYWxzZSk7DQogICAgICBjb25zdCBrID0gYCR7ZnJvbX0gJHt0b30gJHthY3Rpb259YDsNCiAgICAgIGxldCBzdGVwID0gdGFrZW4uZ2V0KGspOw0KICAgICAgaWYgKCFzdGVwKSB7DQogICAgICAgIHRha2VuLnNldChrLCAoc3RlcCA9IHsgZnJvbSwgdG8sIGFjdGlvbiB9KSk7DQogICAgICAgIGdyYXBoLnN0ZXBzLnB1c2goc3RlcCk7DQogICAgICB9DQogICAgICBwYXRoLnB1c2goeyBhY3Rpb24sIHN0YXRlOiB0bywgc3RlcCB9KTsNCiAgICAgIGZyb20gPSB0bzsNCiAgICB9DQogICAgcmV0dXJuIHsgc3RhcnQsIHBhdGggfTsNCiAgfTsNCiAgcmV0dXJuIHsNCiAgICBncmFwaCwNCiAgICBidWc6IChydWxlOiBSdWxlLCB0cmFjZTogVHJhY2VTdGF0ZVtdKTogQnVnID0+IHsNCiAgICAgIGlmICghdHJhY2UubGVuZ3RoKSB0aHJvdyBuZXcgRXJyb3IoYFRMQydzIHRyYWNlIGZvciAke3J1bGUubmFtZX0gaGFzIG5vIHN0YXRlcy5gKTsNCiAgICAgIGNvbnN0IGJ1ZyA9IHsgcnVsZSwgLi4ucm91dGUodHJhY2UpIH07DQogICAgICBjb25zdCBlbmQgPSBtdXN0KGdyYXBoLnN0YXRlcywgYnVnLnBhdGguYXQoLTEpPy5zdGF0ZSA/PyBidWcuc3RhcnQpOw0KICAgICAgaWYgKCFoYXNSdWxlKGVuZC5icmVha3MsIHJ1bGUpKSBlbmQuYnJlYWtzLnB1c2gocnVsZSk7DQogICAgICByZXR1cm4gYnVnOw0KICAgIH0sDQogICAgbGFzc286ICh7IHNlcSwgbG9vcCB9OiBUcmFjZSk6IExhc3NvIHwgdW5kZWZpbmVkID0+DQogICAgICBzZXEubGVuZ3RoID8geyAuLi5yb3V0ZShzZXEpLCBsb29wLCBzdHV0dGVyczogbG9vcCA9PT0gc2VxLmxlbmd0aCAtIDEgfSA6IHVuZGVmaW5lZCwNCiAgfTsNCn0NCg==
+import {
+  type Bug,
+  type Graph,
+  hasRule,
+  type Lasso,
+  must,
+  type PathStep,
+  type Rule,
+  stateKey,
+  type Step,
+  type Trace,
+  type TraceState,
+  type Vars,
+} from "../ir.ts";
+
+export function pathGraph(names: string[]) {
+  const graph: Graph = { states: new Map(), steps: [] };
+  const ids = new Map<string, string>();
+  const taken = new Map<string, Step>();
+  const idOf = (vars: Vars | undefined, start: boolean) => {
+    if (!vars) throw new Error("TLC's trace has a state with no values.");
+    const k = stateKey(names.map((name) => vars[name]));
+    let id = ids.get(k);
+    if (id === undefined) {
+      ids.set(k, (id = String(ids.size)));
+      graph.states.set(id, { vars, start, breaks: [] });
+    } else if (start) must(graph.states, id).start = true;
+    return id;
+  };
+  const route = (seq: { action: string; vars: Vars | undefined }[]) => {
+    const start = idOf(seq[0].vars, true);
+    const path: PathStep[] = [];
+    let from = start;
+    for (let i = 1; i < seq.length; i++) {
+      const { action } = seq[i];
+      const to = idOf(seq[i].vars, false);
+      const k = `${from} ${to} ${action}`;
+      let step = taken.get(k);
+      if (!step) {
+        taken.set(k, (step = { from, to, action }));
+        graph.steps.push(step);
+      }
+      path.push({ action, state: to, step });
+      from = to;
+    }
+    return { start, path };
+  };
+  return {
+    graph,
+    bug: (rule: Rule, trace: TraceState[]): Bug => {
+      if (!trace.length) throw new Error(`TLC's trace for ${rule.name} has no states.`);
+      const bug = { rule, ...route(trace) };
+      const end = must(graph.states, bug.path.at(-1)?.state ?? bug.start);
+      if (!hasRule(end.breaks, rule)) end.breaks.push(rule);
+      return bug;
+    },
+    lasso: ({ seq, loop }: Trace): Lasso | undefined =>
+      seq.length ? { ...route(seq), loop, stutters: loop === seq.length - 1 } : undefined,
+  };
+}

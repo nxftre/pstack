@@ -1,1 +1,23 @@
-bmFtZXNwYWNlIE11dHVhbA0KDQptdXR1YWwNCiAgLy0tIEV2ZXJ5IGV2ZW4gc3RlcCBpcyByZWZsZXhpdmUuIC0vDQogIHRoZW9yZW0gZXZlbl9nZSA6IOKIgCBuIDogTmF0LCBuIOKJpSAwDQogICAgfCAwID0+IGJ5IG9tZWdhDQogICAgfCBrICsgMSA9PiBieQ0KICAgICAgaGF2ZSBfIDo9IG9kZF9nZSBrDQogICAgICBvbWVnYQ0KDQogIC8tLSBFdmVyeSBvZGQgc3RlcCBpcyByZWZsZXhpdmUuIC0vDQogIHRoZW9yZW0gb2RkX2dlIDog4oiAIG4gOiBOYXQsIG4g4omlIDANCiAgICB8IDAgPT4gYnkgb21lZ2ENCiAgICB8IGsgKyAxID0+IGJ5DQogICAgICBoYXZlIF8gOj0gZXZlbl9nZSBrDQogICAgICBvbWVnYQ0KZW5kDQoNCi8tLSBDb21iaW5lcyBib3RoIG11dHVhbCB0aGVvcmVtcy4gLS8NCnRoZW9yZW0gbWFpbiAobiA6IE5hdCkgOiBuIOKJpSAwIOKIpyBuIOKJpSAwIDo9IGJ5DQogIGV4YWN0IOKfqGV2ZW5fZ2Ugbiwgb2RkX2dlIG7in6kNCg0KZW5kIE11dHVhbA0K
+namespace Mutual
+
+mutual
+  /-- Every even step is reflexive. -/
+  theorem even_ge : ∀ n : Nat, n ≥ 0
+    | 0 => by omega
+    | k + 1 => by
+      have _ := odd_ge k
+      omega
+
+  /-- Every odd step is reflexive. -/
+  theorem odd_ge : ∀ n : Nat, n ≥ 0
+    | 0 => by omega
+    | k + 1 => by
+      have _ := even_ge k
+      omega
+end
+
+/-- Combines both mutual theorems. -/
+theorem main (n : Nat) : n ≥ 0 ∧ n ≥ 0 := by
+  exact ⟨even_ge n, odd_ge n⟩
+
+end Mutual

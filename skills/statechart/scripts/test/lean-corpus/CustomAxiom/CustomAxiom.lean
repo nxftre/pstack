@@ -1,1 +1,10 @@
-bmFtZXNwYWNlIEN1c3RvbUF4aW9tDQoNCmF4aW9tIG9yYWNsZSAobiA6IE5hdCkgOiBuID0gbg0KDQp0aGVvcmVtIGhlbHBlciAobiA6IE5hdCkgOiBuID0gbiA6PSBvcmFjbGUgbg0KDQp0aGVvcmVtIG1haW4gKG4gOiBOYXQpIDogbiA9IG4gOj0gYnkNCiAgZXhhY3QgaGVscGVyIG4NCg0KZW5kIEN1c3RvbUF4aW9tDQo=
+namespace CustomAxiom
+
+axiom oracle (n : Nat) : n = n
+
+theorem helper (n : Nat) : n = n := oracle n
+
+theorem main (n : Nat) : n = n := by
+  exact helper n
+
+end CustomAxiom

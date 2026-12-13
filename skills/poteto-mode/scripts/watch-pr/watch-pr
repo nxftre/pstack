@@ -1,1 +1,6 @@
-IyEvdXNyL2Jpbi9lbnYgYnVuDQppbXBvcnQgeyBlbnN1cmVEZXBlbmRlbmNpZXNJbnN0YWxsZWQgfSBmcm9tICIuLi9ib290c3RyYXAudHMiOw0KDQplbnN1cmVEZXBlbmRlbmNpZXNJbnN0YWxsZWQoKTsNCmNvbnN0IHsgbWFpbiB9ID0gYXdhaXQgaW1wb3J0KCIuL2NsaS50cyIpOw0KcHJvY2Vzcy5leGl0Q29kZSA9IGF3YWl0IG1haW4ocHJvY2Vzcy5hcmd2LnNsaWNlKDIpKTsNCg==
+#!/usr/bin/env bun
+import { ensureDependenciesInstalled } from "../bootstrap.ts";
+
+ensureDependenciesInstalled();
+const { main } = await import("./cli.ts");
+process.exitCode = await main(process.argv.slice(2));

@@ -1,1 +1,25 @@
-IyBGaXJzdFJ1bGUNCg0KVExDIHJlYWNoZWQgNCBzdGF0ZXMgYW5kIDMgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyA0IHN0YXRlcyBhbmQgMyBhcnJvd3MuDQoNCiMjIE5vdE9uZSBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyAxIHN0ZXA6DQowLiAwDQoxLiBOZXh0OiAxDQoNCiMjIE5vdE9uZU9yVGhyZWUgYnJlYWtzDQpUaGUgc2hvcnRlc3QgcGF0aCBoYXMgMSBzdGVwOg0KMC4gMA0KMS4gTmV4dDogMQ0KDQojIyBBbHNvTm90T25lIGJyZWFrcw0KVGhlIHNob3J0ZXN0IHBhdGggaGFzIDEgc3RlcDoNCjAuIDANCjEuIE5leHQ6IDENCg0KIyMgTm9EZWFkbG9jayBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyAzIHN0ZXBzOg0KMC4gMA0KMS4gTmV4dDogMQ0KMi4gTmV4dDogMg0KMy4gTmV4dDogMw0K
+# FirstRule
+
+TLC reached 4 states and 3 steps. The chart draws 4 states and 3 arrows.
+
+## NotOne breaks
+The shortest path has 1 step:
+0. 0
+1. Next: 1
+
+## NotOneOrThree breaks
+The shortest path has 1 step:
+0. 0
+1. Next: 1
+
+## AlsoNotOne breaks
+The shortest path has 1 step:
+0. 0
+1. Next: 1
+
+## NoDeadlock breaks
+The shortest path has 3 steps:
+0. 0
+1. Next: 1
+2. Next: 2
+3. Next: 3

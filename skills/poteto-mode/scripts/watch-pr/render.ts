@@ -1,1 +1,180 @@
-aW1wb3J0IHR5cGUgKiBhcyBUIGZyb20gIi4vdHlwZXMudHMiOw0KZXhwb3J0IGNvbnN0IHJlbmRlckpzb24gPSAodmVyZGljdDogVC5XYXRjaGVyVmVyZGljdCk6IHN0cmluZyA9Pg0KICBgJHtKU09OLnN0cmluZ2lmeSh2ZXJkaWN0KX1cbmA7DQpmdW5jdGlvbiBjaUNlbGwocm93OiBULlByU25hcHNob3QpOiBzdHJpbmcgew0KICBpZiAocm93LmtpbmQgIT09ICJvcGVuIikgcmV0dXJuICJcdTIwMTQiOw0KICBjb25zdCB3YXMgPSByb3cuY2kuaGFkUHJldmlvdXNQYXNzaW5nQ2kgPyAiLCB3YXMg4pyFIiA6ICIiOw0KICBzd2l0Y2ggKHJvdy5jaS5raW5kKSB7DQogICAgY2FzZSAiY2ktY2xlYW4iOg0KICAgICAgcmV0dXJuICLinIUiOw0KICAgIGNhc2UgImNpLXBlbmRpbmciOg0KICAgICAgcmV0dXJuIGDij7MgJHtyb3cuY2kucGVuZGluZy5sZW5ndGh9IHBlbmRpbmcke3dhc31gOw0KICAgIGNhc2UgImNpLWZhaWxpbmciOg0KICAgICAgcmV0dXJuIGDinYwgJHtyb3cuY2kuZmFpbGVkLmxlbmd0aH0gZmFpbGVkJHtyb3cuY2kucGVuZGluZy5sZW5ndGggPyBgLCAke3Jvdy5jaS5wZW5kaW5nLmxlbmd0aH0gcGVuZGluZ2AgOiAiIn0ke3dhc31gOw0KICAgIGNhc2UgImNpLWdpdGh1Yi1yZWplY3RlZCI6DQogICAgICByZXR1cm4gYOKdjCBHaXRIdWIgcmVwb3J0cyBmYWlsaW5nIGNoZWNrcyR7d2FzfWA7DQogICAgZGVmYXVsdDogew0KICAgICAgY29uc3QgZXhoYXVzdGl2ZTogbmV2ZXIgPSByb3cuY2k7DQogICAgICByZXR1cm4gZXhoYXVzdGl2ZTsNCiAgICB9DQogIH0NCn0NCmZ1bmN0aW9uIHJldmlld0NlbGwocm93OiBULlByU25hcHNob3QpOiBzdHJpbmcgew0KICBpZiAocm93LmtpbmQgIT09ICJvcGVuIikgcmV0dXJuICJcdTIwMTQiOw0KICBjb25zdCBvcGVuID0gcm93LnRocmVhZHMubGVuZ3RoOw0KICByZXR1cm4gcm93LnJldmlld0F1dG9tYXRpb25SdW5uaW5nDQogICAgPyBvcGVuDQogICAgICA/IGDwn6SWIHJ1bm5pbmcsICR7b3Blbn0gb3BlbmANCiAgICAgIDogIvCfpJYgcnVubmluZyINCiAgICA6IG9wZW4NCiAgICAgID8gYPCfk50gJHtvcGVufSBvcGVuYA0KICAgICAgOiAi4pyFIjsNCn0NCmZ1bmN0aW9uIG1lcmdlQ2VsbChyb3c6IFQuUHJTbmFwc2hvdCk6IHN0cmluZyB7DQogIGlmIChyb3cua2luZCA9PT0gIm1lcmdlZCIpIHJldHVybiAi4pyFIG1lcmdlZCI7DQogIGlmIChyb3cua2luZCA9PT0gImNsb3NlZCIpIHJldHVybiAi4p2MIGNsb3NlZCI7DQogIGlmIChyb3cuZmFjdHMuaXNEcmFmdCkgcmV0dXJuICLij7ggZHJhZnQiOw0KICBpZiAocm93LmZhY3RzLnJldmlld0RlY2lzaW9uID09PSAiQ0hBTkdFU19SRVFVRVNURUQiKQ0KICAgIHJldHVybiAi4pqg77iPIGNoYW5nZXMgcmVxdWVzdGVkIjsNCiAgcmV0dXJuIHJvdy5mYWN0cy5tZXJnZWFibGUgPT09ICJDT05GTElDVElORyIgfHwNCiAgICByb3cuZmFjdHMubWVyZ2VTdGF0ZVN0YXR1cyA9PT0gIkRJUlRZIiB8fA0KICAgIHJvdy5mYWN0cy5tZXJnZVN0YXRlU3RhdHVzID09PSAiQ09ORkxJQ1RJTkciDQogICAgPyAi4pqg77iPIGNvbmZsaWN0Ig0KICAgIDogIuKchSI7DQp9DQpleHBvcnQgZnVuY3Rpb24gcmVuZGVyU3RhdHVzVGFibGUocm93czogVC5Ob25FbXB0eTxULlByU25hcHNob3Q+KTogc3RyaW5nIHsNCiAgY29uc3QgbGluZXMgPSBbInwgUFIgfCBDSSB8IFJldmlldyB8IE1lcmdlIHwiLCAifCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCJdOw0KICBmb3IgKGNvbnN0IHJvdyBvZiByb3dzKSB7DQogICAgY29uc3QgdXJsID0gYGh0dHBzOi8vZ2l0aHViLmNvbS8ke3Jvdy5jb250ZXh0Lm93bmVyfS8ke3Jvdy5jb250ZXh0LnJlcG99L3B1bGwvJHtyb3cuY29udGV4dC5udW1iZXJ9YDsNCiAgICBsaW5lcy5wdXNoKA0KICAgICAgYHwgWyMke3Jvdy5jb250ZXh0Lm51bWJlcn1dKCR7dXJsfSkgfCAke2NpQ2VsbChyb3cpfSB8ICR7cmV2aWV3Q2VsbChyb3cpfSB8ICR7bWVyZ2VDZWxsKHJvdyl9IHxgDQogICAgKTsNCiAgfQ0KICByZXR1cm4gYCR7bGluZXMuam9pbigiXG4iKX1cbmA7DQp9DQpmdW5jdGlvbiBzYW5pdGl6ZVRleHQodmFsdWU6IHN0cmluZyk6IHN0cmluZyB7DQogIHJldHVybiB2YWx1ZQ0KICAgIC5yZXBsYWNlKC9ceDFiXFtbMC05O10qW2EtekEtWl0vZywgIiIpDQogICAgLnJlcGxhY2UoL1tceDAwLVx4MWZceDdmLVx4OWZdL2csICIiKTsNCn0NCmZ1bmN0aW9uIHRocmVhZExpbmUodGhyZWFkOiBULlJldmlld1RocmVhZCk6IHN0cmluZyB7DQogIGNvbnN0IGNvbW1lbnQgPSB0aHJlYWQuZmlyc3RDb21tZW50Ow0KICBjb25zdCBwYXRoID0gY29tbWVudD8ucGF0aCA/IHNhbml0aXplVGV4dChjb21tZW50LnBhdGgpIDogIk5vbmUiOw0KICBjb25zdCBhdXRob3JMb2dpbiA9IGNvbW1lbnQ/LmF1dGhvckxvZ2luDQogICAgPyBzYW5pdGl6ZVRleHQoY29tbWVudC5hdXRob3JMb2dpbikNCiAgICA6ICJOb25lIjsNCiAgY29uc3QgYm9keUxpbmUgPSAoY29tbWVudD8uYm9keSA/PyAiIikuc3BsaXQoL1xyP1xuLywgMSlbMF0gPz8gIiI7DQogIGNvbnN0IHNhbml0aXplZEJvZHkgPSBzYW5pdGl6ZVRleHQoYm9keUxpbmUpLnNsaWNlKDAsIDE4MCk7DQogIHJldHVybiBbDQogICAgdGhyZWFkLmlkLA0KICAgIHBhdGgsDQogICAgY29tbWVudD8ubGluZSA/PyAiTm9uZSIsDQogICAgYXV0aG9yTG9naW4sDQogICAgYGlzQnVnQm90PSR7dGhyZWFkLmlzQnVnYm90fWAsDQogICAgYGJ1Z2JvdFJldmlld1Bhc3Nlcz0ke3RocmVhZC5idWdib3RSZXZpZXdQYXNzZXN9YCwNCiAgICBzYW5pdGl6ZWRCb2R5LA0KICBdLmpvaW4oIiAiKTsNCn0NCnR5cGUgU3RhdHVzUXVlcnlCbG9ja2VyID0gew0KICByZWFkb25seSBraW5kOiAic3RhdHVzLXF1ZXJ5IjsNCiAgcmVhZG9ubHkgZmFpbHVyZXM6IG51bWJlcjsNCiAgcmVhZG9ubHkgZmFpbHVyZTogeyByZWFkb25seSBkZXRhaWw6IHN0cmluZyB9Ow0KfTsNCmZ1bmN0aW9uIHJlbmRlckJsb2NrZXIoYmxvY2tlcjogVC5NZXJnZUJsb2NrZXIgfCBTdGF0dXNRdWVyeUJsb2NrZXIpOiBzdHJpbmcgew0KICBzd2l0Y2ggKGJsb2NrZXIua2luZCkgew0KICAgIGNhc2UgIm1lcmdlLWNvbmZsaWN0cyI6DQogICAgICByZXR1cm4gWw0KICAgICAgICAiQkxPQ0tFUjogbWVyZ2UtY29uZmxpY3RzIiwNCiAgICAgICAgYHByPSR7YmxvY2tlci5wci5udW1iZXJ9YCwNCiAgICAgICAgYG1lcmdlYWJsZT0ke2Jsb2NrZXIuZmFjdHMubWVyZ2VhYmxlfWAsDQogICAgICAgIGBtZXJnZVN0YXRlU3RhdHVzPSR7YmxvY2tlci5mYWN0cy5tZXJnZVN0YXRlU3RhdHVzfWAsDQogICAgICAgICJhY3Rpb249cmVzb2x2ZSBtZXJnZSBjb25mbGljdHMgYmVmb3JlIHdhaXRpbmcgZm9yIENJIiwNCiAgICAgIF0uam9pbigiXG4iKTsNCiAgICBjYXNlICJyZXZpZXctdGhyZWFkcyI6DQogICAgICByZXR1cm4gWw0KICAgICAgICAiQkxPQ0tFUjogcmV2aWV3LXRocmVhZHMiLA0KICAgICAgICBgcHI9JHtibG9ja2VyLnByLm51bWJlcn1gLA0KICAgICAgICBgdW5yZXNvbHZlZD0ke2Jsb2NrZXIudGhyZWFkcy5sZW5ndGh9YCwNCiAgICAgICAgLi4uYmxvY2tlci50aHJlYWRzLm1hcCh0aHJlYWRMaW5lKSwNCiAgICAgIF0uam9pbigiXG4iKTsNCiAgICBjYXNlICJmYWlsaW5nLWNoZWNrcyI6IHsNCiAgICAgIGNvbnN0IGZhaWxlZCA9IGJsb2NrZXIuY2kua2luZCA9PT0gImNpLWZhaWxpbmciID8gYmxvY2tlci5jaS5mYWlsZWQgOiBbXTsNCiAgICAgIGNvbnN0IGRldGFpbHMgPSBmYWlsZWQubWFwKA0KICAgICAgICAoY2hlY2spID0+DQogICAgICAgICAgYCR7Y2hlY2submFtZX0gJHtjaGVjay5yZXBvcnRlZFN0YXRlfSAke2NoZWNrLmRlc2NyaXB0aW9ufSAke2NoZWNrLmxpbmt9YA0KICAgICAgKTsNCiAgICAgIGlmIChibG9ja2VyLmNpLmtpbmQgPT09ICJjaS1naXRodWItcmVqZWN0ZWQiKQ0KICAgICAgICBkZXRhaWxzLnB1c2goDQogICAgICAgICAgYG1lcmdlU3RhdGVTdGF0dXM9JHtibG9ja2VyLmNpLmdpdGh1Yi5tZXJnZVN0YXRlU3RhdHVzfWAsDQogICAgICAgICAgYGhlYWRSb2xsdXBTdGF0ZT0ke2Jsb2NrZXIuY2kuZ2l0aHViLmhlYWRSb2xsdXBTdGF0ZX1gDQogICAgICAgICk7DQogICAgICByZXR1cm4gWw0KICAgICAgICAiQkxPQ0tFUjogZmFpbGluZy1jaGVja3MiLA0KICAgICAgICBgcHI9JHtibG9ja2VyLnByLm51bWJlcn1gLA0KICAgICAgICBgZmFpbGVkPSR7ZmFpbGVkLmxlbmd0aH1gLA0KICAgICAgICAuLi5kZXRhaWxzLA0KICAgICAgXS5qb2luKCJcbiIpOw0KICAgIH0NCiAgICBjYXNlICJtZXJnZS1nYXRlIjogew0KICAgICAgY29uc3QgYWN0aW9uID0NCiAgICAgICAgYmxvY2tlci5yZWFzb24gPT09ICJjbG9zZWQtd2l0aG91dC1tZXJnZSINCiAgICAgICAgICA/ICJyZXN0b3JlIG9yIHJlbW92ZSB0aGUgY2xvc2VkIFBSIGZyb20gdGhlIHF1ZXVlZCBzdGFjayINCiAgICAgICAgICA6IGJsb2NrZXIucmVhc29uID09PSAiZHJhZnQtcHIiDQogICAgICAgICAgICA/ICJtYXJrIHRoZSBQUiByZWFkeSBmb3IgcmV2aWV3IGJlZm9yZSB3YWl0aW5nIGZvciB0aGUgbWVyZ2UgcXVldWUiDQogICAgICAgICAgICA6ICJyZXNvbHZlIHRoZSBjaGFuZ2VzLXJlcXVlc3RlZCByZXZpZXcgYmVmb3JlIHdhaXRpbmcgZm9yIHRoZSBtZXJnZSBxdWV1ZSI7DQogICAgICByZXR1cm4gWw0KICAgICAgICBgQkxPQ0tFUjogJHtibG9ja2VyLnJlYXNvbn1gLA0KICAgICAgICBgcHI9JHtibG9ja2VyLnByLm51bWJlcn1gLA0KICAgICAgICBgYWN0aW9uPSR7YWN0aW9ufWAsDQogICAgICBdLmpvaW4oIlxuIik7DQogICAgfQ0KICAgIGNhc2UgInN0YXR1cy1xdWVyeSI6DQogICAgICByZXR1cm4gWw0KICAgICAgICAiQkxPQ0tFUjogc3RhdHVzLXF1ZXJ5IiwNCiAgICAgICAgYGZhaWx1cmVzPSR7YmxvY2tlci5mYWlsdXJlc31gLA0KICAgICAgICBgZGV0YWlsPSR7YmxvY2tlci5mYWlsdXJlLmRldGFpbH1gLA0KICAgICAgICAiYWN0aW9uPXZlcmlmeSBjdXJyZW50IFBSIGNvbnRleHQsIEdpdEh1YiBhdXRoZW50aWNhdGlvbiwgYW5kIEFQSSBhdmFpbGFiaWxpdHksIHRoZW4gcmVhcm0iLA0KICAgICAgXS5qb2luKCJcbiIpOw0KICAgIGRlZmF1bHQ6IHsNCiAgICAgIGNvbnN0IGV4aGF1c3RpdmU6IG5ldmVyID0gYmxvY2tlcjsNCiAgICAgIHJldHVybiBleGhhdXN0aXZlOw0KICAgIH0NCiAgfQ0KfQ0KZXhwb3J0IGZ1bmN0aW9uIHJlbmRlclByZXR0eSh2ZXJkaWN0OiBULldhdGNoZXJWZXJkaWN0KTogc3RyaW5nIHsNCiAgc3dpdGNoICh2ZXJkaWN0LmtpbmQpIHsNCiAgICBjYXNlICJRVUVVRSI6DQogICAgICByZXR1cm4gYFFVRVVFOiBjYXB0dXJlZCAke3ZlcmRpY3QucXVldWUubGVuZ3RofSBQUiR7dmVyZGljdC5xdWV1ZS5sZW5ndGggPT09IDEgPyAiIiA6ICJzIn0gYm90dG9tLXRvLXRvcDogJHt2ZXJkaWN0LnF1ZXVlLm1hcCgocHIpID0+IGAjJHtwci5udW1iZXJ9YCkuam9pbigiLCIpfVxuYDsNCiAgICBjYXNlICJTVEFUVVMiOg0KICAgICAgcmV0dXJuIHJlbmRlclN0YXR1c1RhYmxlKHZlcmRpY3Qucm93cyk7DQogICAgY2FzZSAiV0FJVElORyI6DQogICAgICByZXR1cm4gdmVyZGljdC5yZWFzb24ua2luZCA9PT0gInBlbmRpbmctY2hlY2tzIg0KICAgICAgICA/IGBXQUlUSU5HOiBmcm9udGllcj0jJHt2ZXJkaWN0LmZyb250aWVyLm51bWJlcn07ICR7dmVyZGljdC5yZWFzb24ucGVuZGluZy5sZW5ndGh9IGNoZWNrJHt2ZXJkaWN0LnJlYXNvbi5wZW5kaW5nLmxlbmd0aCA9PT0gMSA/ICIiIDogInMifSBwZW5kaW5nXG5gDQogICAgICAgIDogYFdBSVRJTkc6IGZyb250aWVyPSMke3ZlcmRpY3QuZnJvbnRpZXIubnVtYmVyfSBpcyBibG9ja2VyLWZyZWU7IHdhaXRpbmcgZm9yIG1lcmdlIHF1ZXVlICgke3ZlcmRpY3QucmVhc29uLnVubWVyZ2VkQ291bnR9IFBSJHt2ZXJkaWN0LnJlYXNvbi51bm1lcmdlZENvdW50ID09PSAxID8gIiIgOiAicyJ9IHVubWVyZ2VkKVxuYDsNCiAgICBjYXNlICJBRFZBTkNFIjoNCiAgICAgIHJldHVybiBgQURWQU5DRTogbWVyZ2VkICMke3ZlcmRpY3QubWVyZ2VkLm51bWJlcn07IG5leHQ9IyR7dmVyZGljdC5mcm9udGllci5udW1iZXJ9OyByZW1haW5pbmc9JHt2ZXJkaWN0LnJlbWFpbmluZ31cbmA7DQogICAgY2FzZSAiUkVUUlkiOg0KICAgICAgcmV0dXJuIGBSRVRSWTogR2l0SHViIHN0YXR1cyBxdWVyeSBmYWlsZWQ7IHJldHJ5aW5nIGluICR7dmVyZGljdC5yZXRyeUluU2Vjb25kc31zXG5kZXRhaWw9JHt2ZXJkaWN0LmZhaWx1cmUuZGV0YWlsfVxuYDsNCiAgICBjYXNlICJCTE9DS0VSIjoNCiAgICAgIHJldHVybiBgJHtyZW5kZXJCbG9ja2VyKHZlcmRpY3QuYmxvY2tlcil9XG5gOw0KICAgIGNhc2UgIlJFQURZIjogew0KICAgICAgY29uc3QgZGV0YWlsID0NCiAgICAgICAgdmVyZGljdC5zY29wZS5raW5kID09PSAic2luZ2xlIiAmJiB2ZXJkaWN0LnNjb3BlLnByLmtpbmQgPT09ICJyZWFkeS1wciINCiAgICAgICAgICA/IGBcbm1lcmdlU3RhdGVTdGF0dXM9JHt2ZXJkaWN0LnNjb3BlLnByLnByb29mLmNpLmdpdGh1Yi5tZXJnZVN0YXRlU3RhdHVzfVxucmV2aWV3RGVjaXNpb249JHt2ZXJkaWN0LnNjb3BlLnByLnByb29mLmdhdGUucmV2aWV3RGVjaXNpb259XG5pc0RyYWZ0PSR7dmVyZGljdC5zY29wZS5wci5wcm9vZi5nYXRlLmRyYWZ0ID09PSAiZHJhZnQtYWxsb3dlZCJ9JHt2ZXJkaWN0LnNjb3BlLnByLnByb29mLmdhdGUuZHJhZnQgPT09ICJkcmFmdC1hbGxvd2VkIiA/ICJcbm5vdGU9ZHJhZnQgYWxsb3dlZCAoLS1hbGxvdy1kcmFmdCk7IGxlYXZlIGRyYWZ0IFx1MjAxNCBkbyBub3QgbWFyayByZWFkeSIgOiAiIn1gDQogICAgICAgICAgOiAiIjsNCiAgICAgIHJldHVybiBgUkVBRFk6IG5vIG1lcmdlIGNvbmZsaWN0cywgbm8gdW5yZXNvbHZlZCByZXZpZXcgdGhyZWFkcywgbm8gZmFpbGluZyBvciBwZW5kaW5nIGNoZWNrcyR7ZGV0YWlsfVxuYDsNCiAgICB9DQogICAgY2FzZSAiQ09NUExFVEUiOg0KICAgICAgcmV0dXJuIGBDT01QTEVURTogcXVldWVkIHN0YWNrIG1lcmdlZCAoJHt2ZXJkaWN0LnF1ZXVlLmxlbmd0aH0gUFIke3ZlcmRpY3QucXVldWUubGVuZ3RoID09PSAxID8gIiIgOiAicyJ9KVxuYDsNCiAgICBjYXNlICJUSU1FT1VUIjoNCiAgICAgIGlmICh2ZXJkaWN0LnJlYXNvbi5raW5kID09PSAicGVuZGluZy1jaGVja3MiKQ0KICAgICAgICByZXR1cm4gIlRJTUVPVVQ6IGNoZWNrcyBzdGlsbCBwZW5kaW5nXG4iOw0KICAgICAgaWYgKHZlcmRpY3QucmVhc29uLmtpbmQgPT09ICJzdGF0dXMtdW5hdmFpbGFibGUiKQ0KICAgICAgICByZXR1cm4gIlRJTUVPVVQ6IEdpdEh1YiBzdGF0dXMgcmVtYWluZWQgdW5hdmFpbGFibGVcbiI7DQogICAgICByZXR1cm4gYFRJTUVPVVQ6IHF1ZXVlZCBzdGFjayBzdGlsbCBoYXMgJHt2ZXJkaWN0LnJlYXNvbi51bm1lcmdlZENvdW50fSBQUiR7dmVyZGljdC5yZWFzb24udW5tZXJnZWRDb3VudCA9PT0gMSA/ICIiIDogInMifSB1bm1lcmdlZDsgZnJvbnRpZXI9IyR7dmVyZGljdC5yZWFzb24uZnJvbnRpZXIubnVtYmVyfVxuYDsNCiAgICBkZWZhdWx0OiB7DQogICAgICBjb25zdCBleGhhdXN0aXZlOiBuZXZlciA9IHZlcmRpY3Q7DQogICAgICByZXR1cm4gZXhoYXVzdGl2ZTsNCiAgICB9DQogIH0NCn0NCg==
+import type * as T from "./types.ts";
+export const renderJson = (verdict: T.WatcherVerdict): string =>
+  `${JSON.stringify(verdict)}\n`;
+function ciCell(row: T.PrSnapshot): string {
+  if (row.kind !== "open") return "\u2014";
+  const was = row.ci.hadPreviousPassingCi ? ", was ✅" : "";
+  switch (row.ci.kind) {
+    case "ci-clean":
+      return "✅";
+    case "ci-pending":
+      return `⏳ ${row.ci.pending.length} pending${was}`;
+    case "ci-failing":
+      return `❌ ${row.ci.failed.length} failed${row.ci.pending.length ? `, ${row.ci.pending.length} pending` : ""}${was}`;
+    case "ci-github-rejected":
+      return `❌ GitHub reports failing checks${was}`;
+    default: {
+      const exhaustive: never = row.ci;
+      return exhaustive;
+    }
+  }
+}
+function reviewCell(row: T.PrSnapshot): string {
+  if (row.kind !== "open") return "\u2014";
+  const open = row.threads.length;
+  return row.reviewAutomationRunning
+    ? open
+      ? `🤖 running, ${open} open`
+      : "🤖 running"
+    : open
+      ? `📝 ${open} open`
+      : "✅";
+}
+function mergeCell(row: T.PrSnapshot): string {
+  if (row.kind === "merged") return "✅ merged";
+  if (row.kind === "closed") return "❌ closed";
+  if (row.facts.isDraft) return "⏸ draft";
+  if (row.facts.reviewDecision === "CHANGES_REQUESTED")
+    return "⚠️ changes requested";
+  return row.facts.mergeable === "CONFLICTING" ||
+    row.facts.mergeStateStatus === "DIRTY" ||
+    row.facts.mergeStateStatus === "CONFLICTING"
+    ? "⚠️ conflict"
+    : "✅";
+}
+export function renderStatusTable(rows: T.NonEmpty<T.PrSnapshot>): string {
+  const lines = ["| PR | CI | Review | Merge |", "| --- | --- | --- | --- |"];
+  for (const row of rows) {
+    const url = `https://github.com/${row.context.owner}/${row.context.repo}/pull/${row.context.number}`;
+    lines.push(
+      `| [#${row.context.number}](${url}) | ${ciCell(row)} | ${reviewCell(row)} | ${mergeCell(row)} |`
+    );
+  }
+  return `${lines.join("\n")}\n`;
+}
+function sanitizeText(value: string): string {
+  return value
+    .replace(/\x1b\[[0-9;]*[a-zA-Z]/g, "")
+    .replace(/[\x00-\x1f\x7f-\x9f]/g, "");
+}
+function threadLine(thread: T.ReviewThread): string {
+  const comment = thread.firstComment;
+  const path = comment?.path ? sanitizeText(comment.path) : "None";
+  const authorLogin = comment?.authorLogin
+    ? sanitizeText(comment.authorLogin)
+    : "None";
+  const bodyLine = (comment?.body ?? "").split(/\r?\n/, 1)[0] ?? "";
+  const sanitizedBody = sanitizeText(bodyLine).slice(0, 180);
+  return [
+    thread.id,
+    path,
+    comment?.line ?? "None",
+    authorLogin,
+    `isBugBot=${thread.isBugbot}`,
+    `bugbotReviewPasses=${thread.bugbotReviewPasses}`,
+    sanitizedBody,
+  ].join(" ");
+}
+type StatusQueryBlocker = {
+  readonly kind: "status-query";
+  readonly failures: number;
+  readonly failure: { readonly detail: string };
+};
+function renderBlocker(blocker: T.MergeBlocker | StatusQueryBlocker): string {
+  switch (blocker.kind) {
+    case "merge-conflicts":
+      return [
+        "BLOCKER: merge-conflicts",
+        `pr=${blocker.pr.number}`,
+        `mergeable=${blocker.facts.mergeable}`,
+        `mergeStateStatus=${blocker.facts.mergeStateStatus}`,
+        "action=resolve merge conflicts before waiting for CI",
+      ].join("\n");
+    case "review-threads":
+      return [
+        "BLOCKER: review-threads",
+        `pr=${blocker.pr.number}`,
+        `unresolved=${blocker.threads.length}`,
+        ...blocker.threads.map(threadLine),
+      ].join("\n");
+    case "failing-checks": {
+      const failed = blocker.ci.kind === "ci-failing" ? blocker.ci.failed : [];
+      const details = failed.map(
+        (check) =>
+          `${check.name} ${check.reportedState} ${check.description} ${check.link}`
+      );
+      if (blocker.ci.kind === "ci-github-rejected")
+        details.push(
+          `mergeStateStatus=${blocker.ci.github.mergeStateStatus}`,
+          `headRollupState=${blocker.ci.github.headRollupState}`
+        );
+      return [
+        "BLOCKER: failing-checks",
+        `pr=${blocker.pr.number}`,
+        `failed=${failed.length}`,
+        ...details,
+      ].join("\n");
+    }
+    case "merge-gate": {
+      const action =
+        blocker.reason === "closed-without-merge"
+          ? "restore or remove the closed PR from the queued stack"
+          : blocker.reason === "draft-pr"
+            ? "mark the PR ready for review before waiting for the merge queue"
+            : "resolve the changes-requested review before waiting for the merge queue";
+      return [
+        `BLOCKER: ${blocker.reason}`,
+        `pr=${blocker.pr.number}`,
+        `action=${action}`,
+      ].join("\n");
+    }
+    case "status-query":
+      return [
+        "BLOCKER: status-query",
+        `failures=${blocker.failures}`,
+        `detail=${blocker.failure.detail}`,
+        "action=verify current PR context, GitHub authentication, and API availability, then rearm",
+      ].join("\n");
+    default: {
+      const exhaustive: never = blocker;
+      return exhaustive;
+    }
+  }
+}
+export function renderPretty(verdict: T.WatcherVerdict): string {
+  switch (verdict.kind) {
+    case "QUEUE":
+      return `QUEUE: captured ${verdict.queue.length} PR${verdict.queue.length === 1 ? "" : "s"} bottom-to-top: ${verdict.queue.map((pr) => `#${pr.number}`).join(",")}\n`;
+    case "STATUS":
+      return renderStatusTable(verdict.rows);
+    case "WAITING":
+      return verdict.reason.kind === "pending-checks"
+        ? `WAITING: frontier=#${verdict.frontier.number}; ${verdict.reason.pending.length} check${verdict.reason.pending.length === 1 ? "" : "s"} pending\n`
+        : `WAITING: frontier=#${verdict.frontier.number} is blocker-free; waiting for merge queue (${verdict.reason.unmergedCount} PR${verdict.reason.unmergedCount === 1 ? "" : "s"} unmerged)\n`;
+    case "ADVANCE":
+      return `ADVANCE: merged #${verdict.merged.number}; next=#${verdict.frontier.number}; remaining=${verdict.remaining}\n`;
+    case "RETRY":
+      return `RETRY: GitHub status query failed; retrying in ${verdict.retryInSeconds}s\ndetail=${verdict.failure.detail}\n`;
+    case "BLOCKER":
+      return `${renderBlocker(verdict.blocker)}\n`;
+    case "READY": {
+      const detail =
+        verdict.scope.kind === "single" && verdict.scope.pr.kind === "ready-pr"
+          ? `\nmergeStateStatus=${verdict.scope.pr.proof.ci.github.mergeStateStatus}\nreviewDecision=${verdict.scope.pr.proof.gate.reviewDecision}\nisDraft=${verdict.scope.pr.proof.gate.draft === "draft-allowed"}${verdict.scope.pr.proof.gate.draft === "draft-allowed" ? "\nnote=draft allowed (--allow-draft); leave draft \u2014 do not mark ready" : ""}`
+          : "";
+      return `READY: no merge conflicts, no unresolved review threads, no failing or pending checks${detail}\n`;
+    }
+    case "COMPLETE":
+      return `COMPLETE: queued stack merged (${verdict.queue.length} PR${verdict.queue.length === 1 ? "" : "s"})\n`;
+    case "TIMEOUT":
+      if (verdict.reason.kind === "pending-checks")
+        return "TIMEOUT: checks still pending\n";
+      if (verdict.reason.kind === "status-unavailable")
+        return "TIMEOUT: GitHub status remained unavailable\n";
+      return `TIMEOUT: queued stack still has ${verdict.reason.unmergedCount} PR${verdict.reason.unmergedCount === 1 ? "" : "s"} unmerged; frontier=#${verdict.reason.frontier.number}\n`;
+    default: {
+      const exhaustive: never = verdict;
+      return exhaustive;
+    }
+  }
+}

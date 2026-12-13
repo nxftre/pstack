@@ -1,1 +1,52 @@
-aW1wb3J0IHR5cGUgeyBNZXNzYWdlLCBQYXJ0IH0gZnJvbSAiLi4vaXIudHMiOw0KaW1wb3J0IHsgbGluZXNPZiwgcGFyc2VTdGF0ZSB9IGZyb20gIi4vZG90LnRzIjsNCg0KY29uc3QgU1RBUlQgPSAvQCFAIUBTVEFSVE1TRyAoXGQrKTooXGQrKSBAIUAhQCQvOw0KY29uc3QgRU5EID0gL15AIUAhQEVORE1TRyBcZCsgQCFAIUAkLzsNCg0KY29uc3QgaXNDdXRNYXJrZXIgPSAobGFzdExpbmU6IHN0cmluZykgPT4gbGFzdExpbmUuc3RhcnRzV2l0aCgiQCFAIUAiKTsNCg0KZnVuY3Rpb24gY3V0TWVzc2FnZShvcGVuOiBNZXNzYWdlW10pIHsNCiAgZm9yIChsZXQgaSA9IG9wZW4ubGVuZ3RoIC0gMTsgaSA+IDAgJiYgIW9wZW5baV0uYm9keS5sZW5ndGg7IGktLSkgb3BlbltpIC0gMV0uYm9keS5wb3AoKTsNCiAgcmV0dXJuIG9wZW5bMF0/LmJvZHkubGVuZ3RoID8gb3BlblswXSA6IHVuZGVmaW5lZDsNCn0NCg0KZXhwb3J0IGZ1bmN0aW9uKiByZWFkTWVzc2FnZXModGxjT3V0OiBzdHJpbmcgfCBJdGVyYWJsZTxzdHJpbmc+KTogR2VuZXJhdG9yPFBhcnQ+IHsNCiAgY29uc3QgbGluZXMgPSBsaW5lc09mKHRsY091dClbU3ltYm9sLml0ZXJhdG9yXSgpOw0KICBjb25zdCBvcGVuOiBNZXNzYWdlW10gPSBbXTsNCiAgdHJ5IHsNCiAgICBmb3IgKGxldCBuZXh0ID0gbGluZXMubmV4dCgpOyAhbmV4dC5kb25lOykgew0KICAgICAgY29uc3QgbGluZSA9IG5leHQudmFsdWU7DQogICAgICBuZXh0ID0gbGluZXMubmV4dCgpOw0KICAgICAgaWYgKG5leHQuZG9uZSAmJiAoIWxpbmUgfHwgaXNDdXRNYXJrZXIobGluZSkpKSBicmVhazsNCiAgICAgIGNvbnN0IHN0YXJ0ID0gU1RBUlQuZXhlYyhsaW5lKTsNCiAgICAgIGlmIChzdGFydCkgew0KICAgICAgICBjb25zdCBtZXNzYWdlOiBNZXNzYWdlID0geyBjb2RlOiBOdW1iZXIoc3RhcnRbMV0pLCBsZXZlbDogTnVtYmVyKHN0YXJ0WzJdKSwgYm9keTogW10gfTsNCiAgICAgICAgaWYgKHN0YXJ0LmluZGV4KSBtZXNzYWdlLmJlZm9yZU1hcmtlciA9IGxpbmUuc2xpY2UoMCwgc3RhcnQuaW5kZXgpOw0KICAgICAgICBvcGVuLmF0KC0xKT8uYm9keS5wdXNoKG1lc3NhZ2UpOw0KICAgICAgICBvcGVuLnB1c2gobWVzc2FnZSk7DQogICAgICB9IGVsc2UgaWYgKEVORC50ZXN0KGxpbmUpKSB7DQogICAgICAgIGNvbnN0IGRvbmUgPSBvcGVuLnBvcCgpOw0KICAgICAgICBpZiAoZG9uZSAmJiAhb3Blbi5sZW5ndGgpIHlpZWxkIGRvbmU7DQogICAgICB9IGVsc2UgaWYgKG9wZW4ubGVuZ3RoKSBvcGVuW29wZW4ubGVuZ3RoIC0gMV0uYm9keS5wdXNoKGxpbmUpOw0KICAgICAgZWxzZSB5aWVsZCBsaW5lOw0KICAgIH0NCiAgfSBmaW5hbGx5IHsNCiAgICBsaW5lcy5yZXR1cm4/LigpOw0KICB9DQogIGNvbnN0IGN1dCA9IGN1dE1lc3NhZ2Uob3Blbik7DQogIGlmIChjdXQpIHlpZWxkIGN1dDsNCn0NCg0KZXhwb3J0IGNvbnN0IHRleHRPZiA9ICh7IGJvZHkgfTogTWVzc2FnZSkgPT4NCiAgYm9keS5maWx0ZXIoKHBhcnQpID0+IHR5cGVvZiBwYXJ0ID09PSAic3RyaW5nIikuam9pbigiXG4iKTsNCg0KZXhwb3J0IGNvbnN0IGFjdGlvbk9mID0gKG06IE1lc3NhZ2UpID0+DQogIC9eXGQrOiAoPzpCYWNrIHRvIHN0YXRlOiApPzwoW15ccz5dKykvLmV4ZWModGV4dE9mKG0pKT8uWzFdOw0KDQpleHBvcnQgY29uc3QgbWVzc2FnZVN0YXRlID0gKG06IE1lc3NhZ2UpID0+IHsNCiAgY29uc3QgbGluZXMgPSB0ZXh0T2YobSkuc3BsaXQoIlxuIik7DQogIGNvbnN0IGJvZHk6IHN0cmluZ1tdID0gW107DQogIGZvciAobGV0IGkgPSAxOyBpIDwgbGluZXMubGVuZ3RoICYmIGxpbmVzW2ldLnRyaW0oKTsgaSsrKSBib2R5LnB1c2gobGluZXNbaV0pOw0KICByZXR1cm4gcGFyc2VTdGF0ZShib2R5LmpvaW4oIlxuIikpOw0KfTsNCg==
+import type { Message, Part } from "../ir.ts";
+import { linesOf, parseState } from "./dot.ts";
+
+const START = /@!@!@STARTMSG (\d+):(\d+) @!@!@$/;
+const END = /^@!@!@ENDMSG \d+ @!@!@$/;
+
+const isCutMarker = (lastLine: string) => lastLine.startsWith("@!@!@");
+
+function cutMessage(open: Message[]) {
+  for (let i = open.length - 1; i > 0 && !open[i].body.length; i--) open[i - 1].body.pop();
+  return open[0]?.body.length ? open[0] : undefined;
+}
+
+export function* readMessages(tlcOut: string | Iterable<string>): Generator<Part> {
+  const lines = linesOf(tlcOut)[Symbol.iterator]();
+  const open: Message[] = [];
+  try {
+    for (let next = lines.next(); !next.done;) {
+      const line = next.value;
+      next = lines.next();
+      if (next.done && (!line || isCutMarker(line))) break;
+      const start = START.exec(line);
+      if (start) {
+        const message: Message = { code: Number(start[1]), level: Number(start[2]), body: [] };
+        if (start.index) message.beforeMarker = line.slice(0, start.index);
+        open.at(-1)?.body.push(message);
+        open.push(message);
+      } else if (END.test(line)) {
+        const done = open.pop();
+        if (done && !open.length) yield done;
+      } else if (open.length) open[open.length - 1].body.push(line);
+      else yield line;
+    }
+  } finally {
+    lines.return?.();
+  }
+  const cut = cutMessage(open);
+  if (cut) yield cut;
+}
+
+export const textOf = ({ body }: Message) =>
+  body.filter((part) => typeof part === "string").join("\n");
+
+export const actionOf = (m: Message) =>
+  /^\d+: (?:Back to state: )?<([^\s>]+)/.exec(textOf(m))?.[1];
+
+export const messageState = (m: Message) => {
+  const lines = textOf(m).split("\n");
+  const body: string[] = [];
+  for (let i = 1; i < lines.length && lines[i].trim(); i++) body.push(lines[i]);
+  return parseState(body.join("\n"));
+};

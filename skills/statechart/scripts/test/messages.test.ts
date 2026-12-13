@@ -1,1 +1,226 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IGZzIGZyb20gIm5vZGU6ZnMiOw0KaW1wb3J0IHBhdGggZnJvbSAibm9kZTpwYXRoIjsNCmltcG9ydCB7IHRlc3QgfSBmcm9tICJub2RlOnRlc3QiOw0KaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gIm5vZGU6dXJsIjsNCmltcG9ydCB7IHBsYWluVGV4dCwgcnVudGltZSB9IGZyb20gIi4uL2JhY2tlbmRzL3BsYWluLXRleHQudHMiOw0KaW1wb3J0IHsgcmVhZE1lc3NhZ2VzIH0gZnJvbSAiLi4vZnJvbnRlbmRzL21lc3NhZ2VzLnRzIjsNCmltcG9ydCB7IHJlYWRWZXJkaWN0IH0gZnJvbSAiLi4vZnJvbnRlbmRzL3ZlcmRpY3QudHMiOw0KDQpjb25zdCBoZXJlID0gcGF0aC5kaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSk7DQoNCmNvbnN0IHRvb2wgPSAoY29kZTogbnVtYmVyLCBsZXZlbDogbnVtYmVyLCAuLi5saW5lczogc3RyaW5nW10pID0+DQogIFtgQCFAIUBTVEFSVE1TRyAke2NvZGV9OiR7bGV2ZWx9IEAhQCFAYCwgLi4ubGluZXMsIGBAIUAhQEVORE1TRyAke2NvZGV9IEAhQCFAYF0uam9pbigiXG4iKTsNCg0KY29uc3QgcGxhaW4gPSAodGV4dDogc3RyaW5nKSA9PiBbLi4ucGxhaW5UZXh0KHJlYWRNZXNzYWdlcyh0ZXh0KSldLmpvaW4oIiIpOw0KDQp0ZXN0KCJUTEMgb3V0cHV0IHdpdGggV2luZG93cyBsaW5lIGVuZHMgbmFtZXMgdGhlIHJ1bGUgdGhhdCBicmVha3MgYW5kIHByaW50cyBhcyB3aXRoIFVuaXggb25lcyIsICgpID0+IHsNCiAgY29uc3QgdW5peCA9IGZzLnJlYWRGaWxlU3luYyhwYXRoLmpvaW4oaGVyZSwgImNvcnB1cyIsICJGaXJzdFJ1bGUiLCAidmVyZGljdC0xLm91dCIpLCAidXRmOCIpOw0KICBjb25zdCB3aW5kb3dzID0gdW5peC5yZXBsYWNlQWxsKCJcbiIsICJcclxuIik7DQogIGFzc2VydC5kZWVwRXF1YWwocmVhZFZlcmRpY3QocmVhZE1lc3NhZ2VzKHdpbmRvd3MpKS5icm9rZSwgeyBraW5kOiAiaW52YXJpYW50IiwgbmFtZTogIk5vdE9uZSIgfSk7DQogIGFzc2VydC5kZWVwRXF1YWwocmVhZFZlcmRpY3QocmVhZE1lc3NhZ2VzKHdpbmRvd3MpKSwgcmVhZFZlcmRpY3QocmVhZE1lc3NhZ2VzKHVuaXgpKSk7DQogIGFzc2VydC5lcXVhbChwbGFpbih3aW5kb3dzKSwgcGxhaW4odW5peCkpOw0KfSk7DQoNCnRlc3QoIlRMQydzIC10b29sIG91dHB1dCBwcmludHMgYXMgcGxhaW4gVExDIHByaW50cyBpdCIsICgpID0+IHsNCiAgY29uc3QgdGV4dCA9IFsNCiAgICB0b29sKDIyNjIsIDAsICJUTEMyIFZlcnNpb24gMi4xOSBvZiAwOCBBdWd1c3QgMjAyNCAocmV2OiA1YTQ3ODAyKSIpLA0KICAgIHRvb2woMjQwMSwgMywgIlBsZWFzZSBydW4gdGhlIEphdmEgVk0gd2l0aCBhIHRocm91Z2hwdXQgb3B0aW1pemVkIGdhcmJhZ2UgY29sbGVjdG9yLiIpLA0KICAgIHRvb2woMjIyMCwgMCwgIlN0YXJ0aW5nIFNBTlkuLi4iKSwNCiAgICAiUGFyc2luZyBmaWxlIC90bXAvU3BlYy50bGEiLA0KICAgICI8PCIsDQogICAgJyJjaGFydCIsJywNCiAgICAiPj4iLA0KICAgIHRvb2woMjIxOSwgMCwgIlNBTlkgZmluaXNoZWQuIiksDQogICAgdG9vbCgyMTU0LCAzLCAiVGhlIHNwZWMgaGFzIG5vIFR5cGVPSy4iKSwNCiAgICB0b29sKDIyMDAsIDAsICJQcm9ncmVzcygxKSBhdCAyMDI2LTEwLTI1IDEyOjU4OjM2OiAzIHN0YXRlcyBnZW5lcmF0ZWQuIiksDQogICAgdG9vbCgyMTE2LCAxLCAiVGVtcG9yYWwgcHJvcGVydGllcyB3ZXJlIHZpb2xhdGVkLiIsICIiKSwNCiAgICB0b29sKDIyMTcsIDQsICIxOiA8SW5pdGlhbCBwcmVkaWNhdGU+IiwgIi9cXCB4ID0gMCIsICIiKSwNCiAgICB0b29sKDIyMTcsIDQsICIyOiA8TmV4dCBsaW5lIDUsIGNvbCA5IHRvIGxpbmUgNSwgY29sIDIwIG9mIG1vZHVsZSBTcGVjPiIsICIvXFwgeCA9IDEiLCAiIiksDQogICAgdG9vbCgyMTIyLCA0LCAiMTogQmFjayB0byBzdGF0ZTogPEJhY2sgbGluZSA2LCBjb2wgOSB0byBsaW5lIDYsIGNvbCAyMyBvZiBtb2R1bGUgU3BlYz4iLCAiIiksDQogICAgdG9vbCgyMjE4LCA0LCAiMzogU3R1dHRlcmluZyIpLA0KICAgIHRvb2woMTAwMCwgMiwgIlRoaXMgd2FzIGEgYnVnLiIpLA0KICAgIHRvb2woMjIwMCwgMCwgIlByb2dyZXNzKDIpIGF0IDIwMjYtMTAtMjUgMTI6NTg6Mzc6IDMgc3RhdGVzIGdlbmVyYXRlZC4iKSwNCiAgICB0b29sKDIxOTksIDAsICIzIHN0YXRlcyBnZW5lcmF0ZWQuIiksDQogICAgdG9vbCgyMTg2LCAwLCAiRmluaXNoZWQgaW4gNjEwMDBtcyBhdCAoMjAyNi0xMC0yNSAxMjo1ODozNykiKSwNCiAgICAiIiwNCiAgXS5qb2luKCJcbiIpOw0KICBhc3NlcnQuZXF1YWwoDQogICAgcGxhaW4odGV4dCksDQogICAgWw0KICAgICAgIlRMQzIgVmVyc2lvbiAyLjE5IG9mIDA4IEF1Z3VzdCAyMDI0IChyZXY6IDVhNDc4MDIpIiwNCiAgICAgICJXYXJuaW5nOiBQbGVhc2UgcnVuIHRoZSBKYXZhIFZNIHdpdGggYSB0aHJvdWdocHV0IG9wdGltaXplZCBnYXJiYWdlIGNvbGxlY3Rvci4iLA0KICAgICAgIihVc2UgdGhlIC1ub3dhcm5pbmcgb3B0aW9uIHRvIGRpc2FibGUgdGhpcyB3YXJuaW5nLikiLA0KICAgICAgIlBhcnNpbmcgZmlsZSAvdG1wL1NwZWMudGxhIiwNCiAgICAgICI8PCIsDQogICAgICAnImNoYXJ0IiwnLA0KICAgICAgIj4+IiwNCiAgICAgICJXYXJuaW5nOiBUaGUgc3BlYyBoYXMgbm8gVHlwZU9LLiIsDQogICAgICAiUHJvZ3Jlc3MoMSkgYXQgMjAyNi0xMC0yNSAxMjo1ODozNjogMyBzdGF0ZXMgZ2VuZXJhdGVkLiIsDQogICAgICAiRXJyb3I6IFRlbXBvcmFsIHByb3BlcnRpZXMgd2VyZSB2aW9sYXRlZC4iLA0KICAgICAgIiIsDQogICAgICAiU3RhdGUgMTogPEluaXRpYWwgcHJlZGljYXRlPiIsDQogICAgICAiL1xcIHggPSAwIiwNCiAgICAgICIiLA0KICAgICAgIlN0YXRlIDI6IDxOZXh0IGxpbmUgNSwgY29sIDkgdG8gbGluZSA1LCBjb2wgMjAgb2YgbW9kdWxlIFNwZWM+IiwNCiAgICAgICIvXFwgeCA9IDEiLA0KICAgICAgIiIsDQogICAgICAiQmFjayB0byBzdGF0ZSAxOiA8QmFjayBsaW5lIDYsIGNvbCA5IHRvIGxpbmUgNiwgY29sIDIzIG9mIG1vZHVsZSBTcGVjPiIsDQogICAgICAiIiwNCiAgICAgICJTdGF0ZSAzOiBTdHV0dGVyaW5nIiwNCiAgICAgICJUTEMgQnVnOiBUaGlzIHdhcyBhIGJ1Zy4iLA0KICAgICAgIjMgc3RhdGVzIGdlbmVyYXRlZC4iLA0KICAgICAgIkZpbmlzaGVkIGluIDAxbWluIDAxcyBhdCAoMjAyNi0xMC0yNSAxMjo1ODozNykiLA0KICAgICAgIiIsDQogICAgXS5qb2luKCJcbiIpLA0KICApOw0KfSk7DQoNCnRlc3QoImEgbWVzc2FnZSB0aGF0IFRMQyBwcmludHMgaW5zaWRlIGFub3RoZXIgcHJpbnRzIGFzIHBsYWluIFRMQyBwcmludHMgaXQiLCAoKSA9PiB7DQogIGNvbnN0IGFzc2VydGlvbiA9ICJUaGUgZmlyc3QgYXJndW1lbnQgb2YgQXNzZXJ0IGV2YWx1YXRlZCB0byBGQUxTRTsgdGhlIHNlY29uZCBhcmd1bWVudCB3YXM6IjsNCiAgY29uc3QgdGV4dCA9IFsNCiAgICB0b29sKA0KICAgICAgMjExMSwNCiAgICAgIDEsDQogICAgICAiRXZhbHVhdGluZyBpbnZhcmlhbnQgQmFkIGZhaWxlZC4iLA0KICAgICAgdG9vbCgyMTc5LCAwLCAiVGhlIHNlY29uZCBhcmd1bWVudCBvZiBcXGRpdiBpcyAwLiIpLA0KICAgICksDQogICAgdG9vbCgyMTIxLCAxLCAiVGhlIGJlaGF2aW9yIHVwIHRvIHRoaXMgcG9pbnQgaXM6IiksDQogICAgdG9vbCgxMDAwLCAxLCB0b29sKDIxMzIsIDAsIGFzc2VydGlvbiwgJyJsZWZ0IEAhQCFAU1RBUlRNU0cgOTk5OToxIEAhQCFAIHJpZ2h0IicpKSwNCiAgICB0b29sKDEwMDAsIDEsIHRvb2woMjEzMiwgMCwgYXNzZXJ0aW9uLCAnIkAhQCFARU5ETVNHIDIxMDMgQCFAIUAiJykpLA0KICAgICIiLA0KICBdLmpvaW4oIlxuIik7DQogIGFzc2VydC5lcXVhbCgNCiAgICBwbGFpbih0ZXh0KSwNCiAgICBbDQogICAgICAiRXJyb3I6IEV2YWx1YXRpbmcgaW52YXJpYW50IEJhZCBmYWlsZWQuIiwNCiAgICAgICJUaGUgc2Vjb25kIGFyZ3VtZW50IG9mIFxcZGl2IGlzIDAuIiwNCiAgICAgICJFcnJvcjogVGhlIGJlaGF2aW9yIHVwIHRvIHRoaXMgcG9pbnQgaXM6IiwNCiAgICAgIGBFcnJvcjogJHthc3NlcnRpb259YCwNCiAgICAgICcibGVmdCBAIUAhQFNUQVJUTVNHIDk5OTk6MSBAIUAhQCByaWdodCInLA0KICAgICAgYEVycm9yOiAke2Fzc2VydGlvbn1gLA0KICAgICAgJyJAIUAhQEVORE1TRyAyMTAzIEAhQCFAIicsDQogICAgICAiIiwNCiAgICBdLmpvaW4oIlxuIiksDQogICk7DQp9KTsNCg0KdGVzdCgiYW4gZW5kIGxpbmUgY2xvc2VzIHRoZSBpbm5lcm1vc3QgbWVzc2FnZSB3aGF0ZXZlciBjb2RlIGl0IG5hbWVzIiwgKCkgPT4gew0KICBjb25zdCB0ZXh0ID0gWw0KICAgICJAIUAhQFNUQVJUTVNHIDIxMTE6MSBAIUAhQCIsDQogICAgIkV2YWx1YXRpbmcgaW52YXJpYW50IEJhZCBmYWlsZWQ6IEAhQCFAU1RBUlRNU0cgMjE3OTowIEAhQCFAIiwNCiAgICAiVGhlIHNlY29uZCBhcmd1bWVudCBvZiBcXGRpdiBpcyAwLiIsDQogICAgIkAhQCFARU5ETVNHIDIxNzkgQCFAIUAiLA0KICAgICJAIUAhQEVORE1TRyAyMTExIEAhQCFAIiwNCiAgICB0b29sKDIxODYsIDAsICJGaW5pc2hlZCBpbiAwbXMgYXQgKFQpIiksDQogICAgIiIsDQogIF0uam9pbigiXG4iKTsNCiAgYXNzZXJ0LmVxdWFsKA0KICAgIHBsYWluKHRleHQpLA0KICAgIFsNCiAgICAgICJFcnJvcjogRXZhbHVhdGluZyBpbnZhcmlhbnQgQmFkIGZhaWxlZDogVGhlIHNlY29uZCBhcmd1bWVudCBvZiBcXGRpdiBpcyAwLiIsDQogICAgICAiRmluaXNoZWQgaW4gMDBzIGF0IChUKSIsDQogICAgICAiIiwNCiAgICBdLmpvaW4oIlxuIiksDQogICk7DQp9KTsNCg0KdGVzdCgiYSBtZXNzYWdlIHRoYXQgVExDIHN0YXJ0cyBhdCB0aGUgZW5kIG9mIGEgbGluZSBvZiB0ZXh0IHByaW50cyBvbiB0aGF0IGxpbmUiLCAoKSA9PiB7DQogIGNvbnN0IHRleHQgPSBbDQogICAgIkAhQCFAU1RBUlRNU0cgMTAwMDoxIEAhQCFAIiwNCiAgICAiVExDIHRocmV3IGFuIHVuZXhwZWN0ZWQgZXhjZXB0aW9uLiIsDQogICAgIlRoaXMgd2FzIHByb2JhYmx5IGNhdXNlZCBieSBhbiBlcnJvciBpbiB0aGUgc3BlYyBvciBtb2RlbC4iLA0KICAgICJTZWUgdGhlIFVzZXIgT3V0cHV0IG9yIFRMQyBDb25zb2xlIGZvciBjbHVlcyB0byB3aGF0IGhhcHBlbmVkLiIsDQogICAgIlRoZSBleGNlcHRpb24gd2FzIGEgamF2YS5sYW5nLlJ1bnRpbWVFeGNlcHRpb24iLA0KICAgICI6IHRsYzIudG9vbC5FdmFsRXhjZXB0aW9uOiBAIUAhQFNUQVJUTVNHIDIxNzk6MCBAIUAhQCIsDQogICAgIlRoZSBzZWNvbmQgYXJndW1lbnQgb2YgXFxkaXYgaXMgMC4iLA0KICAgICJAIUAhQEVORE1TRyAyMTc5IEAhQCFAIiwNCiAgICAiQCFAIUBFTkRNU0cgMTAwMCBAIUAhQCIsDQogICAgIkAhQCFAU1RBUlRNU0cgMjEwMzoxIEAhQCFAIiwNCiAgICAiVGhlIGVycm9yIG9jY3VycmVkIHdoZW4gVExDIHdhcyBldmFsdWF0aW5nIHRoZSBuZXN0ZWQiLA0KICAgICJleHByZXNzaW9ucyBhdCB0aGUgZm9sbG93aW5nIHBvc2l0aW9uczoiLA0KICAgICIwLiBMaW5lIDgsIGNvbHVtbiA4IHRvIGxpbmUgOCwgY29sdW1uIDI1IGluIENvbnN0cmFpbnRFdmFsIiwNCiAgICAiMS4gTGluZSA4LCBjb2x1bW4gOCB0byBsaW5lIDgsIGNvbHVtbiAyMSBpbiBDb25zdHJhaW50RXZhbCIsDQogICAgIiIsDQogICAgIiIsDQogICAgIkAhQCFARU5ETVNHIDIxMDMgQCFAIUAiLA0KICAgICJAIUAhQFNUQVJUTVNHIDIyMDA6MCBAIUAhQCIsDQogICAgIlByb2dyZXNzKDIpIGF0IDIwMjYtMTAtMjUgMTc6NDU6NTk6IDMgc3RhdGVzIGdlbmVyYXRlZCAoNTk4IHMvbWluKSwgMiBkaXN0aW5jdCBzdGF0ZXMgZm91bmQgKDM5OCBkcy9taW4pLCAwIHN0YXRlcyBsZWZ0IG9uIHF1ZXVlLiIsDQogICAgIkAhQCFARU5ETVNHIDIyMDAgQCFAIUAiLA0KICAgICJAIUAhQFNUQVJUTVNHIDIxOTk6MCBAIUAhQCIsDQogICAgIjMgc3RhdGVzIGdlbmVyYXRlZCwgMiBkaXN0aW5jdCBzdGF0ZXMgZm91bmQsIDAgc3RhdGVzIGxlZnQgb24gcXVldWUuIiwNCiAgICAiQCFAIUBFTkRNU0cgMjE5OSBAIUAhQCIsDQogICAgIkAhQCFAU1RBUlRNU0cgMjE4NjowIEAhQCFAIiwNCiAgICAiRmluaXNoZWQgaW4gMzA0bXMgYXQgKDIwMjYtMTAtMjUgMTc6NDU6NTkpIiwNCiAgICAiQCFAIUBFTkRNU0cgMjE4NiBAIUAhQCIsDQogICAgIiIsDQogIF0uam9pbigiXG4iKTsNCiAgYXNzZXJ0LmVxdWFsKA0KICAgIHBsYWluKHRleHQpLA0KICAgIFsNCiAgICAgICJFcnJvcjogVExDIHRocmV3IGFuIHVuZXhwZWN0ZWQgZXhjZXB0aW9uLiIsDQogICAgICAiVGhpcyB3YXMgcHJvYmFibHkgY2F1c2VkIGJ5IGFuIGVycm9yIGluIHRoZSBzcGVjIG9yIG1vZGVsLiIsDQogICAgICAiU2VlIHRoZSBVc2VyIE91dHB1dCBvciBUTEMgQ29uc29sZSBmb3IgY2x1ZXMgdG8gd2hhdCBoYXBwZW5lZC4iLA0KICAgICAgIlRoZSBleGNlcHRpb24gd2FzIGEgamF2YS5sYW5nLlJ1bnRpbWVFeGNlcHRpb24iLA0KICAgICAgIjogdGxjMi50b29sLkV2YWxFeGNlcHRpb246IFRoZSBzZWNvbmQgYXJndW1lbnQgb2YgXFxkaXYgaXMgMC4iLA0KICAgICAgIkVycm9yOiBUaGUgZXJyb3Igb2NjdXJyZWQgd2hlbiBUTEMgd2FzIGV2YWx1YXRpbmcgdGhlIG5lc3RlZCIsDQogICAgICAiZXhwcmVzc2lvbnMgYXQgdGhlIGZvbGxvd2luZyBwb3NpdGlvbnM6IiwNCiAgICAgICIwLiBMaW5lIDgsIGNvbHVtbiA4IHRvIGxpbmUgOCwgY29sdW1uIDI1IGluIENvbnN0cmFpbnRFdmFsIiwNCiAgICAgICIxLiBMaW5lIDgsIGNvbHVtbiA4IHRvIGxpbmUgOCwgY29sdW1uIDIxIGluIENvbnN0cmFpbnRFdmFsIiwNCiAgICAgICIiLA0KICAgICAgIiIsDQogICAgICAiMyBzdGF0ZXMgZ2VuZXJhdGVkLCAyIGRpc3RpbmN0IHN0YXRlcyBmb3VuZCwgMCBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4iLA0KICAgICAgIkZpbmlzaGVkIGluIDAwcyBhdCAoMjAyNi0xMC0yNSAxNzo0NTo1OSkiLA0KICAgICAgIiIsDQogICAgXS5qb2luKCJcbiIpLA0KICApOw0KfSk7DQoNCnRlc3QoIm91dHB1dCB0aGF0IGVuZHMgd2hlcmUgVExDIGRpZWQgcHJpbnRzIGFzIHBsYWluIFRMQydzIG91dHB1dCBjdXQgYXQgdGhlIHNhbWUgcG9pbnQiLCAoKSA9PiB7DQogIGNvbnN0IGNvbXB1dGluZyA9IHRvb2woMjE4OSwgMCwgIkNvbXB1dGluZyBpbml0aWFsIHN0YXRlcy4uLiIpOw0KICBjb25zdCBhc3NlcnRpb24gPSAiVGhlIGZpcnN0IGFyZ3VtZW50IG9mIEFzc2VydCBldmFsdWF0ZWQgdG8gRkFMU0U7IHRoZSBzZWNvbmQgYXJndW1lbnQgd2FzOiI7DQogIGNvbnN0IGluc2lkZUVuZCA9IFsNCiAgICBjb21wdXRpbmcsDQogICAgIkAhQCFAU1RBUlRNU0cgMjExMToxIEAhQCFAIiwNCiAgICAiRXZhbHVhdGluZyBpbnZhcmlhbnQgQ2hhcnRNYXJrIGZhaWxlZC4iLA0KICAgICJAIUAhQFNUQVJUTVNHIDIxMzI6MCBAIUAhQCIsDQogICAgYXNzZXJ0aW9uLA0KICAgICciYyB3ZW50IHBhc3QgZWxldmVuIicsDQogICAgIkAhQCFARU5ETVNHIDIxIiwNCiAgXS5qb2luKCJcbiIpOw0KICBhc3NlcnQuZXF1YWwoDQogICAgcGxhaW4oaW5zaWRlRW5kKSwNCiAgICBbDQogICAgICAiQ29tcHV0aW5nIGluaXRpYWwgc3RhdGVzLi4uIiwNCiAgICAgICJFcnJvcjogRXZhbHVhdGluZyBpbnZhcmlhbnQgQ2hhcnRNYXJrIGZhaWxlZC4iLA0KICAgICAgYXNzZXJ0aW9uLA0KICAgICAgJyJjIHdlbnQgcGFzdCBlbGV2ZW4iJywNCiAgICAgICIiLA0KICAgIF0uam9pbigiXG4iKSwNCiAgKTsNCiAgY29uc3QgYWZ0ZXJTdGFydHMgPSBbY29tcHV0aW5nLCAiQCFAIUBTVEFSVE1TRyAxMDAwOjEgQCFAIUAiLCAiQCFAIUBTVEFSVE1TRyAyMTMyOjAgQCFAIUAiLCAiIl07DQogIGFzc2VydC5lcXVhbChwbGFpbihhZnRlclN0YXJ0cy5qb2luKCJcbiIpKSwgIkNvbXB1dGluZyBpbml0aWFsIHN0YXRlcy4uLlxuIik7DQp9KTsNCg0KdGVzdCgidGV4dCBvdXRzaWRlIFRMQydzIG1lc3NhZ2VzLCBzdWNoIGFzIFNBTlkncyBvdXRwdXQsIHBhc3NlcyB0aHJvdWdoIHVuY2hhbmdlZCIsICgpID0+IHsNCiAgZm9yIChjb25zdCB0ZXh0IG9mIFsiIiwgIlxuIiwgImFcblxuYlxuIiwgIlNlbWFudGljIGVycm9yczpcblxuICBsaW5lIDFcbiJdKQ0KICAgIGFzc2VydC5lcXVhbChwbGFpbih0ZXh0KSwgdGV4dCk7DQp9KTsNCg0KdGVzdCgiVExDJ3MgcnVuIHRpbWUgcHJpbnRzIGFzIHBsYWluIFRMQyBwcmludHMgaXQsIHdpdGggZWFjaCBmaWVsZCB3cmFwcGluZyIsICgpID0+IHsNCiAgZm9yIChjb25zdCBbbXMsIHByaW50ZWRdIG9mIFsNCiAgICBbMCwgIjAwcyJdLA0KICAgIFszOTQsICIwMHMiXSwNCiAgICBbNTlfOTk5LCAiNTlzIl0sDQogICAgWzYwXzAwMCwgIjAwcyJdLA0KICAgIFs2MF8wMDEsICIwMW1pbiAwMHMiXSwNCiAgICBbM181OTlfOTk5LCAiNTltaW4gNTlzIl0sDQogICAgWzNfNjAwXzAwMCwgIjAwbWluIDAwcyJdLA0KICAgIFszXzYwMF8wMDEsICIwMWggMDBtaW4iXSwNCiAgICBbODZfNDAwXzAwMCwgIjAwaCAwMG1pbiJdLA0KICAgIFs4Nl80MDBfMDAxLCAiMWQgMDBoIl0sDQogICAgWzkwXzAwMF8wMDAsICIxZCAwMWgiXSwNCiAgICBbMzY2ICogODZfNDAwXzAwMCwgIjFkIDAwaCJdLA0KICBdIHNhdGlzZmllcyBbbnVtYmVyLCBzdHJpbmddW10pDQogICAgYXNzZXJ0LmVxdWFsKHJ1bnRpbWUobXMpLCBwcmludGVkLCBTdHJpbmcobXMpKTsNCn0pOw0K
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { test } from "node:test";
+import { fileURLToPath } from "node:url";
+import { plainText, runtime } from "../backends/plain-text.ts";
+import { readMessages } from "../frontends/messages.ts";
+import { readVerdict } from "../frontends/verdict.ts";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+
+const tool = (code: number, level: number, ...lines: string[]) =>
+  [`@!@!@STARTMSG ${code}:${level} @!@!@`, ...lines, `@!@!@ENDMSG ${code} @!@!@`].join("\n");
+
+const plain = (text: string) => [...plainText(readMessages(text))].join("");
+
+test("TLC output with Windows line ends names the rule that breaks and prints as with Unix ones", () => {
+  const unix = fs.readFileSync(path.join(here, "corpus", "FirstRule", "verdict-1.out"), "utf8");
+  const windows = unix.replaceAll("\n", "\r\n");
+  assert.deepEqual(readVerdict(readMessages(windows)).broke, { kind: "invariant", name: "NotOne" });
+  assert.deepEqual(readVerdict(readMessages(windows)), readVerdict(readMessages(unix)));
+  assert.equal(plain(windows), plain(unix));
+});
+
+test("TLC's -tool output prints as plain TLC prints it", () => {
+  const text = [
+    tool(2262, 0, "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)"),
+    tool(2401, 3, "Please run the Java VM with a throughput optimized garbage collector."),
+    tool(2220, 0, "Starting SANY..."),
+    "Parsing file /tmp/Spec.tla",
+    "<<",
+    '"chart",',
+    ">>",
+    tool(2219, 0, "SANY finished."),
+    tool(2154, 3, "The spec has no TypeOK."),
+    tool(2200, 0, "Progress(1) at 2026-10-25 12:58:36: 3 states generated."),
+    tool(2116, 1, "Temporal properties were violated.", ""),
+    tool(2217, 4, "1: <Initial predicate>", "/\\ x = 0", ""),
+    tool(2217, 4, "2: <Next line 5, col 9 to line 5, col 20 of module Spec>", "/\\ x = 1", ""),
+    tool(2122, 4, "1: Back to state: <Back line 6, col 9 to line 6, col 23 of module Spec>", ""),
+    tool(2218, 4, "3: Stuttering"),
+    tool(1000, 2, "This was a bug."),
+    tool(2200, 0, "Progress(2) at 2026-10-25 12:58:37: 3 states generated."),
+    tool(2199, 0, "3 states generated."),
+    tool(2186, 0, "Finished in 61000ms at (2026-10-25 12:58:37)"),
+    "",
+  ].join("\n");
+  assert.equal(
+    plain(text),
+    [
+      "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "Warning: Please run the Java VM with a throughput optimized garbage collector.",
+      "(Use the -nowarning option to disable this warning.)",
+      "Parsing file /tmp/Spec.tla",
+      "<<",
+      '"chart",',
+      ">>",
+      "Warning: The spec has no TypeOK.",
+      "Progress(1) at 2026-10-25 12:58:36: 3 states generated.",
+      "Error: Temporal properties were violated.",
+      "",
+      "State 1: <Initial predicate>",
+      "/\\ x = 0",
+      "",
+      "State 2: <Next line 5, col 9 to line 5, col 20 of module Spec>",
+      "/\\ x = 1",
+      "",
+      "Back to state 1: <Back line 6, col 9 to line 6, col 23 of module Spec>",
+      "",
+      "State 3: Stuttering",
+      "TLC Bug: This was a bug.",
+      "3 states generated.",
+      "Finished in 01min 01s at (2026-10-25 12:58:37)",
+      "",
+    ].join("\n"),
+  );
+});
+
+test("a message that TLC prints inside another prints as plain TLC prints it", () => {
+  const assertion = "The first argument of Assert evaluated to FALSE; the second argument was:";
+  const text = [
+    tool(
+      2111,
+      1,
+      "Evaluating invariant Bad failed.",
+      tool(2179, 0, "The second argument of \\div is 0."),
+    ),
+    tool(2121, 1, "The behavior up to this point is:"),
+    tool(1000, 1, tool(2132, 0, assertion, '"left @!@!@STARTMSG 9999:1 @!@!@ right"')),
+    tool(1000, 1, tool(2132, 0, assertion, '"@!@!@ENDMSG 2103 @!@!@"')),
+    "",
+  ].join("\n");
+  assert.equal(
+    plain(text),
+    [
+      "Error: Evaluating invariant Bad failed.",
+      "The second argument of \\div is 0.",
+      "Error: The behavior up to this point is:",
+      `Error: ${assertion}`,
+      '"left @!@!@STARTMSG 9999:1 @!@!@ right"',
+      `Error: ${assertion}`,
+      '"@!@!@ENDMSG 2103 @!@!@"',
+      "",
+    ].join("\n"),
+  );
+});
+
+test("an end line closes the innermost message whatever code it names", () => {
+  const text = [
+    "@!@!@STARTMSG 2111:1 @!@!@",
+    "Evaluating invariant Bad failed: @!@!@STARTMSG 2179:0 @!@!@",
+    "The second argument of \\div is 0.",
+    "@!@!@ENDMSG 2179 @!@!@",
+    "@!@!@ENDMSG 2111 @!@!@",
+    tool(2186, 0, "Finished in 0ms at (T)"),
+    "",
+  ].join("\n");
+  assert.equal(
+    plain(text),
+    [
+      "Error: Evaluating invariant Bad failed: The second argument of \\div is 0.",
+      "Finished in 00s at (T)",
+      "",
+    ].join("\n"),
+  );
+});
+
+test("a message that TLC starts at the end of a line of text prints on that line", () => {
+  const text = [
+    "@!@!@STARTMSG 1000:1 @!@!@",
+    "TLC threw an unexpected exception.",
+    "This was probably caused by an error in the spec or model.",
+    "See the User Output or TLC Console for clues to what happened.",
+    "The exception was a java.lang.RuntimeException",
+    ": tlc2.tool.EvalException: @!@!@STARTMSG 2179:0 @!@!@",
+    "The second argument of \\div is 0.",
+    "@!@!@ENDMSG 2179 @!@!@",
+    "@!@!@ENDMSG 1000 @!@!@",
+    "@!@!@STARTMSG 2103:1 @!@!@",
+    "The error occurred when TLC was evaluating the nested",
+    "expressions at the following positions:",
+    "0. Line 8, column 8 to line 8, column 25 in ConstraintEval",
+    "1. Line 8, column 8 to line 8, column 21 in ConstraintEval",
+    "",
+    "",
+    "@!@!@ENDMSG 2103 @!@!@",
+    "@!@!@STARTMSG 2200:0 @!@!@",
+    "Progress(2) at 2026-10-25 17:45:59: 3 states generated (598 s/min), 2 distinct states found (398 ds/min), 0 states left on queue.",
+    "@!@!@ENDMSG 2200 @!@!@",
+    "@!@!@STARTMSG 2199:0 @!@!@",
+    "3 states generated, 2 distinct states found, 0 states left on queue.",
+    "@!@!@ENDMSG 2199 @!@!@",
+    "@!@!@STARTMSG 2186:0 @!@!@",
+    "Finished in 304ms at (2026-10-25 17:45:59)",
+    "@!@!@ENDMSG 2186 @!@!@",
+    "",
+  ].join("\n");
+  assert.equal(
+    plain(text),
+    [
+      "Error: TLC threw an unexpected exception.",
+      "This was probably caused by an error in the spec or model.",
+      "See the User Output or TLC Console for clues to what happened.",
+      "The exception was a java.lang.RuntimeException",
+      ": tlc2.tool.EvalException: The second argument of \\div is 0.",
+      "Error: The error occurred when TLC was evaluating the nested",
+      "expressions at the following positions:",
+      "0. Line 8, column 8 to line 8, column 25 in ConstraintEval",
+      "1. Line 8, column 8 to line 8, column 21 in ConstraintEval",
+      "",
+      "",
+      "3 states generated, 2 distinct states found, 0 states left on queue.",
+      "Finished in 00s at (2026-10-25 17:45:59)",
+      "",
+    ].join("\n"),
+  );
+});
+
+test("output that ends where TLC died prints as plain TLC's output cut at the same point", () => {
+  const computing = tool(2189, 0, "Computing initial states...");
+  const assertion = "The first argument of Assert evaluated to FALSE; the second argument was:";
+  const insideEnd = [
+    computing,
+    "@!@!@STARTMSG 2111:1 @!@!@",
+    "Evaluating invariant ChartMark failed.",
+    "@!@!@STARTMSG 2132:0 @!@!@",
+    assertion,
+    '"c went past eleven"',
+    "@!@!@ENDMSG 21",
+  ].join("\n");
+  assert.equal(
+    plain(insideEnd),
+    [
+      "Computing initial states...",
+      "Error: Evaluating invariant ChartMark failed.",
+      assertion,
+      '"c went past eleven"',
+      "",
+    ].join("\n"),
+  );
+  const afterStarts = [computing, "@!@!@STARTMSG 1000:1 @!@!@", "@!@!@STARTMSG 2132:0 @!@!@", ""];
+  assert.equal(plain(afterStarts.join("\n")), "Computing initial states...\n");
+});
+
+test("text outside TLC's messages, such as SANY's output, passes through unchanged", () => {
+  for (const text of ["", "\n", "a\n\nb\n", "Semantic errors:\n\n  line 1\n"])
+    assert.equal(plain(text), text);
+});
+
+test("TLC's run time prints as plain TLC prints it, with each field wrapping", () => {
+  for (const [ms, printed] of [
+    [0, "00s"],
+    [394, "00s"],
+    [59_999, "59s"],
+    [60_000, "00s"],
+    [60_001, "01min 00s"],
+    [3_599_999, "59min 59s"],
+    [3_600_000, "00min 00s"],
+    [3_600_001, "01h 00min"],
+    [86_400_000, "00h 00min"],
+    [86_400_001, "1d 00h"],
+    [90_000_000, "1d 01h"],
+    [366 * 86_400_000, "1d 00h"],
+  ] satisfies [number, string][])
+    assert.equal(runtime(ms), printed, String(ms));
+});

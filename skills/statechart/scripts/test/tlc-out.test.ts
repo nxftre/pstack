@@ -1,1 +1,90 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHsgc3Bhd24gfSBmcm9tICJub2RlOmNoaWxkX3Byb2Nlc3MiOw0KaW1wb3J0IHsgb25jZSB9IGZyb20gIm5vZGU6ZXZlbnRzIjsNCmltcG9ydCBmcyBmcm9tICJub2RlOmZzIjsNCmltcG9ydCBvcyBmcm9tICJub2RlOm9zIjsNCmltcG9ydCBwYXRoIGZyb20gIm5vZGU6cGF0aCI7DQppbXBvcnQgeyB0ZXN0IH0gZnJvbSAibm9kZTp0ZXN0IjsNCmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICJub2RlOnVybCI7DQppbXBvcnQgeyBwbGFpblRleHQgfSBmcm9tICIuLi9iYWNrZW5kcy9wbGFpbi10ZXh0LnRzIjsNCmltcG9ydCB7IHJlYWRNZXNzYWdlcyB9IGZyb20gIi4uL2Zyb250ZW5kcy9tZXNzYWdlcy50cyI7DQoNCmNvbnN0IGhlcmUgPSBwYXRoLmRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKTsNCmNvbnN0IGNvcnB1cyA9IHBhdGguam9pbihoZXJlLCAiY29ycHVzIik7DQpjb25zdCBza2lwID0gIXByb2Nlc3MuZW52LlRMQTJUT09MUyAmJiAic2V0IFRMQTJUT09MUyB0byB0aGUgcGF0aCBvZiB0bGEydG9vbHMuamFyIHRvIHJ1biBUTEMiOw0KY29uc3QgcmVhZCA9IChmaWxlOiBzdHJpbmcpID0+IGZzLnJlYWRGaWxlU3luYyhmaWxlLCAidXRmOCIpOw0KY29uc3QgbWF5YmUgPSAoZmlsZTogc3RyaW5nKSA9PiAoZnMuZXhpc3RzU3luYyhmaWxlKSA/IHJlYWQoZmlsZSkgOiAiIik7DQpjb25zdCBwbGFpbiA9ICh0ZXh0OiBzdHJpbmcpID0+IFsuLi5wbGFpblRleHQocmVhZE1lc3NhZ2VzKHRleHQpKV0uam9pbigiIik7DQoNCmNvbnN0IHN0ZWFkeSA9ICh0ZXh0OiBzdHJpbmcpID0+DQogIHRleHQNCiAgICAucmVwbGFjZSgvImNoYXJ0LVswLTlhLWZdezMyfSIvZywgJyJjaGFydCInKQ0KICAgIC5yZXBsYWNlKC9cYmZwIFxkKyBhbmQgc2VlZCAtP1xkKy9nLCAiZnAgXyBhbmQgc2VlZCBfIikNCiAgICAucmVwbGFjZSgvXFtwaWQ6IFxkK1xdL2csICJbcGlkOiBfXSIpDQogICAgLnJlcGxhY2UoL1xkezR9LVxkXGQtXGRcZCBcZFxkOlxkXGQ6XGRcZC9nLCAiXyIpDQogICAgLnJlcGxhY2UoLyBcKFtcZCxdKyBkP3NcL21pblwpL2csICIiKQ0KICAgIC5yZXBsYWNlKC8gaW4gKD86XGQrZCBcZFxkaHxcZFxkaCBcZFxkbWlufFxkXGRtaW4gXGRcZHN8XGRcZHMpIGF0IC9nLCAiIGluIF8gYXQgIik7DQoNCnRlc3QoDQogICJlYWNoIGNvcnB1cyBzcGVjJ3MgVExDIG91dHB1dCByZWFkcyBhcyBwbGFpbiBUTEMgcHJpbnRzIGl0IGF0IC13b3JrZXJzIDEiLA0KICB7IHNraXAsIGNvbmN1cnJlbmN5OiA0IH0sDQogIGFzeW5jICh0KSA9PiB7DQogICAgYXdhaXQgUHJvbWlzZS5hbGwoDQogICAgICBmcy5yZWFkZGlyU3luYyhjb3JwdXMpLm1hcCgobmFtZSkgPT4NCiAgICAgICAgdC50ZXN0KG5hbWUsIGFzeW5jICgpID0+IHsNCiAgICAgICAgICBjb25zdCBkaXIgPSBwYXRoLmpvaW4oY29ycHVzLCBuYW1lKTsNCiAgICAgICAgICBjb25zdCB0bXAgPSBmcy5ta2R0ZW1wU3luYyhwYXRoLmpvaW4ob3MudG1wZGlyKCksICJzdGF0ZWNoYXJ0LXBsYWluLSIpKTsNCiAgICAgICAgICBjb25zdCBbdG9vbCwgdHdpbiwgb3V0XSA9IFsidG9vbCIsICJwbGFpbiIsICJvdXQiXS5tYXAoKGYpID0+IHBhdGguam9pbih0bXAsIGYpKTsNCiAgICAgICAgICBmcy5ta2RpclN5bmModG9vbCk7DQogICAgICAgICAgZnMubWtkaXJTeW5jKHR3aW4pOw0KICAgICAgICAgIGNvbnN0IHZpZXcgPSBwYXRoLmpvaW4oZGlyLCAidmlldy5tanMiKTsNCiAgICAgICAgICBjb25zdCBjaGlsZCA9IHNwYXduKA0KICAgICAgICAgICAgcHJvY2Vzcy5leGVjUGF0aCwNCiAgICAgICAgICAgIFsNCiAgICAgICAgICAgICAgcGF0aC5qb2luKGhlcmUsICIuLi9zdGF0ZWNoYXJ0LnRzIiksDQogICAgICAgICAgICAgIHBhdGguam9pbihkaXIsIGAke25hbWV9LnRsYWApLA0KICAgICAgICAgICAgICAuLi4oZnMuZXhpc3RzU3luYyh2aWV3KSA/IFsiLS12aWV3Iiwgdmlld10gOiBbXSksDQogICAgICAgICAgICAgICItLW91dCIsDQogICAgICAgICAgICAgIG91dCwNCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICB7DQogICAgICAgICAgICAgIGVudjogew0KICAgICAgICAgICAgICAgIC4uLnByb2Nlc3MuZW52LA0KICAgICAgICAgICAgICAgIEpBVkE6IHBhdGguam9pbihoZXJlLCAiamF2YS50cyIpLA0KICAgICAgICAgICAgICAgIFNUQVRFQ0hBUlRfSkFWQTogcHJvY2Vzcy5lbnYuSkFWQSA/PyAiamF2YSIsDQogICAgICAgICAgICAgICAgU1RBVEVDSEFSVF9SRUNPUkQ6IHRvb2wsDQogICAgICAgICAgICAgICAgU1RBVEVDSEFSVF9QTEFJTjogdHdpbiwNCiAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgc3RkaW86IFsiaWdub3JlIiwgImlnbm9yZSIsICJwaXBlIl0sDQogICAgICAgICAgICB9LA0KICAgICAgICAgICk7DQogICAgICAgICAgbGV0IHN0ZGVyciA9ICIiOw0KICAgICAgICAgIGNoaWxkLnN0ZGVyci5vbigiZGF0YSIsIChjaHVuazogQnVmZmVyKSA9PiAoc3RkZXJyICs9IGNodW5rKSk7DQogICAgICAgICAgYXdhaXQgb25jZShjaGlsZCwgImNsb3NlIik7DQogICAgICAgICAgYXNzZXJ0LmVxdWFsKHN0ZGVyciwgIiIpOw0KICAgICAgICAgIGNvbnN0IHJ1bnMgPSBmcy5yZWFkZGlyU3luYyh0d2luKS5maWx0ZXIoKGYpID0+IGYuZW5kc1dpdGgoIi5vdXQiKSk7DQogICAgICAgICAgYXNzZXJ0Lm9rKHJ1bnMuaW5jbHVkZXMoIkNoYXJ0UnVuLm91dCIpLCAidGhlIGRyYXdpbmcgcnVuIGhhcyBhIHBsYWluIHR3aW4iKTsNCiAgICAgICAgICBmb3IgKGNvbnN0IHJ1biBvZiBydW5zKSB7DQogICAgICAgICAgICBjb25zdCBleGl0ID0gcnVuLnJlcGxhY2UoL1wub3V0JC8sICIuZXhpdCIpOw0KICAgICAgICAgICAgYXNzZXJ0LmVxdWFsKG1heWJlKHBhdGguam9pbih0b29sLCBleGl0KSksIG1heWJlKHBhdGguam9pbih0d2luLCBleGl0KSksIGV4aXQpOw0KICAgICAgICAgICAgYXNzZXJ0LmVxdWFsKA0KICAgICAgICAgICAgICBzdGVhZHkocGxhaW4ocmVhZChwYXRoLmpvaW4odG9vbCwgcnVuKSkpKSwNCiAgICAgICAgICAgICAgc3RlYWR5KHJlYWQocGF0aC5qb2luKHR3aW4sIHJ1bikpKSwNCiAgICAgICAgICAgICAgcnVuLA0KICAgICAgICAgICAgKTsNCiAgICAgICAgICB9DQogICAgICAgICAgYXNzZXJ0LmVxdWFsKA0KICAgICAgICAgICAgc3RlYWR5KHJlYWQocGF0aC5qb2luKG91dCwgInRsYy5vdXQiKSkpLA0KICAgICAgICAgICAgc3RlYWR5KGAke3JlYWQocGF0aC5qb2luKHR3aW4sICJ2ZXJkaWN0LTEub3V0IikpfVxuYCksDQogICAgICAgICAgKTsNCiAgICAgICAgICBjb25zdCB2ZXJkaWN0cyA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICAgICAgICAgIGZvciAoY29uc3QgcnVuIG9mIHJ1bnMpDQogICAgICAgICAgICBpZiAocnVuLnN0YXJ0c1dpdGgoInZlcmRpY3QtIikpIHZlcmRpY3RzLmFkZChzdGVhZHkoYCR7cmVhZChwYXRoLmpvaW4odHdpbiwgcnVuKSl9XG5gKSk7DQogICAgICAgICAgZm9yIChjb25zdCBmIG9mIGZzLnJlYWRkaXJTeW5jKG91dCkpDQogICAgICAgICAgICBpZiAoL150bGMtXHcrXC5vdXQkLy50ZXN0KGYpKQ0KICAgICAgICAgICAgICBhc3NlcnQub2sodmVyZGljdHMuaGFzKHN0ZWFkeShyZWFkKHBhdGguam9pbihvdXQsIGYpKSkpLCBmKTsNCiAgICAgICAgfSksDQogICAgICApLA0KICAgICk7DQogIH0sDQopOw0K
+import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { once } from "node:events";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { test } from "node:test";
+import { fileURLToPath } from "node:url";
+import { plainText } from "../backends/plain-text.ts";
+import { readMessages } from "../frontends/messages.ts";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const corpus = path.join(here, "corpus");
+const skip = !process.env.TLA2TOOLS && "set TLA2TOOLS to the path of tla2tools.jar to run TLC";
+const read = (file: string) => fs.readFileSync(file, "utf8");
+const maybe = (file: string) => (fs.existsSync(file) ? read(file) : "");
+const plain = (text: string) => [...plainText(readMessages(text))].join("");
+
+const steady = (text: string) =>
+  text
+    .replace(/"chart-[0-9a-f]{32}"/g, '"chart"')
+    .replace(/\bfp \d+ and seed -?\d+/g, "fp _ and seed _")
+    .replace(/\[pid: \d+\]/g, "[pid: _]")
+    .replace(/\d{4}-\d\d-\d\d \d\d:\d\d:\d\d/g, "_")
+    .replace(/ \([\d,]+ d?s\/min\)/g, "")
+    .replace(/ in (?:\d+d \d\dh|\d\dh \d\dmin|\d\dmin \d\ds|\d\ds) at /g, " in _ at ");
+
+test(
+  "each corpus spec's TLC output reads as plain TLC prints it at -workers 1",
+  { skip, concurrency: 4 },
+  async (t) => {
+    await Promise.all(
+      fs.readdirSync(corpus).map((name) =>
+        t.test(name, async () => {
+          const dir = path.join(corpus, name);
+          const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-plain-"));
+          const [tool, twin, out] = ["tool", "plain", "out"].map((f) => path.join(tmp, f));
+          fs.mkdirSync(tool);
+          fs.mkdirSync(twin);
+          const view = path.join(dir, "view.mjs");
+          const child = spawn(
+            process.execPath,
+            [
+              path.join(here, "../statechart.ts"),
+              path.join(dir, `${name}.tla`),
+              ...(fs.existsSync(view) ? ["--view", view] : []),
+              "--out",
+              out,
+            ],
+            {
+              env: {
+                ...process.env,
+                JAVA: path.join(here, "java.ts"),
+                STATECHART_JAVA: process.env.JAVA ?? "java",
+                STATECHART_RECORD: tool,
+                STATECHART_PLAIN: twin,
+              },
+              stdio: ["ignore", "ignore", "pipe"],
+            },
+          );
+          let stderr = "";
+          child.stderr.on("data", (chunk: Buffer) => (stderr += chunk));
+          await once(child, "close");
+          assert.equal(stderr, "");
+          const runs = fs.readdirSync(twin).filter((f) => f.endsWith(".out"));
+          assert.ok(runs.includes("ChartRun.out"), "the drawing run has a plain twin");
+          for (const run of runs) {
+            const exit = run.replace(/\.out$/, ".exit");
+            assert.equal(maybe(path.join(tool, exit)), maybe(path.join(twin, exit)), exit);
+            assert.equal(
+              steady(plain(read(path.join(tool, run)))),
+              steady(read(path.join(twin, run))),
+              run,
+            );
+          }
+          assert.equal(
+            steady(read(path.join(out, "tlc.out"))),
+            steady(`${read(path.join(twin, "verdict-1.out"))}\n`),
+          );
+          const verdicts = new Set<string>();
+          for (const run of runs)
+            if (run.startsWith("verdict-")) verdicts.add(steady(`${read(path.join(twin, run))}\n`));
+          for (const f of fs.readdirSync(out))
+            if (/^tlc-\w+\.out$/.test(f))
+              assert.ok(verdicts.has(steady(read(path.join(out, f)))), f);
+        }),
+      ),
+    );
+  },
+);

@@ -1,1 +1,11 @@
-LS0tLSBNT0RVTEUgQ291bnRlckZhbiAtLS0tDQpFWFRFTkRTIE5hdHVyYWxzDQpWQVJJQUJMRVMgeCwgZG9uZQ0KSW5pdCA9PSB4ID0gMCAvXCBkb25lID0gRkFMU0UNClBpY2sgPT0gfmRvbmUgL1wgeCA9IDAgL1wgeCcgXGluIDEuLjEyIC9cIFVOQ0hBTkdFRCBkb25lDQpGaW5pc2ggPT0gfmRvbmUgL1wgeCA+IDAgL1wgZG9uZScgPSBUUlVFIC9cIFVOQ0hBTkdFRCB4DQpBZ2FpbiA9PSBkb25lIC9cIHgnID0gMCAvXCBkb25lJyA9IEZBTFNFDQpOZXh0ID09IFBpY2sgXC8gRmluaXNoIFwvIEFnYWluDQpTcGVjID09IEluaXQgL1wgW11bTmV4dF1fPDx4LCBkb25lPj4NCk5vdERvbmUgPT0gfmRvbmUNCj09PT0NCg==
+---- MODULE CounterFan ----
+EXTENDS Naturals
+VARIABLES x, done
+Init == x = 0 /\ done = FALSE
+Pick == ~done /\ x = 0 /\ x' \in 1..12 /\ UNCHANGED done
+Finish == ~done /\ x > 0 /\ done' = TRUE /\ UNCHANGED x
+Again == done /\ x' = 0 /\ done' = FALSE
+Next == Pick \/ Finish \/ Again
+Spec == Init /\ [][Next]_<<x, done>>
+NotDone == ~done
+====

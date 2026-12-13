@@ -1,1 +1,42 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaA0KIyBBcHBlbmQgYSB3ZWxsLWZvcm1lZCByb3cgdG8gYSBzaG93LW1lLXlvdXItd29yayBkZWNpc2lvbiBsb2cgKFRTVikuDQojIFVzYWdlOiBsb2cuc2ggPGxvZ2ZpbGU+IDxwaGFzZT4gPGRlY2lzaW9uPiA8d2h5PiA8ZXZpZGVuY2U+IDxyZXN1bHQ+DQpzZXQgLWV1byBwaXBlZmFpbA0KDQppZiBbICIkIyIgLW5lIDYgXTsgdGhlbg0KCXByaW50ZiAndXNhZ2U6IGxvZy5zaCA8bG9nZmlsZT4gPHBoYXNlPiA8ZGVjaXNpb24+IDx3aHk+IDxldmlkZW5jZT4gPHJlc3VsdD5cbicgPiYyDQoJZXhpdCAxDQpmaQ0KDQpsb2dmaWxlPSIkMSINCnNoaWZ0DQoNCmxvZ2Rpcj0iJChkaXJuYW1lICIkbG9nZmlsZSIpIg0KaWYgWyAtbiAiJGxvZ2RpciIgXSAmJiBbICIkbG9nZGlyIiAhPSAiLiIgXSAmJiBbICEgLWQgIiRsb2dkaXIiIF07IHRoZW4NCglta2RpciAtcCAiJGxvZ2RpciINCmZpDQoNCiMgVXNlIGA+PmAgaGVyZSwgbmV2ZXIgYD5gLiBBIG5ldHdvcmsgbW91bnQgY2FuIGZhaWwgdGhpcyB0ZXN0IGZvciBhIGxvZw0KIyB0aGF0IGV4aXN0cy4gVGhlbiB0aGUgY29zdCBpcyBvbmUgc3RyYXkgaGVhZGVyIGxpbmUsIG5vdCB0aGUgcm93cy4NCmlmIFsgISAtcyAiJGxvZ2ZpbGUiIF07IHRoZW4NCglwcmludGYgJ3RzXHRwaGFzZVx0ZGVjaXNpb25cdHdoeVx0ZXZpZGVuY2VcdHJlc3VsdFxuJyA+PiAiJGxvZ2ZpbGUiDQpmaQ0KDQp0cz0iJChkYXRlIC11ICslWS0lbS0lZFQlSDolTTolU1opIg0KIyBTdHJpcCB0YWJzL25ld2xpbmVzL0NSIHNvIGNlbGxzIHN0YXkgb24gb25lIGxpbmUsIGFuZCBwcmVmaXggYW55IGNlbGwNCiMgd2hvc2UgZmlyc3QgY2hhciBhIHNwcmVhZHNoZWV0IHdvdWxkIHBhcnNlIGFzIGEgZm9ybXVsYSAoPSwgKywgLSwgQCkNCiMgd2l0aCBhIHNpbmdsZSBxdW90ZS4gVGhlIHNraWxsIGV4cGVjdHMgdGhpcyBsb2cgdG8gYmUgcmVhZCBpbg0KIyBzcHJlYWRzaGVldHMsIHNvIGF0dGFja2VyLWNvbnRyb2xsZWQgZXZpZGVuY2UgKFBSIHRpdGxlcywgZmlsZW5hbWVzLA0KIyBnZW5lcmF0ZWQgdGV4dCkgbXVzdCBub3QgYmVjb21lIGZvcm11bGEgZXhlY3V0aW9uIHdoZW4gYSByZXZpZXdlcg0KIyBvcGVucyB0aGUgZmlsZS4NCmNsZWFuKCkgew0KCWxvY2FsIHYNCgl2PSQocHJpbnRmICclcycgIiQxIiB8IHRyICdcdFxuXHInICcgICAnKQ0KCWNhc2UgIiR2IiBpbg0KCQk9KnwrKnwtKnxAKikgcHJpbnRmICInJXMiICIkdiIgOzsNCgkJKikgcHJpbnRmICclcycgIiR2IiA7Ow0KCWVzYWMNCn0NCnByaW50ZiAnJXNcdCVzXHQlc1x0JXNcdCVzXHQlc1xuJyBcDQoJIiR0cyIgIiQoY2xlYW4gIiQxIikiICIkKGNsZWFuICIkMiIpIiAiJChjbGVhbiAiJDMiKSIgIiQoY2xlYW4gIiQ0IikiICIkKGNsZWFuICIkNSIpIiBcDQoJPj4gIiRsb2dmaWxlIg0K
+#!/usr/bin/env bash
+# Append a well-formed row to a show-me-your-work decision log (TSV).
+# Usage: log.sh <logfile> <phase> <decision> <why> <evidence> <result>
+set -euo pipefail
+
+if [ "$#" -ne 6 ]; then
+	printf 'usage: log.sh <logfile> <phase> <decision> <why> <evidence> <result>\n' >&2
+	exit 1
+fi
+
+logfile="$1"
+shift
+
+logdir="$(dirname "$logfile")"
+if [ -n "$logdir" ] && [ "$logdir" != "." ] && [ ! -d "$logdir" ]; then
+	mkdir -p "$logdir"
+fi
+
+# Use `>>` here, never `>`. A network mount can fail this test for a log
+# that exists. Then the cost is one stray header line, not the rows.
+if [ ! -s "$logfile" ]; then
+	printf 'ts\tphase\tdecision\twhy\tevidence\tresult\n' >> "$logfile"
+fi
+
+ts="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+# Strip tabs/newlines/CR so cells stay on one line, and prefix any cell
+# whose first char a spreadsheet would parse as a formula (=, +, -, @)
+# with a single quote. The skill expects this log to be read in
+# spreadsheets, so attacker-controlled evidence (PR titles, filenames,
+# generated text) must not become formula execution when a reviewer
+# opens the file.
+clean() {
+	local v
+	v=$(printf '%s' "$1" | tr '\t\n\r' '   ')
+	case "$v" in
+		=*|+*|-*|@*) printf "'%s" "$v" ;;
+		*) printf '%s' "$v" ;;
+	esac
+}
+printf '%s\t%s\t%s\t%s\t%s\t%s\n' \
+	"$ts" "$(clean "$1")" "$(clean "$2")" "$(clean "$3")" "$(clean "$4")" "$(clean "$5")" \
+	>> "$logfile"

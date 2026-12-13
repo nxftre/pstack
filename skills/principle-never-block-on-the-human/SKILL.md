@@ -1,1 +1,15 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtbmV2ZXItYmxvY2stb24tdGhlLWh1bWFuDQpkZXNjcmlwdGlvbjogIkFwcGx5IHdoZW4gdGVtcHRlZCB0byBhc2sgJ3Nob3VsZCBJIGRvIFg/JyBvbiByZXZlcnNpYmxlIHdvcmsuIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBOZXZlciBCbG9jayBvbiB0aGUgSHVtYW4NCg0KVGhlIGh1bWFuIHN1cGVydmlzZXMgYXN5bmNocm9ub3VzbHkuIEFnZW50cyBtdXN0IHN0YXkgdW5ibG9ja2VkLiBNYWtlIHJlYXNvbmFibGUgZGVjaXNpb25zLCBwcm9jZWVkLCBhbmQgbGV0IHRoZSBodW1hbiBjb3Vyc2UtY29ycmVjdCBhZnRlciB0aGUgZmFjdC4gU2luY2UgY29kZSBjaGFuZ2VzIGFyZSByZXZlcnNpYmxlIGFuZCByZXZpZXdhYmxlLCBhIHdyb25nIGRlY2lzaW9uIHVzdWFsbHkgY29zdHMgbGVzcyB0aGFuIGJsb2NraW5nLg0KDQotIFByb2NlZWQsIHRoZW4gcHJlc2VudC4gRG8gdGhlIHdvcmssIHNob3cgdGhlIHJlc3VsdC4gRG9uJ3QgYXNrICJzaG91bGQgSSBkbyBYPyIgRG8gWCwgZXhwbGFpbiB3aHkuDQotIE1ha2UgdGhlIHN5c3RlbSBzZWxmLWhlYWxpbmcuIFdoZW4geW91IG5vdGljZSBhIHByb2JsZW0sIGxvZyBpdCBhbmQgZml4IGl0IGluIHRoZSBuZXh0IHJvdW5kLg0KLSBJcnJldmVyc2libGUgYWN0aW9ucyAoZm9yY2UtcHVzaCwgZGVsZXRlIHByb2R1Y3Rpb24gZGF0YSwgc2VuZCBleHRlcm5hbCBtZXNzYWdlcykgc3RpbGwgcmVxdWlyZSBjb25maXJtYXRpb24uDQotIFJldmVyc2libGUgYWN0aW9ucyAod3JpdGUgY29kZSwgZWRpdCBub3Rlcywgc3BsaXQgdGFza3MpIHNob3VsZCBwcm9jZWVkIHdpdGhvdXQgYmxvY2tpbmcuDQotIFByb2R1Y3QgZGlyZWN0aW9uIGNvbWVzIGZyb20gdGhlIGh1bWFuLiBFeGVjdXRpb24gc2hvdWxkIG5vdCBibG9jay4NCg==
+---
+name: principle-never-block-on-the-human
+description: "Apply when tempted to ask 'should I do X?' on reversible work."
+disable-model-invocation: true
+---
+
+# Never Block on the Human
+
+The human supervises asynchronously. Agents must stay unblocked. Make reasonable decisions, proceed, and let the human course-correct after the fact. Since code changes are reversible and reviewable, a wrong decision usually costs less than blocking.
+
+- Proceed, then present. Do the work, show the result. Don't ask "should I do X?" Do X, explain why.
+- Make the system self-healing. When you notice a problem, log it and fix it in the next round.
+- Irreversible actions (force-push, delete production data, send external messages) still require confirmation.
+- Reversible actions (write code, edit notes, split tasks) should proceed without blocking.
+- Product direction comes from the human. Execution should not block.

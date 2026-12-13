@@ -1,1 +1,29 @@
-c3RhdGVEaWFncmFtLXYyDQogIGRpcmVjdGlvbiBMUg0KICBzdGF0ZSAiTGVnZW5kIiBhcyBsZWdlbmQgew0KICAgIGxnMDogQm94IGluIHN0ZXANCiAgICBsZzE6IEJveCBzdGFsZQ0KICAgIGxnMjogQnJlYWtzIGEgcnVsZQ0KICB9DQogIGNsYXNzIGxnMCB0ZWFsDQogIGNsYXNzIGxnMSBvcmFuZ2UNCiAgY2xhc3MgbGcyIGJyZWFrcw0KICBzdGF0ZSAiQXQgdGhlIHNhbWUgdGltZSIgYXMgYWxsIHsNCiAgICBzdGF0ZSAiVHJhbnNwb3J0IiBhcyByMCB7DQogICAgICBzMDogQ29ubmVjdGVkDQogICAgICBzMTogT2ZmbGluZQ0KICAgICAgWypdIC0tPiBzMQ0KICAgICAgczAgLS0+IHMxOiB0aGUgdHJhbnNwb3J0IGRyb3BzDQogICAgICBzMSAtLT4gczA6IHRoZSB0cmFuc3BvcnQgcmVjb25uZWN0cw0KICAgIH0NCiAgICAtLQ0KICAgIHN0YXRlICJSZXN5bmMiIGFzIHIxIHsNCiAgICAgIHMyOiBib3ggc3RhbGUNCiAgICAgIHMzOiBib3ggaW4gc3RlcA0KICAgICAgWypdIC0tPiBzMg0KICAgICAgczIgLS0+IHMzOiB0aGUgcGFzcyB3cml0ZXMgdGhlIGJveA0KICAgIH0NCiAgfQ0KICBjbGFzcyBzMiBvcmFuZ2UNCiAgY2xhc3MgczMgdGVhbA0KICBjbGFzcyBzMyBicmVha3MNCg==
+stateDiagram-v2
+  direction LR
+  state "Legend" as legend {
+    lg0: Box in step
+    lg1: Box stale
+    lg2: Breaks a rule
+  }
+  class lg0 teal
+  class lg1 orange
+  class lg2 breaks
+  state "At the same time" as all {
+    state "Transport" as r0 {
+      s0: Connected
+      s1: Offline
+      [*] --> s1
+      s0 --> s1: the transport drops
+      s1 --> s0: the transport reconnects
+    }
+    --
+    state "Resync" as r1 {
+      s2: box stale
+      s3: box in step
+      [*] --> s2
+      s2 --> s3: the pass writes the box
+    }
+  }
+  class s2 orange
+  class s3 teal
+  class s3 breaks

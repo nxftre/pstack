@@ -1,1 +1,12 @@
-IyMjIEF1dGhvcmluZyBvciBtb2RpZnlpbmcgYSBza2lsbA0KDQoqKllvdSBvd24gdGhlIHNraWxsJ3Mgdm9pY2UuKioNCg0KMS4gVXNlIHlvdXIgc2tpbGwtYXV0aG9yaW5nIHNraWxsOiAqKmNyZWF0ZS1za2lsbCoqIGluIEN1cnNvciAoYnVpbHQgaW4pLCBvciBBbnRocm9waWMncyBgc2tpbGwtY3JlYXRvcmAgZWxzZXdoZXJlLiBXaXRoIG5laXRoZXIsIGZvbGxvdyB0aGUgQWdlbnQgU2tpbGxzIGZvcm1hdCBhdCBhZ2VudHNraWxscy5pby4NCjIuIFZhbGlkYXRlIHRoZSBza2lsbDogZnJvbnRtYXR0ZXIgaGFzIGBuYW1lYCBhbmQgYGRlc2NyaXB0aW9uYCwgcmVmZXJlbmNlZCBmaWxlcyBleGlzdCwgY3Jvc3Mtc2tpbGwgbGlua3MgcmVzb2x2ZS4NCjMuIFRlc3QgY2FzZXMgaWYgc3RydWN0dXJhbC4gU2tpcCBpZiBzdWJqZWN0aXZlLg0KNC4gUnVuICoqT3BlbmluZyBhIFBSKiouDQoNCldoZW4gaW4gZG91YnQsIGRlbGV0ZS4gS2VlcCBvbmx5IHByb3NlIHRoYXQgY2hhbmdlcyBhIGRlY2lzaW9uLiBUZWxsIGl0IHRvIGRvIHRoZSB0aGluZyBhbmQgc2tpcCB0aGUgcmVhc29uLiBFeHBsYWluIG9ubHkgd2hlbiB0aGUgcnVsZSBpcyBjb25mdXNpbmcgd2l0aG91dCBvbmUuIE1hdGNoIHRvbmUgdG8gc2NvcGUuIFBvaW50IGF0IHN0cnVjdHVyYWwgc291cmNlcyAodHlwZXMsIFJFQURNRXMsIGNvbmZpZykgcGVyIHRoZSAqKmVuY29kZS1sZXNzb25zLWluLXN0cnVjdHVyZSoqIHByaW5jaXBsZSBza2lsbC4gRGVsZWdhdGUgdG8gb3RoZXIgc2tpbGxzIGJ5IHBhdGguIERvbid0IHJlc3RhdGUuIEEgd29ya2Zsb3cgeW91IGtlZXAgaGl0dGluZyBidXQgaXNuJ3QgY2FwdHVyZWQg4oaSIHByb3Bvc2UgYSBuZXcgc2tpbGwuDQoNCioqUmVwbHk6Kiogc3VtbWFyeSBvZiB0aGUgc2tpbGwsIGtleSBkZXNpZ24gZGVjaXNpb25zLCB2YWxpZGF0aW9uIG5vdGVzLg0K
+### Authoring or modifying a skill
+
+**You own the skill's voice.**
+
+1. Use your skill-authoring skill: **create-skill** in Cursor (built in), or Anthropic's `skill-creator` elsewhere. With neither, follow the Agent Skills format at agentskills.io.
+2. Validate the skill: frontmatter has `name` and `description`, referenced files exist, cross-skill links resolve.
+3. Test cases if structural. Skip if subjective.
+4. Run **Opening a PR**.
+
+When in doubt, delete. Keep only prose that changes a decision. Tell it to do the thing and skip the reason. Explain only when the rule is confusing without one. Match tone to scope. Point at structural sources (types, READMEs, config) per the **encode-lessons-in-structure** principle skill. Delegate to other skills by path. Don't restate. A workflow you keep hitting but isn't captured → propose a new skill.
+
+**Reply:** summary of the skill, key design decisions, validation notes.

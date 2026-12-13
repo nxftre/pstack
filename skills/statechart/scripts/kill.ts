@@ -1,1 +1,15 @@
-aW1wb3J0IHsgc3Bhd24gfSBmcm9tICJub2RlOmNoaWxkX3Byb2Nlc3MiOw0KDQpleHBvcnQgY29uc3Qga2lsbEdyb3VwID0gKHBpZDogbnVtYmVyKSA9Pg0KICBuZXcgUHJvbWlzZTx2b2lkPigocmVzb2x2ZSkgPT4gew0KICAgIGlmIChwcm9jZXNzLnBsYXRmb3JtID09PSAid2luMzIiKSB7DQogICAgICBzcGF3bigidGFza2tpbGwiLCBbIi9waWQiLCBTdHJpbmcocGlkKSwgIi90IiwgIi9mIl0sIHsgc3RkaW86ICJpZ25vcmUiIH0pDQogICAgICAgIC5vbigiZXJyb3IiLCAoKSA9PiByZXNvbHZlKCkpDQogICAgICAgIC5vbigiZXhpdCIsICgpID0+IHJlc29sdmUoKSk7DQogICAgICByZXR1cm47DQogICAgfQ0KICAgIHRyeSB7DQogICAgICBwcm9jZXNzLmtpbGwoLXBpZCwgIlNJR0tJTEwiKTsNCiAgICB9IGNhdGNoIHt9DQogICAgcmVzb2x2ZSgpOw0KICB9KTsNCg==
+import { spawn } from "node:child_process";
+
+export const killGroup = (pid: number) =>
+  new Promise<void>((resolve) => {
+    if (process.platform === "win32") {
+      spawn("taskkill", ["/pid", String(pid), "/t", "/f"], { stdio: "ignore" })
+        .on("error", () => resolve())
+        .on("exit", () => resolve());
+      return;
+    }
+    try {
+      process.kill(-pid, "SIGKILL");
+    } catch {}
+    resolve();
+  });

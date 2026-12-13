@@ -1,1 +1,47 @@
-IyBOb3RlcyB2ZXJpZmljYXRpb24gbWFwDQoNClRoaXMgZGlyZWN0b3J5IGlzIHRoZSBtYWludGFpbmVkIHNvdXJjZSBmb3IgdmVyaWZ5aW5nIHRoZSB1c2VyLWZhY2luZyBiZWhhdmlvciBvZiBOb3Rlcy4gUmVhZCB0aGUgaW5kZXggYmVmb3JlIGRyaXZpbmcgdGhlIGFwcCwgdGhlbiB1c2UgdGhlIG1hdGNoaW5nIGZlYXR1cmUgZmlsZSBhcyB0aGUgcmVjaXBlLg0KDQojIyBCYXNlbGluZSBwcmVjb25kaXRpb25zDQoNCi0gTGF1bmNoIE5vdGVzIGF0IGBodHRwOi8vMTI3LjAuMC4xOjQxNzNgIHdpdGggYSBkaXNwb3NhYmxlIGRhdGEgZGlyZWN0b3J5Lg0KLSBTZXQgYE5PVEVTX0RBVEFfRElSPS90bXAvbm90ZXMtdmVyaWZ5LSRSVU5fSURgIHNvIGNvbmN1cnJlbnQgcnVucyBkbyBub3Qgc2hhcmUgc3RhdGUuDQotIFNlZWQgbm90ZXMgdGl0bGVkIGBRdWFydGVybHkgcGxhbmAgYW5kIGBHcm9jZXJ5IGxpc3RgLg0KLSBQdXQgYGNvbnRyb2wtbm90ZXNgIGFuZCB0aGUgYG5vdGVzYCBDTEkgb24gYFBBVEhgLg0KLSBSdW4gYGNvbnRyb2wtbm90ZXMgZG9jdG9yYCBhbmQgcmVxdWlyZSB0aGUgZXhwZWN0ZWQgVVJMLCBkYXRhIGRpcmVjdG9yeSwgYW5kIGJ1aWxkIHJldmlzaW9uLg0KLSBOZXZlciBkcml2ZSBhbiBpbnN0YW5jZSB0aGF0IHdhcyBub3Qgc3RhcnRlZCBieSB0aGlzIHZlcmlmaWNhdGlvbiBydW4uDQoNCiMjIERyaXZpbmcgY29udmVudGlvbnMNCg0KLSBTdGFydCBldmVyeSByZWNpcGUgZnJvbSB0aGUgYmFzZWxpbmUgc3RhdGUgdW5sZXNzIGl0cyBwcmVjb25kaXRpb25zIHNheSBvdGhlcndpc2UuDQotIFByZWZlciBBUklBIHJvbGVzIGFuZCBhY2Nlc3NpYmxlIG5hbWVzIG92ZXIgQ1NTIHNlbGVjdG9ycyBvciBET00gcG9zaXRpb24uDQotIFRyZWF0IGV2ZXJ5IGNvbW1hbmQgYXMgbGl0ZXJhbC4gS2VlcCBxdW90ZWQgbmFtZXMgYW5kIGZsYWdzIHVuY2hhbmdlZC4NCi0gUnVuIGJyb3dzZXIgYWN0aW9ucyB0aHJvdWdoIGBjb250cm9sLW5vdGVzIGJyb3dzZXJgLg0KLSBSdW4gdGVybWluYWwgYWN0aW9ucyB0aHJvdWdoIGBjb250cm9sLW5vdGVzIGNsaSAtLSA8Y29tbWFuZD5gLg0KLSBSZXN0b3JlIHNlZWRlZCBkYXRhIGFmdGVyIGEgbXV0YXRpb24uIERvIG5vdCByZW1vdmUgcHJvb2YgYXJ0aWZhY3RzIGR1cmluZyBjbGVhbnVwLg0KDQojIyBQcm9vZiBhbmQgc2tpcCByZXBvcnRpbmcNCg0KLSBDYXB0dXJlIHRoZSB1c2VyIGFjdGlvbiBhbmQgdGhlIHJlc3VsdGluZyBzdGF0ZSwgbm90IG9ubHkgdGhlIGZpbmFsIHNjcmVlbi4NCi0gVUkgcHJvb2YgaW5jbHVkZXMgYW4gQVJJQSBzbmFwc2hvdCBhbmQgYSBzY3JlZW5zaG90IHdpdGggdGhlIGFwcCBpZGVudGl0eSB2aXNpYmxlLg0KLSBDTEkgcHJvb2YgaW5jbHVkZXMgdGhlIGNvbW1hbmQsIHN0ZG91dCwgc3RkZXJyLCBhbmQgZXhpdCBjb2RlLg0KLSBNdXRhdGlvbiBwcm9vZiBpbmNsdWRlcyBhIHJlYWQtb25seSBzZWNvbmQgdmlldyBvZiB0aGUgc3RvcmVkIHZhbHVlLg0KLSBSZWNvcmQgdGhlIGZlYXR1cmUgSUQgYW5kIGVudHJ5IHBvaW50IHVzZWQgd2l0aCBldmVyeSBhcnRpZmFjdC4NCi0gUmVwb3J0IGFuIHVucmVhY2hhYmxlIHBhdGggd2l0aCB0aGUgYXR0ZW1wdGVkIGNvbW1hbmQgYW5kIHRoZSB1bm1ldCBwcmVjb25kaXRpb24uDQotIERvIG5vdCByZXBvcnQgYSBza2lwcGVkIGVudHJ5IHBvaW50IGFzIHZlcmlmaWVkIHRocm91Z2ggYSBkaWZmZXJlbnQgcGF0aC4NCg0KIyMgRmVhdHVyZSBlbnRyeSBjb250cmFjdA0KDQpFYWNoIGZlYXR1cmUgZmlsZSBzdGFydHMgd2l0aCBhbiBIMSB0aXRsZSBhbmQgb25lIHBhcmFncmFwaCBkZXNjcmliaW5nIHRoZSB1c2VyLXZpc2libGUgYmVoYXZpb3IuIEl0IHRoZW4gdXNlcyBleGFjdGx5IGZvdXIgSDIgc2VjdGlvbnMgaW4gdGhpcyBvcmRlci4NCg0KMS4gYFN1Yi1mZWF0dXJlc2AgbGlzdHMgc2hvcnQgSURzIHdpdGggb25lIGxpbmUgZm9yIGVhY2ggYmVoYXZpb3IuDQoyLiBgSG93IHRvIGdldCB0byBpdCAodXNlciBQT1YpYCBsaXN0cyBldmVyeSB1c2VyIGVudHJ5IHBvaW50Lg0KMy4gYERyaXZpbmcgaXQgd2l0aCA8aGFybmVzcz5gIHN0YXJ0cyB3aXRoIGBQcmVjb25kaXRpb25zOmAgYW5kIHVzZXMgbGFiZWxlZCBidWxsZXRzIHRoYXQgcGFpciBlYWNoIHVzZXIgYWN0aW9uIHdpdGggYW4gZXhhY3QgY29tbWFuZCBhbmQgb2JzZXJ2YWJsZSByZXN1bHQuDQo0LiBgR290Y2hhc2AgbGlzdHMgdHJhcHMgdGhhdCBjYW4gd2FzdGUgb3IgaW52YWxpZGF0ZSBhIHZlcmlmaWNhdGlvbiBydW4uDQoNCktlZXAgaW1wbGVtZW50YXRpb24gZGV0YWlscyBvdXQgb2YgdGhlIG1hcC4gTmFtZSBvbmx5IHVzZXIgcGF0aHMsIHN0YWJsZSBoYW5kbGVzLCByZXF1aXJlZCBzdGF0ZSwgY29tbWFuZHMsIGFuZCBvYnNlcnZhYmxlIHByb29mLg0KDQojIyBGZWF0dXJlcw0KDQotIFtDcmVhdGUgYSBub3RlXSguL2NyZWF0ZS1ub3RlLm1kKSBjb3ZlcnMgYnJvd3NlciBhbmQgQ0xJIGNyZWF0aW9uLCBjYW5jZWxsYXRpb24sIHBlcnNpc3RlbmNlLCBhbmQgY2xlYW51cC4NCi0gW1NlYXJjaCBub3Rlc10oLi9zZWFyY2gubWQpIGNvdmVycyB0b29sYmFyLCBrZXlib2FyZCwgYW5kIENMSSBzZWFyY2ggd2l0aCBtYXRjaGluZywgZW1wdHksIGFuZCBjbGVhciBzdGF0ZXMuDQo=
+# Notes verification map
+
+This directory is the maintained source for verifying the user-facing behavior of Notes. Read the index before driving the app, then use the matching feature file as the recipe.
+
+## Baseline preconditions
+
+- Launch Notes at `http://127.0.0.1:4173` with a disposable data directory.
+- Set `NOTES_DATA_DIR=/tmp/notes-verify-$RUN_ID` so concurrent runs do not share state.
+- Seed notes titled `Quarterly plan` and `Grocery list`.
+- Put `control-notes` and the `notes` CLI on `PATH`.
+- Run `control-notes doctor` and require the expected URL, data directory, and build revision.
+- Never drive an instance that was not started by this verification run.
+
+## Driving conventions
+
+- Start every recipe from the baseline state unless its preconditions say otherwise.
+- Prefer ARIA roles and accessible names over CSS selectors or DOM position.
+- Treat every command as literal. Keep quoted names and flags unchanged.
+- Run browser actions through `control-notes browser`.
+- Run terminal actions through `control-notes cli -- <command>`.
+- Restore seeded data after a mutation. Do not remove proof artifacts during cleanup.
+
+## Proof and skip reporting
+
+- Capture the user action and the resulting state, not only the final screen.
+- UI proof includes an ARIA snapshot and a screenshot with the app identity visible.
+- CLI proof includes the command, stdout, stderr, and exit code.
+- Mutation proof includes a read-only second view of the stored value.
+- Record the feature ID and entry point used with every artifact.
+- Report an unreachable path with the attempted command and the unmet precondition.
+- Do not report a skipped entry point as verified through a different path.
+
+## Feature entry contract
+
+Each feature file starts with an H1 title and one paragraph describing the user-visible behavior. It then uses exactly four H2 sections in this order.
+
+1. `Sub-features` lists short IDs with one line for each behavior.
+2. `How to get to it (user POV)` lists every user entry point.
+3. `Driving it with <harness>` starts with `Preconditions:` and uses labeled bullets that pair each user action with an exact command and observable result.
+4. `Gotchas` lists traps that can waste or invalidate a verification run.
+
+Keep implementation details out of the map. Name only user paths, stable handles, required state, commands, and observable proof.
+
+## Features
+
+- [Create a note](./create-note.md) covers browser and CLI creation, cancellation, persistence, and cleanup.
+- [Search notes](./search.md) covers toolbar, keyboard, and CLI search with matching, empty, and clear states.

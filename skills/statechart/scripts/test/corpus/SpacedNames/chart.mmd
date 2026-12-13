@@ -1,1 +1,23 @@
-c3RhdGVEaWFncmFtLXYyDQogIHN0YXRlICJMZWdlbmQiIGFzIGxlZ2VuZCB7DQogICAgbGcwOiBCcmVha3MgR29pbmcgb3IgTm9EZWFkbG9jaw0KICAgIGxnMTogUGF0aCB0byB0aGUgR29pbmcgb3IgTm9EZWFkbG9jayBidWcNCiAgfQ0KICBjbGFzcyBsZzAgYnJlYWtzDQogIGNsYXNzIGxnMSBidWdQYXRoDQogIHMwOiBzPSIiIHQ9InoiDQogIHMxOiBzPSJhIGIiIHQ9ImMiDQogIHMyOiBzPSJhIiB0PSJ6Ig0KICBzMzogcz0iISIgdD0iYyINCiAgczQ6IHM9IiEiIHQ9InoiDQogIFsqXSAtLT4gczANCiAgczAgLS0+IHMxOiBHbw0KICBzMCAtLT4gczI6IEdvDQogIHMxIC0tPiBzMzogU3RvcA0KICBzMiAtLT4gczQ6IFN0b3ANCiAgY2xhc3NEZWYgYnJlYWtzIGZpbGw6I2ZmZWNlZSxzdHJva2U6I2U3MmUzYixzdHJva2Utd2lkdGg6Mi41cHgsY29sb3I6I2NkMjgzNA0KICBjbGFzcyBzMCBidWdQYXRoDQogIGNsYXNzIHMyIGJ1Z1BhdGgNCiAgY2xhc3MgczMgYnJlYWtzDQogIGNsYXNzIHM0IGJyZWFrcw0KICBjbGFzcyBzNCBidWdQYXRoDQo=
+stateDiagram-v2
+  state "Legend" as legend {
+    lg0: Breaks Going or NoDeadlock
+    lg1: Path to the Going or NoDeadlock bug
+  }
+  class lg0 breaks
+  class lg1 bugPath
+  s0: s="" t="z"
+  s1: s="a b" t="c"
+  s2: s="a" t="z"
+  s3: s="!" t="c"
+  s4: s="!" t="z"
+  [*] --> s0
+  s0 --> s1: Go
+  s0 --> s2: Go
+  s1 --> s3: Stop
+  s2 --> s4: Stop
+  classDef breaks fill:#ffecee,stroke:#e72e3b,stroke-width:2.5px,color:#cd2834
+  class s0 bugPath
+  class s2 bugPath
+  class s3 breaks
+  class s4 breaks
+  class s4 bugPath

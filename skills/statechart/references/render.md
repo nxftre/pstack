@@ -1,1 +1,229 @@
-IyBSZW5kZXIgYSBjaGFydA0KDQpJbnN0YWxsIHRoZSBucG0gcGFja2FnZSBgcGVsZUAxLjkuMGAgb25jZSBvdXRzaWRlIHRoZSByZXBvLiBVc2UgUGVsZSB0byByZW5kZXIgZWFjaCBgLm1tZGAgZmlsZSB5b3Ugc2hvdywgYW5kIHdyaXRlIGVhY2ggU1ZHIGJlc2lkZSBpdHMgYC5tbWRgIGZpbGUgd2l0aCB0aGUgc2FtZSBiYXNlIG5hbWUuIEdpdmUgZWFjaCBTVkcgdG8gdGhlIG9wZXJhdG9yLiBTZWUgdGhlIFtQZWxlIEFQSV0oaHR0cHM6Ly9wZWxlLnJ1bi9hcGkpLiBQYXNzIGB7IGxpbWl0OiAxXzAwMF8wMDAsIG91dHB1dExpbWl0OiA4XzAwMF8wMDAsIG1heEVkZ2VzOiAxMF8wMDAgfWAgdG8gYHJlbmRlcmAsIGJlY2F1c2UgUGVsZSdzIGRlZmF1bHRzIGFyZSB0b28gc21hbGwgZm9yIGEgNTAwLXN0YXRlIGNoYXJ0LiBXaGVuIFBlbGUgdGhyb3dzIGEgYFBlbGVFcnJvcmAsIHNob3cgdGhlIG9wZXJhdG9yIHRoZSBNZXJtYWlkIHRleHQgYW5kIHRoZSBlcnJvci4NCg0KIyMgQ29sb3JzDQoNClBlbGUgaWdub3JlcyBNZXJtYWlkIGB0aGVtZWAgYW5kIGB0aGVtZVZhcmlhYmxlc2AuIFNldCBgLS1wZWxlLSpgIENTUyB2YXJpYWJsZXMgb24gYC5wZWxlYCwgYXMgbGlzdGVkIGluIHRoZSBbUGVsZSB0aGVtaW5nIHJlZmVyZW5jZV0oaHR0cHM6Ly9wZWxlLnJ1bi90aGVtaW5nKS4NCg0KRm9yIFRMQSsgYHN0YXRlRGlhZ3JhbS12MmAgY2hhcnRzLCBlYWNoIHN0YXRlIGdldHMgaXRzIGdyb3VwIGNvbG9yIGNsYXNzLCBzdWNoIGFzIGBjbGFzcyBzTiB0ZWFsYC4gQmFkIHN0YXRlcyBnZXQgYGJyZWFrc2Agb3IgYG1heUJyZWFrYCwgc2hvcnRlc3QgYnVnIHBhdGhzIGdldCBgYnVnUGF0aGAsIGFuZCBzdGF0ZXMgcmVwZWF0ZWQgZm9yZXZlciBieSBhIGBQUk9QRVJUWWAgY291bnRlcmV4YW1wbGUgZ2V0IGByZXBlYXRzYC4gT25seSBgYnJlYWtzYCBhbmQgYG1heUJyZWFrYCBoYXZlIGBjbGFzc0RlZmAgbGluZXMgaW4gdGhlIGAubW1kYCBmaWxlLg0KDQpGb3IgTGVhbiA0IGBmbG93Y2hhcnQgVERgIGNoYXJ0cywgYGxlbW1hcy5tbWRgIGFuZCBgcHJvb2YubW1kYCBlbWl0IGBjbGFzc0RlZmAgYW5kIGBjbGFzc2AgbGluZXMgZm9yIGB0YXJnZXRgLCBgZ29hbFJvb3RgLCBgc3ViUm9vdGAsIGB0ZXJtUm9vdGAsIGBjbG9zZWRgLCBgc29ycnlgLCBgZXJyb3JgLCBgb3BlbmAsIGBheGlvbWAsIGBuYXRpdmVgLCBgcmVzdHNPbmAsIGBkb3VidFBhdGhgLCBgZm9sZGVkYCwgYHN0dWJgLCBhbmQgYG5vdGVgLiBGbG93Y2hhcnQgbm9kZXMgcmVuZGVyIGFzIGByZWN0YCwgYHBvbHlnb25gLCBvciBgY2lyY2xlYCwgc28gdGhlIENTUyBydWxlcyBiZWxvdyBtYXRjaCBhbGwgdGhyZWUuDQoNClBlbGUgd3JpdGVzIGBjbGFzc0RlZmAgY29sb3JzIGFzIGlubGluZSBgc3R5bGVgIGF0dHJpYnV0ZXMsIHdoaWNoIHRha2UgcHJlY2VkZW5jZSBvdmVyIG5vcm1hbCBDU1MgcnVsZXMuIFRoZSBtYXJrIHJ1bGVzIGJlbG93IHVzZSBgIWltcG9ydGFudGAgc28gZGFyayBtb2RlIG92ZXJyaWRlcyB0aG9zZSBpbmxpbmUgY29sb3JzLCBhbmQgY29tZSBhZnRlciBncm91cCBjb2xvcnMgc28gbWFya3Mgc2hvdyBvdmVyIHRoZW0uIFB1dCB0aGlzIGA8c3R5bGU+YCBibG9jayBmaXJzdCBpbnNpZGUgdGhlIHJvb3QgYDxzdmc+YCBlbGVtZW50IHNvIHRoZSBTVkcgaXMgdmFsaWQgWE1MIGFuZCBmb2xsb3dzIHRoZSB2aWV3ZXIncyBsaWdodCBvciBkYXJrIHRoZW1lLg0KDQpgYGBjc3MNCi5wZWxlIHsNCiAgLS1wZWxlLWJnOiAjZmZmZmZmOw0KICAtLXBlbGUtZmc6ICMxYzFjMWM7DQogIC0tcGVsZS1tdXRlZDogIzY1NjU2NTsNCiAgLS1wZWxlLWxpbmU6ICM4MDgwODA7DQogIC0tcGVsZS1zdXJmYWNlOiAjZmNmY2ZjOw0KICAtLXBlbGUtc3VyZmFjZS1hbHQ6ICNmMWYxZjE7DQogIC0tcGVsZS1ib3JkZXI6ICNjOWM5Yzk7DQp9DQoucGVsZSAuYmx1ZSByZWN0IHsgZmlsbDogI2MzZTBmZjsgfQ0KLnBlbGUgLm9yYW5nZSByZWN0IHsgZmlsbDogI2YwZDNiZjsgfQ0KLnBlbGUgLnB1cnBsZSByZWN0IHsgZmlsbDogI2UzZDVmZjsgfQ0KLnBlbGUgLnllbGxvdyByZWN0IHsgZmlsbDogI2YwZGNiZjsgfQ0KLnBlbGUgLnRlYWwgcmVjdCB7IGZpbGw6ICNiZmUzZGY7IH0NCi5wZWxlIC50YW4gcmVjdCB7IGZpbGw6ICNlNWQ5Y2U7IH0NCi5wZWxlIC5waW5rIHJlY3QgeyBmaWxsOiAjZmZjYmU2OyB9DQoucGVsZSAuYnJlYWtzIHJlY3Qgew0KICBmaWxsOiAjZmZlY2VlICFpbXBvcnRhbnQ7DQogIHN0cm9rZTogI2U3MmUzYiAhaW1wb3J0YW50Ow0KICBzdHJva2Utd2lkdGg6IDIuNXB4ICFpbXBvcnRhbnQ7DQp9DQoucGVsZSAuYnJlYWtzIHRleHQgew0KICBmaWxsOiAjY2QyODM0ICFpbXBvcnRhbnQ7DQp9DQoucGVsZSAubWF5QnJlYWsgcmVjdCB7DQogIGZpbGw6ICNmZmYzZTYgIWltcG9ydGFudDsNCiAgc3Ryb2tlOiAjZTg3MzBjICFpbXBvcnRhbnQ7DQogIHN0cm9rZS13aWR0aDogMi41cHggIWltcG9ydGFudDsNCn0NCi5wZWxlIC5tYXlCcmVhayB0ZXh0IHsNCiAgZmlsbDogI2I4NWEwNiAhaW1wb3J0YW50Ow0KfQ0KLnBlbGUgLmJ1Z1BhdGggcmVjdCB7DQogIHN0cm9rZTogIzE2ODBmMyAhaW1wb3J0YW50Ow0KICBzdHJva2Utd2lkdGg6IDIuNXB4ICFpbXBvcnRhbnQ7DQp9DQoucGVsZSAucmVwZWF0cyByZWN0IHsNCiAgc3Ryb2tlOiAjOWIzNWQ2ICFpbXBvcnRhbnQ7DQogIHN0cm9rZS13aWR0aDogMi41cHggIWltcG9ydGFudDsNCiAgc3Ryb2tlLWRhc2hhcnJheTogNiAzOw0KfQ0KLnBlbGUgLnRhcmdldCByZWN0LCAucGVsZSAudGFyZ2V0IHBvbHlnb24sIC5wZWxlIC50YXJnZXQgY2lyY2xlIHsNCiAgZmlsbDogI2U4ZjJmZiAhaW1wb3J0YW50Ow0KICBzdHJva2U6ICMxNjgwZjMgIWltcG9ydGFudDsNCiAgc3Ryb2tlLXdpZHRoOiAyLjVweCAhaW1wb3J0YW50Ow0KfQ0KLnBlbGUgLnRhcmdldCB0ZXh0IHsgZmlsbDogIzBkNGVhNiAhaW1wb3J0YW50OyB9DQoucGVsZSAuZ29hbFJvb3QgcmVjdCwgLnBlbGUgLmdvYWxSb290IHBvbHlnb24sIC5wZWxlIC5nb2FsUm9vdCBjaXJjbGUgew0KICBmaWxsOiAjZThmMmZmICFpbXBvcnRhbnQ7DQogIHN0cm9rZTogIzE2ODBmMyAhaW1wb3J0YW50Ow0KICBzdHJva2Utd2lkdGg6IDJweCAhaW1wb3J0YW50Ow0KfQ0KLnBlbGUgLmdvYWxSb290IHRleHQgeyBmaWxsOiAjMGQ0ZWE2ICFpbXBvcnRhbnQ7IH0NCi5wZWxlIC5zdWJSb290IHJlY3QsIC5wZWxlIC5zdWJSb290IHBvbHlnb24sIC5wZWxlIC5zdWJSb290IGNpcmNsZSB7DQogIGZpbGw6ICNlZWYyZmYgIWltcG9ydGFudDsNCiAgc3Ryb2tlOiAjNjM2NmYxICFpbXBvcnRhbnQ7DQogIHN0cm9rZS13aWR0aDogMnB4ICFpbXBvcnRhbnQ7DQp9DQoucGVsZSAuc3ViUm9vdCB0ZXh0IHsgZmlsbDogIzM3MzBhMyAhaW1wb3J0YW50OyB9DQoucGVsZSAudGVybVJvb3QgcmVjdCwgLnBlbGUgLnRlcm1Sb290IHBvbHlnb24sIC5wZWxlIC50ZXJtUm9vdCBjaXJjbGUgew0KICBmaWxsOiAjZjBmZGZhICFpbXBvcnRhbnQ7DQogIHN0cm9rZTogIzBkOTQ4OCAhaW1wb3J0YW50Ow0KICBzdHJva2Utd2lkdGg6IDJweCAhaW1wb3J0YW50Ow0KfQ0KLnBlbGUgLnRlcm1Sb290IHRleHQgeyBmaWxsOiAjMTE1ZTU5ICFpbXBvcnRhbnQ7IH0NCi5wZWxlIC5jbG9zZWQgcmVjdCwgLnBlbGUgLmNsb3NlZCBwb2x5Z29uLCAucGVsZSAuY2xvc2VkIGNpcmNsZSB7DQogIGZpbGw6ICNlOWY3ZWYgIWltcG9ydGFudDsNCiAgc3Ryb2tlOiAjMjI5OTU0ICFpbXBvcnRhbnQ7DQogIHN0cm9rZS13aWR0aDogMS41cHggIWltcG9ydGFudDsNCn0NCi5wZWxlIC5jbG9zZWQgdGV4dCB7IGZpbGw6ICMxNDVhMzIgIWltcG9ydGFudDsgfQ0KLnBlbGUgLmZvbGRlZCByZWN0LCAucGVsZSAuZm9sZGVkIHBvbHlnb24sIC5wZWxlIC5mb2xkZWQgY2lyY2xlIHsNCiAgZmlsbDogI2YzZWNmZiAhaW1wb3J0YW50Ow0KICBzdHJva2U6ICM4YjVjZjYgIWltcG9ydGFudDsNCiAgc3Ryb2tlLXdpZHRoOiAxLjVweCAhaW1wb3J0YW50Ow0KfQ0KLnBlbGUgLmZvbGRlZCB0ZXh0IHsgZmlsbDogIzViMjFiNiAhaW1wb3J0YW50OyB9DQoucGVsZSAuc3R1YiByZWN0LCAucGVsZSAuc3R1YiBwb2x5Z29uLCAucGVsZSAuc3R1YiBjaXJjbGUgew0KICBmaWxsOiAjZjRmNGY1ICFpbXBvcnRhbnQ7DQogIHN0cm9rZTogIzcxNzE3YSAhaW1wb3J0YW50Ow0KICBzdHJva2Utd2lkdGg6IDEuNXB4ICFpbXBvcnRhbnQ7DQogIHN0cm9rZS1kYXNoYXJyYXk6IDUgMzsNCn0NCi5wZWxlIC5zdHViIHRleHQgeyBmaWxsOiAjNTI1MjViICFpbXBvcnRhbnQ7IH0NCi5wZWxlIC5ub3RlIHJlY3QsIC5wZWxlIC5ub3RlIHBvbHlnb24sIC5wZWxlIC5ub3RlIGNpcmNsZSB7DQogIGZpbGw6ICNmYWZhZmEgIWltcG9ydGFudDsNCiAgc3Ryb2tlOiAjZDRkNGQ4ICFpbXBvcnRhbnQ7DQogIHN0cm9rZS13aWR0aDogMXB4ICFpbXBvcnRhbnQ7DQp9DQoucGVsZSAubm90ZSB0ZXh0IHsgZmlsbDogIzUyNTI1YiAhaW1wb3J0YW50OyB9DQoucGVsZSAuZG91YnRQYXRoIHJlY3QsIC5wZWxlIC5kb3VidFBhdGggcG9seWdvbiwgLnBlbGUgLmRvdWJ0UGF0aCBjaXJjbGUgew0KICBzdHJva2U6ICNlNzJlM2IgIWltcG9ydGFudDsNCiAgc3Ryb2tlLXdpZHRoOiAyLjVweCAhaW1wb3J0YW50Ow0KfQ0KLnBlbGUgLm9wZW4gcmVjdCwgLnBlbGUgLm9wZW4gcG9seWdvbiwgLnBlbGUgLm9wZW4gY2lyY2xlLA0KLnBlbGUgLmF4aW9tIHJlY3QsIC5wZWxlIC5heGlvbSBwb2x5Z29uLCAucGVsZSAuYXhpb20gY2lyY2xlLA0KLnBlbGUgLnJlc3RzT24gcmVjdCwgLnBlbGUgLnJlc3RzT24gcG9seWdvbiwgLnBlbGUgLnJlc3RzT24gY2lyY2xlIHsNCiAgZmlsbDogI2ZmZjNlNiAhaW1wb3J0YW50Ow0KICBzdHJva2U6ICNlODczMGMgIWltcG9ydGFudDsNCiAgc3Ryb2tlLXdpZHRoOiAyLjVweCAhaW1wb3J0YW50Ow0KfQ0KLnBlbGUgLm9wZW4gdGV4dCwgLnBlbGUgLmF4aW9tIHRleHQsIC5wZWxlIC5yZXN0c09uIHRleHQgew0KICBmaWxsOiAjYjg1YTA2ICFpbXBvcnRhbnQ7DQp9DQoucGVsZSAuc29ycnkgcmVjdCwgLnBlbGUgLnNvcnJ5IHBvbHlnb24sIC5wZWxlIC5zb3JyeSBjaXJjbGUsDQoucGVsZSAuZXJyb3IgcmVjdCwgLnBlbGUgLmVycm9yIHBvbHlnb24sIC5wZWxlIC5lcnJvciBjaXJjbGUsDQoucGVsZSAubmF0aXZlIHJlY3QsIC5wZWxlIC5uYXRpdmUgcG9seWdvbiwgLnBlbGUgLm5hdGl2ZSBjaXJjbGUgew0KICBmaWxsOiAjZmZlY2VlICFpbXBvcnRhbnQ7DQogIHN0cm9rZTogI2U3MmUzYiAhaW1wb3J0YW50Ow0KICBzdHJva2Utd2lkdGg6IDIuNXB4ICFpbXBvcnRhbnQ7DQp9DQoucGVsZSAuc29ycnkgdGV4dCwgLnBlbGUgLmVycm9yIHRleHQsIC5wZWxlIC5uYXRpdmUgdGV4dCB7DQogIGZpbGw6ICNjZDI4MzQgIWltcG9ydGFudDsNCn0NCkBtZWRpYSAocHJlZmVycy1jb2xvci1zY2hlbWU6IGRhcmspIHsNCiAgLnBlbGUgew0KICAgIC0tcGVsZS1iZzogIzFmMWYxZjsNCiAgICAtLXBlbGUtZmc6ICNmNWY1ZjU7DQogICAgLS1wZWxlLW11dGVkOiAjYWNhY2FjOw0KICAgIC0tcGVsZS1saW5lOiAjOTM5MzkzOw0KICAgIC0tcGVsZS1zdXJmYWNlOiAjMTIxMjEyOw0KICAgIC0tcGVsZS1zdXJmYWNlLWFsdDogIzJjMmMyYzsNCiAgICAtLXBlbGUtYm9yZGVyOiAjNGU0ZTRlOw0KICB9DQogIC5wZWxlIC5ibHVlIHJlY3QgeyBmaWxsOiAjMWIzODU3OyB9DQogIC5wZWxlIC5vcmFuZ2UgcmVjdCB7IGZpbGw6ICM1NzMxMTc7IH0NCiAgLnBlbGUgLnB1cnBsZSByZWN0IHsgZmlsbDogIzNjMmU1NzsgfQ0KICAucGVsZSAueWVsbG93IHJlY3QgeyBmaWxsOiAjNTczZDE3OyB9DQogIC5wZWxlIC50ZWFsIHJlY3QgeyBmaWxsOiAjMTc0NjQxOyB9DQogIC5wZWxlIC50YW4gcmVjdCB7IGZpbGw6ICMzZDMxMjc7IH0NCiAgLnBlbGUgLnBpbmsgcmVjdCB7IGZpbGw6ICM1NzIzM2U7IH0NCiAgLnBlbGUgLmJyZWFrcyByZWN0IHsNCiAgICBmaWxsOiAjMmUyMDIxICFpbXBvcnRhbnQ7DQogICAgc3Ryb2tlOiAjY2YyYjM1ICFpbXBvcnRhbnQ7DQogIH0NCiAgLnBlbGUgLmJyZWFrcyB0ZXh0IHsNCiAgICBmaWxsOiAjZmY2NDYzICFpbXBvcnRhbnQ7DQogIH0NCiAgLnBlbGUgLm1heUJyZWFrIHJlY3Qgew0KICAgIGZpbGw6ICMyZTI2MTkgIWltcG9ydGFudDsNCiAgICBzdHJva2U6ICNkMDcwMGYgIWltcG9ydGFudDsNCiAgfQ0KICAucGVsZSAubWF5QnJlYWsgdGV4dCB7DQogICAgZmlsbDogI2ZmYTI1NyAhaW1wb3J0YW50Ow0KICB9DQogIC5wZWxlIC5idWdQYXRoIHJlY3Qgew0KICAgIHN0cm9rZTogIzExNmRkMiAhaW1wb3J0YW50Ow0KICB9DQogIC5wZWxlIC5yZXBlYXRzIHJlY3Qgew0KICAgIHN0cm9rZTogIzlhM2ZjZiAhaW1wb3J0YW50Ow0KICB9DQogIC5wZWxlIC50YXJnZXQgcmVjdCwgLnBlbGUgLnRhcmdldCBwb2x5Z29uLCAucGVsZSAudGFyZ2V0IGNpcmNsZSB7DQogICAgZmlsbDogIzE3MmQ0NyAhaW1wb3J0YW50Ow0KICAgIHN0cm9rZTogIzRjOWFmZiAhaW1wb3J0YW50Ow0KICB9DQogIC5wZWxlIC50YXJnZXQgdGV4dCB7IGZpbGw6ICM5Y2M5ZmYgIWltcG9ydGFudDsgfQ0KICAucGVsZSAuZ29hbFJvb3QgcmVjdCwgLnBlbGUgLmdvYWxSb290IHBvbHlnb24sIC5wZWxlIC5nb2FsUm9vdCBjaXJjbGUgew0KICAgIGZpbGw6ICMxNzJkNDcgIWltcG9ydGFudDsNCiAgICBzdHJva2U6ICM0YzlhZmYgIWltcG9ydGFudDsNCiAgfQ0KICAucGVsZSAuZ29hbFJvb3QgdGV4dCB7IGZpbGw6ICM5Y2M5ZmYgIWltcG9ydGFudDsgfQ0KICAucGVsZSAuc3ViUm9vdCByZWN0LCAucGVsZSAuc3ViUm9vdCBwb2x5Z29uLCAucGVsZSAuc3ViUm9vdCBjaXJjbGUgew0KICAgIGZpbGw6ICMxZTFiNGIgIWltcG9ydGFudDsNCiAgICBzdHJva2U6ICM4MThjZjggIWltcG9ydGFudDsNCiAgfQ0KICAucGVsZSAuc3ViUm9vdCB0ZXh0IHsgZmlsbDogI2M3ZDJmZSAhaW1wb3J0YW50OyB9DQogIC5wZWxlIC50ZXJtUm9vdCByZWN0LCAucGVsZSAudGVybVJvb3QgcG9seWdvbiwgLnBlbGUgLnRlcm1Sb290IGNpcmNsZSB7DQogICAgZmlsbDogIzEzNGU0YSAhaW1wb3J0YW50Ow0KICAgIHN0cm9rZTogIzJkZDRiZiAhaW1wb3J0YW50Ow0KICB9DQogIC5wZWxlIC50ZXJtUm9vdCB0ZXh0IHsgZmlsbDogIzk5ZjZlNCAhaW1wb3J0YW50OyB9DQogIC5wZWxlIC5jbG9zZWQgcmVjdCwgLnBlbGUgLmNsb3NlZCBwb2x5Z29uLCAucGVsZSAuY2xvc2VkIGNpcmNsZSB7DQogICAgZmlsbDogIzE1MzMyMyAhaW1wb3J0YW50Ow0KICAgIHN0cm9rZTogIzM0ZDM5OSAhaW1wb3J0YW50Ow0KICB9DQogIC5wZWxlIC5jbG9zZWQgdGV4dCB7IGZpbGw6ICM4NmVmYWMgIWltcG9ydGFudDsgfQ0KICAucGVsZSAuZm9sZGVkIHJlY3QsIC5wZWxlIC5mb2xkZWQgcG9seWdvbiwgLnBlbGUgLmZvbGRlZCBjaXJjbGUgew0KICAgIGZpbGw6ICMyYzFmNGEgIWltcG9ydGFudDsNCiAgICBzdHJva2U6ICNhNzhiZmEgIWltcG9ydGFudDsNCiAgfQ0KICAucGVsZSAuZm9sZGVkIHRleHQgeyBmaWxsOiAjZGRkNmZlICFpbXBvcnRhbnQ7IH0NCiAgLnBlbGUgLnN0dWIgcmVjdCwgLnBlbGUgLnN0dWIgcG9seWdvbiwgLnBlbGUgLnN0dWIgY2lyY2xlIHsNCiAgICBmaWxsOiAjMjcyNzJhICFpbXBvcnRhbnQ7DQogICAgc3Ryb2tlOiAjYTFhMWFhICFpbXBvcnRhbnQ7DQogIH0NCiAgLnBlbGUgLnN0dWIgdGV4dCB7IGZpbGw6ICNkNGQ0ZDggIWltcG9ydGFudDsgfQ0KICAucGVsZSAubm90ZSByZWN0LCAucGVsZSAubm90ZSBwb2x5Z29uLCAucGVsZSAubm90ZSBjaXJjbGUgew0KICAgIGZpbGw6ICMyNjI2MjYgIWltcG9ydGFudDsNCiAgICBzdHJva2U6ICM1MjUyNWIgIWltcG9ydGFudDsNCiAgfQ0KICAucGVsZSAubm90ZSB0ZXh0IHsgZmlsbDogI2Q0ZDRkOCAhaW1wb3J0YW50OyB9DQogIC5wZWxlIC5kb3VidFBhdGggcmVjdCwgLnBlbGUgLmRvdWJ0UGF0aCBwb2x5Z29uLCAucGVsZSAuZG91YnRQYXRoIGNpcmNsZSB7DQogICAgc3Ryb2tlOiAjY2YyYjM1ICFpbXBvcnRhbnQ7DQogIH0NCiAgLnBlbGUgLm9wZW4gcmVjdCwgLnBlbGUgLm9wZW4gcG9seWdvbiwgLnBlbGUgLm9wZW4gY2lyY2xlLA0KICAucGVsZSAuYXhpb20gcmVjdCwgLnBlbGUgLmF4aW9tIHBvbHlnb24sIC5wZWxlIC5heGlvbSBjaXJjbGUsDQogIC5wZWxlIC5yZXN0c09uIHJlY3QsIC5wZWxlIC5yZXN0c09uIHBvbHlnb24sIC5wZWxlIC5yZXN0c09uIGNpcmNsZSB7DQogICAgZmlsbDogIzJlMjYxOSAhaW1wb3J0YW50Ow0KICAgIHN0cm9rZTogI2QwNzAwZiAhaW1wb3J0YW50Ow0KICB9DQogIC5wZWxlIC5vcGVuIHRleHQsIC5wZWxlIC5heGlvbSB0ZXh0LCAucGVsZSAucmVzdHNPbiB0ZXh0IHsNCiAgICBmaWxsOiAjZmZhMjU3ICFpbXBvcnRhbnQ7DQogIH0NCiAgLnBlbGUgLnNvcnJ5IHJlY3QsIC5wZWxlIC5zb3JyeSBwb2x5Z29uLCAucGVsZSAuc29ycnkgY2lyY2xlLA0KICAucGVsZSAuZXJyb3IgcmVjdCwgLnBlbGUgLmVycm9yIHBvbHlnb24sIC5wZWxlIC5lcnJvciBjaXJjbGUsDQogIC5wZWxlIC5uYXRpdmUgcmVjdCwgLnBlbGUgLm5hdGl2ZSBwb2x5Z29uLCAucGVsZSAubmF0aXZlIGNpcmNsZSB7DQogICAgZmlsbDogIzJlMjAyMSAhaW1wb3J0YW50Ow0KICAgIHN0cm9rZTogI2NmMmIzNSAhaW1wb3J0YW50Ow0KICB9DQogIC5wZWxlIC5zb3JyeSB0ZXh0LCAucGVsZSAuZXJyb3IgdGV4dCwgLnBlbGUgLm5hdGl2ZSB0ZXh0IHsNCiAgICBmaWxsOiAjZmY2NDYzICFpbXBvcnRhbnQ7DQogIH0NCn0NCmBgYA0K
+# Render a chart
+
+Install the npm package `pele@1.9.0` once outside the repo. Use Pele to render each `.mmd` file you show, and write each SVG beside its `.mmd` file with the same base name. Give each SVG to the operator. See the [Pele API](https://pele.run/api). Pass `{ limit: 1_000_000, outputLimit: 8_000_000, maxEdges: 10_000 }` to `render`, because Pele's defaults are too small for a 500-state chart. When Pele throws a `PeleError`, show the operator the Mermaid text and the error.
+
+## Colors
+
+Pele ignores Mermaid `theme` and `themeVariables`. Set `--pele-*` CSS variables on `.pele`, as listed in the [Pele theming reference](https://pele.run/theming).
+
+For TLA+ `stateDiagram-v2` charts, each state gets its group color class, such as `class sN teal`. Bad states get `breaks` or `mayBreak`, shortest bug paths get `bugPath`, and states repeated forever by a `PROPERTY` counterexample get `repeats`. Only `breaks` and `mayBreak` have `classDef` lines in the `.mmd` file.
+
+For Lean 4 `flowchart TD` charts, `lemmas.mmd` and `proof.mmd` emit `classDef` and `class` lines for `target`, `goalRoot`, `subRoot`, `termRoot`, `closed`, `sorry`, `error`, `open`, `axiom`, `native`, `restsOn`, `doubtPath`, `folded`, `stub`, and `note`. Flowchart nodes render as `rect`, `polygon`, or `circle`, so the CSS rules below match all three.
+
+Pele writes `classDef` colors as inline `style` attributes, which take precedence over normal CSS rules. The mark rules below use `!important` so dark mode overrides those inline colors, and come after group colors so marks show over them. Put this `<style>` block first inside the root `<svg>` element so the SVG is valid XML and follows the viewer's light or dark theme.
+
+```css
+.pele {
+  --pele-bg: #ffffff;
+  --pele-fg: #1c1c1c;
+  --pele-muted: #656565;
+  --pele-line: #808080;
+  --pele-surface: #fcfcfc;
+  --pele-surface-alt: #f1f1f1;
+  --pele-border: #c9c9c9;
+}
+.pele .blue rect { fill: #c3e0ff; }
+.pele .orange rect { fill: #f0d3bf; }
+.pele .purple rect { fill: #e3d5ff; }
+.pele .yellow rect { fill: #f0dcbf; }
+.pele .teal rect { fill: #bfe3df; }
+.pele .tan rect { fill: #e5d9ce; }
+.pele .pink rect { fill: #ffcbe6; }
+.pele .breaks rect {
+  fill: #ffecee !important;
+  stroke: #e72e3b !important;
+  stroke-width: 2.5px !important;
+}
+.pele .breaks text {
+  fill: #cd2834 !important;
+}
+.pele .mayBreak rect {
+  fill: #fff3e6 !important;
+  stroke: #e8730c !important;
+  stroke-width: 2.5px !important;
+}
+.pele .mayBreak text {
+  fill: #b85a06 !important;
+}
+.pele .bugPath rect {
+  stroke: #1680f3 !important;
+  stroke-width: 2.5px !important;
+}
+.pele .repeats rect {
+  stroke: #9b35d6 !important;
+  stroke-width: 2.5px !important;
+  stroke-dasharray: 6 3;
+}
+.pele .target rect, .pele .target polygon, .pele .target circle {
+  fill: #e8f2ff !important;
+  stroke: #1680f3 !important;
+  stroke-width: 2.5px !important;
+}
+.pele .target text { fill: #0d4ea6 !important; }
+.pele .goalRoot rect, .pele .goalRoot polygon, .pele .goalRoot circle {
+  fill: #e8f2ff !important;
+  stroke: #1680f3 !important;
+  stroke-width: 2px !important;
+}
+.pele .goalRoot text { fill: #0d4ea6 !important; }
+.pele .subRoot rect, .pele .subRoot polygon, .pele .subRoot circle {
+  fill: #eef2ff !important;
+  stroke: #6366f1 !important;
+  stroke-width: 2px !important;
+}
+.pele .subRoot text { fill: #3730a3 !important; }
+.pele .termRoot rect, .pele .termRoot polygon, .pele .termRoot circle {
+  fill: #f0fdfa !important;
+  stroke: #0d9488 !important;
+  stroke-width: 2px !important;
+}
+.pele .termRoot text { fill: #115e59 !important; }
+.pele .closed rect, .pele .closed polygon, .pele .closed circle {
+  fill: #e9f7ef !important;
+  stroke: #229954 !important;
+  stroke-width: 1.5px !important;
+}
+.pele .closed text { fill: #145a32 !important; }
+.pele .folded rect, .pele .folded polygon, .pele .folded circle {
+  fill: #f3ecff !important;
+  stroke: #8b5cf6 !important;
+  stroke-width: 1.5px !important;
+}
+.pele .folded text { fill: #5b21b6 !important; }
+.pele .stub rect, .pele .stub polygon, .pele .stub circle {
+  fill: #f4f4f5 !important;
+  stroke: #71717a !important;
+  stroke-width: 1.5px !important;
+  stroke-dasharray: 5 3;
+}
+.pele .stub text { fill: #52525b !important; }
+.pele .note rect, .pele .note polygon, .pele .note circle {
+  fill: #fafafa !important;
+  stroke: #d4d4d8 !important;
+  stroke-width: 1px !important;
+}
+.pele .note text { fill: #52525b !important; }
+.pele .doubtPath rect, .pele .doubtPath polygon, .pele .doubtPath circle {
+  stroke: #e72e3b !important;
+  stroke-width: 2.5px !important;
+}
+.pele .open rect, .pele .open polygon, .pele .open circle,
+.pele .axiom rect, .pele .axiom polygon, .pele .axiom circle,
+.pele .restsOn rect, .pele .restsOn polygon, .pele .restsOn circle {
+  fill: #fff3e6 !important;
+  stroke: #e8730c !important;
+  stroke-width: 2.5px !important;
+}
+.pele .open text, .pele .axiom text, .pele .restsOn text {
+  fill: #b85a06 !important;
+}
+.pele .sorry rect, .pele .sorry polygon, .pele .sorry circle,
+.pele .error rect, .pele .error polygon, .pele .error circle,
+.pele .native rect, .pele .native polygon, .pele .native circle {
+  fill: #ffecee !important;
+  stroke: #e72e3b !important;
+  stroke-width: 2.5px !important;
+}
+.pele .sorry text, .pele .error text, .pele .native text {
+  fill: #cd2834 !important;
+}
+@media (prefers-color-scheme: dark) {
+  .pele {
+    --pele-bg: #1f1f1f;
+    --pele-fg: #f5f5f5;
+    --pele-muted: #acacac;
+    --pele-line: #939393;
+    --pele-surface: #121212;
+    --pele-surface-alt: #2c2c2c;
+    --pele-border: #4e4e4e;
+  }
+  .pele .blue rect { fill: #1b3857; }
+  .pele .orange rect { fill: #573117; }
+  .pele .purple rect { fill: #3c2e57; }
+  .pele .yellow rect { fill: #573d17; }
+  .pele .teal rect { fill: #174641; }
+  .pele .tan rect { fill: #3d3127; }
+  .pele .pink rect { fill: #57233e; }
+  .pele .breaks rect {
+    fill: #2e2021 !important;
+    stroke: #cf2b35 !important;
+  }
+  .pele .breaks text {
+    fill: #ff6463 !important;
+  }
+  .pele .mayBreak rect {
+    fill: #2e2619 !important;
+    stroke: #d0700f !important;
+  }
+  .pele .mayBreak text {
+    fill: #ffa257 !important;
+  }
+  .pele .bugPath rect {
+    stroke: #116dd2 !important;
+  }
+  .pele .repeats rect {
+    stroke: #9a3fcf !important;
+  }
+  .pele .target rect, .pele .target polygon, .pele .target circle {
+    fill: #172d47 !important;
+    stroke: #4c9aff !important;
+  }
+  .pele .target text { fill: #9cc9ff !important; }
+  .pele .goalRoot rect, .pele .goalRoot polygon, .pele .goalRoot circle {
+    fill: #172d47 !important;
+    stroke: #4c9aff !important;
+  }
+  .pele .goalRoot text { fill: #9cc9ff !important; }
+  .pele .subRoot rect, .pele .subRoot polygon, .pele .subRoot circle {
+    fill: #1e1b4b !important;
+    stroke: #818cf8 !important;
+  }
+  .pele .subRoot text { fill: #c7d2fe !important; }
+  .pele .termRoot rect, .pele .termRoot polygon, .pele .termRoot circle {
+    fill: #134e4a !important;
+    stroke: #2dd4bf !important;
+  }
+  .pele .termRoot text { fill: #99f6e4 !important; }
+  .pele .closed rect, .pele .closed polygon, .pele .closed circle {
+    fill: #153323 !important;
+    stroke: #34d399 !important;
+  }
+  .pele .closed text { fill: #86efac !important; }
+  .pele .folded rect, .pele .folded polygon, .pele .folded circle {
+    fill: #2c1f4a !important;
+    stroke: #a78bfa !important;
+  }
+  .pele .folded text { fill: #ddd6fe !important; }
+  .pele .stub rect, .pele .stub polygon, .pele .stub circle {
+    fill: #27272a !important;
+    stroke: #a1a1aa !important;
+  }
+  .pele .stub text { fill: #d4d4d8 !important; }
+  .pele .note rect, .pele .note polygon, .pele .note circle {
+    fill: #262626 !important;
+    stroke: #52525b !important;
+  }
+  .pele .note text { fill: #d4d4d8 !important; }
+  .pele .doubtPath rect, .pele .doubtPath polygon, .pele .doubtPath circle {
+    stroke: #cf2b35 !important;
+  }
+  .pele .open rect, .pele .open polygon, .pele .open circle,
+  .pele .axiom rect, .pele .axiom polygon, .pele .axiom circle,
+  .pele .restsOn rect, .pele .restsOn polygon, .pele .restsOn circle {
+    fill: #2e2619 !important;
+    stroke: #d0700f !important;
+  }
+  .pele .open text, .pele .axiom text, .pele .restsOn text {
+    fill: #ffa257 !important;
+  }
+  .pele .sorry rect, .pele .sorry polygon, .pele .sorry circle,
+  .pele .error rect, .pele .error polygon, .pele .error circle,
+  .pele .native rect, .pele .native polygon, .pele .native circle {
+    fill: #2e2021 !important;
+    stroke: #cf2b35 !important;
+  }
+  .pele .sorry text, .pele .error text, .pele .native text {
+    fill: #ff6463 !important;
+  }
+}
+```

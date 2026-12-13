@@ -1,1 +1,565 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHsgc3Bhd24gfSBmcm9tICJub2RlOmNoaWxkX3Byb2Nlc3MiOw0KaW1wb3J0IGZzIGZyb20gIm5vZGU6ZnMiOw0KaW1wb3J0IG9zIGZyb20gIm5vZGU6b3MiOw0KaW1wb3J0IHBhdGggZnJvbSAibm9kZTpwYXRoIjsNCmltcG9ydCB7IHRlc3QgfSBmcm9tICJub2RlOnRlc3QiOw0KaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gIm5vZGU6dXJsIjsNCmltcG9ydCBmYyBmcm9tICJmYXN0LWNoZWNrIjsNCg0KY29uc3QgaGVyZSA9IHBhdGguZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpOw0KY29uc3Qgc2tpcCA9ICFwcm9jZXNzLmVudi5UTEEyVE9PTFMgJiYgInNldCBUTEEyVE9PTFMgdG8gdGhlIHBhdGggb2YgdGxhMnRvb2xzLmphciB0byBydW4gVExDIjsNCg0KY29uc3QgUFJPVE9UWVBFX0tFWVMgPSBbImNvbnN0cnVjdG9yIiwgIl9fcHJvdG9fXyIsICJ0b1N0cmluZyIsICJ2YWx1ZU9mIiwgImhhc093blByb3BlcnR5Il07DQpjb25zdCBOQU1FUyA9IFsNCiAgLi4uUFJPVE9UWVBFX0tFWVMsDQogICJ4IiwNCiAgInkiLA0KICAicGhhc2UiLA0KICAibW9kZSIsDQogICJHbyIsDQogICJTdG9wIiwNCiAgIlVuZG8iLA0KICAiVGljayIsDQogICJSZXNldCIsDQogICJGbGlwIiwNCiAgIk9rIiwNCiAgIlNhZmUiLA0KICAiQm91bmQiLA0KICAiTGl2ZSIsDQogICJOb0p1bXAiLA0KICAicmVkIiwNCiAgImdyZWVuIiwNCiAgImJsdWUiLA0KICAiaWRsZSIsDQogICJidXN5IiwNCiAgImRvbmUiLA0KXTsNCmNvbnN0IExBQkVMUyA9IFsiYSBiIiwgLi4uUFJPVE9UWVBFX0tFWVMsICJMZWFzZSBoZWxkLCB3cml0ZSBwZW5kaW5nIiwgIsOcbsOvIOKckyJdOw0KY29uc3QgU1RFUFMgPSBbInlvdSBwcmVzcyBwbGF5IiwgLi4uUFJPVE9UWVBFX0tFWVMsICJ0aGUgY29ubmVjdCBmYWlscyBbd2hpbGUgb2ZmbGluZV0iXTsNCmNvbnN0IEdST1VQUyA9IFsicGF5aW5nIiwgImEgYiIsIC4uLlBST1RPVFlQRV9LRVlTXTsNCmNvbnN0IENPTE9SUyA9IFsiYmx1ZSIsICJvcmFuZ2UiLCAicHVycGxlIiwgInllbGxvdyJdOw0KDQpjb25zdCBJTlQgPSBmYy5pbnRlZ2VyKHsgbWluOiAtMywgbWF4OiAzIH0pLm1hcChTdHJpbmcpOw0KY29uc3QgU1RSSU5HID0gZmMuY29uc3RhbnRGcm9tKA0KICBTdHJpbmcucmF3YCIiYCwNCiAgU3RyaW5nLnJhd2AiYSBiImAsDQogIFN0cmluZy5yYXdgInNheSBcImhpXCIiYCwNCiAgU3RyaW5nLnJhd2AiYmFja1xcc2xhc2giYCwNCiAgU3RyaW5nLnJhd2AidGFiXHRzdG9wImAsDQogIFN0cmluZy5yYXdgInR3b1xubGluZXMiYCwNCiAgU3RyaW5nLnJhd2AiX19wcm90b19fImAsDQopOw0KY29uc3QgdmFsdWVzID0gKHZhbHVlOiBmYy5BcmJpdHJhcnk8c3RyaW5nPiwgbWF4TGVuZ3RoID0gNCkgPT4NCiAgZmMudW5pcXVlQXJyYXkodmFsdWUsIHsgbWluTGVuZ3RoOiAxLCBtYXhMZW5ndGggfSk7DQpjb25zdCB0dXBsZSA9IChpdGVtczogc3RyaW5nW10pID0+IGA8PCR7aXRlbXMuam9pbigiLCAiKX0+PmA7DQoNCnR5cGUgRG9tYWluID0gc3RyaW5nW10gfCB7IG1vZGVsVmFsdWVzOiBudW1iZXIgfTsNCmNvbnN0IERPTUFJTjogZmMuQXJiaXRyYXJ5PERvbWFpbj4gPSBmYy5vbmVvZigNCiAgdmFsdWVzKElOVCksDQogIHZhbHVlcyhTVFJJTkcpLA0KICB2YWx1ZXMoZmMuY29uc3RhbnRGcm9tKCJUUlVFIiwgIkZBTFNFIiksIDIpLA0KICBmYy5pbnRlZ2VyKHsgbWluOiAxLCBtYXg6IDQgfSkubWFwKChtb2RlbFZhbHVlcykgPT4gKHsgbW9kZWxWYWx1ZXMgfSkpLA0KICB2YWx1ZXMoZmMudHVwbGUoSU5ULCBTVFJJTkcpLm1hcCgoW2ksIHNdKSA9PiBgW2NvbnN0cnVjdG9yIHwtPiAke2l9LCBfX3Byb3RvX18gfC0+ICR7c31dYCkpLA0KICB2YWx1ZXMoDQogICAgZmMNCiAgICAgIC51bmlxdWVBcnJheShmYy50dXBsZShJTlQsIFNUUklORyksIHsgbWF4TGVuZ3RoOiAyIH0pDQogICAgICAubWFwKChwcykgPT4gYHske3BzLm1hcCh0dXBsZSkuam9pbigiLCAiKX19YCksDQogICksDQogIHZhbHVlcyhmYy5hcnJheShJTlQsIHsgbWF4TGVuZ3RoOiAyIH0pLm1hcCh0dXBsZSkpLA0KKTsNCg0KY29uc3QgQVRPTSA9IGZjLnJlY29yZCh7IHY6IGZjLm5hdCgyKSwgaTogZmMubmF0KDMpLCBub3Q6IGZjLmJvb2xlYW4oKSB9KTsNCnR5cGUgQXRvbSA9IHsgdjogbnVtYmVyOyBpOiBudW1iZXI7IG5vdDogYm9vbGVhbiB9Ow0KDQpjb25zdCBNT0RFTCA9IGZjLnJlY29yZCh7DQogIG1vZHVsZTogZmMuY29uc3RhbnRGcm9tKCJNb2RlbCIsICJwcm90b3R5cGUiKSwNCiAgbmFtZXM6IGZjLnNodWZmbGVkU3ViYXJyYXkoTkFNRVMsIHsgbWluTGVuZ3RoOiBOQU1FUy5sZW5ndGggfSksDQogIHZhcnM6IGZjLmFycmF5KA0KICAgIGZjLnJlY29yZCh7IGRvbWFpbjogRE9NQUlOLCBpbml0OiBmYy5hcnJheShmYy5uYXQoMyksIHsgbWluTGVuZ3RoOiAxLCBtYXhMZW5ndGg6IDIgfSkgfSksDQogICAgeyBtaW5MZW5ndGg6IDEsIG1heExlbmd0aDogMyB9LA0KICApLA0KICBhY3Rpb25zOiBmYy5hcnJheSgNCiAgICBmYy5yZWNvcmQoew0KICAgICAgZ3VhcmQ6IGZjLmFycmF5KEFUT00sIHsgbWF4TGVuZ3RoOiAyIH0pLA0KICAgICAgc2V0OiBmYy5hcnJheSgNCiAgICAgICAgZmMucmVjb3JkKHsgdjogZmMubmF0KDIpLCB0bzogZmMuYXJyYXkoZmMubmF0KDMpLCB7IG1pbkxlbmd0aDogMSwgbWF4TGVuZ3RoOiAyIH0pIH0pLA0KICAgICAgICB7IG1pbkxlbmd0aDogMSwgbWF4TGVuZ3RoOiAyIH0sDQogICAgICApLA0KICAgIH0pLA0KICAgIHsgbWluTGVuZ3RoOiAxLCBtYXhMZW5ndGg6IDYgfSwNCiAgKSwNCiAgaW52YXJpYW50czogZmMuYXJyYXkoZmMuYXJyYXkoQVRPTSwgeyBtaW5MZW5ndGg6IDEsIG1heExlbmd0aDogMiB9KSwgeyBtYXhMZW5ndGg6IDIgfSksDQogIGRlYWRsb2NrOiBmYy5ib29sZWFuKCksDQogIGluaXROZXh0OiBmYy5ib29sZWFuKCksDQogIGNvbnN0cmFpbnQ6IGZjLm9wdGlvbihBVE9NLCB7IGZyZXE6IDIgfSksDQogIGFjdGlvbkNvbnN0cmFpbnQ6IGZjLm9wdGlvbihmYy5yZWNvcmQoeyB2OiBmYy5uYXQoMiksIGZyb206IGZjLm5hdCgzKSwgdG86IGZjLm5hdCgzKSB9KSwgew0KICAgIGZyZXE6IDIsDQogIH0pLA0KICBwcm9wZXJ0eTogZmMub3B0aW9uKA0KICAgIGZjLnJlY29yZCh7DQogICAgICBmb3JtOiBmYy5uYXQoMyksDQogICAgICBhdG9tczogZmMudHVwbGUoQVRPTSwgQVRPTSksDQogICAgICBmYWlybmVzczogZmMub3B0aW9uKGZjLnJlY29yZCh7IHN0cm9uZzogZmMuYm9vbGVhbigpLCBvbjogZmMub3B0aW9uKGZjLm5hdCg1KSkgfSkpLA0KICAgIH0pLA0KICApLA0KICB2aWV3OiBmYy5vcHRpb24oDQogICAgZmMucmVjb3JkKHsNCiAgICAgIGZvcm06IGZjLmNvbnN0YW50RnJvbSgic3RyaW5nIiwgInBhcmVudHMiLCAicmVnaW9ucyIpLA0KICAgICAgbGFiZWxzOiBmYy51bmlxdWVBcnJheShmYy5jb25zdGFudEZyb20oLi4uTEFCRUxTKSwgeyBtaW5MZW5ndGg6IDEsIG1heExlbmd0aDogNCB9KSwNCiAgICAgIHJlZ2lvbnM6IGZjLnVuaXF1ZUFycmF5KGZjLmNvbnN0YW50RnJvbSgiU2Vzc2lvbiIsIC4uLkxBQkVMUyksIHsNCiAgICAgICAgbWluTGVuZ3RoOiAxLA0KICAgICAgICBtYXhMZW5ndGg6IDMsDQogICAgICB9KSwNCiAgICAgIHN0ZXBzOiBmYy5vcHRpb24oZmMuYXJyYXkoZmMub3B0aW9uKGZjLmNvbnN0YW50RnJvbSguLi5TVEVQUykpLCB7IG1heExlbmd0aDogNiB9KSksDQogICAgICB0aXRsZTogZmMub3B0aW9uKGZjLmNvbnN0YW50RnJvbSgiQSBiIGMiLCAiY29uc3RydWN0b3IiKSksDQogICAgICBncm91cHM6IGZjLm9wdGlvbihmYy51bmlxdWVBcnJheShmYy5jb25zdGFudEZyb20oLi4uR1JPVVBTKSwgeyBtaW5MZW5ndGg6IDEsIG1heExlbmd0aDogMyB9KSksDQogICAgfSksDQogICksDQp9KTsNCnR5cGUgTW9kZWwgPSB0eXBlb2YgTU9ERUwgZXh0ZW5kcyBmYy5BcmJpdHJhcnk8aW5mZXIgTT4gPyBNIDogbmV2ZXI7DQp0eXBlIENhc2UgPSB7DQogIG1vZHVsZTogc3RyaW5nOw0KICB0bGE6IHN0cmluZzsNCiAgdmlldz86IHN0cmluZzsNCiAgYmFzZTogc3RyaW5nW107DQogIGludmFyaWFudHM6IHN0cmluZ1tdOw0KICBkZWFkbG9jazogYm9vbGVhbjsNCiAgcHJvcGVydHk/OiBzdHJpbmc7DQp9Ow0KDQpjb25zdCBjb25maWdPZiA9IChjOiBDYXNlKSA9PiB7DQogIGNvbnN0IGNmZyA9IFsuLi5jLmJhc2VdOw0KICBpZiAoYy5pbnZhcmlhbnRzLmxlbmd0aCkgY2ZnLnB1c2goYElOVkFSSUFOVFMgJHtjLmludmFyaWFudHMuam9pbigiICIpfWApOw0KICBpZiAoIWMuZGVhZGxvY2spIGNmZy5wdXNoKCJDSEVDS19ERUFETE9DSyBGQUxTRSIpOw0KICBpZiAoYy5wcm9wZXJ0eSkgY2ZnLnB1c2goYFBST1BFUlRZICR7Yy5wcm9wZXJ0eX1gKTsNCiAgcmV0dXJuIGAke2NmZy5qb2luKCJcbiIpfVxuYDsNCn07DQoNCmZ1bmN0aW9uIGNhc2VPZihtOiBNb2RlbCk6IENhc2Ugew0KICBsZXQgbmV4dCA9IDA7DQogIGNvbnN0IG5hbWUgPSAoKSA9PiBtLm5hbWVzW25leHQrK107DQogIGNvbnN0IHZhcnMgPSBtLnZhcnMubWFwKG5hbWUpOw0KICBjb25zdCBkb21haW5zID0gbS52YXJzLm1hcCgoeyBkb21haW4gfSkgPT4NCiAgICBBcnJheS5pc0FycmF5KGRvbWFpbikgPyBkb21haW4gOiBBcnJheS5mcm9tKHsgbGVuZ3RoOiBkb21haW4ubW9kZWxWYWx1ZXMgfSwgbmFtZSksDQogICk7DQogIGNvbnN0IG1vZGVsVmFsdWVzID0gbS52YXJzLmZsYXRNYXAoKHsgZG9tYWluIH0sIGspID0+IChBcnJheS5pc0FycmF5KGRvbWFpbikgPyBbXSA6IGRvbWFpbnNba10pKTsNCiAgY29uc3QgdmFsdWUgPSAodjogbnVtYmVyLCBpOiBudW1iZXIpID0+DQogICAgZG9tYWluc1t2ICUgdmFycy5sZW5ndGhdW2kgJSBkb21haW5zW3YgJSB2YXJzLmxlbmd0aF0ubGVuZ3RoXTsNCiAgY29uc3QgYXRvbSA9ICh7IHYsIGksIG5vdCB9OiBBdG9tKSA9Pg0KICAgIGAke3ZhcnNbdiAlIHZhcnMubGVuZ3RoXX0gJHtub3QgPyAiIyIgOiAiPSJ9ICR7dmFsdWUodiwgaSl9YDsNCiAgY29uc3Qgc2V0ID0gKHY6IG51bWJlciwgaXM6IG51bWJlcltdKSA9Pg0KICAgIGB7JHtbLi4ubmV3IFNldChpcy5tYXAoKGkpID0+IHZhbHVlKHYsIGkpKSldLmpvaW4oIiwgIil9fWA7DQogIGNvbnN0IGRlZnMgPSBbYHZhcnMgPT0gPDwke3ZhcnMuam9pbigiLCAiKX0+PmBdOw0KICBkZWZzLnB1c2goYEluaXQgPT0gJHt2YXJzLm1hcCgoeCwgaykgPT4gYCR7eH0gXFxpbiAke3NldChrLCBtLnZhcnNba10uaW5pdCl9YCkuam9pbigiIC9cXCAiKX1gKTsNCiAgY29uc3QgYWN0aW9ucyA9IG0uYWN0aW9ucy5tYXAoKGEpID0+IHsNCiAgICBjb25zdCBjaGFuZ2VkID0gbmV3IE1hcDxudW1iZXIsIG51bWJlcltdPigpOw0KICAgIGZvciAoY29uc3QgcyBvZiBhLnNldCkNCiAgICAgIGlmICghY2hhbmdlZC5oYXMocy52ICUgdmFycy5sZW5ndGgpKSBjaGFuZ2VkLnNldChzLnYgJSB2YXJzLmxlbmd0aCwgcy50byk7DQogICAgY29uc3QgcGFydHMgPSBhLmd1YXJkLm1hcChhdG9tKTsNCiAgICBmb3IgKGNvbnN0IFtrLCB0b10gb2YgY2hhbmdlZCkgcGFydHMucHVzaChgJHt2YXJzW2tdfScgXFxpbiAke3NldChrLCB0byl9YCk7DQogICAgY29uc3Qga2VwdCA9IHZhcnMuZmlsdGVyKChfLCBrKSA9PiAhY2hhbmdlZC5oYXMoaykpOw0KICAgIGlmIChrZXB0Lmxlbmd0aCkgcGFydHMucHVzaChgVU5DSEFOR0VEIDw8JHtrZXB0LmpvaW4oIiwgIil9Pj5gKTsNCiAgICBjb25zdCBhY3Rpb24gPSBuYW1lKCk7DQogICAgZGVmcy5wdXNoKGAke2FjdGlvbn0gPT0gJHtwYXJ0cy5qb2luKCIgL1xcICIpfWApOw0KICAgIHJldHVybiBhY3Rpb247DQogIH0pOw0KICBkZWZzLnB1c2goYE5leHQgPT0gJHthY3Rpb25zLmpvaW4oIiBcXC8gIil9YCk7DQogIGNvbnN0IGJhc2UgPSBtb2RlbFZhbHVlcy5sZW5ndGgNCiAgICA/IFtgQ09OU1RBTlRTICR7bW9kZWxWYWx1ZXMubWFwKChjKSA9PiBgJHtjfSA9ICR7Y31gKS5qb2luKCIgIil9YF0NCiAgICA6IFtdOw0KICBjb25zdCBwID0gbS5wcm9wZXJ0eTsNCiAgY29uc3QgZiA9IHA/LmZhaXJuZXNzOw0KICBjb25zdCBmYWlyID0gZg0KICAgID8gYCAvXFwgJHtmLnN0cm9uZyA/ICJTRiIgOiAiV0YifV92YXJzKCR7Zi5vbiA9PT0gbnVsbCA/ICJOZXh0IiA6IGFjdGlvbnNbZi5vbiAlIGFjdGlvbnMubGVuZ3RoXX0pYA0KICAgIDogIiI7DQogIGRlZnMucHVzaChgU3BlYyA9PSBJbml0IC9cXCBbXVtOZXh0XV92YXJzJHtmYWlyfWApOw0KICBiYXNlLnB1c2gobS5pbml0TmV4dCAmJiAhcCA/ICJJTklUIEluaXRcbk5FWFQgTmV4dCIgOiAiU1BFQ0lGSUNBVElPTiBTcGVjIik7DQogIGNvbnN0IGludmFyaWFudHMgPSBtLmludmFyaWFudHMubWFwKChhdG9tcykgPT4gew0KICAgIGNvbnN0IHJ1bGUgPSBuYW1lKCk7DQogICAgZGVmcy5wdXNoKGAke3J1bGV9ID09IH4oJHthdG9tcy5tYXAoYXRvbSkuam9pbigiIC9cXCAiKX0pYCk7DQogICAgcmV0dXJuIHJ1bGU7DQogIH0pOw0KICBpZiAobS5jb25zdHJhaW50KSB7DQogICAgY29uc3QgYm91bmQgPSBuYW1lKCk7DQogICAgZGVmcy5wdXNoKGAke2JvdW5kfSA9PSB+KCR7YXRvbShtLmNvbnN0cmFpbnQpfSlgKTsNCiAgICBiYXNlLnB1c2goYENPTlNUUkFJTlQgJHtib3VuZH1gKTsNCiAgfQ0KICBpZiAobS5hY3Rpb25Db25zdHJhaW50KSB7DQogICAgY29uc3QgeyB2LCBmcm9tLCB0byB9ID0gbS5hY3Rpb25Db25zdHJhaW50Ow0KICAgIGNvbnN0IHggPSB2YXJzW3YgJSB2YXJzLmxlbmd0aF07DQogICAgY29uc3QgYm91bmQgPSBuYW1lKCk7DQogICAgZGVmcy5wdXNoKGAke2JvdW5kfSA9PSB+KCR7eH0gPSAke3ZhbHVlKHYsIGZyb20pfSAvXFwgJHt4fScgPSAke3ZhbHVlKHYsIHRvKX0pYCk7DQogICAgYmFzZS5wdXNoKGBBQ1RJT05fQ09OU1RSQUlOVCAke2JvdW5kfWApOw0KICB9DQogIGxldCBwcm9wZXJ0eTogc3RyaW5nIHwgdW5kZWZpbmVkOw0KICBpZiAocCkgew0KICAgIGNvbnN0IFthLCBiXSA9IHAuYXRvbXMubWFwKGF0b20pOw0KICAgIHByb3BlcnR5ID0gbmFtZSgpOw0KICAgIGRlZnMucHVzaCgNCiAgICAgIGAke3Byb3BlcnR5fSA9PSAke1tgPD4oJHthfSlgLCBgW108Pigke2F9KWAsIGAoJHthfSkgfj4gKCR7Yn0pYCwgYFtdKCR7YX0pYF1bcC5mb3JtXX1gLA0KICAgICk7DQogIH0NCiAgY29uc3QgdGxhID0gWw0KICAgIGAtLS0tIE1PRFVMRSAke20ubW9kdWxlfSAtLS0tYCwNCiAgICAiRVhURU5EUyBJbnRlZ2VycyIsDQogICAgLi4uKG1vZGVsVmFsdWVzLmxlbmd0aCA/IFtgQ09OU1RBTlRTICR7bW9kZWxWYWx1ZXMuam9pbigiLCAiKX1gXSA6IFtdKSwNCiAgICBgVkFSSUFCTEVTICR7dmFycy5qb2luKCIsICIpfWAsDQogICAgLi4uZGVmcywNCiAgICAiPT09PSIsDQogICAgIiIsDQogIF0uam9pbigiXG4iKTsNCiAgcmV0dXJuIHsNCiAgICBtb2R1bGU6IG0ubW9kdWxlLA0KICAgIHRsYSwNCiAgICB2aWV3OiBtLnZpZXcgPyB2aWV3T2YobS52aWV3LCB2YXJzLCBhY3Rpb25zKSA6IHVuZGVmaW5lZCwNCiAgICBiYXNlLA0KICAgIGludmFyaWFudHMsDQogICAgZGVhZGxvY2s6IG0uZGVhZGxvY2ssDQogICAgcHJvcGVydHksDQogIH07DQp9DQoNCmZ1bmN0aW9uIHZpZXdPZih2OiBOb25OdWxsYWJsZTxNb2RlbFsidmlldyJdPiwgdmFyczogc3RyaW5nW10sIGFjdGlvbnM6IHN0cmluZ1tdKSB7DQogIGNvbnN0IGpzb24gPSBKU09OLnN0cmluZ2lmeTsNCiAgY29uc3Qgc3RhdGUgPSB7DQogICAgc3RyaW5nOiBgcGljayhWQVJTLm1hcCgobikgPT4gdltuXSksIDApYCwNCiAgICBwYXJlbnRzOiBgW3BpY2sodltWQVJTWzBdXSwgMSksIHBpY2soVkFSUy5tYXAoKG4pID0+IHZbbl0pLCAyKV1gLA0KICAgIHJlZ2lvbnM6IGBPYmplY3QuZnJvbUVudHJpZXMoJHtqc29uKHYucmVnaW9ucyl9Lm1hcCgociwgaykgPT4gW3IsIHBpY2sodltWQVJTW2sgJSBWQVJTLmxlbmd0aF1dLCBrKV0pKWAsDQogIH1bdi5mb3JtXTsNCiAgY29uc3QgbGluZXMgPSBbDQogICAgYGNvbnN0IFZBUlMgPSAke2pzb24odmFycyl9O2AsDQogICAgYGNvbnN0IExBQkVMUyA9ICR7anNvbih2LmxhYmVscyl9O2AsDQogICAgImNvbnN0IHBpY2sgPSAodmFsdWUsIHNhbHQsIGZyb20gPSBMQUJFTFMpID0+IHsiLA0KICAgICIgIGxldCBoID0gc2FsdDsiLA0KICAgICcgIGZvciAoY29uc3QgYyBvZiBKU09OLnN0cmluZ2lmeSh2YWx1ZSkgPz8gIiIpIGggPSAoaCAqIDMxICsgYy5jb2RlUG9pbnRBdCgwKSkgPj4+IDA7JywNCiAgICAiICByZXR1cm4gZnJvbVtoICUgZnJvbS5sZW5ndGhdOyIsDQogICAgIn07IiwNCiAgICBgZXhwb3J0IGNvbnN0IHN0YXRlID0gKHYpID0+ICR7c3RhdGV9O2AsDQogIF07DQogIGNvbnN0IHsgc3RlcHMgfSA9IHY7DQogIGlmIChzdGVwcykgew0KICAgIGNvbnN0IGxhYmVscyA9IGFjdGlvbnMubWFwKChhLCBrKSA9PiBbYSwgayA8IHN0ZXBzLmxlbmd0aCA/IHN0ZXBzW2tdIDogYV0pOw0KICAgIGxpbmVzLnB1c2goDQogICAgICBgY29uc3QgU1RFUFMgPSBuZXcgTWFwKCR7anNvbihsYWJlbHMpfSk7YCwNCiAgICAgICJleHBvcnQgY29uc3Qgc3RlcCA9IChhY3Rpb24pID0+IFNURVBTLmdldChhY3Rpb24pOyIsDQogICAgKTsNCiAgfQ0KICBpZiAodi50aXRsZSkgbGluZXMucHVzaChgZXhwb3J0IGNvbnN0IHRpdGxlID0gJHtqc29uKHYudGl0bGUpfTtgKTsNCiAgaWYgKHYuZ3JvdXBzKSB7DQogICAgY29uc3QgY29sb3JzID0gdi5ncm91cHMubWFwKChnLCBrKSA9PiBbZywgQ09MT1JTW2tdXSk7DQogICAgbGluZXMucHVzaCgNCiAgICAgIGBleHBvcnQgY29uc3QgY29sb3JzID0gT2JqZWN0LmZyb21FbnRyaWVzKCR7anNvbihjb2xvcnMpfSk7YCwNCiAgICAgIGBleHBvcnQgY29uc3QgZ3JvdXAgPSAodikgPT4gcGljayh2W1ZBUlNbMF1dLCAzLCAke2pzb24odi5ncm91cHMpfSk7YCwNCiAgICApOw0KICB9DQogIHJldHVybiBgJHtsaW5lcy5qb2luKCJcbiIpfVxuYDsNCn0NCg0KdHlwZSBSdW4gPSB7IHN0YXR1czogbnVtYmVyIHwgbnVsbDsgc3Rkb3V0OiBzdHJpbmc7IHN0ZGVycjogc3RyaW5nIH07DQoNCmNvbnN0IHJ1biA9IChjb21tYW5kOiBzdHJpbmcsIGFyZ3M6IHN0cmluZ1tdLCBjd2Q6IHN0cmluZykgPT4NCiAgbmV3IFByb21pc2U8UnVuPigocmVzb2x2ZSwgcmVqZWN0KSA9PiB7DQogICAgY29uc3QgY2hpbGQgPSBzcGF3bihjb21tYW5kLCBhcmdzLCB7DQogICAgICBjd2QsDQogICAgICBzdGRpbzogWyJpZ25vcmUiLCAicGlwZSIsICJwaXBlIl0sDQogICAgICBlbnY6IHsgLi4ucHJvY2Vzcy5lbnYsIExDX0FMTDogIkMuVVRGLTgiIH0sDQogICAgfSk7DQogICAgY29uc3Qgc3Rkb3V0OiBCdWZmZXJbXSA9IFtdOw0KICAgIGNvbnN0IHN0ZGVycjogQnVmZmVyW10gPSBbXTsNCiAgICBjaGlsZC5zdGRvdXQub24oImRhdGEiLCAoYjogQnVmZmVyKSA9PiBzdGRvdXQucHVzaChiKSk7DQogICAgY2hpbGQuc3RkZXJyLm9uKCJkYXRhIiwgKGI6IEJ1ZmZlcikgPT4gc3RkZXJyLnB1c2goYikpOw0KICAgIGNoaWxkLm9uKCJlcnJvciIsIHJlamVjdCk7DQogICAgY2hpbGQub24oImNsb3NlIiwgKHN0YXR1cykgPT4NCiAgICAgIHJlc29sdmUoew0KICAgICAgICBzdGF0dXMsDQogICAgICAgIHN0ZG91dDogQnVmZmVyLmNvbmNhdChzdGRvdXQpLnRvU3RyaW5nKCksDQogICAgICAgIHN0ZGVycjogQnVmZmVyLmNvbmNhdChzdGRlcnIpLnRvU3RyaW5nKCksDQogICAgICB9KSwNCiAgICApOw0KICB9KTsNCg0KY29uc3QgcGxhaW5UbGMgPSAoZGlyOiBzdHJpbmcsIGM6IENhc2UsIG5hbWU6IHN0cmluZywgbGluZXM6IHN0cmluZ1tdKSA9PiB7DQogIGZzLndyaXRlRmlsZVN5bmMocGF0aC5qb2luKGRpciwgYCR7bmFtZX0uY2ZnYCksIGAke1suLi5jLmJhc2UsIC4uLmxpbmVzXS5qb2luKCJcbiIpfVxuYCk7DQogIGZzLm1rZGlyU3luYyhwYXRoLmpvaW4oZGlyLCBgdG1wLSR7bmFtZX1gKSk7DQogIHJldHVybiBydW4oDQogICAgcHJvY2Vzcy5lbnYuSkFWQSB8fCAiamF2YSIsDQogICAgWw0KICAgICAgYC1EamF2YS5pby50bXBkaXI9JHtwYXRoLmpvaW4oZGlyLCBgdG1wLSR7bmFtZX1gKX1gLA0KICAgICAgIi1jcCIsDQogICAgICBTdHJpbmcocHJvY2Vzcy5lbnYuVExBMlRPT0xTKSwNCiAgICAgICJ0bGMyLlRMQyIsDQogICAgICAiLXRvb2wiLA0KICAgICAgIi13b3JrZXJzIiwNCiAgICAgICIxIiwNCiAgICAgICItY29uZmlnIiwNCiAgICAgIGAke25hbWV9LmNmZ2AsDQogICAgICAiLW1ldGFkaXIiLA0KICAgICAgcGF0aC5qb2luKGRpciwgYG1ldGEtJHtuYW1lfWApLA0KICAgICAgYy5tb2R1bGUsDQogICAgXSwNCiAgICBkaXIsDQogICk7DQp9Ow0KDQp0eXBlIENsYWltID0geyBicmVha3M6IGJvb2xlYW47IHN0ZXBzPzogbnVtYmVyIH07DQoNCmNvbnN0IGNsYWltT2YgPSAocjogUnVuLCBicmVha3M6IG51bWJlcltdLCB0cmFjZWQ6IGJvb2xlYW4pOiBDbGFpbSA9PiB7DQogIGlmIChyLnN0YXR1cyA9PT0gMCkgcmV0dXJuIHsgYnJlYWtzOiBmYWxzZSB9Ow0KICBpZiAoci5zdGF0dXMgPT09IG51bGwgfHwgIWJyZWFrcy5pbmNsdWRlcyhyLnN0YXR1cykpDQogICAgdGhyb3cgbmV3IEVycm9yKGBwbGFpbiBUTEMgZXhpdGVkICR7ci5zdGF0dXN9OlxuJHtyLnN0ZG91dH0ke3Iuc3RkZXJyfWApOw0KICBpZiAoIXRyYWNlZCkgcmV0dXJuIHsgYnJlYWtzOiB0cnVlIH07DQogIGNvbnN0IHN0YXRlcyA9IHIuc3Rkb3V0LnNwbGl0KCJAIUAhQFNUQVJUTVNHIDIyMTc6IikubGVuZ3RoIC0gMTsNCiAgcmV0dXJuIHsgYnJlYWtzOiB0cnVlLCBzdGVwczogTWF0aC5tYXgoc3RhdGVzLCAxKSAtIDEgfTsNCn07DQoNCmFzeW5jIGZ1bmN0aW9uIHBsYWluQW5zd2VycyhkaXI6IHN0cmluZywgYzogQ2FzZSkgew0KICBjb25zdCBydWxlcyA9IG5ldyBNYXA8c3RyaW5nLCBQcm9taXNlPENsYWltPj4oKTsNCiAgZm9yIChjb25zdCBuYW1lIG9mIGMuaW52YXJpYW50cykNCiAgICBydWxlcy5zZXQoDQogICAgICBuYW1lLA0KICAgICAgcGxhaW5UbGMoZGlyLCBjLCBgaW52LSR7bmFtZX1gLCBbYElOVkFSSUFOVCAke25hbWV9YCwgIkNIRUNLX0RFQURMT0NLIEZBTFNFIl0pLnRoZW4oKHIpID0+DQogICAgICAgIGNsYWltT2YociwgWzEyXSwgdHJ1ZSksDQogICAgICApLA0KICAgICk7DQogIGlmIChjLmRlYWRsb2NrKQ0KICAgIHJ1bGVzLnNldCgNCiAgICAgICJOb0RlYWRsb2NrIiwNCiAgICAgIHBsYWluVGxjKGRpciwgYywgImRlYWRsb2NrIiwgW10pLnRoZW4oKHIpID0+IGNsYWltT2YociwgWzExXSwgdHJ1ZSkpLA0KICAgICk7DQogIGlmIChjLnByb3BlcnR5KQ0KICAgIHJ1bGVzLnNldCgNCiAgICAgIGMucHJvcGVydHksDQogICAgICBwbGFpblRsYyhkaXIsIGMsICJwcm9wZXJ0eSIsIFtgUFJPUEVSVFkgJHtjLnByb3BlcnR5fWAsICJDSEVDS19ERUFETE9DSyBGQUxTRSJdKS50aGVuKChyKSA9Pg0KICAgICAgICBjbGFpbU9mKHIsIFsxMiwgMTNdLCBmYWxzZSksDQogICAgICApLA0KICAgICk7DQogIGNvbnN0IHN0YXRlcyA9IHBsYWluVGxjKGRpciwgYywgInN0YXRlcyIsIFsiQ0hFQ0tfREVBRExPQ0sgRkFMU0UiXSkudGhlbigocikgPT4gew0KICAgIGNvbnN0IGZvdW5kID0gLyhbXGQsXSspIGRpc3RpbmN0IHN0YXRlcyBmb3VuZC8uZXhlYyhyLnN0ZG91dCk7DQogICAgaWYgKHIuc3RhdHVzICE9PSAwIHx8ICFmb3VuZCkNCiAgICAgIHRocm93IG5ldyBFcnJvcihgcGxhaW4gVExDIGV4aXRlZCAke3Iuc3RhdHVzfTpcbiR7ci5zdGRvdXR9JHtyLnN0ZGVycn1gKTsNCiAgICByZXR1cm4gTnVtYmVyKGZvdW5kWzFdLnJlcGxhY2VBbGwoIiwiLCAiIikpOw0KICB9KTsNCiAgY29uc3QgYW5zd2VycyA9IG5ldyBNYXA8c3RyaW5nLCBDbGFpbT4oKTsNCiAgZm9yIChjb25zdCBbbmFtZSwgY2xhaW1dIG9mIHJ1bGVzKSBhbnN3ZXJzLnNldChuYW1lLCBhd2FpdCBjbGFpbSk7DQogIGNvbnN0IGJyb2tlID0gWy4uLmFuc3dlcnMudmFsdWVzKCldLnNvbWUoKGEpID0+IGEuYnJlYWtzKTsNCiAgcmV0dXJuIHsgc3RhdHVzOiBicm9rZSA/IDEgOiAwLCBzdGF0ZXM6IGF3YWl0IHN0YXRlcywgcnVsZXM6IGFuc3dlcnMgfTsNCn0NCg0KZnVuY3Rpb24gY29tcGlsZXJBbnN3ZXJzKHI6IFJ1biwgYzogQ2FzZSkgew0KICBjb25zdCBsaW5lcyA9IHIuc3Rkb3V0LnNwbGl0KCJcbiIpOw0KICBjb25zdCBydWxlcyA9IG5ldyBNYXA8c3RyaW5nLCBDbGFpbT4oKTsNCiAgZm9yIChjb25zdCBbaSwgbGluZV0gb2YgbGluZXMuZW50cmllcygpKSB7DQogICAgY29uc3QgYnJva2VuID0gL14jIyAoXFMrKSBicmVha3MkLy5leGVjKGxpbmUpOw0KICAgIGlmIChicm9rZW4pIHsNCiAgICAgIGNvbnN0IHNob3J0ZXN0ID0gL15UaGUgc2hvcnRlc3QgcGF0aCBoYXMgKFxkKykgc3RlcHM/OiQvLmV4ZWMobGluZXNbaSArIDFdKTsNCiAgICAgIHJ1bGVzLnNldCgNCiAgICAgICAgYnJva2VuWzFdLA0KICAgICAgICBicm9rZW5bMV0gPT09IGMucHJvcGVydHkNCiAgICAgICAgICA/IHsgYnJlYWtzOiB0cnVlIH0NCiAgICAgICAgICA6IHsgYnJlYWtzOiB0cnVlLCBzdGVwczogTnVtYmVyKHNob3J0ZXN0Py5bMV0pIH0sDQogICAgICApOw0KICAgIH0NCiAgICBpZiAobGluZSA9PT0gIiMjIFJ1bGVzIHRoYXQgaG9sZCIpDQogICAgICBmb3IgKGNvbnN0IG5hbWUgb2YgbGluZXNbaSArIDFdLnNwbGl0KCIsICIpKSBydWxlcy5zZXQobmFtZSwgeyBicmVha3M6IGZhbHNlIH0pOw0KICB9DQogIGNvbnN0IHN0YXRlcyA9IC9eVExDIHJlYWNoZWQgKFxkKykgc3RhdGVzL20uZXhlYyhyLnN0ZG91dCk7DQogIHJldHVybiB7IHN0YXR1czogci5zdGF0dXMsIHN0YXRlczogc3RhdGVzID8gTnVtYmVyKHN0YXRlc1sxXSkgOiByLnN0ZGVyciwgcnVsZXMgfTsNCn0NCg0KYXN5bmMgZnVuY3Rpb24gYW5zd2VyKGM6IENhc2UpIHsNCiAgY29uc3QgZGlyID0gZnMubWtkdGVtcFN5bmMocGF0aC5qb2luKG9zLnRtcGRpcigpLCAic3RhdGVjaGFydC1kaWZmZXJlbnRpYWwtIikpOw0KICB0cnkgew0KICAgIGZzLndyaXRlRmlsZVN5bmMocGF0aC5qb2luKGRpciwgYCR7Yy5tb2R1bGV9LnRsYWApLCBjLnRsYSk7DQogICAgZnMud3JpdGVGaWxlU3luYyhwYXRoLmpvaW4oZGlyLCBgJHtjLm1vZHVsZX0uY2ZnYCksIGNvbmZpZ09mKGMpKTsNCiAgICBpZiAoYy52aWV3ICE9PSB1bmRlZmluZWQpIGZzLndyaXRlRmlsZVN5bmMocGF0aC5qb2luKGRpciwgInZpZXcubWpzIiksIGMudmlldyk7DQogICAgY29uc3QgY29tcGlsZSA9ICh2aWV3OiBzdHJpbmdbXSkgPT4NCiAgICAgIHJ1bigNCiAgICAgICAgcHJvY2Vzcy5leGVjUGF0aCwNCiAgICAgICAgW3BhdGguam9pbihoZXJlLCAiLi4vc3RhdGVjaGFydC50cyIpLCBgJHtjLm1vZHVsZX0udGxhYCwgLi4udmlldywgIi0tb3V0IiwgIm91dCJdLA0KICAgICAgICBkaXIsDQogICAgICApOw0KICAgIGNvbnN0IFt2aWV3ZWQsIHBsYWluXSA9IGF3YWl0IFByb21pc2UuYWxsKFsNCiAgICAgIGNvbXBpbGUoYy52aWV3ID09PSB1bmRlZmluZWQgPyBbXSA6IFsiLS12aWV3IiwgInZpZXcubWpzIl0pLA0KICAgICAgcGxhaW5BbnN3ZXJzKGRpciwgYyksDQogICAgXSk7DQogICAgY29uc3QgcmVmdXNlZCA9DQogICAgICBjLnZpZXcgIT09IHVuZGVmaW5lZCAmJg0KICAgICAgdmlld2VkLnN0YXR1cyA9PT0gMiAmJg0KICAgICAgL14oVGhlIHZpZXcncyB8VGhlIGNoYXJ0IGRyYXdzIHRoZSBzdGVwICkvLnRlc3Qodmlld2VkLnN0ZGVycik7DQogICAgY29uc3QgY29tcGlsZWQgPSByZWZ1c2VkID8gYXdhaXQgY29tcGlsZShbXSkgOiB2aWV3ZWQ7DQogICAgYXNzZXJ0LmRlZXBFcXVhbChjb21waWxlckFuc3dlcnMoY29tcGlsZWQsIGMpLCBwbGFpbik7DQogICAgcmV0dXJuIGNvbXBpbGVkLnN0ZG91dDsNCiAgfSBmaW5hbGx5IHsNCiAgICBmcy5ybVN5bmMoZGlyLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSk7DQogIH0NCn0NCg0KdGVzdCgNCiAgInRoZSBjb21waWxlciBhbnN3ZXJzIGVhY2ggcnVsZSBhcyBwbGFpbiBUTEMgZG9lcyBmb3IgZ2VuZXJhdGVkIG1vZGVscyIsDQogIHsgc2tpcCB9LA0KICBhc3luYyAoKSA9PiB7DQogICAgYXdhaXQgZmMuYXNzZXJ0KA0KICAgICAgZmMuYXN5bmNQcm9wZXJ0eShNT0RFTC5tYXAoY2FzZU9mKSwgYXN5bmMgKGMpID0+IHsNCiAgICAgICAgYXdhaXQgYW5zd2VyKGMpOw0KICAgICAgfSksDQogICAgICB7DQogICAgICAgIG51bVJ1bnM6IE51bWJlcihwcm9jZXNzLmVudi5TVEFURUNIQVJUX0RJRkZFUkVOVElBTF9SVU5TID8/IDIwKSwNCiAgICAgICAgc2VlZDogcHJvY2Vzcy5lbnYuU1RBVEVDSEFSVF9ESUZGRVJFTlRJQUxfU0VFRA0KICAgICAgICAgID8gTnVtYmVyKHByb2Nlc3MuZW52LlNUQVRFQ0hBUlRfRElGRkVSRU5USUFMX1NFRUQpDQogICAgICAgICAgOiB1bmRlZmluZWQsDQogICAgICAgIGluY2x1ZGVFcnJvckluUmVwb3J0OiB0cnVlLA0KICAgICAgfSwNCiAgICApOw0KICB9LA0KKTsNCg0KY29uc3QgbW9kdWxlVGV4dCA9IChuYW1lOiBzdHJpbmcsIC4uLmxpbmVzOiBzdHJpbmdbXSkgPT4NCiAgW2AtLS0tIE1PRFVMRSAke25hbWV9IC0tLS1gLCAuLi5saW5lcywgIj09PT0iLCAiIl0uam9pbigiXG4iKTsNCg0KY29uc3QgY291bnRpbmcgPSAocHJpbnQ6IHN0cmluZykgPT4NCiAgbW9kdWxlVGV4dCgNCiAgICAiQ291bnQiLA0KICAgICJFWFRFTkRTIE5hdHVyYWxzLCBUTEMiLA0KICAgICJWQVJJQUJMRSB4IiwNCiAgICAiSW5pdCA9PSB4ID0gMCIsDQogICAgYE5leHQgPT0geCA8IDIgL1xcIHgnID0geCArIDEgL1xcIFByaW50VCgke3ByaW50fSlgLA0KICAgICJTcGVjID09IEluaXQgL1xcIFtdW05leHRdX3giLA0KICAgICJPayA9PSB4IDw9IDIiLA0KICApOw0KDQpmb3IgKGNvbnN0IFt3aGF0LCBjLCBzYXlzXSBvZiBbDQogIFsNCiAgICAiYSBzdHJpbmcgYW5kIGEgbW9kZWwgdmFsdWUgd2l0aCBvbmUgbmFtZSBhcmUgdHdvIHN0YXRlcywgYW5kIHRoZSBwYXRoIHRvIHRoZSBzdHJpbmcgaGFzIG5vIHN0ZXBzIiwNCiAgICB7DQogICAgICBtb2R1bGU6ICJDb2xsaWRlIiwNCiAgICAgIHRsYTogbW9kdWxlVGV4dCgNCiAgICAgICAgIkNvbGxpZGUiLA0KICAgICAgICAiQ09OU1RBTlQgQSIsDQogICAgICAgICJWQVJJQUJMRSB4IiwNCiAgICAgICAgJ0luaXQgPT0geCA9ICJBIicsDQogICAgICAgIFN0cmluZy5yYXdgVG9Nb2RlbCA9PSB4ID0gIkEiIC9cIHgnID0gQWAsDQogICAgICAgIFN0cmluZy5yYXdgQmFjayA9PSB4ID0gQSAvXCB4JyA9ICJBImAsDQogICAgICAgICJOZXh0ID09IFRvTW9kZWwgXFwvIEJhY2siLA0KICAgICAgICAiU3BlYyA9PSBJbml0IC9cXCBbXVtOZXh0XV94IiwNCiAgICAgICAgJ05vdFN0cmluZyA9PSB4ICMgIkEiJywNCiAgICAgICksDQogICAgICBiYXNlOiBbIkNPTlNUQU5UIEEgPSBBIiwgIlNQRUNJRklDQVRJT04gU3BlYyJdLA0KICAgICAgaW52YXJpYW50czogWyJOb3RTdHJpbmciXSwNCiAgICAgIGRlYWRsb2NrOiB0cnVlLA0KICAgIH0sDQogICAgWydUaGUgc2hvcnRlc3QgcGF0aCBoYXMgMCBzdGVwczpcbjAuICJBIlxuJ10sDQogIF0sDQogIFsNCiAgICAiYSBzdGF0ZSB0aGF0IGhvbGRzIGFuIGludGVydmFsIHJlYWRzLCBhbmQgZXF1YWxzIHRoZSBzZXQgdGhhdCBUTEMgYnVpbGRzIGZvciBpdCIsDQogICAgew0KICAgICAgbW9kdWxlOiAiSW50ZXJ2YWwiLA0KICAgICAgdGxhOiBtb2R1bGVUZXh0KA0KICAgICAgICAiSW50ZXJ2YWwiLA0KICAgICAgICAiRVhURU5EUyBGaW5pdGVTZXRzLCBOYXR1cmFscyIsDQogICAgICAgICJWQVJJQUJMRSB4IiwNCiAgICAgICAgIkluaXQgPT0geCA9IDEuLjMiLA0KICAgICAgICBTdHJpbmcucmF3YE5leHQgPT0geCcgPSBJRiB4ID0gMS4uMyBUSEVOIDEuLjQgRUxTRSB4IFwgezR9YCwNCiAgICAgICAgIlNwZWMgPT0gSW5pdCAvXFwgW11bTmV4dF1feCIsDQogICAgICAgICJTbWFsbCA9PSBDYXJkaW5hbGl0eSh4KSA8IDQiLA0KICAgICAgKSwNCiAgICAgIGJhc2U6IFsiU1BFQ0lGSUNBVElPTiBTcGVjIl0sDQogICAgICBpbnZhcmlhbnRzOiBbIlNtYWxsIl0sDQogICAgICBkZWFkbG9jazogdHJ1ZSwNCiAgICB9LA0KICAgIFsiMC4gMS4uM1xuMS4gTmV4dDogMS4uNFxuIl0sDQogIF0sDQogIFsNCiAgICAiYSBzdHJpbmcgd2l0aCBxdW90ZXMsIGJhY2tzbGFzaGVzLCBuZXdsaW5lcywgYW5kIHRhYnMgcHJpbnRzIGVzY2FwZWQgb24gb25lIHBhdGggbGluZSIsDQogICAgew0KICAgICAgbW9kdWxlOiAiT2RkIiwNCiAgICAgIHRsYTogbW9kdWxlVGV4dCgNCiAgICAgICAgIk9kZCIsDQogICAgICAgICJFWFRFTkRTIE5hdHVyYWxzLCBTZXF1ZW5jZXMiLA0KICAgICAgICAiVkFSSUFCTEVTIHMsIGkiLA0KICAgICAgICBTdHJpbmcucmF3YFdvcmRzID09IDw8InBsYWluIiwgImFcImIiLCAiYmFja1xcc2xhc2giLCAibGluZVxuYnJlYWsiLCAidGFiXHRzdG9wIiwgInhcbi9cXCBpID0gOTkiLCAiZW5kXFwiPj5gLA0KICAgICAgICAiSW5pdCA9PSBpID0gMSAvXFwgcyA9IFdvcmRzWzFdIiwNCiAgICAgICAgIk5leHQgPT0gaSA8IExlbihXb3JkcykgL1xcIGknID0gaSArIDEgL1xcIHMnID0gV29yZHNbaSArIDFdIiwNCiAgICAgICAgIlNwZWMgPT0gSW5pdCAvXFwgW11bTmV4dF1fPDxzLCBpPj4iLA0KICAgICAgICAiTm90TGFzdCA9PSBpIDwgTGVuKFdvcmRzKSIsDQogICAgICApLA0KICAgICAgYmFzZTogWyJTUEVDSUZJQ0FUSU9OIFNwZWMiXSwNCiAgICAgIGludmFyaWFudHM6IFsiTm90TGFzdCJdLA0KICAgICAgZGVhZGxvY2s6IGZhbHNlLA0KICAgIH0sDQogICAgWw0KICAgICAgWw0KICAgICAgICBTdHJpbmcucmF3YDAuIGk9MSBzPSJwbGFpbiJgLA0KICAgICAgICBTdHJpbmcucmF3YDEuIE5leHQ6IGk9MiBzPSJhXCJiImAsDQogICAgICAgIFN0cmluZy5yYXdgMi4gTmV4dDogaT0zIHM9ImJhY2tcXHNsYXNoImAsDQogICAgICAgIFN0cmluZy5yYXdgMy4gTmV4dDogaT00IHM9ImxpbmVcbmJyZWFrImAsDQogICAgICAgIFN0cmluZy5yYXdgNC4gTmV4dDogaT01IHM9InRhYlx0c3RvcCJgLA0KICAgICAgICBTdHJpbmcucmF3YDUuIE5leHQ6IGk9NiBzPSJ4XG4vXFwgaSA9IDk5ImAsDQogICAgICAgIFN0cmluZy5yYXdgNi4gTmV4dDogaT03IHM9ImVuZFxcImAsDQogICAgICAgICIiLA0KICAgICAgXS5qb2luKCJcbiIpLA0KICAgIF0sDQogIF0sDQogIFsNCiAgICAiYSB2YXJpYWJsZSBhbmQgYSByZWNvcmQgZmllbGQgbmFtZWQgX19wcm90b19fIHJlYWNoIHRoZSB2aWV3IGFzIHRoZWlyIG93biBmaWVsZHMiLA0KICAgIHsNCiAgICAgIG1vZHVsZTogIlByb3RvIiwNCiAgICAgIHRsYTogbW9kdWxlVGV4dCgNCiAgICAgICAgIlByb3RvIiwNCiAgICAgICAgIlZBUklBQkxFUyBfX3Byb3RvX18sIHIiLA0KICAgICAgICAnSW5pdCA9PSBfX3Byb3RvX18gPSAwIC9cXCByID0gW19fcHJvdG9fXyB8LT4gImEiXScsDQogICAgICAgIFN0cmluZy5yYXdgTmV4dCA9PSBfX3Byb3RvX18gPSAwIC9cIF9fcHJvdG9fXycgPSAxIC9cIHInID0gW19fcHJvdG9fXyB8LT4gImIiXWAsDQogICAgICAgICJTcGVjID09IEluaXQgL1xcIFtdW05leHRdXzw8X19wcm90b19fLCByPj4iLA0KICAgICAgICAiRmlyc3QgPT0gX19wcm90b19fID0gMCIsDQogICAgICApLA0KICAgICAgdmlldzogImV4cG9ydCBjb25zdCBzdGF0ZSA9ICh2KSA9PiBKU09OLnN0cmluZ2lmeSh2KTtcbiIsDQogICAgICBiYXNlOiBbIlNQRUNJRklDQVRJT04gU3BlYyJdLA0KICAgICAgaW52YXJpYW50czogWyJGaXJzdCJdLA0KICAgICAgZGVhZGxvY2s6IGZhbHNlLA0KICAgIH0sDQogICAgWw0KICAgICAgWw0KICAgICAgICBTdHJpbmcucmF3YDAuIHsiX19wcm90b19fIjowLCJyIjp7Il9fcHJvdG9fXyI6ImEifX1gLA0KICAgICAgICBTdHJpbmcucmF3YDEuIE5leHQ6IHsiX19wcm90b19fIjoxLCJyIjp7Il9fcHJvdG9fXyI6ImIifX1gLA0KICAgICAgICAiIiwNCiAgICAgIF0uam9pbigiXG4iKSwNCiAgICBdLA0KICBdLA0KICBbDQogICAgImEgc3BlYyB0aGF0IHByaW50cyBhIGxpbmUgaW4gdGhlIHNoYXBlIG9mIGEgbWFyayBicmVha3Mgbm8gcnVsZSIsDQogICAgew0KICAgICAgbW9kdWxlOiAiQ291bnQiLA0KICAgICAgdGxhOiBjb3VudGluZygnPDwiY2hhcnQiLCA8PHggKyAxPj4sIHsiT2sifT4+JyksDQogICAgICBiYXNlOiBbIlNQRUNJRklDQVRJT04gU3BlYyJdLA0KICAgICAgaW52YXJpYW50czogWyJPayJdLA0KICAgICAgZGVhZGxvY2s6IHRydWUsDQogICAgfSwNCiAgICBbIiMjIE5vRGVhZGxvY2sgYnJlYWtzXG5UaGUgc2hvcnRlc3QgcGF0aCBoYXMgMiBzdGVwczoiXSwNCiAgXSwNCiAgWw0KICAgICJhIHNwZWMgdGhhdCBwcmludHMgYSBsaW5lIGluIHRoZSBzaGFwZSBvZiBhIGJhZCBtYXJrIGlzIG5vdCBhbiBlcnJvciIsDQogICAgew0KICAgICAgbW9kdWxlOiAiQ291bnQiLA0KICAgICAgdGxhOiBjb3VudGluZygnPDwiY2hhcnQiLCAxPj4nKSwNCiAgICAgIGJhc2U6IFsiU1BFQ0lGSUNBVElPTiBTcGVjIl0sDQogICAgICBpbnZhcmlhbnRzOiBbIk9rIl0sDQogICAgICBkZWFkbG9jazogZmFsc2UsDQogICAgfSwNCiAgICBbIiMjIFJ1bGVzIHRoYXQgaG9sZFxuT2tcbiJdLA0KICBdLA0KICBbDQogICAgImEgc3BlYyB0aGF0IHByaW50cyBhIG1hcmsgZm9yIGEgcnVsZSB0aGUgY29uZmlnIGRvZXMgbm90IGhhdmUgaXMgbm90IGFuIGVycm9yIiwNCiAgICB7DQogICAgICBtb2R1bGU6ICJDb3VudCIsDQogICAgICB0bGE6IGNvdW50aW5nKCc8PCJjaGFydCIsIDw8eCArIDE+PiwgeyJOb3BlIn0+PicpLA0KICAgICAgYmFzZTogWyJTUEVDSUZJQ0FUSU9OIFNwZWMiXSwNCiAgICAgIGludmFyaWFudHM6IFsiT2siXSwNCiAgICAgIGRlYWRsb2NrOiBmYWxzZSwNCiAgICB9LA0KICAgIFsiIyMgUnVsZXMgdGhhdCBob2xkXG5Pa1xuIl0sDQogIF0sDQpdIHNhdGlzZmllcyBbc3RyaW5nLCBDYXNlLCBzdHJpbmdbXV1bXSkNCiAgdGVzdChgJHt3aGF0fSwgYXMgcGxhaW4gVExDIGFuc3dlcnNgLCB7IHNraXAgfSwgYXN5bmMgKCkgPT4gew0KICAgIGNvbnN0IHJlcG9ydCA9IGF3YWl0IGFuc3dlcihjKTsNCiAgICBmb3IgKGNvbnN0IHNhaWQgb2Ygc2F5cykgYXNzZXJ0Lm9rKHJlcG9ydC5pbmNsdWRlcyhzYWlkKSwgYCR7c2FpZH1cbmlzIG5vdCBpblxuJHtyZXBvcnR9YCk7DQogIH0pOw0K
+import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { test } from "node:test";
+import { fileURLToPath } from "node:url";
+import fc from "fast-check";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const skip = !process.env.TLA2TOOLS && "set TLA2TOOLS to the path of tla2tools.jar to run TLC";
+
+const PROTOTYPE_KEYS = ["constructor", "__proto__", "toString", "valueOf", "hasOwnProperty"];
+const NAMES = [
+  ...PROTOTYPE_KEYS,
+  "x",
+  "y",
+  "phase",
+  "mode",
+  "Go",
+  "Stop",
+  "Undo",
+  "Tick",
+  "Reset",
+  "Flip",
+  "Ok",
+  "Safe",
+  "Bound",
+  "Live",
+  "NoJump",
+  "red",
+  "green",
+  "blue",
+  "idle",
+  "busy",
+  "done",
+];
+const LABELS = ["a b", ...PROTOTYPE_KEYS, "Lease held, write pending", "Ünï ✓"];
+const STEPS = ["you press play", ...PROTOTYPE_KEYS, "the connect fails [while offline]"];
+const GROUPS = ["paying", "a b", ...PROTOTYPE_KEYS];
+const COLORS = ["blue", "orange", "purple", "yellow"];
+
+const INT = fc.integer({ min: -3, max: 3 }).map(String);
+const STRING = fc.constantFrom(
+  String.raw`""`,
+  String.raw`"a b"`,
+  String.raw`"say \"hi\""`,
+  String.raw`"back\\slash"`,
+  String.raw`"tab\tstop"`,
+  String.raw`"two\nlines"`,
+  String.raw`"__proto__"`,
+);
+const values = (value: fc.Arbitrary<string>, maxLength = 4) =>
+  fc.uniqueArray(value, { minLength: 1, maxLength });
+const tuple = (items: string[]) => `<<${items.join(", ")}>>`;
+
+type Domain = string[] | { modelValues: number };
+const DOMAIN: fc.Arbitrary<Domain> = fc.oneof(
+  values(INT),
+  values(STRING),
+  values(fc.constantFrom("TRUE", "FALSE"), 2),
+  fc.integer({ min: 1, max: 4 }).map((modelValues) => ({ modelValues })),
+  values(fc.tuple(INT, STRING).map(([i, s]) => `[constructor |-> ${i}, __proto__ |-> ${s}]`)),
+  values(
+    fc
+      .uniqueArray(fc.tuple(INT, STRING), { maxLength: 2 })
+      .map((ps) => `{${ps.map(tuple).join(", ")}}`),
+  ),
+  values(fc.array(INT, { maxLength: 2 }).map(tuple)),
+);
+
+const ATOM = fc.record({ v: fc.nat(2), i: fc.nat(3), not: fc.boolean() });
+type Atom = { v: number; i: number; not: boolean };
+
+const MODEL = fc.record({
+  module: fc.constantFrom("Model", "prototype"),
+  names: fc.shuffledSubarray(NAMES, { minLength: NAMES.length }),
+  vars: fc.array(
+    fc.record({ domain: DOMAIN, init: fc.array(fc.nat(3), { minLength: 1, maxLength: 2 }) }),
+    { minLength: 1, maxLength: 3 },
+  ),
+  actions: fc.array(
+    fc.record({
+      guard: fc.array(ATOM, { maxLength: 2 }),
+      set: fc.array(
+        fc.record({ v: fc.nat(2), to: fc.array(fc.nat(3), { minLength: 1, maxLength: 2 }) }),
+        { minLength: 1, maxLength: 2 },
+      ),
+    }),
+    { minLength: 1, maxLength: 6 },
+  ),
+  invariants: fc.array(fc.array(ATOM, { minLength: 1, maxLength: 2 }), { maxLength: 2 }),
+  deadlock: fc.boolean(),
+  initNext: fc.boolean(),
+  constraint: fc.option(ATOM, { freq: 2 }),
+  actionConstraint: fc.option(fc.record({ v: fc.nat(2), from: fc.nat(3), to: fc.nat(3) }), {
+    freq: 2,
+  }),
+  property: fc.option(
+    fc.record({
+      form: fc.nat(3),
+      atoms: fc.tuple(ATOM, ATOM),
+      fairness: fc.option(fc.record({ strong: fc.boolean(), on: fc.option(fc.nat(5)) })),
+    }),
+  ),
+  view: fc.option(
+    fc.record({
+      form: fc.constantFrom("string", "parents", "regions"),
+      labels: fc.uniqueArray(fc.constantFrom(...LABELS), { minLength: 1, maxLength: 4 }),
+      regions: fc.uniqueArray(fc.constantFrom("Session", ...LABELS), {
+        minLength: 1,
+        maxLength: 3,
+      }),
+      steps: fc.option(fc.array(fc.option(fc.constantFrom(...STEPS)), { maxLength: 6 })),
+      title: fc.option(fc.constantFrom("A b c", "constructor")),
+      groups: fc.option(fc.uniqueArray(fc.constantFrom(...GROUPS), { minLength: 1, maxLength: 3 })),
+    }),
+  ),
+});
+type Model = typeof MODEL extends fc.Arbitrary<infer M> ? M : never;
+type Case = {
+  module: string;
+  tla: string;
+  view?: string;
+  base: string[];
+  invariants: string[];
+  deadlock: boolean;
+  property?: string;
+};
+
+const configOf = (c: Case) => {
+  const cfg = [...c.base];
+  if (c.invariants.length) cfg.push(`INVARIANTS ${c.invariants.join(" ")}`);
+  if (!c.deadlock) cfg.push("CHECK_DEADLOCK FALSE");
+  if (c.property) cfg.push(`PROPERTY ${c.property}`);
+  return `${cfg.join("\n")}\n`;
+};
+
+function caseOf(m: Model): Case {
+  let next = 0;
+  const name = () => m.names[next++];
+  const vars = m.vars.map(name);
+  const domains = m.vars.map(({ domain }) =>
+    Array.isArray(domain) ? domain : Array.from({ length: domain.modelValues }, name),
+  );
+  const modelValues = m.vars.flatMap(({ domain }, k) => (Array.isArray(domain) ? [] : domains[k]));
+  const value = (v: number, i: number) =>
+    domains[v % vars.length][i % domains[v % vars.length].length];
+  const atom = ({ v, i, not }: Atom) =>
+    `${vars[v % vars.length]} ${not ? "#" : "="} ${value(v, i)}`;
+  const set = (v: number, is: number[]) =>
+    `{${[...new Set(is.map((i) => value(v, i)))].join(", ")}}`;
+  const defs = [`vars == <<${vars.join(", ")}>>`];
+  defs.push(`Init == ${vars.map((x, k) => `${x} \\in ${set(k, m.vars[k].init)}`).join(" /\\ ")}`);
+  const actions = m.actions.map((a) => {
+    const changed = new Map<number, number[]>();
+    for (const s of a.set)
+      if (!changed.has(s.v % vars.length)) changed.set(s.v % vars.length, s.to);
+    const parts = a.guard.map(atom);
+    for (const [k, to] of changed) parts.push(`${vars[k]}' \\in ${set(k, to)}`);
+    const kept = vars.filter((_, k) => !changed.has(k));
+    if (kept.length) parts.push(`UNCHANGED <<${kept.join(", ")}>>`);
+    const action = name();
+    defs.push(`${action} == ${parts.join(" /\\ ")}`);
+    return action;
+  });
+  defs.push(`Next == ${actions.join(" \\/ ")}`);
+  const base = modelValues.length
+    ? [`CONSTANTS ${modelValues.map((c) => `${c} = ${c}`).join(" ")}`]
+    : [];
+  const p = m.property;
+  const f = p?.fairness;
+  const fair = f
+    ? ` /\\ ${f.strong ? "SF" : "WF"}_vars(${f.on === null ? "Next" : actions[f.on % actions.length]})`
+    : "";
+  defs.push(`Spec == Init /\\ [][Next]_vars${fair}`);
+  base.push(m.initNext && !p ? "INIT Init\nNEXT Next" : "SPECIFICATION Spec");
+  const invariants = m.invariants.map((atoms) => {
+    const rule = name();
+    defs.push(`${rule} == ~(${atoms.map(atom).join(" /\\ ")})`);
+    return rule;
+  });
+  if (m.constraint) {
+    const bound = name();
+    defs.push(`${bound} == ~(${atom(m.constraint)})`);
+    base.push(`CONSTRAINT ${bound}`);
+  }
+  if (m.actionConstraint) {
+    const { v, from, to } = m.actionConstraint;
+    const x = vars[v % vars.length];
+    const bound = name();
+    defs.push(`${bound} == ~(${x} = ${value(v, from)} /\\ ${x}' = ${value(v, to)})`);
+    base.push(`ACTION_CONSTRAINT ${bound}`);
+  }
+  let property: string | undefined;
+  if (p) {
+    const [a, b] = p.atoms.map(atom);
+    property = name();
+    defs.push(
+      `${property} == ${[`<>(${a})`, `[]<>(${a})`, `(${a}) ~> (${b})`, `[](${a})`][p.form]}`,
+    );
+  }
+  const tla = [
+    `---- MODULE ${m.module} ----`,
+    "EXTENDS Integers",
+    ...(modelValues.length ? [`CONSTANTS ${modelValues.join(", ")}`] : []),
+    `VARIABLES ${vars.join(", ")}`,
+    ...defs,
+    "====",
+    "",
+  ].join("\n");
+  return {
+    module: m.module,
+    tla,
+    view: m.view ? viewOf(m.view, vars, actions) : undefined,
+    base,
+    invariants,
+    deadlock: m.deadlock,
+    property,
+  };
+}
+
+function viewOf(v: NonNullable<Model["view"]>, vars: string[], actions: string[]) {
+  const json = JSON.stringify;
+  const state = {
+    string: `pick(VARS.map((n) => v[n]), 0)`,
+    parents: `[pick(v[VARS[0]], 1), pick(VARS.map((n) => v[n]), 2)]`,
+    regions: `Object.fromEntries(${json(v.regions)}.map((r, k) => [r, pick(v[VARS[k % VARS.length]], k)]))`,
+  }[v.form];
+  const lines = [
+    `const VARS = ${json(vars)};`,
+    `const LABELS = ${json(v.labels)};`,
+    "const pick = (value, salt, from = LABELS) => {",
+    "  let h = salt;",
+    '  for (const c of JSON.stringify(value) ?? "") h = (h * 31 + c.codePointAt(0)) >>> 0;',
+    "  return from[h % from.length];",
+    "};",
+    `export const state = (v) => ${state};`,
+  ];
+  const { steps } = v;
+  if (steps) {
+    const labels = actions.map((a, k) => [a, k < steps.length ? steps[k] : a]);
+    lines.push(
+      `const STEPS = new Map(${json(labels)});`,
+      "export const step = (action) => STEPS.get(action);",
+    );
+  }
+  if (v.title) lines.push(`export const title = ${json(v.title)};`);
+  if (v.groups) {
+    const colors = v.groups.map((g, k) => [g, COLORS[k]]);
+    lines.push(
+      `export const colors = Object.fromEntries(${json(colors)});`,
+      `export const group = (v) => pick(v[VARS[0]], 3, ${json(v.groups)});`,
+    );
+  }
+  return `${lines.join("\n")}\n`;
+}
+
+type Run = { status: number | null; stdout: string; stderr: string };
+
+const run = (command: string, args: string[], cwd: string) =>
+  new Promise<Run>((resolve, reject) => {
+    const child = spawn(command, args, {
+      cwd,
+      stdio: ["ignore", "pipe", "pipe"],
+      env: { ...process.env, LC_ALL: "C.UTF-8" },
+    });
+    const stdout: Buffer[] = [];
+    const stderr: Buffer[] = [];
+    child.stdout.on("data", (b: Buffer) => stdout.push(b));
+    child.stderr.on("data", (b: Buffer) => stderr.push(b));
+    child.on("error", reject);
+    child.on("close", (status) =>
+      resolve({
+        status,
+        stdout: Buffer.concat(stdout).toString(),
+        stderr: Buffer.concat(stderr).toString(),
+      }),
+    );
+  });
+
+const plainTlc = (dir: string, c: Case, name: string, lines: string[]) => {
+  fs.writeFileSync(path.join(dir, `${name}.cfg`), `${[...c.base, ...lines].join("\n")}\n`);
+  fs.mkdirSync(path.join(dir, `tmp-${name}`));
+  return run(
+    process.env.JAVA || "java",
+    [
+      `-Djava.io.tmpdir=${path.join(dir, `tmp-${name}`)}`,
+      "-cp",
+      String(process.env.TLA2TOOLS),
+      "tlc2.TLC",
+      "-tool",
+      "-workers",
+      "1",
+      "-config",
+      `${name}.cfg`,
+      "-metadir",
+      path.join(dir, `meta-${name}`),
+      c.module,
+    ],
+    dir,
+  );
+};
+
+type Claim = { breaks: boolean; steps?: number };
+
+const claimOf = (r: Run, breaks: number[], traced: boolean): Claim => {
+  if (r.status === 0) return { breaks: false };
+  if (r.status === null || !breaks.includes(r.status))
+    throw new Error(`plain TLC exited ${r.status}:\n${r.stdout}${r.stderr}`);
+  if (!traced) return { breaks: true };
+  const states = r.stdout.split("@!@!@STARTMSG 2217:").length - 1;
+  return { breaks: true, steps: Math.max(states, 1) - 1 };
+};
+
+async function plainAnswers(dir: string, c: Case) {
+  const rules = new Map<string, Promise<Claim>>();
+  for (const name of c.invariants)
+    rules.set(
+      name,
+      plainTlc(dir, c, `inv-${name}`, [`INVARIANT ${name}`, "CHECK_DEADLOCK FALSE"]).then((r) =>
+        claimOf(r, [12], true),
+      ),
+    );
+  if (c.deadlock)
+    rules.set(
+      "NoDeadlock",
+      plainTlc(dir, c, "deadlock", []).then((r) => claimOf(r, [11], true)),
+    );
+  if (c.property)
+    rules.set(
+      c.property,
+      plainTlc(dir, c, "property", [`PROPERTY ${c.property}`, "CHECK_DEADLOCK FALSE"]).then((r) =>
+        claimOf(r, [12, 13], false),
+      ),
+    );
+  const states = plainTlc(dir, c, "states", ["CHECK_DEADLOCK FALSE"]).then((r) => {
+    const found = /([\d,]+) distinct states found/.exec(r.stdout);
+    if (r.status !== 0 || !found)
+      throw new Error(`plain TLC exited ${r.status}:\n${r.stdout}${r.stderr}`);
+    return Number(found[1].replaceAll(",", ""));
+  });
+  const answers = new Map<string, Claim>();
+  for (const [name, claim] of rules) answers.set(name, await claim);
+  const broke = [...answers.values()].some((a) => a.breaks);
+  return { status: broke ? 1 : 0, states: await states, rules: answers };
+}
+
+function compilerAnswers(r: Run, c: Case) {
+  const lines = r.stdout.split("\n");
+  const rules = new Map<string, Claim>();
+  for (const [i, line] of lines.entries()) {
+    const broken = /^## (\S+) breaks$/.exec(line);
+    if (broken) {
+      const shortest = /^The shortest path has (\d+) steps?:$/.exec(lines[i + 1]);
+      rules.set(
+        broken[1],
+        broken[1] === c.property
+          ? { breaks: true }
+          : { breaks: true, steps: Number(shortest?.[1]) },
+      );
+    }
+    if (line === "## Rules that hold")
+      for (const name of lines[i + 1].split(", ")) rules.set(name, { breaks: false });
+  }
+  const states = /^TLC reached (\d+) states/m.exec(r.stdout);
+  return { status: r.status, states: states ? Number(states[1]) : r.stderr, rules };
+}
+
+async function answer(c: Case) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-differential-"));
+  try {
+    fs.writeFileSync(path.join(dir, `${c.module}.tla`), c.tla);
+    fs.writeFileSync(path.join(dir, `${c.module}.cfg`), configOf(c));
+    if (c.view !== undefined) fs.writeFileSync(path.join(dir, "view.mjs"), c.view);
+    const compile = (view: string[]) =>
+      run(
+        process.execPath,
+        [path.join(here, "../statechart.ts"), `${c.module}.tla`, ...view, "--out", "out"],
+        dir,
+      );
+    const [viewed, plain] = await Promise.all([
+      compile(c.view === undefined ? [] : ["--view", "view.mjs"]),
+      plainAnswers(dir, c),
+    ]);
+    const refused =
+      c.view !== undefined &&
+      viewed.status === 2 &&
+      /^(The view's |The chart draws the step )/.test(viewed.stderr);
+    const compiled = refused ? await compile([]) : viewed;
+    assert.deepEqual(compilerAnswers(compiled, c), plain);
+    return compiled.stdout;
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+test(
+  "the compiler answers each rule as plain TLC does for generated models",
+  { skip },
+  async () => {
+    await fc.assert(
+      fc.asyncProperty(MODEL.map(caseOf), async (c) => {
+        await answer(c);
+      }),
+      {
+        numRuns: Number(process.env.STATECHART_DIFFERENTIAL_RUNS ?? 20),
+        seed: process.env.STATECHART_DIFFERENTIAL_SEED
+          ? Number(process.env.STATECHART_DIFFERENTIAL_SEED)
+          : undefined,
+        includeErrorInReport: true,
+      },
+    );
+  },
+);
+
+const moduleText = (name: string, ...lines: string[]) =>
+  [`---- MODULE ${name} ----`, ...lines, "====", ""].join("\n");
+
+const counting = (print: string) =>
+  moduleText(
+    "Count",
+    "EXTENDS Naturals, TLC",
+    "VARIABLE x",
+    "Init == x = 0",
+    `Next == x < 2 /\\ x' = x + 1 /\\ PrintT(${print})`,
+    "Spec == Init /\\ [][Next]_x",
+    "Ok == x <= 2",
+  );
+
+for (const [what, c, says] of [
+  [
+    "a string and a model value with one name are two states, and the path to the string has no steps",
+    {
+      module: "Collide",
+      tla: moduleText(
+        "Collide",
+        "CONSTANT A",
+        "VARIABLE x",
+        'Init == x = "A"',
+        String.raw`ToModel == x = "A" /\ x' = A`,
+        String.raw`Back == x = A /\ x' = "A"`,
+        "Next == ToModel \\/ Back",
+        "Spec == Init /\\ [][Next]_x",
+        'NotString == x # "A"',
+      ),
+      base: ["CONSTANT A = A", "SPECIFICATION Spec"],
+      invariants: ["NotString"],
+      deadlock: true,
+    },
+    ['The shortest path has 0 steps:\n0. "A"\n'],
+  ],
+  [
+    "a state that holds an interval reads, and equals the set that TLC builds for it",
+    {
+      module: "Interval",
+      tla: moduleText(
+        "Interval",
+        "EXTENDS FiniteSets, Naturals",
+        "VARIABLE x",
+        "Init == x = 1..3",
+        String.raw`Next == x' = IF x = 1..3 THEN 1..4 ELSE x \ {4}`,
+        "Spec == Init /\\ [][Next]_x",
+        "Small == Cardinality(x) < 4",
+      ),
+      base: ["SPECIFICATION Spec"],
+      invariants: ["Small"],
+      deadlock: true,
+    },
+    ["0. 1..3\n1. Next: 1..4\n"],
+  ],
+  [
+    "a string with quotes, backslashes, newlines, and tabs prints escaped on one path line",
+    {
+      module: "Odd",
+      tla: moduleText(
+        "Odd",
+        "EXTENDS Naturals, Sequences",
+        "VARIABLES s, i",
+        String.raw`Words == <<"plain", "a\"b", "back\\slash", "line\nbreak", "tab\tstop", "x\n/\\ i = 99", "end\\">>`,
+        "Init == i = 1 /\\ s = Words[1]",
+        "Next == i < Len(Words) /\\ i' = i + 1 /\\ s' = Words[i + 1]",
+        "Spec == Init /\\ [][Next]_<<s, i>>",
+        "NotLast == i < Len(Words)",
+      ),
+      base: ["SPECIFICATION Spec"],
+      invariants: ["NotLast"],
+      deadlock: false,
+    },
+    [
+      [
+        String.raw`0. i=1 s="plain"`,
+        String.raw`1. Next: i=2 s="a\"b"`,
+        String.raw`2. Next: i=3 s="back\\slash"`,
+        String.raw`3. Next: i=4 s="line\nbreak"`,
+        String.raw`4. Next: i=5 s="tab\tstop"`,
+        String.raw`5. Next: i=6 s="x\n/\\ i = 99"`,
+        String.raw`6. Next: i=7 s="end\\"`,
+        "",
+      ].join("\n"),
+    ],
+  ],
+  [
+    "a variable and a record field named __proto__ reach the view as their own fields",
+    {
+      module: "Proto",
+      tla: moduleText(
+        "Proto",
+        "VARIABLES __proto__, r",
+        'Init == __proto__ = 0 /\\ r = [__proto__ |-> "a"]',
+        String.raw`Next == __proto__ = 0 /\ __proto__' = 1 /\ r' = [__proto__ |-> "b"]`,
+        "Spec == Init /\\ [][Next]_<<__proto__, r>>",
+        "First == __proto__ = 0",
+      ),
+      view: "export const state = (v) => JSON.stringify(v);\n",
+      base: ["SPECIFICATION Spec"],
+      invariants: ["First"],
+      deadlock: false,
+    },
+    [
+      [
+        String.raw`0. {"__proto__":0,"r":{"__proto__":"a"}}`,
+        String.raw`1. Next: {"__proto__":1,"r":{"__proto__":"b"}}`,
+        "",
+      ].join("\n"),
+    ],
+  ],
+  [
+    "a spec that prints a line in the shape of a mark breaks no rule",
+    {
+      module: "Count",
+      tla: counting('<<"chart", <<x + 1>>, {"Ok"}>>'),
+      base: ["SPECIFICATION Spec"],
+      invariants: ["Ok"],
+      deadlock: true,
+    },
+    ["## NoDeadlock breaks\nThe shortest path has 2 steps:"],
+  ],
+  [
+    "a spec that prints a line in the shape of a bad mark is not an error",
+    {
+      module: "Count",
+      tla: counting('<<"chart", 1>>'),
+      base: ["SPECIFICATION Spec"],
+      invariants: ["Ok"],
+      deadlock: false,
+    },
+    ["## Rules that hold\nOk\n"],
+  ],
+  [
+    "a spec that prints a mark for a rule the config does not have is not an error",
+    {
+      module: "Count",
+      tla: counting('<<"chart", <<x + 1>>, {"Nope"}>>'),
+      base: ["SPECIFICATION Spec"],
+      invariants: ["Ok"],
+      deadlock: false,
+    },
+    ["## Rules that hold\nOk\n"],
+  ],
+] satisfies [string, Case, string[]][])
+  test(`${what}, as plain TLC answers`, { skip }, async () => {
+    const report = await answer(c);
+    for (const said of says) assert.ok(report.includes(said), `${said}\nis not in\n${report}`);
+  });

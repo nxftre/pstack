@@ -1,1 +1,11 @@
-LS0tLSBNT0RVTEUgSGlkZGVuQ2xvY2sgLS0tLQ0KRVhURU5EUyBOYXR1cmFscw0KVkFSSUFCTEVTIHgsIGNsb2NrDQp2YXJzID09IDw8eCwgY2xvY2s+Pg0KSW5pdCA9PSB4ID0gMCAvXCBjbG9jayA9IDANClRpY2sgPT0gY2xvY2sgPCAzIC9cIGNsb2NrJyA9IGNsb2NrICsgMSAvXCB4JyA9IElGIGNsb2NrID0gMiBUSEVOIDAgRUxTRSAxDQpOZXh0ID09IFRpY2sNClNwZWMgPT0gSW5pdCAvXCBbXVtOZXh0XV92YXJzIC9cIFdGX3ZhcnMoTmV4dCkNCk9ubHlYID09IHgNCkVuZHNBdFplcm8gPT0gPD5bXSh4ID0gMCkNCj09PT0NCg==
+---- MODULE HiddenClock ----
+EXTENDS Naturals
+VARIABLES x, clock
+vars == <<x, clock>>
+Init == x = 0 /\ clock = 0
+Tick == clock < 3 /\ clock' = clock + 1 /\ x' = IF clock = 2 THEN 0 ELSE 1
+Next == Tick
+Spec == Init /\ [][Next]_vars /\ WF_vars(Next)
+OnlyX == x
+EndsAtZero == <>[](x = 0)
+====

@@ -1,1 +1,9 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtZXhoYXVzdC10aGUtZGVzaWduLXNwYWNlDQpkZXNjcmlwdGlvbjogIkFwcGx5IHdoZW4gZmFjaW5nIGEgbm92ZWwgVUkgaW50ZXJhY3Rpb24gb3IgYXJjaGl0ZWN0dXJhbCBkZWNpc2lvbiB3aXRoIG5vIHByZWNlZGVudCBpbiB0aGUgY29kZWJhc2UuIEJ1aWxkIDItMyBjb21wZXRpbmcgcHJvdG90eXBlcyBhbmQgY29tcGFyZSBzaWRlIGJ5IHNpZGUgYmVmb3JlIGNvbW1pdHRpbmcuIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBFeGhhdXN0IHRoZSBEZXNpZ24gU3BhY2UNCg0KSXQgYWxzbyBhcHBsaWVzIHRvIHByb2R1Y3QgZGVzaWduIGRlY2lzaW9ucyB3aGVyZSB1c2VyIGV4cGVyaWVuY2UgZGVwZW5kcyBvbiBmZWVsLCBub3QgbG9naWMuDQo=
+---
+name: principle-exhaust-the-design-space
+description: "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase. Build 2-3 competing prototypes and compare side by side before committing."
+disable-model-invocation: true
+---
+
+# Exhaust the Design Space
+
+It also applies to product design decisions where user experience depends on feel, not logic.

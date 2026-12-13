@@ -1,1 +1,16 @@
-LS0tDQpuYW1lOiBzaGFycGVuDQpkZXNjcmlwdGlvbjogIk1ha2UgYSB0YXNrIGRlZXBlciwgbm90IGJpZ2dlciwgdGhlbiByZXdyaXRlIHRoZSBwcm9tcHQuIFVzZSBmb3IgL3NoYXJwZW4uIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KSSB3YW50IGEgZGVlcGVyIHZlcnNpb24gb2YgdGhpcyB0YXNrLCBub3QgYSBiaWdnZXIgb25lLiBCZWZvcmUgcmV3cml0aW5nIGl0LCBkbyBmb3VyIHRoaW5nczoNCg0KMS4gU2F5IHdoYXQgYSB0b3AgcHJvZmVzc2lvbmFsIGluIHRoaXMgZmllbGQgd291bGQgZG8gaGVyZSB0aGF0IEknbSBub3QgYXNraW5nIGZvci4NCjIuIE5hbWUgdGhlIHJhd2VzdCBtYXRlcmlhbCB0aGV5IHdvdWxkIHN0YXJ0IGZyb20gaW5zdGVhZCBvZiB3aGF0IGhhcyBhbHJlYWR5IGJlZW4gZGlnZXN0ZWQgZm9yIG1lLg0KMy4gTmFtZSB0aGUgc3BlY2lmaWMgbWV0aG9kcyBhbmQgdG9vbHMgdGhleSB3b3VsZCB1c2UuDQo0LiBTYXkgd2hhdCwgb3RoZXIgdGhhbiB5b3Ugb3IgbWUsIHdvdWxkIHNob3cgdGhlIHJlc3VsdCBpcyByaWdodC4NCg0KVGhlbiByZXdyaXRlIG15IHByb21wdCB0byBhc2sgZm9yIGV4YWN0bHkgdGhhdC4NCg0KSGF2ZSB0aGUgcmV3cml0dGVuIHByb21wdCBhc2sgdGhlIGFnZW50IHRvIHByb3RvdHlwZSBhbnkgY2hvaWNlIGFuIGV4cGVyaW1lbnQgY2FuIHNldHRsZSBhbmQgcmVjb21tZW5kIGFuIG9wdGlvbiBiYXNlZCBvbiB3aGF0IGl0IG9ic2VydmVkLiBMZWF2ZSBwcm9kdWN0IG9yIHByZWZlcmVuY2UgY2hvaWNlcyB0aGF0IG5vIGV4cGVyaW1lbnQgY2FuIHNldHRsZSBmb3IgbWUgdG8gbWFrZS4NCg==
+---
+name: sharpen
+description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
+disable-model-invocation: true
+---
+
+I want a deeper version of this task, not a bigger one. Before rewriting it, do four things:
+
+1. Say what a top professional in this field would do here that I'm not asking for.
+2. Name the rawest material they would start from instead of what has already been digested for me.
+3. Name the specific methods and tools they would use.
+4. Say what, other than you or me, would show the result is right.
+
+Then rewrite my prompt to ask for exactly that.
+
+Have the rewritten prompt ask the agent to prototype any choice an experiment can settle and recommend an option based on what it observed. Leave product or preference choices that no experiment can settle for me to make.

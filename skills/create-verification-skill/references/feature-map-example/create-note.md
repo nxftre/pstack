@@ -1,1 +1,39 @@
-IyBDcmVhdGUgYSBub3RlDQoNCkNyZWF0ZSBub3RlIGxldHMgYSB1c2VyIHNhdmUgYSB0aXRsZWQgbm90ZSBmcm9tIHRoZSBicm93c2VyIG9yIENMSSwgY2FuY2VsIGFuIHVuZmluaXNoZWQgZHJhZnQsIGFuZCBjb25maXJtIHRoZSBzYXZlZCBub3RlIGZyb20gYSBzZWNvbmQgdXNlci1mYWNpbmcgdmlldy4NCg0KIyMgU3ViLWZlYXR1cmVzDQoNCi0gYGNyZWF0ZS1vcGVuYCBvcGVucyBhIGJsYW5rIGVkaXRvciBmcm9tIGVhY2ggYnJvd3NlciBlbnRyeSBwb2ludC4NCi0gYGNyZWF0ZS1zYXZlYCBwZXJzaXN0cyBhIHRpdGxlIGFuZCBib2R5Lg0KLSBgY3JlYXRlLWNhbmNlbGAgZGlzY2FyZHMgYW4gdW5maW5pc2hlZCBicm93c2VyIGRyYWZ0Lg0KLSBgY3JlYXRlLWNsaWAgY3JlYXRlcyB0aGUgc2FtZSBub3RlIHNoYXBlIGZyb20gdGhlIHRlcm1pbmFsLg0KDQojIyBIb3cgdG8gZ2V0IHRvIGl0ICh1c2VyIFBPVikNCg0KLSBDaG9vc2UgdGhlIGBOZXcgbm90ZWAgYnV0dG9uIGluIHRoZSBicm93c2VyIHRvb2xiYXIuDQotIFByZXNzIGBuYCBpbiB0aGUgYnJvd3NlciB3aGlsZSBmb2N1cyBpcyBvdXRzaWRlIGFuIGVkaXRhYmxlIGZpZWxkLg0KLSBSdW4gYG5vdGVzIGNyZWF0ZSAtLXRpdGxlIDx0aXRsZT4gLS1ib2R5IDxib2R5PmAgaW4gYSB0ZXJtaW5hbC4NCg0KIyMgRHJpdmluZyBpdCB3aXRoIGNvbnRyb2wtbm90ZXMNCg0KUHJlY29uZGl0aW9uczoNCg0KLSBOb3RlcyBpcyBoZWFsdGh5IGF0IGBodHRwOi8vMTI3LjAuMC4xOjQxNzNgLg0KLSBObyBub3RlIGlzIHRpdGxlZCBgUmVsZWFzZSBjaGVja2xpc3RgLg0KLSBgY29udHJvbC1ub3RlcyBkb2N0b3JgIHJlcG9ydHMgdGhlIGV4cGVjdGVkIFVSTCBhbmQgZGlzcG9zYWJsZSBkYXRhIGRpcmVjdG9yeS4NCg0KLSAqKk9wZW4gZWRpdG9yLioqIENob29zZSBgTmV3IG5vdGVgLiBSdW4gYGNvbnRyb2wtbm90ZXMgYnJvd3NlciBjbGljayAtLXJvbGUgYnV0dG9uIC0tbmFtZSAiTmV3IG5vdGUiYC4gQSBmb3JtIG5hbWVkIGBOb3RlIGVkaXRvcmAgYXBwZWFycyB3aXRoIGZvY3VzIGluIHRoZSBgVGl0bGVgIHRleHRib3guDQotICoqRW50ZXIgY29udGVudC4qKiBUeXBlIHRoZSB0aXRsZSBhbmQgYm9keS4gUnVuIGBjb250cm9sLW5vdGVzIGJyb3dzZXIgZmlsbCAtLXJvbGUgdGV4dGJveCAtLW5hbWUgIlRpdGxlIiAtLXZhbHVlICJSZWxlYXNlIGNoZWNrbGlzdCJgIGFuZCBgY29udHJvbC1ub3RlcyBicm93c2VyIGZpbGwgLS1yb2xlIHRleHRib3ggLS1uYW1lICJCb2R5IiAtLXZhbHVlICJUYWcgYW5kIHB1Ymxpc2giYC4gVGhlIGBTYXZlIG5vdGVgIGJ1dHRvbiBiZWNvbWVzIGVuYWJsZWQuDQotICoqU2F2ZSBub3RlLioqIENob29zZSBgU2F2ZSBub3RlYC4gUnVuIGBjb250cm9sLW5vdGVzIGJyb3dzZXIgY2xpY2sgLS1yb2xlIGJ1dHRvbiAtLW5hbWUgIlNhdmUgbm90ZSJgLiBBIHN0YXR1cyBuYW1lZCBgTm90ZSBzYXZlZGAgYXBwZWFycyBhbmQgdGhlIGhlYWRpbmcgcmVhZHMgYFJlbGVhc2UgY2hlY2tsaXN0YC4NCi0gKipDb25maXJtIHBlcnNpc3RlbmNlLioqIFJldHVybiB0byB0aGUgbm90ZSBsaXN0IGFuZCByZW9wZW4gdGhlIG5vdGUuIFJ1biBgY29udHJvbC1ub3RlcyBicm93c2VyIGNsaWNrIC0tcm9sZSBsaW5rIC0tbmFtZSAiQWxsIG5vdGVzImAgYW5kIGBjb250cm9sLW5vdGVzIGJyb3dzZXIgY2xpY2sgLS1yb2xlIGxpbmsgLS1uYW1lICJSZWxlYXNlIGNoZWNrbGlzdCJgLiBUaGUgZWRpdG9yIHNob3dzIGJvdGggc2F2ZWQgdmFsdWVzLg0KLSAqKkNhbmNlbCBkcmFmdC4qKiBPcGVuIGEgbmV3IG5vdGUsIGVudGVyIGBEaXNjYXJkIG1lYCwgYW5kIGNob29zZSBgQ2FuY2VsYC4gUnVuIGBjb250cm9sLW5vdGVzIGJyb3dzZXIgY2xpY2sgLS1yb2xlIGJ1dHRvbiAtLW5hbWUgIk5ldyBub3RlImAsIGBjb250cm9sLW5vdGVzIGJyb3dzZXIgZmlsbCAtLXJvbGUgdGV4dGJveCAtLW5hbWUgIlRpdGxlIiAtLXZhbHVlICJEaXNjYXJkIG1lImAsIGFuZCBgY29udHJvbC1ub3RlcyBicm93c2VyIGNsaWNrIC0tcm9sZSBidXR0b24gLS1uYW1lICJDYW5jZWwiYC4gVGhlIG5vdGUgbGlzdCByZXR1cm5zIGFuZCBoYXMgbm8gYERpc2NhcmQgbWVgIGxpbmsuDQotICoqQ0xJIGVudHJ5LioqIENyZWF0ZSBhIHNlY29uZCBub3RlLiBSdW4gYGNvbnRyb2wtbm90ZXMgY2xpIC0tIG5vdGVzIGNyZWF0ZSAtLXRpdGxlICJDTEkgbm90ZSIgLS1ib2R5ICJDcmVhdGVkIGZyb20gdGVybWluYWwiIC0tZm9ybWF0IGpzb25gLiBFeGl0IGNvZGUgYDBgIGFuZCBzdGRvdXQgY29udGFpbiB0aGUgbmV3IG5vdGUgSUQgYW5kIHRpdGxlLg0KLSAqKlByb29mLioqIFJlb3BlbiBib3RoIHNhdmVkIG5vdGVzIGZyb20gYEFsbCBub3Rlc2AuIFJ1biBgY29udHJvbC1ub3RlcyBicm93c2VyIHNuYXBzaG90IC0tYXJpYSAtLXBhdGggYXJ0aWZhY3RzL2NyZWF0ZS1ub3RlL2xpc3QuYXJpYS50eHRgIGFuZCBgY29udHJvbC1ub3RlcyBicm93c2VyIHNjcmVlbnNob3QgLS1wYXRoIGFydGlmYWN0cy9jcmVhdGUtbm90ZS9saXN0LnBuZ2AuIFRoZSBhcnRpZmFjdHMgc2hvdyBgUmVsZWFzZSBjaGVja2xpc3RgIGFuZCBgQ0xJIG5vdGVgLg0KDQojIyBHb3RjaGFzDQoNCi0gUHJlc3NpbmcgYG5gIHdoaWxlIGEgdGV4dGJveCBoYXMgZm9jdXMgdHlwZXMgdGhlIGNoYXJhY3RlciBpbnN0ZWFkIG9mIG9wZW5pbmcgYSBuZXcgZWRpdG9yLg0KLSBUaXRsZXMgYXJlIHRyaW1tZWQgb24gc2F2ZS4gQXNzZXJ0IHRoZSByZW5kZXJlZCB0aXRsZSwgbm90IHRoZSBkcmFmdCBpbnB1dCB2YWx1ZS4NCi0gQSBzYXZlIHN0YXR1cyBhbG9uZSBpcyBpbnN1ZmZpY2llbnQgcHJvb2YuIFJlb3BlbiB0aGUgbm90ZSBmcm9tIHRoZSBsaXN0Lg0KLSBSZW1vdmUgYFJlbGVhc2UgY2hlY2tsaXN0YCBhbmQgYENMSSBub3RlYCBkdXJpbmcgZml4dHVyZSBjbGVhbnVwLCBidXQgcmV0YWluIHRoZWlyIHByb29mIGFydGlmYWN0cy4NCg==
+# Create a note
+
+Create note lets a user save a titled note from the browser or CLI, cancel an unfinished draft, and confirm the saved note from a second user-facing view.
+
+## Sub-features
+
+- `create-open` opens a blank editor from each browser entry point.
+- `create-save` persists a title and body.
+- `create-cancel` discards an unfinished browser draft.
+- `create-cli` creates the same note shape from the terminal.
+
+## How to get to it (user POV)
+
+- Choose the `New note` button in the browser toolbar.
+- Press `n` in the browser while focus is outside an editable field.
+- Run `notes create --title <title> --body <body>` in a terminal.
+
+## Driving it with control-notes
+
+Preconditions:
+
+- Notes is healthy at `http://127.0.0.1:4173`.
+- No note is titled `Release checklist`.
+- `control-notes doctor` reports the expected URL and disposable data directory.
+
+- **Open editor.** Choose `New note`. Run `control-notes browser click --role button --name "New note"`. A form named `Note editor` appears with focus in the `Title` textbox.
+- **Enter content.** Type the title and body. Run `control-notes browser fill --role textbox --name "Title" --value "Release checklist"` and `control-notes browser fill --role textbox --name "Body" --value "Tag and publish"`. The `Save note` button becomes enabled.
+- **Save note.** Choose `Save note`. Run `control-notes browser click --role button --name "Save note"`. A status named `Note saved` appears and the heading reads `Release checklist`.
+- **Confirm persistence.** Return to the note list and reopen the note. Run `control-notes browser click --role link --name "All notes"` and `control-notes browser click --role link --name "Release checklist"`. The editor shows both saved values.
+- **Cancel draft.** Open a new note, enter `Discard me`, and choose `Cancel`. Run `control-notes browser click --role button --name "New note"`, `control-notes browser fill --role textbox --name "Title" --value "Discard me"`, and `control-notes browser click --role button --name "Cancel"`. The note list returns and has no `Discard me` link.
+- **CLI entry.** Create a second note. Run `control-notes cli -- notes create --title "CLI note" --body "Created from terminal" --format json`. Exit code `0` and stdout contain the new note ID and title.
+- **Proof.** Reopen both saved notes from `All notes`. Run `control-notes browser snapshot --aria --path artifacts/create-note/list.aria.txt` and `control-notes browser screenshot --path artifacts/create-note/list.png`. The artifacts show `Release checklist` and `CLI note`.
+
+## Gotchas
+
+- Pressing `n` while a textbox has focus types the character instead of opening a new editor.
+- Titles are trimmed on save. Assert the rendered title, not the draft input value.
+- A save status alone is insufficient proof. Reopen the note from the list.
+- Remove `Release checklist` and `CLI note` during fixture cleanup, but retain their proof artifacts.

@@ -1,1 +1,9 @@
-bmFtZXNwYWNlIEVxdWF0aW9uQXJtcw0KDQp0aGVvcmVtIG1haW4gOiDiiIAgbiA6IE5hdCwgbiArIDAgPSBuDQogIHwgMCA9PiBieSByZmwNCiAgfCBrICsgMSA9PiBieQ0KICAgIGhhdmUgaWggOj0gbWFpbiBrDQogICAgb21lZ2ENCg0KZW5kIEVxdWF0aW9uQXJtcw0K
+namespace EquationArms
+
+theorem main : ∀ n : Nat, n + 0 = n
+  | 0 => by rfl
+  | k + 1 => by
+    have ih := main k
+    omega
+
+end EquationArms

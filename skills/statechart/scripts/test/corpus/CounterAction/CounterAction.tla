@@ -1,1 +1,22 @@
-LS0tLSBNT0RVTEUgQ291bnRlckFjdGlvbiAtLS0tDQpFWFRFTkRTIE5hdHVyYWxzDQoNClZBUklBQkxFIHgNCg0KSW5pdCA9PSB4ID0gMA0KDQpJbmMgPT0geCcgPSB4ICsgMQ0KSnVtcCA9PSB4ID0gMCAvXCB4JyA9IDMNCg0KTmV4dCA9PSBJbmMgXC8gSnVtcA0KDQpTcGVjID09IEluaXQgL1wgW11bTmV4dF1feA0KDQpTbWFsbCA9PSB4IDwgNQ0KDQpOb0p1bXAgPT0gfih4ID0gMCAvXCB4JyA9IDMpDQoNCk5vdFRocmVlID09IHggIyAzDQoNCk5vdEZvdXIgPT0geCAjIDQNCj09PT0NCg==
+---- MODULE CounterAction ----
+EXTENDS Naturals
+
+VARIABLE x
+
+Init == x = 0
+
+Inc == x' = x + 1
+Jump == x = 0 /\ x' = 3
+
+Next == Inc \/ Jump
+
+Spec == Init /\ [][Next]_x
+
+Small == x < 5
+
+NoJump == ~(x = 0 /\ x' = 3)
+
+NotThree == x # 3
+
+NotFour == x # 4
+====

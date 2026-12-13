@@ -1,1 +1,263 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHsgc3Bhd25TeW5jIH0gZnJvbSAibm9kZTpjaGlsZF9wcm9jZXNzIjsNCmltcG9ydCBmcyBmcm9tICJub2RlOmZzIjsNCmltcG9ydCBvcyBmcm9tICJub2RlOm9zIjsNCmltcG9ydCBwYXRoIGZyb20gIm5vZGU6cGF0aCI7DQppbXBvcnQgeyB0ZXN0IH0gZnJvbSAibm9kZTp0ZXN0IjsNCmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICJub2RlOnVybCI7DQppbXBvcnQgeyBjb25maWdUZXh0IH0gZnJvbSAiLi4vYmFja2VuZHMvY2ZnLnRzIjsNCmltcG9ydCB7IHJlYWRDb25maWcgfSBmcm9tICIuLi9mcm9udGVuZHMvY29uZmlnLnRzIjsNCmltcG9ydCB7IHR5cGUgQ2hlY2tzLCByZWFkQ2hlY2tzIH0gZnJvbSAiLi4vZnJvbnRlbmRzL3NwZWMudHMiOw0KDQpjb25zdCBoZXJlID0gcGF0aC5kaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSk7DQpjb25zdCBza2lwID0gIXByb2Nlc3MuZW52LlRMQTJUT09MUyAmJiAic2V0IFRMQTJUT09MUyB0byB0aGUgcGF0aCBvZiB0bGEydG9vbHMuamFyIHRvIHJ1biBUTEMiOw0KY29uc3QgU0VFRCA9IDE7DQpjb25zdCBDT05GSUdTID0gNDAwMDsNCmNvbnN0IEtFWVdPUkRTID0NCiAgIkNPTlNUQU5UIENPTlNUQU5UUyBDT05TVFJBSU5UIENPTlNUUkFJTlRTIEFDVElPTl9DT05TVFJBSU5UIEFDVElPTl9DT05TVFJBSU5UUyBJTlZBUklBTlQgSU5WQVJJQU5UUyBQUk9QRVJUWSBQUk9QRVJUSUVTIElOSVQgTkVYVCBTUEVDSUZJQ0FUSU9OIFZJRVcgU1lNTUVUUlkgVFlQRSBUWVBFX0NPTlNUUkFJTlQgQ0hFQ0tfREVBRExPQ0siLnNwbGl0KA0KICAgICIgIiwNCiAgKTsNCmNvbnN0IE9ORV9OQU1FID0gWyJJTklUIiwgIk5FWFQiLCAiU1BFQ0lGSUNBVElPTiIsICJWSUVXIiwgIlNZTU1FVFJZIiwgIlRZUEUiLCAiVFlQRV9DT05TVFJBSU5UIl07DQpjb25zdCBOQU1FUyA9IFsNCiAgIkluaXQiLA0KICAiTmV4dCIsDQogICJTcGVjIiwNCiAgIkludiIsDQogICJUeXBlT0siLA0KICAiTGl2ZSIsDQogICJWIiwNCiAgIngxIiwNCiAgIl9hIiwNCiAgIklOSVQyIiwNCiAgIk5leHRfSU5JVCIsDQpdOw0KY29uc3QgVkFMVUVTID0gWw0KICAiMCIsDQogICI3IiwNCiAgIlRSVUUiLA0KICAibTEiLA0KICAnImEgYiInLA0KICAnIklOVkFSSUFOVCAoKiB4IicsDQogICciXFxcXCogeSAqKSInLA0KICAnIlxcIiInLA0KICAie30iLA0KICAiezEsIDJ9IiwNCiAgJ3sicCIsICJxIn0nLA0KICAie20xLCBtMn0iLA0KXTsNCmNvbnN0IFNQQUNFUyA9IFsiICIsICIgIiwgIlx0IiwgIiAgIl07DQpjb25zdCBCUkVBS1MgPSBbIlxuIiwgIlxuIiwgIlxyXG4iLCAiXHIiLCAiXG5cbiJdOw0KY29uc3QgR0FQUyA9IFsuLi5TUEFDRVMsIC4uLkJSRUFLUywgIiJdOw0KY29uc3QgT0REX1NQQUNFUyA9IFsiIiwgIlx1MDBhMCIsICJcdTIwMjgiLCAiXHUyMDI5IiwgIlx1MDA4NSJdOw0KY29uc3QgQ09NTUVOVFMgPSBbDQogICJcXCogQ0hFQ0tfREVBRExPQ0sgRkFMU0VcbiIsDQogICJcXCogQ0hFQ0tfREVBRExPQ0sgRkFMU0VcciIsDQogICJcXCogQ0hFQ0tfREVBRExPQ0sgRkFMU0VcclxuIiwNCiAgIigqIENIRUNLX0RFQURMT0NLIEZBTFNFICopIiwNCiAgIigqICgqIElOVkFSSUFOVCBIaWRkZW4gKikgQ0hFQ0tfREVBRExPQ0sgRkFMU0UgKikiLA0KICAiKCoqKSIsDQogICcoKiAiICopJywNCl07DQpjb25zdCBJTlNFUlRTID0gWw0KICAiKCogQ0hFQ0tfREVBRExPQ0sgRkFMU0UiLA0KICAiKikiLA0KICAnIm9wZW4nLA0KICAiLCIsDQogICI9IiwNCiAgIjwtIiwNCiAgInsiLA0KICAiMSIsDQogICJmb28iLA0KICAiaW52YXJpYW50IiwNCiAgIkFMSUFTIiwNCiAgIlBPU1RDT05ESVRJT04iLA0KICAiXFwiLA0KICAnImFcXHFiIicsDQpdOw0KY29uc3QgTkFNRSA9IC9eXHcqW0EtWmEtel1cdyokLzsNCmNvbnN0IE1PREVMID0gWw0KICAiQ09OU1RBTlQiLA0KICAiQ09OU1RSQUlOVCIsDQogICJBQ1RJT05fQ09OU1RSQUlOVCIsDQogICJJTklUIiwNCiAgIk5FWFQiLA0KICAiU1BFQ0lGSUNBVElPTiIsDQogICJWSUVXIiwNCiAgIlNZTU1FVFJZIiwNCiAgIlRZUEUiLA0KICAiVFlQRV9DT05TVFJBSU5UIiwNCl07DQoNCnR5cGUgUmVhZGluZyA9IHsgW2tleTogc3RyaW5nXTogdW5rbm93biB9Ow0KDQpjb25zdCBpc1JlY29yZCA9ICh2OiB1bmtub3duKTogdiBpcyBSZWFkaW5nID0+DQogIHR5cGVvZiB2ID09PSAib2JqZWN0IiAmJiB2ICE9PSBudWxsICYmICFBcnJheS5pc0FycmF5KHYpOw0KDQpjb25zdCB0YWJsZU9mID0gKHJlYWRpbmc6IFJlYWRpbmcpID0+IHsNCiAgaWYgKCFpc1JlY29yZChyZWFkaW5nLnRhYmxlKSkgdGhyb3cgbmV3IEVycm9yKGBUTEMgcHJpbnRlZCBubyB0YWJsZTogJHtKU09OLnN0cmluZ2lmeShyZWFkaW5nKX1gKTsNCiAgcmV0dXJuIHJlYWRpbmcudGFibGU7DQp9Ow0KDQpmdW5jdGlvbiBtdWxiZXJyeTMyKHNlZWQ6IG51bWJlcikgew0KICByZXR1cm4gKCkgPT4gew0KICAgIHNlZWQgPSAoc2VlZCArIDB4NmQyYjc5ZjUpIHwgMDsNCiAgICBsZXQgdCA9IE1hdGguaW11bChzZWVkIF4gKHNlZWQgPj4+IDE1KSwgMSB8IHNlZWQpOw0KICAgIHQgPSAodCArIE1hdGguaW11bCh0IF4gKHQgPj4+IDcpLCA2MSB8IHQpKSBeIHQ7DQogICAgcmV0dXJuICgodCBeICh0ID4+PiAxNCkpID4+PiAwKSAvIDQyOTQ5NjcyOTY7DQogIH07DQp9DQoNCmZ1bmN0aW9uIGdlbmVyYXRlKHJhbmRvbTogKCkgPT4gbnVtYmVyKSB7DQogIGNvbnN0IGludCA9IChuOiBudW1iZXIpID0+IE1hdGguZmxvb3IocmFuZG9tKCkgKiBuKTsNCiAgY29uc3QgcGljayA9IDxUPihsaXN0OiBUW10pID0+IGxpc3RbaW50KGxpc3QubGVuZ3RoKV07DQogIGNvbnN0IHNlY3Rpb24gPSAoa2V5OiBzdHJpbmcpID0+IHsNCiAgICBjb25zdCBvdXQgPSBbeyBnYXA6IHBpY2soQlJFQUtTKSwgdGV4dDoga2V5IH1dOw0KICAgIGNvbnN0IGFkZCA9ICh0ZXh0OiBzdHJpbmcpID0+IG91dC5wdXNoKHsgZ2FwOiBwaWNrKFNQQUNFUyksIHRleHQgfSk7DQogICAgaWYgKGtleSA9PT0gIkNIRUNLX0RFQURMT0NLIikgYWRkKHBpY2soWyJUUlVFIiwgIkZBTFNFIl0pKTsNCiAgICBlbHNlIGlmIChPTkVfTkFNRS5pbmNsdWRlcyhrZXkpKSBhZGQocGljayhOQU1FUykpOw0KICAgIGVsc2UgaWYgKCFrZXkuc3RhcnRzV2l0aCgiQ09OU1RBTlQiKSkgZm9yIChsZXQgbiA9IDEgKyBpbnQoMyk7IG4tLTspIGFkZChwaWNrKE5BTUVTKSk7DQogICAgZWxzZQ0KICAgICAgZm9yIChsZXQgbiA9IDEgKyBpbnQoMik7IG4tLTspIHsNCiAgICAgICAgY29uc3QgZm9ybSA9IHBpY2soWyI9IiwgIjwtIiwgIjwtW01dIl0pOw0KICAgICAgICBhZGQocGljayhbIk4iLCAiSyIsICJTIl0pKTsNCiAgICAgICAgYWRkKGZvcm0uc2xpY2UoMCwgMikpOw0KICAgICAgICBpZiAoZm9ybSA9PT0gIjwtW01dIikgYWRkKCJbTV0iKTsNCiAgICAgICAgYWRkKGZvcm0gPT09ICI9IiA/IHBpY2soVkFMVUVTKSA6IHBpY2soTkFNRVMpKTsNCiAgICAgIH0NCiAgICByZXR1cm4gb3V0Ow0KICB9Ow0KICBjb25zdCB0b2tlbnMgPSBbXTsNCiAgZm9yIChjb25zdCBrZXkgb2YgcGljayhbWyJTUEVDSUZJQ0FUSU9OIl0sIFsiSU5JVCIsICJORVhUIl1dKSkgdG9rZW5zLnB1c2goLi4uc2VjdGlvbihrZXkpKTsNCiAgZm9yIChsZXQgbiA9IGludCg0KTsgbi0tOykgdG9rZW5zLnNwbGljZShwaWNrKFswLCB0b2tlbnMubGVuZ3RoXSksIDAsIC4uLnNlY3Rpb24ocGljayhLRVlXT1JEUykpKTsNCiAgZm9yIChsZXQgbiA9IGludCgzKTsgbi0tOykNCiAgICB0b2tlbnMuc3BsaWNlKGludCh0b2tlbnMubGVuZ3RoICsgMSksIDAsIHsgZ2FwOiBwaWNrKEdBUFMpLCB0ZXh0OiBwaWNrKENPTU1FTlRTKSB9KTsNCiAgY29uc3QgbXV0YXRpb25zID0gaW50KDQpOw0KICBmb3IgKGxldCBuID0gbXV0YXRpb25zOyBuLS07KSB7DQogICAgY29uc3Qga2luZCA9IHBpY2soWyJ0eXBvIiwgImNhc2UiLCAic3BhY2UiLCAiaW5zZXJ0IiwgImRyb3AiLCAic2VjdGlvbiJdKTsNCiAgICBjb25zdCB0ID0gdG9rZW5zW2ludCh0b2tlbnMubGVuZ3RoKV07DQogICAgY29uc3QgYXQgPSBpbnQodG9rZW5zLmxlbmd0aCArIDEpOw0KICAgIGlmIChraW5kID09PSAidHlwbyIpIHsNCiAgICAgIGNvbnN0IGsgPSBpbnQodC50ZXh0Lmxlbmd0aCk7DQogICAgICB0LnRleHQgPQ0KICAgICAgICB0LnRleHQuc2xpY2UoMCwgaykgKw0KICAgICAgICBwaWNrKFsiIiwgIkUiLCAiXyIsICIwIiwgIiwiLCB0LnRleHRba10gKyB0LnRleHRba11dKSArDQogICAgICAgIHQudGV4dC5zbGljZShrICsgMSk7DQogICAgfSBlbHNlIGlmIChraW5kID09PSAiY2FzZSIpDQogICAgICB0LnRleHQgPSBwaWNrKFt0LnRleHQudG9Mb3dlckNhc2UoKSwgdC50ZXh0WzBdICsgdC50ZXh0LnNsaWNlKDEpLnRvTG93ZXJDYXNlKCldKTsNCiAgICBlbHNlIGlmIChraW5kID09PSAic3BhY2UiKSB0LmdhcCA9IHBpY2soT0REX1NQQUNFUyk7DQogICAgZWxzZSBpZiAoa2luZCA9PT0gImluc2VydCIpDQogICAgICB0b2tlbnMuc3BsaWNlKGF0LCAwLCB7IGdhcDogcGljayhHQVBTKSwgdGV4dDogcGljayhwaWNrKFtJTlNFUlRTLCBLRVlXT1JEU10pKSB9KTsNCiAgICBlbHNlIGlmIChraW5kID09PSAiZHJvcCIgJiYgdG9rZW5zLmxlbmd0aCA+IDEpIHRva2Vucy5zcGxpY2UoYXQgJSB0b2tlbnMubGVuZ3RoLCAxKTsNCiAgICBlbHNlIGlmIChraW5kID09PSAic2VjdGlvbiIpIHRva2Vucy5zcGxpY2UoYXQsIDAsIC4uLnNlY3Rpb24ocGljayhLRVlXT1JEUykpKTsNCiAgfQ0KICBsZXQgdGV4dCA9ICIiOw0KICBmb3IgKGNvbnN0IHQgb2YgdG9rZW5zKSB0ZXh0ICs9IHQuZ2FwICsgdC50ZXh0Ow0KICByZXR1cm4geyB0ZXh0OiBgJHt0ZXh0fVxuYCwgbXV0YXRlZDogbXV0YXRpb25zID4gMCB9Ow0KfQ0KDQpmdW5jdGlvbiByZWFkSW5UbGMoZmlsZXM6IHN0cmluZ1tdLCBqYXI6IHN0cmluZykgew0KICBjb25zdCByID0gc3Bhd25TeW5jKA0KICAgIHByb2Nlc3MuZW52LkpBVkEgfHwgImphdmEiLA0KICAgIFsiLWNwIiwgamFyLCBwYXRoLmpvaW4oaGVyZSwgIkNvbmZpZ09yYWNsZS5qYXZhIildLA0KICAgIHsgaW5wdXQ6IGAke2ZpbGVzLmpvaW4oIlxuIil9XG5gLCBlbmNvZGluZzogInV0ZjgiLCBtYXhCdWZmZXI6IDEgPDwgMzAgfSwNCiAgKTsNCiAgYXNzZXJ0LmVxdWFsKHIuc3RhdHVzLCAwLCByLmVycm9yPy5tZXNzYWdlID8/IHIuc3RkZXJyKTsNCiAgY29uc3QgbGluZXMgPSByLnN0ZG91dC5zcGxpdCgiXG4iKTsNCiAgY29uc3QgcmVhZGluZ3MgPSBuZXcgTWFwPHN0cmluZywgUmVhZGluZz4oKTsNCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBmaWxlcy5sZW5ndGg7IGkrKykgew0KICAgIGNvbnN0IHJlYWRpbmc6IHVua25vd24gPSBKU09OLnBhcnNlKGxpbmVzW2ldKTsNCiAgICBpZiAoIWlzUmVjb3JkKHJlYWRpbmcpKSB0aHJvdyBuZXcgRXJyb3IoYFRMQyBwcmludGVkICR7bGluZXNbaV19YCk7DQogICAgcmVhZGluZ3Muc2V0KGZpbGVzW2ldLCByZWFkaW5nKTsNCiAgfQ0KICByZXR1cm4gcmVhZGluZ3M7DQp9DQoNCmZ1bmN0aW9uIHBhc3Nlc1RsY1N0YXJ0Q2hlY2tzKHJlYWRpbmc6IFJlYWRpbmcpIHsNCiAgaWYgKHJlYWRpbmcuZXJyb3IpIHJldHVybiBmYWxzZTsNCiAgY29uc3QgdGFibGUgPSB0YWJsZU9mKHJlYWRpbmcpOw0KICBmb3IgKGNvbnN0IGtleSBvZiBbIklOVkFSSUFOVCIsICJQUk9QRVJUWSIsICJDT05TVFJBSU5UIiwgIkFDVElPTl9DT05TVFJBSU5UIl0pIHsNCiAgICBjb25zdCBuYW1lczogdW5rbm93biA9IHRhYmxlW2tleV07DQogICAgaWYgKCFBcnJheS5pc0FycmF5KG5hbWVzKSkgdGhyb3cgbmV3IEVycm9yKGBUTEMgcHJpbnRlZCBubyBsaXN0IGZvciAke2tleX0uYCk7DQogICAgZm9yIChjb25zdCBuYW1lIG9mIG5hbWVzKSBpZiAoIU5BTUUudGVzdChTdHJpbmcobmFtZSkpKSByZXR1cm4gZmFsc2U7DQogIH0NCiAgZm9yIChjb25zdCBrZXkgb2YgWyJJTklUIiwgIk5FWFQiLCAiU1BFQ0lGSUNBVElPTiIsICJWSUVXIiwgIlNZTU1FVFJZIl0pDQogICAgaWYgKHRhYmxlW2tleV0gJiYgIU5BTUUudGVzdChTdHJpbmcodGFibGVba2V5XSkpKSByZXR1cm4gZmFsc2U7DQogIHJldHVybiB0YWJsZS5TUEVDSUZJQ0FUSU9OID8gIXRhYmxlLklOSVQgJiYgIXRhYmxlLk5FWFQgOiBCb29sZWFuKHRhYmxlLklOSVQpOw0KfQ0KDQpmdW5jdGlvbiBtb2RlbChyZWFkaW5nOiBSZWFkaW5nIHwgdW5kZWZpbmVkKSB7DQogIGlmICghcmVhZGluZyB8fCByZWFkaW5nLmVycm9yKSByZXR1cm4gcmVhZGluZzsNCiAgY29uc3QgeyBvdmVycmlkZXMsIG1vZENvbnN0YW50cywgbW9kT3ZlcnJpZGVzIH0gPSByZWFkaW5nOw0KICBjb25zdCB0YWJsZSA9IHRhYmxlT2YocmVhZGluZyk7DQogIGNvbnN0IG91dDogUmVhZGluZyA9IHsgb3ZlcnJpZGVzLCBtb2RDb25zdGFudHMsIG1vZE92ZXJyaWRlcyB9Ow0KICBmb3IgKGNvbnN0IGtleSBvZiBNT0RFTCkgb3V0W2tleV0gPSB0YWJsZVtrZXldOw0KICByZXR1cm4gb3V0Ow0KfQ0KDQp0ZXN0KA0KICBgJHtDT05GSUdTfSBjb25maWdzIGZyb20gc2VlZCAke1NFRUR9IHJlYWQgaW4gdGhlIHNraWxsIGFzIGluIFRMQywgb3Igc3RvcCBiZWZvcmUgVExDIHJ1bnNgLA0KICB7IHNraXAgfSwNCiAgKHQpID0+IHsNCiAgICBjb25zdCBkaXIgPSBmcy5ta2R0ZW1wU3luYyhwYXRoLmpvaW4ob3MudG1wZGlyKCksICJzdGF0ZWNoYXJ0LWNvbmZpZy1mdXp6LSIpKTsNCiAgICB0LmFmdGVyKCgpID0+IGZzLnJtU3luYyhkaXIsIHsgcmVjdXJzaXZlOiB0cnVlIH0pKTsNCiAgICBjb25zdCByYW5kb20gPSBtdWxiZXJyeTMyKFNFRUQpOw0KICAgIGNvbnN0IGNhc2VzOiB7DQogICAgICBpOiBudW1iZXI7DQogICAgICB0ZXh0OiBzdHJpbmc7DQogICAgICBtdXRhdGVkOiBib29sZWFuOw0KICAgICAgc2tpbGw6IENoZWNrcyB8IEVycm9yOw0KICAgICAgZmlsZTogc3RyaW5nOw0KICAgICAgd3JpdHRlbjogc3RyaW5nOw0KICAgIH1bXSA9IFtdOw0KICAgIGNvbnN0IGZpbGVzOiBzdHJpbmdbXSA9IFtdOw0KICAgIGZvciAobGV0IGkgPSAwOyBpIDwgQ09ORklHUzsgaSsrKSB7DQogICAgICBjb25zdCB7IHRleHQsIG11dGF0ZWQgfSA9IGdlbmVyYXRlKHJhbmRvbSk7DQogICAgICBjb25zdCBmaWxlID0gcGF0aC5qb2luKGRpciwgYCR7aX0uY2ZnYCk7DQogICAgICBmcy53cml0ZUZpbGVTeW5jKGZpbGUsIHRleHQpOw0KICAgICAgZmlsZXMucHVzaChmaWxlKTsNCiAgICAgIGNvbnN0IHdyaXR0ZW4gPSBwYXRoLmpvaW4oZGlyLCBgJHtpfS13cml0dGVuLmNmZ2ApOw0KICAgICAgbGV0IHNraWxsOiBDaGVja3MgfCBFcnJvcjsNCiAgICAgIHRyeSB7DQogICAgICAgIHNraWxsID0gcmVhZENoZWNrcyh7IGNvbmZpZ0ZpbGU6IGZpbGUsIGNvbmZpZzogcmVhZENvbmZpZyh7IGZpbGUsIHRleHQgfSkgfSk7DQogICAgICAgIGZzLndyaXRlRmlsZVN5bmMod3JpdHRlbiwgY29uZmlnVGV4dChza2lsbC53cml0dGVuLCBbXSkpOw0KICAgICAgICBmaWxlcy5wdXNoKHdyaXR0ZW4pOw0KICAgICAgfSBjYXRjaCAoZXJyb3IpIHsNCiAgICAgICAgaWYgKCEoZXJyb3IgaW5zdGFuY2VvZiBFcnJvcikpIHRocm93IGVycm9yOw0KICAgICAgICBza2lsbCA9IGVycm9yOw0KICAgICAgfQ0KICAgICAgY2FzZXMucHVzaCh7IGksIHRleHQsIG11dGF0ZWQsIHNraWxsLCBmaWxlLCB3cml0dGVuIH0pOw0KICAgIH0NCiAgICBjb25zdCB0bGMgPSByZWFkSW5UbGMoZmlsZXMsIFN0cmluZyhwcm9jZXNzLmVudi5UTEEyVE9PTFMpKTsNCiAgICBmb3IgKGNvbnN0IHsgaSwgdGV4dCwgbXV0YXRlZCwgc2tpbGwsIGZpbGUsIHdyaXR0ZW4gfSBvZiBjYXNlcykgew0KICAgICAgY29uc3Qgd2FudCA9IHRsYy5nZXQoZmlsZSk7DQogICAgICBhc3NlcnQub2sod2FudCwgYFRMQyBwcmludGVkIG5vdGhpbmcgZm9yIGNvbmZpZyAke2l9YCk7DQogICAgICBjb25zdCB3aGVyZSA9IGBjb25maWcgJHtpfSBvZiBzZWVkICR7U0VFRH06ICR7SlNPTi5zdHJpbmdpZnkodGV4dCl9XG5UTEMgcmVhZHMgJHtKU09OLnN0cmluZ2lmeSh3YW50KX1gOw0KICAgICAgaWYgKHNraWxsIGluc3RhbmNlb2YgRXJyb3IpIHsNCiAgICAgICAgaWYgKHNraWxsLm1lc3NhZ2Uuc3RhcnRzV2l0aCgiVExDIHJlZnVzZXMiKSkNCiAgICAgICAgICBhc3NlcnQub2soIXBhc3Nlc1RsY1N0YXJ0Q2hlY2tzKHdhbnQpLCBgVGhlIHNraWxsIHNheXMgVExDIHJlZnVzZXMgJHt3aGVyZX1gKTsNCiAgICAgICAgZWxzZQ0KICAgICAgICAgIGFzc2VydC5vaygNCiAgICAgICAgICAgIG11dGF0ZWQgJiYgc2tpbGwubWVzc2FnZS5zdGFydHNXaXRoKCJUaGUgY29tbWFuZCBjYW5ub3QgcmVhZCIpLA0KICAgICAgICAgICAgYCR7c2tpbGwubWVzc2FnZX1cbiR7d2hlcmV9YCwNCiAgICAgICAgICApOw0KICAgICAgICBjb250aW51ZTsNCiAgICAgIH0NCiAgICAgIGFzc2VydC5vayhwYXNzZXNUbGNTdGFydENoZWNrcyh3YW50KSwgYFRoZSBza2lsbCByZWFkcyAke3doZXJlfWApOw0KICAgICAgYXNzZXJ0LmRlZXBFcXVhbCgNCiAgICAgICAgew0KICAgICAgICAgIGludmFyaWFudHM6IHNraWxsLmludmFyaWFudHMsDQogICAgICAgICAgcHJvcGVydGllczogc2tpbGwucHJvcGVydGllcywNCiAgICAgICAgICBkZWFkbG9jazogc2tpbGwuZGVhZGxvY2ssDQogICAgICAgICAgbW9kZWw6IG1vZGVsKHRsYy5nZXQod3JpdHRlbikpLA0KICAgICAgICB9LA0KICAgICAgICB7DQogICAgICAgICAgaW52YXJpYW50czogdGFibGVPZih3YW50KS5JTlZBUklBTlQsDQogICAgICAgICAgcHJvcGVydGllczogdGFibGVPZih3YW50KS5QUk9QRVJUWSwNCiAgICAgICAgICBkZWFkbG9jazogd2FudC5kZWFkbG9jaywNCiAgICAgICAgICBtb2RlbDogbW9kZWwod2FudCksDQogICAgICAgIH0sDQogICAgICAgIHdoZXJlLA0KICAgICAgKTsNCiAgICB9DQogIH0sDQopOw0K
+import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { test } from "node:test";
+import { fileURLToPath } from "node:url";
+import { configText } from "../backends/cfg.ts";
+import { readConfig } from "../frontends/config.ts";
+import { type Checks, readChecks } from "../frontends/spec.ts";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const skip = !process.env.TLA2TOOLS && "set TLA2TOOLS to the path of tla2tools.jar to run TLC";
+const SEED = 1;
+const CONFIGS = 4000;
+const KEYWORDS =
+  "CONSTANT CONSTANTS CONSTRAINT CONSTRAINTS ACTION_CONSTRAINT ACTION_CONSTRAINTS INVARIANT INVARIANTS PROPERTY PROPERTIES INIT NEXT SPECIFICATION VIEW SYMMETRY TYPE TYPE_CONSTRAINT CHECK_DEADLOCK".split(
+    " ",
+  );
+const ONE_NAME = ["INIT", "NEXT", "SPECIFICATION", "VIEW", "SYMMETRY", "TYPE", "TYPE_CONSTRAINT"];
+const NAMES = [
+  "Init",
+  "Next",
+  "Spec",
+  "Inv",
+  "TypeOK",
+  "Live",
+  "V",
+  "x1",
+  "_a",
+  "INIT2",
+  "Next_INIT",
+];
+const VALUES = [
+  "0",
+  "7",
+  "TRUE",
+  "m1",
+  '"a b"',
+  '"INVARIANT (* x"',
+  '"\\\\* y *)"',
+  '"\\""',
+  "{}",
+  "{1, 2}",
+  '{"p", "q"}',
+  "{m1, m2}",
+];
+const SPACES = [" ", " ", "\t", "  "];
+const BREAKS = ["\n", "\n", "\r\n", "\r", "\n\n"];
+const GAPS = [...SPACES, ...BREAKS, ""];
+const ODD_SPACES = ["", "\u00a0", "\u2028", "\u2029", "\u0085"];
+const COMMENTS = [
+  "\\* CHECK_DEADLOCK FALSE\n",
+  "\\* CHECK_DEADLOCK FALSE\r",
+  "\\* CHECK_DEADLOCK FALSE\r\n",
+  "(* CHECK_DEADLOCK FALSE *)",
+  "(* (* INVARIANT Hidden *) CHECK_DEADLOCK FALSE *)",
+  "(**)",
+  '(* " *)',
+];
+const INSERTS = [
+  "(* CHECK_DEADLOCK FALSE",
+  "*)",
+  '"open',
+  ",",
+  "=",
+  "<-",
+  "{",
+  "1",
+  "foo",
+  "invariant",
+  "ALIAS",
+  "POSTCONDITION",
+  "\\",
+  '"a\\qb"',
+];
+const NAME = /^\w*[A-Za-z]\w*$/;
+const MODEL = [
+  "CONSTANT",
+  "CONSTRAINT",
+  "ACTION_CONSTRAINT",
+  "INIT",
+  "NEXT",
+  "SPECIFICATION",
+  "VIEW",
+  "SYMMETRY",
+  "TYPE",
+  "TYPE_CONSTRAINT",
+];
+
+type Reading = { [key: string]: unknown };
+
+const isRecord = (v: unknown): v is Reading =>
+  typeof v === "object" && v !== null && !Array.isArray(v);
+
+const tableOf = (reading: Reading) => {
+  if (!isRecord(reading.table)) throw new Error(`TLC printed no table: ${JSON.stringify(reading)}`);
+  return reading.table;
+};
+
+function mulberry32(seed: number) {
+  return () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function generate(random: () => number) {
+  const int = (n: number) => Math.floor(random() * n);
+  const pick = <T>(list: T[]) => list[int(list.length)];
+  const section = (key: string) => {
+    const out = [{ gap: pick(BREAKS), text: key }];
+    const add = (text: string) => out.push({ gap: pick(SPACES), text });
+    if (key === "CHECK_DEADLOCK") add(pick(["TRUE", "FALSE"]));
+    else if (ONE_NAME.includes(key)) add(pick(NAMES));
+    else if (!key.startsWith("CONSTANT")) for (let n = 1 + int(3); n--;) add(pick(NAMES));
+    else
+      for (let n = 1 + int(2); n--;) {
+        const form = pick(["=", "<-", "<-[M]"]);
+        add(pick(["N", "K", "S"]));
+        add(form.slice(0, 2));
+        if (form === "<-[M]") add("[M]");
+        add(form === "=" ? pick(VALUES) : pick(NAMES));
+      }
+    return out;
+  };
+  const tokens = [];
+  for (const key of pick([["SPECIFICATION"], ["INIT", "NEXT"]])) tokens.push(...section(key));
+  for (let n = int(4); n--;) tokens.splice(pick([0, tokens.length]), 0, ...section(pick(KEYWORDS)));
+  for (let n = int(3); n--;)
+    tokens.splice(int(tokens.length + 1), 0, { gap: pick(GAPS), text: pick(COMMENTS) });
+  const mutations = int(4);
+  for (let n = mutations; n--;) {
+    const kind = pick(["typo", "case", "space", "insert", "drop", "section"]);
+    const t = tokens[int(tokens.length)];
+    const at = int(tokens.length + 1);
+    if (kind === "typo") {
+      const k = int(t.text.length);
+      t.text =
+        t.text.slice(0, k) +
+        pick(["", "E", "_", "0", ",", t.text[k] + t.text[k]]) +
+        t.text.slice(k + 1);
+    } else if (kind === "case")
+      t.text = pick([t.text.toLowerCase(), t.text[0] + t.text.slice(1).toLowerCase()]);
+    else if (kind === "space") t.gap = pick(ODD_SPACES);
+    else if (kind === "insert")
+      tokens.splice(at, 0, { gap: pick(GAPS), text: pick(pick([INSERTS, KEYWORDS])) });
+    else if (kind === "drop" && tokens.length > 1) tokens.splice(at % tokens.length, 1);
+    else if (kind === "section") tokens.splice(at, 0, ...section(pick(KEYWORDS)));
+  }
+  let text = "";
+  for (const t of tokens) text += t.gap + t.text;
+  return { text: `${text}\n`, mutated: mutations > 0 };
+}
+
+function readInTlc(files: string[], jar: string) {
+  const r = spawnSync(
+    process.env.JAVA || "java",
+    ["-cp", jar, path.join(here, "ConfigOracle.java")],
+    { input: `${files.join("\n")}\n`, encoding: "utf8", maxBuffer: 1 << 30 },
+  );
+  assert.equal(r.status, 0, r.error?.message ?? r.stderr);
+  const lines = r.stdout.split("\n");
+  const readings = new Map<string, Reading>();
+  for (let i = 0; i < files.length; i++) {
+    const reading: unknown = JSON.parse(lines[i]);
+    if (!isRecord(reading)) throw new Error(`TLC printed ${lines[i]}`);
+    readings.set(files[i], reading);
+  }
+  return readings;
+}
+
+function passesTlcStartChecks(reading: Reading) {
+  if (reading.error) return false;
+  const table = tableOf(reading);
+  for (const key of ["INVARIANT", "PROPERTY", "CONSTRAINT", "ACTION_CONSTRAINT"]) {
+    const names: unknown = table[key];
+    if (!Array.isArray(names)) throw new Error(`TLC printed no list for ${key}.`);
+    for (const name of names) if (!NAME.test(String(name))) return false;
+  }
+  for (const key of ["INIT", "NEXT", "SPECIFICATION", "VIEW", "SYMMETRY"])
+    if (table[key] && !NAME.test(String(table[key]))) return false;
+  return table.SPECIFICATION ? !table.INIT && !table.NEXT : Boolean(table.INIT);
+}
+
+function model(reading: Reading | undefined) {
+  if (!reading || reading.error) return reading;
+  const { overrides, modConstants, modOverrides } = reading;
+  const table = tableOf(reading);
+  const out: Reading = { overrides, modConstants, modOverrides };
+  for (const key of MODEL) out[key] = table[key];
+  return out;
+}
+
+test(
+  `${CONFIGS} configs from seed ${SEED} read in the skill as in TLC, or stop before TLC runs`,
+  { skip },
+  (t) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-config-fuzz-"));
+    t.after(() => fs.rmSync(dir, { recursive: true }));
+    const random = mulberry32(SEED);
+    const cases: {
+      i: number;
+      text: string;
+      mutated: boolean;
+      skill: Checks | Error;
+      file: string;
+      written: string;
+    }[] = [];
+    const files: string[] = [];
+    for (let i = 0; i < CONFIGS; i++) {
+      const { text, mutated } = generate(random);
+      const file = path.join(dir, `${i}.cfg`);
+      fs.writeFileSync(file, text);
+      files.push(file);
+      const written = path.join(dir, `${i}-written.cfg`);
+      let skill: Checks | Error;
+      try {
+        skill = readChecks({ configFile: file, config: readConfig({ file, text }) });
+        fs.writeFileSync(written, configText(skill.written, []));
+        files.push(written);
+      } catch (error) {
+        if (!(error instanceof Error)) throw error;
+        skill = error;
+      }
+      cases.push({ i, text, mutated, skill, file, written });
+    }
+    const tlc = readInTlc(files, String(process.env.TLA2TOOLS));
+    for (const { i, text, mutated, skill, file, written } of cases) {
+      const want = tlc.get(file);
+      assert.ok(want, `TLC printed nothing for config ${i}`);
+      const where = `config ${i} of seed ${SEED}: ${JSON.stringify(text)}\nTLC reads ${JSON.stringify(want)}`;
+      if (skill instanceof Error) {
+        if (skill.message.startsWith("TLC refuses"))
+          assert.ok(!passesTlcStartChecks(want), `The skill says TLC refuses ${where}`);
+        else
+          assert.ok(
+            mutated && skill.message.startsWith("The command cannot read"),
+            `${skill.message}\n${where}`,
+          );
+        continue;
+      }
+      assert.ok(passesTlcStartChecks(want), `The skill reads ${where}`);
+      assert.deepEqual(
+        {
+          invariants: skill.invariants,
+          properties: skill.properties,
+          deadlock: skill.deadlock,
+          model: model(tlc.get(written)),
+        },
+        {
+          invariants: tableOf(want).INVARIANT,
+          properties: tableOf(want).PROPERTY,
+          deadlock: want.deadlock,
+          model: model(want),
+        },
+        where,
+      );
+    }
+  },
+);

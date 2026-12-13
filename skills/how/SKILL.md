@@ -1,1 +1,21 @@
-LS0tDQpuYW1lOiBob3cNCmRlc2NyaXB0aW9uOiAiVXNlIGZvciBcImhvdyBkb2VzIFggd29ya1wiLCBjb2RlIHdhbGt0aHJvdWdocyBiZWZvcmUgY2hhbmdpbmcgc29tZXRoaW5nLCBhbmQgcGxhY2VtZW50IC8gb3duZXJzaGlwIC8gbGF5ZXJpbmcgcXVlc3Rpb25zIChcIndoZXJlIHNob3VsZCB0aGlzIGxpdmVcIiwgXCJ3aGljaCBwYWNrYWdlIG93bnMgdGhpc1wiLCBcImlzIHRoaXMgdGhlIHJpZ2h0IGxheWVyXCIpLiBFeHBsYWlucyBzdWJzeXN0ZW0gYXJjaGl0ZWN0dXJlLCBydW50aW1lIGZsb3csIG9uYm9hcmRpbmcgbWVudGFsIG1vZGVscy4gVXNlIHdoeSBmb3IgbW90aXZhdGlvbi4iDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQojIEhvdw0KDQpFeHBsb3JlIHRoZSBjb2RlYmFzZSB0byBhbnN3ZXIgImhvdyBkb2VzIFggd29yaz8iIHF1ZXN0aW9ucy4NCg0KSWYgdGhlIHNjb3BlIGlzIGFtYmlndW91cywgc3RhdGUgeW91ciBpbnRlcnByZXRhdGlvbiBhbmQgZXhwbG9yZS4gVGhlIHVzZXIgY2FuIHJlZGlyZWN0Lg0KDQojIyAxLiBFeHBsYWluDQoNClNwYXduIG9uZSByZWFkLW9ubHkgZ2VuZXJhbC1wdXJwb3NlIHN1YmFnZW50IHRoYXQgZXhwbG9yZXMgYW5kIGV4cGxhaW5zIGluIG9uZSBwYXNzOiBgVGFza2Agd2l0aCBgc3ViYWdlbnRfdHlwZTogZ2VuZXJhbFB1cnBvc2VgIGFuZCBgcmVhZG9ubHk6IHRydWVgIGluIEN1cnNvciwgYEFnZW50YCBpbiBDbGF1ZGUgQ29kZSAoYHN1YmFnZW50X3R5cGU6IGdlbmVyYWwtcHVycG9zZWApLCBgdGFza2AgaW4gT3BlbkNvZGUgKGBzdWJhZ2VudF90eXBlOiBnZW5lcmFsYCksIGBzcGF3bl9hZ2VudGAgaW4gQ29kZXguIElmIHlvdXIgaGFybmVzcyBoYXMgbm8gc3ViYWdlbnQgdG9vbCwgYXMgaW4gUGkgd2l0aG91dCBhbiBleHRlbnNpb24sIGRvIHRoZSBleHBsb3JpbmcgYW5kIHdyaXRpbmcgeW91cnNlbGYuIEdpdmUgaXQgdGhlIHVzZXIncyBxdWVzdGlvbiBhbmQgdGhpcyBicmllZjoNCg0KPiBZb3UgYXJlIHdyaXRpbmcgYW4gYXJjaGl0ZWN0dXJhbCBleHBsYW5hdGlvbiBmb3IgYSBzZW5pb3IgZW5naW5lZXIuIEV4cGxvcmUgdGhlIGNvZGViYXNlIGFuZCB3cml0ZSBhbiBleHBsYW5hdGlvbiB0aGF0IGEgc2VuaW9yIGVuZ2luZWVyIHVuZmFtaWxpYXIgd2l0aCB0aGlzIGFyZWEgY291bGQgcmVhZCBhbmQgd2FsayBhd2F5IHdpdGggYSBzb2xpZCBtZW50YWwgbW9kZWwuIFRoZXkgc2hvdWxkIHVuZGVyc3RhbmQgdGhlIGFyY2hpdGVjdHVyZSB3ZWxsIGVub3VnaCB0byBzdGFydCB3b3JraW5nIGluIGl0IGNvbmZpZGVudGx5LiBZb3UgaGF2ZSByZWFkLW9ubHkgYWNjZXNzIHRvIHRoZSBjb2RlYmFzZS4NCg0KIyMgMi4gUHJlc2VudA0KDQpQcmVzZW50IHRoZSBzdWJhZ2VudCdzIG91dHB1dC4gTGlnaHQgZWRpdHMgZm9yIGNsYXJpdHkgb3IgY29udGV4dCBmcm9tIHRoZSBjb252ZXJzYXRpb24gYXJlIGZpbmUuIERvIG5vdCBzdWJzdGFudGlhbGx5IHJld3JpdGUgaXQuDQo=
+---
+name: how
+description: "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation."
+disable-model-invocation: true
+---
+
+# How
+
+Explore the codebase to answer "how does X work?" questions.
+
+If the scope is ambiguous, state your interpretation and explore. The user can redirect.
+
+## 1. Explain
+
+Spawn one read-only general-purpose subagent that explores and explains in one pass: `Task` with `subagent_type: generalPurpose` and `readonly: true` in Cursor, `Agent` in Claude Code (`subagent_type: general-purpose`), `task` in OpenCode (`subagent_type: general`), `spawn_agent` in Codex. If your harness has no subagent tool, as in Pi without an extension, do the exploring and writing yourself. Give it the user's question and this brief:
+
+> You are writing an architectural explanation for a senior engineer. Explore the codebase and write an explanation that a senior engineer unfamiliar with this area could read and walk away with a solid mental model. They should understand the architecture well enough to start working in it confidently. You have read-only access to the codebase.
+
+## 2. Present
+
+Present the subagent's output. Light edits for clarity or context from the conversation are fine. Do not substantially rewrite it.

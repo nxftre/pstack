@@ -1,1 +1,85 @@
-aW1wb3J0IHsNCiAgYXBwZW5kLA0KICB0eXBlIENoYXJ0LA0KICB0eXBlIENoYXJ0U3RhdGUsDQogIHR5cGUgQ2hhcnRTdGVwLA0KICBtdXN0LA0KICB0eXBlIFJlZ2lvbiwNCiAgdHVwbGVLZXksDQogIHVua2V5LA0KfSBmcm9tICIuLi9pci50cyI7DQoNCmV4cG9ydCBmdW5jdGlvbiBsaWZ0VG9QYXJlbnRzKHN0YXRlczogQ2hhcnRTdGF0ZVtdLCBzdGVwczogQ2hhcnRTdGVwW10pIHsNCiAgY29uc3QgZGVwdGhzID0gbmV3IE1hcDxzdHJpbmcsIG51bWJlcj4oKTsNCiAgY29uc3QgbGVhdmVzID0gbmV3IE1hcDxzdHJpbmcsIG51bWJlcj4oKTsNCiAgZm9yIChjb25zdCBzIG9mIHN0YXRlcy52YWx1ZXMoKSkNCiAgICBmb3IgKGxldCBpID0gMTsgaSA8IHMucGF0aC5sZW5ndGg7IGkrKykgew0KICAgICAgY29uc3QgcHJlZml4ID0gdHVwbGVLZXkocy5wYXRoLnNsaWNlKDAsIGkpKTsNCiAgICAgIGRlcHRocy5zZXQocHJlZml4LCBpKTsNCiAgICAgIGxlYXZlcy5zZXQocHJlZml4LCAobGVhdmVzLmdldChwcmVmaXgpID8/IDApICsgMSk7DQogICAgfQ0KICBpZiAoIWRlcHRocy5zaXplKSByZXR1cm4gc3RlcHM7DQogIGNvbnN0IGxlYXZpbmcgPSBuZXcgTWFwPHN0cmluZywgQ2hhcnRTdGVwW10+KCk7DQogIGZvciAoY29uc3QgcyBvZiBzdGVwcykgew0KICAgIGxldCBzYW1lID0gMDsNCiAgICB3aGlsZSAoc2FtZSA8IHMuZnJvbS5sZW5ndGggJiYgcy5mcm9tW3NhbWVdID09PSBzLnRvW3NhbWVdKSBzYW1lKys7DQogICAgZm9yIChsZXQgaSA9IDE7IGkgPCBzLmZyb20ubGVuZ3RoOyBpKyspIHsNCiAgICAgIGlmIChpIDw9IHNhbWUgJiYgaSA8IHMudG8ubGVuZ3RoKSBjb250aW51ZTsNCiAgICAgIGNvbnN0IHByZWZpeCA9IHR1cGxlS2V5KHMuZnJvbS5zbGljZSgwLCBpKSk7DQogICAgICBpZiAoZGVwdGhzLmhhcyhwcmVmaXgpKSBhcHBlbmQobGVhdmluZywgcHJlZml4LCBzKTsNCiAgICB9DQogIH0NCiAgY29uc3QgcmVtb3ZlZCA9IG5ldyBTZXQ8Q2hhcnRTdGVwPigpOw0KICBjb25zdCBsaWZ0ZWQ6IENoYXJ0U3RlcFtdID0gW107DQogIGZvciAoY29uc3QgW3ByZWZpeF0gb2YgWy4uLmRlcHRoc10uc29ydCgoYSwgYikgPT4gYVsxXSAtIGJbMV0pKSB7DQogICAgY29uc3QgZ3JvdXBzID0gbmV3IE1hcDxzdHJpbmcsIENoYXJ0U3RlcFtdPigpOw0KICAgIGZvciAoY29uc3QgcyBvZiBsZWF2aW5nLmdldChwcmVmaXgpID8/IFtdKQ0KICAgICAgaWYgKCFyZW1vdmVkLmhhcyhzKSkgYXBwZW5kKGdyb3VwcywgdHVwbGVLZXkoW3MubGFiZWwsIHMud2hlbiwgcy50b10pLCBzKTsNCiAgICBjb25zdCB1bmRlciA9IG11c3QobGVhdmVzLCBwcmVmaXgpOw0KICAgIGZvciAoY29uc3QgZ3JvdXAgb2YgZ3JvdXBzLnZhbHVlcygpKSB7DQogICAgICBpZiAodW5kZXIgPCAyIHx8IGdyb3VwLmxlbmd0aCA8IHVuZGVyKSBjb250aW51ZTsNCiAgICAgIGZvciAoY29uc3QgcyBvZiBncm91cCkgcmVtb3ZlZC5hZGQocyk7DQogICAgICBsaWZ0ZWQucHVzaCh7IC4uLmdyb3VwWzBdLCBmcm9tOiB1bmtleShwcmVmaXgpIH0pOw0KICAgIH0NCiAgfQ0KICBjb25zdCBrZXB0OiBDaGFydFN0ZXBbXSA9IFtdOw0KICBmb3IgKGNvbnN0IHMgb2Ygc3RlcHMpIGlmICghcmVtb3ZlZC5oYXMocykpIGtlcHQucHVzaChzKTsNCiAgZm9yIChjb25zdCBzIG9mIGxpZnRlZCkga2VwdC5wdXNoKHMpOw0KICByZXR1cm4ga2VwdDsNCn0NCg0KZXhwb3J0IGZ1bmN0aW9uIGxpZnQoY2hhcnQ6IENoYXJ0KTogQ2hhcnQgew0KICBjb25zdCByZWdpb25zOiBSZWdpb25bXSA9IFtdOw0KICBmb3IgKGNvbnN0IHIgb2YgY2hhcnQucmVnaW9ucykgew0KICAgIGNvbnN0IGtub3duID0gbmV3IE1hcDxzdHJpbmdbXSwgbnVtYmVyPigpOw0KICAgIGZvciAoY29uc3QgcyBvZiByLnN0YXRlcykga25vd24uc2V0KHMucGF0aCwga25vd24uc2l6ZSk7DQogICAgbGV0IG51bWJlcnM6IE1hcDxzdHJpbmcsIG51bWJlcj4gfCB1bmRlZmluZWQ7DQogICAgY29uc3QgcGF0aEluZGV4ID0gKHBhdGg6IHN0cmluZ1tdKSA9PiB7DQogICAgICBsZXQgaSA9IGtub3duLmdldChwYXRoKTsNCiAgICAgIGlmIChpICE9PSB1bmRlZmluZWQpIHJldHVybiBpOw0KICAgICAgaWYgKCFudW1iZXJzKSB7DQogICAgICAgIG51bWJlcnMgPSBuZXcgTWFwKCk7DQogICAgICAgIGZvciAoY29uc3QgcyBvZiByLnN0YXRlcykgbnVtYmVycy5zZXQodHVwbGVLZXkocy5wYXRoKSwgbnVtYmVycy5zaXplKTsNCiAgICAgIH0NCiAgICAgIGNvbnN0IGsgPSB0dXBsZUtleShwYXRoKTsNCiAgICAgIGkgPSBudW1iZXJzLmdldChrKTsNCiAgICAgIGlmIChpID09PSB1bmRlZmluZWQpIG51bWJlcnMuc2V0KGssIChpID0gbnVtYmVycy5zaXplKSk7DQogICAgICBrbm93bi5zZXQocGF0aCwgaSk7DQogICAgICByZXR1cm4gaTsNCiAgICB9Ow0KICAgIGNvbnN0IG1lcmdlZCA9IG5ldyBNYXA8bnVtYmVyIHwgc3RyaW5nLCBDaGFydFN0ZXA+KCk7DQogICAgZm9yIChjb25zdCBzIG9mIGxpZnRUb1BhcmVudHMoci5zdGF0ZXMsIHIuc3RlcHMpKSB7DQogICAgICBjb25zdCBmID0gcGF0aEluZGV4KHMuZnJvbSk7DQogICAgICBjb25zdCB0ID0gcGF0aEluZGV4KHMudG8pOw0KICAgICAgY29uc3QgayA9DQogICAgICAgIHMud2hlbiA9PT0gdW5kZWZpbmVkICYmIGYgPCAyICoqIDI2ICYmIHQgPCAyICoqIDI2DQogICAgICAgICAgPyBmICogMiAqKiAyNiArIHQNCiAgICAgICAgICA6IGAke2Z9LCR7dH06JHtzLndoZW59YDsNCiAgICAgIGNvbnN0IHByaW9yID0gbWVyZ2VkLmdldChrKTsNCiAgICAgIGlmIChwcmlvcikgcHJpb3IubGFiZWwgKz0gYCBvciAke3MubGFiZWx9YDsNCiAgICAgIGVsc2UgbWVyZ2VkLnNldChrLCB7IC4uLnMgfSk7DQogICAgfQ0KICAgIHJlZ2lvbnMucHVzaCh7IC4uLnIsIHN0ZXBzOiBbLi4ubWVyZ2VkLnZhbHVlcygpXSB9KTsNCiAgfQ0KICByZXR1cm4geyAuLi5jaGFydCwgcmVnaW9ucyB9Ow0KfQ0K
+import {
+  append,
+  type Chart,
+  type ChartState,
+  type ChartStep,
+  must,
+  type Region,
+  tupleKey,
+  unkey,
+} from "../ir.ts";
+
+export function liftToParents(states: ChartState[], steps: ChartStep[]) {
+  const depths = new Map<string, number>();
+  const leaves = new Map<string, number>();
+  for (const s of states.values())
+    for (let i = 1; i < s.path.length; i++) {
+      const prefix = tupleKey(s.path.slice(0, i));
+      depths.set(prefix, i);
+      leaves.set(prefix, (leaves.get(prefix) ?? 0) + 1);
+    }
+  if (!depths.size) return steps;
+  const leaving = new Map<string, ChartStep[]>();
+  for (const s of steps) {
+    let same = 0;
+    while (same < s.from.length && s.from[same] === s.to[same]) same++;
+    for (let i = 1; i < s.from.length; i++) {
+      if (i <= same && i < s.to.length) continue;
+      const prefix = tupleKey(s.from.slice(0, i));
+      if (depths.has(prefix)) append(leaving, prefix, s);
+    }
+  }
+  const removed = new Set<ChartStep>();
+  const lifted: ChartStep[] = [];
+  for (const [prefix] of [...depths].sort((a, b) => a[1] - b[1])) {
+    const groups = new Map<string, ChartStep[]>();
+    for (const s of leaving.get(prefix) ?? [])
+      if (!removed.has(s)) append(groups, tupleKey([s.label, s.when, s.to]), s);
+    const under = must(leaves, prefix);
+    for (const group of groups.values()) {
+      if (under < 2 || group.length < under) continue;
+      for (const s of group) removed.add(s);
+      lifted.push({ ...group[0], from: unkey(prefix) });
+    }
+  }
+  const kept: ChartStep[] = [];
+  for (const s of steps) if (!removed.has(s)) kept.push(s);
+  for (const s of lifted) kept.push(s);
+  return kept;
+}
+
+export function lift(chart: Chart): Chart {
+  const regions: Region[] = [];
+  for (const r of chart.regions) {
+    const known = new Map<string[], number>();
+    for (const s of r.states) known.set(s.path, known.size);
+    let numbers: Map<string, number> | undefined;
+    const pathIndex = (path: string[]) => {
+      let i = known.get(path);
+      if (i !== undefined) return i;
+      if (!numbers) {
+        numbers = new Map();
+        for (const s of r.states) numbers.set(tupleKey(s.path), numbers.size);
+      }
+      const k = tupleKey(path);
+      i = numbers.get(k);
+      if (i === undefined) numbers.set(k, (i = numbers.size));
+      known.set(path, i);
+      return i;
+    };
+    const merged = new Map<number | string, ChartStep>();
+    for (const s of liftToParents(r.states, r.steps)) {
+      const f = pathIndex(s.from);
+      const t = pathIndex(s.to);
+      const k =
+        s.when === undefined && f < 2 ** 26 && t < 2 ** 26
+          ? f * 2 ** 26 + t
+          : `${f},${t}:${s.when}`;
+      const prior = merged.get(k);
+      if (prior) prior.label += ` or ${s.label}`;
+      else merged.set(k, { ...s });
+    }
+    regions.push({ ...r, steps: [...merged.values()] });
+  }
+  return { ...chart, regions };
+}

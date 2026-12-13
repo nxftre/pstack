@@ -1,1 +1,31 @@
-LS0tDQpuYW1lOiBpbnRlcnJvZ2F0ZQ0KZGVzY3JpcHRpb246ICJVc2UgZm9yIFwiaW50ZXJyb2dhdGVcIiwgXCJhZHZlcnNhcmlhbCByZXZpZXdcIiwgXCJtdWx0aS1tb2RlbCByZXZpZXdcIiwgXCJjaGFsbGVuZ2UgdGhpc1wiLCBcInN0cmVzcyB0ZXN0IHRoaXMgY29kZVwiLCBcImZpbmQgYmxpbmQgc3BvdHNcIiwgb3IgXCJ0ZWFyIHRoaXMgYXBhcnRcIi4gQWR2ZXJzYXJpZXMgdHJ5IHRvIGJyZWFrIGEgY2hhbmdlIG9yIGRlc2lnbiwgYW5kIG9ubHkgZmluZGluZ3MgcHJvdmVuIGJ5IGEgcnVuIHN1cnZpdmUuIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBJbnRlcnJvZ2F0ZQ0KDQpBZHZlcnNhcmllcyB0cnkgdG8gYnJlYWsgYSBjaGFuZ2Ugb3IgYSBkZXNpZ24uIEEgZmluZGluZyBzdXJ2aXZlcyBvbmx5IHdoZW4gYSBydW4gcHJvdmVzIGl0LiBSZXBvcnQgdGhlIGZpbmRpbmdzLiBEbyBub3QgYXBwbHkgZml4ZXMuDQoNCiMjIEZyYW1lDQoNClRoZSBzY29wZSBpcyB3aGF0IHRoZSB1c2VyIG5hbWVzLiBPdGhlcndpc2UgaXQgaXMgdGhlIGJyYW5jaCBkaWZmIGZyb20gaXRzIG1lcmdlIGJhc2Ugd2l0aCB0aGUgYmFzZSBicmFuY2gsIHRocm91Z2ggdGhlIHdvcmtpbmcgdHJlZS4gU3RhdGUgdGhlIGludGVudCB3aXRoIHRoZSAqKmluLXlvdXItb3duLXdvcmRzKiogc2tpbGwsIGZyb20gdGhlIHVzZXIncyBtZXNzYWdlLCB0aGUgY29tbWl0cywgYW5kIHRoZSBQUiBkZXNjcmlwdGlvbi4gQXNrIHRoZSB1c2VyIHdoZW4gdGhlIGludGVudCBpcyB1bmNsZWFyLg0KDQojIyBGYW4gb3V0DQoNClJ1biBQaGFzZSBBIHN0ZXBzIDMgYW5kIDQgYW5kIFBoYXNlIEIgb2YgdGhlICoqYXJlbmEqKiBza2lsbCwgd2l0aCBmb3VyIGNoYW5nZXMuIFJlYWQgdGhlIGBpbnRlcnJvZ2F0ZSByZXZpZXdlcnNgIGxpbmUgaW4gcGxhY2Ugb2YgYGFyZW5hIHJ1bm5lcnNgLiBDb3B5IHRoZSBzY29wZSdzIHVuY29tbWl0dGVkIGNoYW5nZXMgaW50byBlYWNoIHdvcmt0cmVlLiBTcGF3biBlYWNoIGFkdmVyc2FyeSBhcyBhIGdlbmVyYWwtcHVycG9zZSBzdWJhZ2VudCAoYGdlbmVyYWxQdXJwb3NlYCBpbiBDdXJzb3IpLiBJbiBwbGFjZSBvZiB0aGUgYXJlbmEgdGFzayBhbmQgcmF0aW9uYWxlLCBnaXZlIGVhY2ggYWR2ZXJzYXJ5IHRoZSBzY29wZSwgdGhlIGludGVudCwgYW5kIHRoaXMgYnJpZWY6DQoNCj4gQnJlYWsgdGhpcyBjaGFuZ2UuIFByb3ZlIGVhY2ggZmluZGluZyB3aXRoIGEgcnVuIGFnYWluc3QgdGhlIHJlYWwgY29kZSwgc3VjaCBhcyBhIGZhaWxpbmcgdGVzdCwgYSByZXBybyBzY3JpcHQsIG9yIGNvbW1hbmQgb3V0cHV0IHRoYXQgc2hvd3MgdGhlIHdyb25nIGJlaGF2aW9yLiBGb3IgYSBkZXNpZ24gb3IgcGxhbiwgcnVuIGEgcHJvdG90eXBlIG9yIHByb2JlIHRoZSBjdXJyZW50IHRyZWUuIEtlZXAgcmVwcm9zIGluIHlvdXIgb3duIHdvcmt0cmVlLiBSZXBvcnQgZWFjaCBmaW5kaW5nIHdpdGggYSB0aXRsZSwgdGhlIGV4YWN0IGNvbW1hbmQsIHRoZSBvdXRwdXQgaXQgcHJpbnRlZCwgYW5kIHRoZSBvdXRwdXQgdGhlIGludGVudCByZXF1aXJlcy4gTGVhdmUgb3V0IGFueXRoaW5nIHlvdSBkaWQgbm90IHJ1bi4gVGhhdCBjb3ZlcnMgc3R5bGUsIG5hbWluZywgc3RydWN0dXJlLCBhbmQgcmlza3MgdGhhdCBuZWVkIGEgZnV0dXJlIGNoYW5nZSB0byBtYXR0ZXIuIE5vIGZpbmRpbmdzIGlzIGEgdmFsaWQgcmVzdWx0Lg0KDQojIyBWZXJpZnkNCg0KVmVyaWZ5IGVhY2ggZmluZGluZyBwZXIgYXJlbmEgUGhhc2UgRiBieSByZXJ1bm5pbmcgaXRzIGNvbW1hbmQuIEtlZXAgYSBmaW5kaW5nIHdoZW4gdGhlIG91dHB1dCBzaG93cyB0aGUgZmFpbHVyZSBhbmQgdGhlIGZhaWx1cmUgYnJlYWtzIHRoZSBpbnRlbnQuIERyb3AgdGhlIHJlc3QuIE1lcmdlIGZpbmRpbmdzIHRoYXQgc2hhcmUgYSByb290IGNhdXNlLg0KDQpTa2lwIGFyZW5hIFBoYXNlcyBDLCBELCBhbmQgRS4gQWR2ZXJzYXJpZXMgZmluZCBkaWZmZXJlbnQgZmFpbHVyZXMsIHNvIHRoZSB2ZXJkaWN0IGtlZXBzIGV2ZXJ5IHZlcmlmaWVkIGZpbmRpbmcsIG5vdCBvbmUgYWR2ZXJzYXJ5J3MgbGlzdC4NCg0KIyMgT3V0cHV0DQoNCi0gKipJbnRlbnQqKjogdGhlIHJlc3RhdGVtZW50Lg0KLSAqKkZpbmRpbmdzKio6IGZvciBlYWNoIHZlcmlmaWVkIGZpbmRpbmcsIHRoZSBjb21tYW5kLCBpdHMgb3V0cHV0LCBob3cgaXQgYnJlYWtzIHRoZSBpbnRlbnQsIGFuZCB0aGUgYWR2ZXJzYXJpZXMgdGhhdCBmb3VuZCBpdC4gU2F5ICJubyB2ZXJpZmllZCBmaW5kaW5ncyIgd2hlbiBub25lIHN1cnZpdmUuDQotICoqRHJvcHBlZCoqOiBmb3IgZWFjaCBhZHZlcnNhcnksIHRoZSBjb3VudCBvZiBkcm9wcGVkIGZpbmRpbmdzIGFuZCB3aHkuDQo=
+---
+name: interrogate
+description: "Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\". Adversaries try to break a change or design, and only findings proven by a run survive."
+disable-model-invocation: true
+---
+
+# Interrogate
+
+Adversaries try to break a change or a design. A finding survives only when a run proves it. Report the findings. Do not apply fixes.
+
+## Frame
+
+The scope is what the user names. Otherwise it is the branch diff from its merge base with the base branch, through the working tree. State the intent with the **in-your-own-words** skill, from the user's message, the commits, and the PR description. Ask the user when the intent is unclear.
+
+## Fan out
+
+Run Phase A steps 3 and 4 and Phase B of the **arena** skill, with four changes. Read the `interrogate reviewers` line in place of `arena runners`. Copy the scope's uncommitted changes into each worktree. Spawn each adversary as a general-purpose subagent (`generalPurpose` in Cursor). In place of the arena task and rationale, give each adversary the scope, the intent, and this brief:
+
+> Break this change. Prove each finding with a run against the real code, such as a failing test, a repro script, or command output that shows the wrong behavior. For a design or plan, run a prototype or probe the current tree. Keep repros in your own worktree. Report each finding with a title, the exact command, the output it printed, and the output the intent requires. Leave out anything you did not run. That covers style, naming, structure, and risks that need a future change to matter. No findings is a valid result.
+
+## Verify
+
+Verify each finding per arena Phase F by rerunning its command. Keep a finding when the output shows the failure and the failure breaks the intent. Drop the rest. Merge findings that share a root cause.
+
+Skip arena Phases C, D, and E. Adversaries find different failures, so the verdict keeps every verified finding, not one adversary's list.
+
+## Output
+
+- **Intent**: the restatement.
+- **Findings**: for each verified finding, the command, its output, how it breaks the intent, and the adversaries that found it. Say "no verified findings" when none survive.
+- **Dropped**: for each adversary, the count of dropped findings and why.

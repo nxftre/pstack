@@ -1,1 +1,269 @@
-aW1wb3J0IHsNCiAgdHlwZSBBbnN3ZXJzLA0KICB0eXBlIEJ1ZywNCiAgdHlwZSBHcmFwaCwNCiAgdHlwZSBIaWRkZW4sDQogIGlzUmVjb3JkLA0KICBrZXksDQogIHR5cGUgTGFiZWxzLA0KICBsaXN0LA0KICBsb29wT2YsDQogIG11c3QsDQogIHR5cGUgUnVsZSwNCiAgdHlwZSBTaGFwZSwNCiAgc29ydEJ5LA0KICBzdGF0ZVRleHQsDQogIHR5cGUgU3RlcCwNCiAgdHlwZSBTdG9yeSwNCiAgdHVwbGVLZXksDQogIHR5cGUgVmFycywNCiAgdHlwZSBWaWV3LA0KICB0eXBlIFdhbGssDQp9IGZyb20gIi4uL2lyLnRzIjsNCg0KY29uc3QgaXNMYWJlbCA9IChsOiB1bmtub3duKTogbCBpcyBzdHJpbmcgPT4NCiAgdHlwZW9mIGwgPT09ICJzdHJpbmciICYmIGwgIT09ICIiICYmICEvXGJ1bmRlZmluZWRcYnxcYk5hTlxifFxbb2JqZWN0IE9iamVjdFxdLy50ZXN0KGwpOw0KDQpjb25zdCBzaGFwZU9mID0gKHNoYXBlOiB1bmtub3duLCB2YXJzOiBWYXJzKTogU2hhcGUgPT4gew0KICBmdW5jdGlvbiBmYWlsKCk6IG5ldmVyIHsNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgVGhlIHZpZXcncyBzdGF0ZSgpIHJldHVybmVkICR7SlNPTi5zdHJpbmdpZnkoc2hhcGUpID8/ICJ1bmRlZmluZWQifSBmb3IgdGhlIHN0YXRlICR7c3RhdGVUZXh0KHZhcnMpfS4gUmV0dXJuIGEgc3RyaW5nLCBhbiBhcnJheSBvZiBzdHJpbmdzLCBvciBhbiBvYmplY3Qgb2YgdGhvc2UuYCwNCiAgICApOw0KICB9DQogIGNvbnN0IHBhdGggPSAocDogdW5rbm93bikgPT4gew0KICAgIGNvbnN0IGxhYmVsczogc3RyaW5nW10gPSBbXTsNCiAgICBmb3IgKGNvbnN0IGwgb2YgW3BdLmZsYXQoKSkgew0KICAgICAgaWYgKCFpc0xhYmVsKGwpKSBmYWlsKCk7DQogICAgICBsYWJlbHMucHVzaChsKTsNCiAgICB9DQogICAgaWYgKCFsYWJlbHMubGVuZ3RoKSBmYWlsKCk7DQogICAgcmV0dXJuIGxhYmVsczsNCiAgfTsNCiAgY29uc3QgcmVnaW9uczogW3N0cmluZywgdW5rbm93bl1bXSA9IGlzUmVjb3JkKHNoYXBlKSA/IE9iamVjdC5lbnRyaWVzKHNoYXBlKSA6IFtbIiIsIHNoYXBlXV07DQogIGNvbnN0IHBhaXJzOiBbc3RyaW5nLCBzdHJpbmdbXV1bXSA9IFtdOw0KICBmb3IgKGNvbnN0IFtrLCB2XSBvZiByZWdpb25zKSBwYWlycy5wdXNoKFtrLCBwYXRoKHYpXSk7DQogIHJldHVybiBwYWlycy5sZW5ndGggPyBPYmplY3QuZnJvbUVudHJpZXMocGFpcnMpIDogZmFpbCgpOw0KfTsNCg0KY29uc3Qgc3RlcE9mID0gKHZpZXc6IFZpZXcpID0+IChhY3Rpb246IHN0cmluZywgZnJvbTogVmFycywgdG86IFZhcnMpID0+IHsNCiAgY29uc3QgbGFiZWwgPSAodmlldy5zdGVwID8/ICgoYTogc3RyaW5nKSA9PiBhKSkoYWN0aW9uLCBmcm9tLCB0byk7DQogIGlmIChsYWJlbCA9PT0gbnVsbCB8fCBpc0xhYmVsKGxhYmVsKSkgcmV0dXJuIGxhYmVsOw0KICB0aHJvdyBuZXcgRXJyb3IoDQogICAgYFRoZSB2aWV3J3Mgc3RlcCgpIHJldHVybmVkICR7SlNPTi5zdHJpbmdpZnkobGFiZWwpID8/ICJ1bmRlZmluZWQifSBmb3IgdGhlIHN0ZXAgJHthY3Rpb259LmAsDQogICk7DQp9Ow0KDQpmdW5jdGlvbiB1bmxhYmVsZWQoDQogIGFjdGlvbjogc3RyaW5nLA0KICBiZWZvcmU6IFZhcnMsDQogIGFmdGVyOiBWYXJzLA0KICBidWc6IHsgcnVsZTogUnVsZTsgbG9vcD86IG51bWJlciB9LA0KKTogbmV2ZXIgew0KICBjb25zdCBjaGFuZ2VkOiBzdHJpbmdbXSA9IFtdOw0KICBmb3IgKGNvbnN0IGsgb2YgT2JqZWN0LmtleXMoYWZ0ZXIpKSBpZiAoa2V5KGJlZm9yZVtrXSkgIT09IGtleShhZnRlcltrXSkpIGNoYW5nZWQucHVzaChrKTsNCiAgdGhyb3cgbmV3IEVycm9yKA0KICAgIGBUaGUgdmlldydzIHN0ZXAoKSByZXR1cm5lZCBudWxsIGZvciB0aGUgc3RlcCAke2FjdGlvbn0gdGhhdCBjaGFuZ2VzICR7Y2hhbmdlZC5qb2luKCIsICIpIHx8ICJub3RoaW5nIn0uIEl0IGlzIG9uIHRoZSBwYXRoIHRvIHRoZSAke2J1Zy5ydWxlLm5hbWV9IGJ1ZyR7YnVnLmxvb3AgPT09IHVuZGVmaW5lZCA/ICIiIDogIiBvciBsZWF2ZXMgaXRzIGxvb3AifSwgc28gbGFiZWwgaXQuYCwNCiAgKTsNCn0NCg0KZXhwb3J0IGZ1bmN0aW9uIGFzayhncmFwaDogR3JhcGgsIHsgc3RhdGVzOiB0bGEsIG5hbWVPZiwgZnJvbSwgdG8gfTogV2FsaywgdmlldzogVmlldyk6IEFuc3dlcnMgew0KICBjb25zdCBuID0gbmFtZU9mLmxlbmd0aDsNCiAgY29uc3QgbSA9IGZyb20ubGVuZ3RoOw0KICBjb25zdCBzdGF0ZSA9IHZpZXcuc3RhdGU7DQogIGNvbnN0IHNoYXBlcyA9IG5ldyBBcnJheTxTaGFwZT4obik7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgbjsgaSsrKQ0KICAgIHNoYXBlc1tpXSA9IHNoYXBlT2Yoc3RhdGUgPyBzdGF0ZSh0bGFbaV0udmFycykgOiBuYW1lT2ZbaV0sIHRsYVtpXS52YXJzKTsNCiAgY29uc3QgbmFtZXMgPSBPYmplY3Qua2V5cyhzaGFwZXNbMF0gPz8geyAiIjogW10gfSk7DQogIGNvbnN0IHJlZ2lvbnNLZXkgPSB0dXBsZUtleShuYW1lcyk7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgbjsgaSsrKQ0KICAgIGlmICh0dXBsZUtleShPYmplY3Qua2V5cyhzaGFwZXNbaV0pKSAhPT0gcmVnaW9uc0tleSkNCiAgICAgIHRocm93IG5ldyBFcnJvcigNCiAgICAgICAgYFRoZSB2aWV3J3Mgc3RhdGUoKSByZXR1cm5lZCB0aGUgcmVnaW9ucyAke25hbWVzLmpvaW4oIiwgIil9IGZvciBvbmUgc3RhdGUgYW5kICR7T2JqZWN0LmtleXMoc2hhcGVzW2ldKS5qb2luKCIsICIpfSBmb3IgdGhlIHN0YXRlICR7c3RhdGVUZXh0KHRsYVtpXS52YXJzKX0uIFJldHVybiB0aGUgc2FtZSByZWdpb25zIGZvciBldmVyeSBzdGF0ZS5gLA0KICAgICAgKTsNCiAgY29uc3Qgc3RlcCA9IHN0ZXBPZih2aWV3KTsNCiAgY29uc3QgbGFiZWxzID0gbmV3IEFycmF5PHN0cmluZyB8IEhpZGRlbj4obSk7DQogIGZvciAobGV0IGogPSAwOyBqIDwgbTsgaisrKQ0KICAgIGxhYmVsc1tqXSA9IHN0ZXAoZ3JhcGguc3RlcHNbal0uYWN0aW9uLCB0bGFbZnJvbVtqXV0udmFycywgdGxhW3RvW2pdXS52YXJzKTsNCiAgY29uc3QgZ3JvdXBzID0gbmV3IEFycmF5PHVua25vd24+KG4pOw0KICBjb25zdCBhc2tlZCA9IG5ldyBVaW50OEFycmF5KG4pOw0KICBjb25zdCBncm91cCA9IChpOiBudW1iZXIpID0+IHsNCiAgICBpZiAodmlldy5ncm91cCAmJiAhYXNrZWRbaV0pIHsNCiAgICAgIGdyb3Vwc1tpXSA9IHZpZXcuZ3JvdXAodGxhW2ldLnZhcnMpOw0KICAgICAgYXNrZWRbaV0gPSAxOw0KICAgIH0NCiAgICByZXR1cm4gZ3JvdXBzW2ldOw0KICB9Ow0KICByZXR1cm4geyBuYW1lcywgc2hhcGVzLCBsYWJlbHMsIGdyb3VwIH07DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBhc1BhcmVudHMoDQogIHsgc3RhdGVzOiB0bGEgfTogV2FsaywNCiAgeyBuYW1lcywgc2hhcGVzLCBsYWJlbHMsIGdyb3VwIH06IEFuc3dlcnMsDQopOiBBbnN3ZXJzIHsNCiAgY29uc3QgcGFyZW50cyA9IG5ldyBBcnJheTxTaGFwZT4oc2hhcGVzLmxlbmd0aCk7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgc2hhcGVzLmxlbmd0aDsgaSsrKSB7DQogICAgY29uc3QgcGF0aDogc3RyaW5nW10gPSBbXTsNCiAgICBmb3IgKGNvbnN0IG4gb2YgbmFtZXMpIGZvciAoY29uc3QgcCBvZiBzaGFwZXNbaV1bbl0pIHBhdGgucHVzaChgJHtufSAke3B9YCk7DQogICAgcGFyZW50c1tpXSA9IHNoYXBlT2YocGF0aCwgdGxhW2ldLnZhcnMpOw0KICB9DQogIHJldHVybiB7IG5hbWVzOiBbIiJdLCBzaGFwZXM6IHBhcmVudHMsIGxhYmVscywgZ3JvdXAgfTsNCn0NCg0KZXhwb3J0IGZ1bmN0aW9uIGxhYmVsR3JhcGgoDQogIGdyYXBoOiBHcmFwaCwNCiAgeyBpbmRleCwgZnJvbSwgdG8sIGFjdGlvbiB9OiBXYWxrLA0KICBhbnN3ZXJzOiBBbnN3ZXJzLA0KICByYW5rOiBJbnQzMkFycmF5LA0KICBmb3VuZDogQnVnW10sDQopOiBMYWJlbHMgew0KICBjb25zdCB7IG5hbWVzLCBzaGFwZXMsIGxhYmVsczogc3RlcExhYmVscyB9ID0gYW5zd2VyczsNCiAgY29uc3QgbiA9IHNoYXBlcy5sZW5ndGg7DQogIGNvbnN0IG0gPSBzdGVwTGFiZWxzLmxlbmd0aDsNCiAgY29uc3Qgb25QYXRoID0gbmV3IFNldDxTdGVwPigpOw0KICBmb3IgKGNvbnN0IGIgb2YgZm91bmQpIGZvciAoY29uc3QgcCBvZiBiLnBhdGgpIG9uUGF0aC5hZGQocC5zdGVwKTsNCiAgY29uc3QgcGF0aFN0ZXBJbmRleCA9IG5ldyBNYXA8U3RlcCwgbnVtYmVyPigpOw0KICBpZiAob25QYXRoLnNpemUpDQogICAgZm9yIChsZXQgaiA9IDA7IGogPCBtOyBqKyspDQogICAgICBpZiAob25QYXRoLmhhcyhncmFwaC5zdGVwc1tqXSkpIHBhdGhTdGVwSW5kZXguc2V0KGdyYXBoLnN0ZXBzW2pdLCBqKTsNCiAgY29uc3QgUiA9IG5hbWVzLmxlbmd0aDsNCiAgY29uc3Qga2V5czogc3RyaW5nW11bXSA9IFtdOw0KICBjb25zdCBraW5kczogSW50MzJBcnJheVtdID0gW107DQogIGNvbnN0IHNpemVzOiBudW1iZXJbXSA9IFtdOw0KICBmb3IgKGNvbnN0IG5hbWUgb2YgbmFtZXMpIHsNCiAgICBjb25zdCBrZXkgPSBuZXcgQXJyYXk8c3RyaW5nPihuKTsNCiAgICBjb25zdCBraW5kID0gbmV3IEludDMyQXJyYXkobik7DQogICAgY29uc3QgdG9wcyA9IG5ldyBNYXA8c3RyaW5nLCBudW1iZXI+KCk7DQogICAgY29uc3QgbmVzdGVkID0gbmV3IE1hcDxzdHJpbmcsIG51bWJlcj4oKTsNCiAgICBjb25zdCBrZXlPZjogc3RyaW5nW10gPSBbXTsNCiAgICBmb3IgKGxldCBpID0gMDsgaSA8IG47IGkrKykgew0KICAgICAgY29uc3QgcGF0aCA9IHNoYXBlc1tpXVtuYW1lXTsNCiAgICAgIGNvbnN0IHRvcCA9IHBhdGgubGVuZ3RoID09PSAxOw0KICAgICAgY29uc3Qgc2VlbiA9IHRvcCA/IHRvcHMgOiBuZXN0ZWQ7DQogICAgICBjb25zdCBrID0gdG9wID8gcGF0aFswXSA6IHR1cGxlS2V5KHBhdGgpOw0KICAgICAgbGV0IGMgPSBzZWVuLmdldChrKTsNCiAgICAgIGlmIChjID09PSB1bmRlZmluZWQpIHsNCiAgICAgICAgc2Vlbi5zZXQoaywgKGMgPSBrZXlPZi5sZW5ndGgpKTsNCiAgICAgICAga2V5T2YucHVzaCh0b3AgPyB0dXBsZUtleShwYXRoKSA6IGspOw0KICAgICAgfQ0KICAgICAga2V5W2ldID0ga2V5T2ZbY107DQogICAgICBraW5kW2ldID0gYzsNCiAgICB9DQogICAga2V5cy5wdXNoKGtleSk7DQogICAga2luZHMucHVzaChraW5kKTsNCiAgICBzaXplcy5wdXNoKGtleU9mLmxlbmd0aCk7DQogIH0NCiAgZm9yIChjb25zdCBiIG9mIGZvdW5kKSB7DQogICAgbGV0IHQ6IFN0ZXAgfCB1bmRlZmluZWQ7DQogICAgZm9yIChjb25zdCBwIG9mIGIucGF0aCkNCiAgICAgIGlmIChzdGVwTGFiZWxzW211c3QocGF0aFN0ZXBJbmRleCwgcC5zdGVwKV0gPT09IG51bGwpIHsNCiAgICAgICAgdCA9IHAuc3RlcDsNCiAgICAgICAgYnJlYWs7DQogICAgICB9DQogICAgaWYgKCF0KSB7DQogICAgICBjb25zdCBpbkxvb3AgPSBsb29wT2YoYiwgaW5kZXgpOw0KICAgICAgaWYgKGluTG9vcC5zaXplKQ0KICAgICAgICBmb3IgKGxldCBqID0gMDsgaiA8IG07IGorKykNCiAgICAgICAgICBpZiAoaW5Mb29wLmhhcyhmcm9tW2pdKSAmJiAhaW5Mb29wLmhhcyh0b1tqXSkgJiYgc3RlcExhYmVsc1tqXSA9PT0gbnVsbCkgew0KICAgICAgICAgICAgdCA9IGdyYXBoLnN0ZXBzW2pdOw0KICAgICAgICAgICAgYnJlYWs7DQogICAgICAgICAgfQ0KICAgIH0NCiAgICBpZiAodCkgdW5sYWJlbGVkKHQuYWN0aW9uLCBtdXN0KGdyYXBoLnN0YXRlcywgdC5mcm9tKS52YXJzLCBtdXN0KGdyYXBoLnN0YXRlcywgdC50bykudmFycywgYik7DQogIH0NCiAgY29uc3QgZHJhd246IG51bWJlcltdID0gW107DQogIGNvbnN0IGRyYXduTGFiZWxzID0gbmV3IEFycmF5PHN0cmluZz4obSk7DQogIGZvciAobGV0IGogPSAwOyBqIDwgbTsgaisrKSB7DQogICAgY29uc3QgbGFiZWwgPSBzdGVwTGFiZWxzW2pdOw0KICAgIGlmIChsYWJlbCA9PT0gbnVsbCkgY29udGludWU7DQogICAgZHJhd24ucHVzaChqKTsNCiAgICBkcmF3bkxhYmVsc1tqXSA9IGxhYmVsOw0KICB9DQogIGNvbnN0IGZyb21SYW5rID0gbmV3IEludDMyQXJyYXkobSk7DQogIGNvbnN0IHRvUmFuayA9IG5ldyBJbnQzMkFycmF5KG0pOw0KICBmb3IgKGxldCBqID0gMDsgaiA8IG07IGorKykgew0KICAgIGZyb21SYW5rW2pdID0gcmFua1tmcm9tW2pdXTsNCiAgICB0b1Jhbmtbal0gPSByYW5rW3RvW2pdXTsNCiAgfQ0KICBjb25zdCBzb3J0ZWQgPSBzb3J0QnkoSW50MzJBcnJheS5mcm9tKGRyYXduKSwgW2Zyb21SYW5rLCB0b1JhbmssIGFjdGlvbl0pOw0KICBjb25zdCBwYXRoU3RlcHMgPSBuZXcgVWludDhBcnJheShtKTsNCiAgZm9yIChjb25zdCBqIG9mIHBhdGhTdGVwSW5kZXgudmFsdWVzKCkpIHBhdGhTdGVwc1tqXSA9IDE7DQogIGNvbnN0IGJ5TGFiZWwgPSBuZXcgTWFwPHN0cmluZywgeyBjaGFuZ2VkOiBVaW50OEFycmF5OyBzZXRzOiBTZXQ8c3RyaW5nPiB9PigpOw0KICBpZiAoUiA+IDEpDQogICAgZm9yIChjb25zdCBqIG9mIHNvcnRlZCkgew0KICAgICAgbGV0IGVudHJ5ID0gYnlMYWJlbC5nZXQoZHJhd25MYWJlbHNbal0pOw0KICAgICAgaWYgKCFlbnRyeSkNCiAgICAgICAgYnlMYWJlbC5zZXQoZHJhd25MYWJlbHNbal0sIChlbnRyeSA9IHsgY2hhbmdlZDogbmV3IFVpbnQ4QXJyYXkoUiksIHNldHM6IG5ldyBTZXQoKSB9KSk7DQogICAgICBjb25zdCBjaGFuZ2VkOiBzdHJpbmdbXSA9IFtdOw0KICAgICAgZm9yIChsZXQgciA9IDA7IHIgPCBSOyByKyspDQogICAgICAgIGlmIChraW5kc1tyXVtmcm9tW2pdXSAhPT0ga2luZHNbcl1bdG9bal1dKSB7DQogICAgICAgICAgY2hhbmdlZC5wdXNoKG5hbWVzW3JdKTsNCiAgICAgICAgICBlbnRyeS5jaGFuZ2VkW3JdID0gMTsNCiAgICAgICAgfQ0KICAgICAgaWYgKGNoYW5nZWQubGVuZ3RoID4gMSkgZW50cnkuc2V0cy5hZGQobGlzdChjaGFuZ2VkKSk7DQogICAgfQ0KICBjb25zdCB0b2dldGhlciA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICBmb3IgKGNvbnN0IFt0ZXh0LCB7IHNldHMgfV0gb2YgYnlMYWJlbCkgaWYgKHNldHMuc2l6ZSkgdG9nZXRoZXIuYWRkKHRleHQpOw0KICBjb25zdCBub3Rlczogc3RyaW5nW10gPSBbXTsNCiAgZm9yIChjb25zdCBbdGV4dCwgZW50cnldIG9mIGJ5TGFiZWwpIHsNCiAgICBjb25zdCBjaGFuZ2VkOiBzdHJpbmdbXSA9IFtdOw0KICAgIGZvciAobGV0IHIgPSAwOyByIDwgUjsgcisrKSBpZiAoZW50cnkuY2hhbmdlZFtyXSkgY2hhbmdlZC5wdXNoKG5hbWVzW3JdKTsNCiAgICBpZiAoY2hhbmdlZC5sZW5ndGggPCAyKSBjb250aW51ZTsNCiAgICBpZiAoIXRvZ2V0aGVyLmhhcyh0ZXh0KSkgew0KICAgICAgbm90ZXMucHVzaChgVGhlIHN0ZXAgJHt0ZXh0fSBjaGFuZ2VzIG9ubHkgb25lIG9mICR7bGlzdChjaGFuZ2VkKX0gYXQgYSB0aW1lLmApOw0KICAgICAgY29udGludWU7DQogICAgfQ0KICAgIGNvbnN0IHNldHMgPSBbLi4uZW50cnkuc2V0c107DQogICAgbm90ZXMucHVzaCgNCiAgICAgIGBUaGUgc3RlcCAke3RleHR9IGNoYW5nZXMgJHtzZXRzLmxlbmd0aCA+IDEgPyBgJHtzZXRzLmpvaW4oIiwgb3IgIil9LGAgOiBzZXRzWzBdfSBhdCB0aGUgc2FtZSB0aW1lLmAsDQogICAgKTsNCiAgfQ0KICByZXR1cm4gew0KICAgIC4uLmFuc3dlcnMsDQogICAgZHJhd25MYWJlbHMsDQogICAga2V5cywNCiAgICBraW5kcywNCiAgICBzaXplcywNCiAgICBzb3J0ZWQsDQogICAgcGF0aFN0ZXBJbmRleCwNCiAgICBwYXRoU3RlcHMsDQogICAgdG9nZXRoZXIsDQogICAgbm90ZXMsDQogIH07DQp9DQoNCnR5cGUgVG9sZDxJZD4gPSB7IHJ1bGU6IFJ1bGU7IHN0YXJ0OiBJZDsgcGF0aDogeyBhY3Rpb246IHN0cmluZzsgc3RhdGU6IElkIH1bXTsgbG9vcD86IG51bWJlciB9Ow0KDQpmdW5jdGlvbiB0ZWxsPElkLCBCIGV4dGVuZHMgVG9sZDxJZD4+KA0KICBzdGF0ZXM6IFJlYWRvbmx5TWFwPElkLCB7IHZhcnM6IFZhcnMgfT4sDQogIGZvdW5kOiBCW10sDQogIHNoYXBlQXQ6IChpZDogSWQpID0+IFNoYXBlLA0KICBsYWJlbEF0OiAoYnVnOiBCLCBrOiBudW1iZXIsIGZyb206IElkKSA9PiBzdHJpbmcgfCBIaWRkZW4sDQopIHsNCiAgY29uc3QgdmFycyA9IChpZDogSWQpID0+IG11c3Qoc3RhdGVzLCBpZCkudmFyczsNCiAgY29uc3Qgc3RvcmllcyA9IG5ldyBNYXA8QiwgU3Rvcnk+KCk7DQogIGZvciAoY29uc3QgYnVnIG9mIGZvdW5kKSB7DQogICAgY29uc3Qgc3Rvcnk6IFN0b3J5ID0gW3sgc3RhdGU6IHNoYXBlQXQoYnVnLnN0YXJ0KSB9XTsNCiAgICBsZXQgZnJvbTogSWQgPSBidWcuc3RhcnQ7DQogICAgZm9yIChjb25zdCBbaywgcF0gb2YgYnVnLnBhdGguZW50cmllcygpKSB7DQogICAgICBjb25zdCBzdGVwID0gbGFiZWxBdChidWcsIGssIGZyb20pOw0KICAgICAgaWYgKHN0ZXAgPT09IG51bGwpIHVubGFiZWxlZChwLmFjdGlvbiwgdmFycyhmcm9tKSwgdmFycyhwLnN0YXRlKSwgYnVnKTsNCiAgICAgIHN0b3J5LnB1c2goeyBzdGVwLCBzdGF0ZTogc2hhcGVBdChwLnN0YXRlKSB9KTsNCiAgICAgIGZyb20gPSBwLnN0YXRlOw0KICAgIH0NCiAgICBzdG9yaWVzLnNldChidWcsIHN0b3J5KTsNCiAgfQ0KICByZXR1cm4gc3RvcmllczsNCn0NCg0KZXhwb3J0IGNvbnN0IHN0b3JpZXNPZiA9ICgNCiAgZ3JhcGg6IEdyYXBoLA0KICBmb3VuZDogQnVnW10sDQogIHsgaW5kZXggfTogV2FsaywNCiAgeyBzaGFwZXMsIGRyYXduTGFiZWxzLCBwYXRoU3RlcEluZGV4IH06IExhYmVscywNCikgPT4NCiAgdGVsbCgNCiAgICBncmFwaC5zdGF0ZXMsDQogICAgZm91bmQsDQogICAgKGlkKSA9PiBzaGFwZXNbbXVzdChpbmRleCwgaWQpXSwNCiAgICAoYnVnLCBrKSA9PiBkcmF3bkxhYmVsc1ttdXN0KHBhdGhTdGVwSW5kZXgsIGJ1Zy5wYXRoW2tdLnN0ZXApXSwNCiAgKTsNCg==
+import {
+  type Answers,
+  type Bug,
+  type Graph,
+  type Hidden,
+  isRecord,
+  key,
+  type Labels,
+  list,
+  loopOf,
+  must,
+  type Rule,
+  type Shape,
+  sortBy,
+  stateText,
+  type Step,
+  type Story,
+  tupleKey,
+  type Vars,
+  type View,
+  type Walk,
+} from "../ir.ts";
+
+const isLabel = (l: unknown): l is string =>
+  typeof l === "string" && l !== "" && !/\bundefined\b|\bNaN\b|\[object Object\]/.test(l);
+
+const shapeOf = (shape: unknown, vars: Vars): Shape => {
+  function fail(): never {
+    throw new Error(
+      `The view's state() returned ${JSON.stringify(shape) ?? "undefined"} for the state ${stateText(vars)}. Return a string, an array of strings, or an object of those.`,
+    );
+  }
+  const path = (p: unknown) => {
+    const labels: string[] = [];
+    for (const l of [p].flat()) {
+      if (!isLabel(l)) fail();
+      labels.push(l);
+    }
+    if (!labels.length) fail();
+    return labels;
+  };
+  const regions: [string, unknown][] = isRecord(shape) ? Object.entries(shape) : [["", shape]];
+  const pairs: [string, string[]][] = [];
+  for (const [k, v] of regions) pairs.push([k, path(v)]);
+  return pairs.length ? Object.fromEntries(pairs) : fail();
+};
+
+const stepOf = (view: View) => (action: string, from: Vars, to: Vars) => {
+  const label = (view.step ?? ((a: string) => a))(action, from, to);
+  if (label === null || isLabel(label)) return label;
+  throw new Error(
+    `The view's step() returned ${JSON.stringify(label) ?? "undefined"} for the step ${action}.`,
+  );
+};
+
+function unlabeled(
+  action: string,
+  before: Vars,
+  after: Vars,
+  bug: { rule: Rule; loop?: number },
+): never {
+  const changed: string[] = [];
+  for (const k of Object.keys(after)) if (key(before[k]) !== key(after[k])) changed.push(k);
+  throw new Error(
+    `The view's step() returned null for the step ${action} that changes ${changed.join(", ") || "nothing"}. It is on the path to the ${bug.rule.name} bug${bug.loop === undefined ? "" : " or leaves its loop"}, so label it.`,
+  );
+}
+
+export function ask(graph: Graph, { states: tla, nameOf, from, to }: Walk, view: View): Answers {
+  const n = nameOf.length;
+  const m = from.length;
+  const state = view.state;
+  const shapes = new Array<Shape>(n);
+  for (let i = 0; i < n; i++)
+    shapes[i] = shapeOf(state ? state(tla[i].vars) : nameOf[i], tla[i].vars);
+  const names = Object.keys(shapes[0] ?? { "": [] });
+  const regionsKey = tupleKey(names);
+  for (let i = 0; i < n; i++)
+    if (tupleKey(Object.keys(shapes[i])) !== regionsKey)
+      throw new Error(
+        `The view's state() returned the regions ${names.join(", ")} for one state and ${Object.keys(shapes[i]).join(", ")} for the state ${stateText(tla[i].vars)}. Return the same regions for every state.`,
+      );
+  const step = stepOf(view);
+  const labels = new Array<string | Hidden>(m);
+  for (let j = 0; j < m; j++)
+    labels[j] = step(graph.steps[j].action, tla[from[j]].vars, tla[to[j]].vars);
+  const groups = new Array<unknown>(n);
+  const asked = new Uint8Array(n);
+  const group = (i: number) => {
+    if (view.group && !asked[i]) {
+      groups[i] = view.group(tla[i].vars);
+      asked[i] = 1;
+    }
+    return groups[i];
+  };
+  return { names, shapes, labels, group };
+}
+
+export function asParents(
+  { states: tla }: Walk,
+  { names, shapes, labels, group }: Answers,
+): Answers {
+  const parents = new Array<Shape>(shapes.length);
+  for (let i = 0; i < shapes.length; i++) {
+    const path: string[] = [];
+    for (const n of names) for (const p of shapes[i][n]) path.push(`${n} ${p}`);
+    parents[i] = shapeOf(path, tla[i].vars);
+  }
+  return { names: [""], shapes: parents, labels, group };
+}
+
+export function labelGraph(
+  graph: Graph,
+  { index, from, to, action }: Walk,
+  answers: Answers,
+  rank: Int32Array,
+  found: Bug[],
+): Labels {
+  const { names, shapes, labels: stepLabels } = answers;
+  const n = shapes.length;
+  const m = stepLabels.length;
+  const onPath = new Set<Step>();
+  for (const b of found) for (const p of b.path) onPath.add(p.step);
+  const pathStepIndex = new Map<Step, number>();
+  if (onPath.size)
+    for (let j = 0; j < m; j++)
+      if (onPath.has(graph.steps[j])) pathStepIndex.set(graph.steps[j], j);
+  const R = names.length;
+  const keys: string[][] = [];
+  const kinds: Int32Array[] = [];
+  const sizes: number[] = [];
+  for (const name of names) {
+    const key = new Array<string>(n);
+    const kind = new Int32Array(n);
+    const tops = new Map<string, number>();
+    const nested = new Map<string, number>();
+    const keyOf: string[] = [];
+    for (let i = 0; i < n; i++) {
+      const path = shapes[i][name];
+      const top = path.length === 1;
+      const seen = top ? tops : nested;
+      const k = top ? path[0] : tupleKey(path);
+      let c = seen.get(k);
+      if (c === undefined) {
+        seen.set(k, (c = keyOf.length));
+        keyOf.push(top ? tupleKey(path) : k);
+      }
+      key[i] = keyOf[c];
+      kind[i] = c;
+    }
+    keys.push(key);
+    kinds.push(kind);
+    sizes.push(keyOf.length);
+  }
+  for (const b of found) {
+    let t: Step | undefined;
+    for (const p of b.path)
+      if (stepLabels[must(pathStepIndex, p.step)] === null) {
+        t = p.step;
+        break;
+      }
+    if (!t) {
+      const inLoop = loopOf(b, index);
+      if (inLoop.size)
+        for (let j = 0; j < m; j++)
+          if (inLoop.has(from[j]) && !inLoop.has(to[j]) && stepLabels[j] === null) {
+            t = graph.steps[j];
+            break;
+          }
+    }
+    if (t) unlabeled(t.action, must(graph.states, t.from).vars, must(graph.states, t.to).vars, b);
+  }
+  const drawn: number[] = [];
+  const drawnLabels = new Array<string>(m);
+  for (let j = 0; j < m; j++) {
+    const label = stepLabels[j];
+    if (label === null) continue;
+    drawn.push(j);
+    drawnLabels[j] = label;
+  }
+  const fromRank = new Int32Array(m);
+  const toRank = new Int32Array(m);
+  for (let j = 0; j < m; j++) {
+    fromRank[j] = rank[from[j]];
+    toRank[j] = rank[to[j]];
+  }
+  const sorted = sortBy(Int32Array.from(drawn), [fromRank, toRank, action]);
+  const pathSteps = new Uint8Array(m);
+  for (const j of pathStepIndex.values()) pathSteps[j] = 1;
+  const byLabel = new Map<string, { changed: Uint8Array; sets: Set<string> }>();
+  if (R > 1)
+    for (const j of sorted) {
+      let entry = byLabel.get(drawnLabels[j]);
+      if (!entry)
+        byLabel.set(drawnLabels[j], (entry = { changed: new Uint8Array(R), sets: new Set() }));
+      const changed: string[] = [];
+      for (let r = 0; r < R; r++)
+        if (kinds[r][from[j]] !== kinds[r][to[j]]) {
+          changed.push(names[r]);
+          entry.changed[r] = 1;
+        }
+      if (changed.length > 1) entry.sets.add(list(changed));
+    }
+  const together = new Set<string>();
+  for (const [text, { sets }] of byLabel) if (sets.size) together.add(text);
+  const notes: string[] = [];
+  for (const [text, entry] of byLabel) {
+    const changed: string[] = [];
+    for (let r = 0; r < R; r++) if (entry.changed[r]) changed.push(names[r]);
+    if (changed.length < 2) continue;
+    if (!together.has(text)) {
+      notes.push(`The step ${text} changes only one of ${list(changed)} at a time.`);
+      continue;
+    }
+    const sets = [...entry.sets];
+    notes.push(
+      `The step ${text} changes ${sets.length > 1 ? `${sets.join(", or ")},` : sets[0]} at the same time.`,
+    );
+  }
+  return {
+    ...answers,
+    drawnLabels,
+    keys,
+    kinds,
+    sizes,
+    sorted,
+    pathStepIndex,
+    pathSteps,
+    together,
+    notes,
+  };
+}
+
+type Told<Id> = { rule: Rule; start: Id; path: { action: string; state: Id }[]; loop?: number };
+
+function tell<Id, B extends Told<Id>>(
+  states: ReadonlyMap<Id, { vars: Vars }>,
+  found: B[],
+  shapeAt: (id: Id) => Shape,
+  labelAt: (bug: B, k: number, from: Id) => string | Hidden,
+) {
+  const vars = (id: Id) => must(states, id).vars;
+  const stories = new Map<B, Story>();
+  for (const bug of found) {
+    const story: Story = [{ state: shapeAt(bug.start) }];
+    let from: Id = bug.start;
+    for (const [k, p] of bug.path.entries()) {
+      const step = labelAt(bug, k, from);
+      if (step === null) unlabeled(p.action, vars(from), vars(p.state), bug);
+      story.push({ step, state: shapeAt(p.state) });
+      from = p.state;
+    }
+    stories.set(bug, story);
+  }
+  return stories;
+}
+
+export const storiesOf = (
+  graph: Graph,
+  found: Bug[],
+  { index }: Walk,
+  { shapes, drawnLabels, pathStepIndex }: Labels,
+) =>
+  tell(
+    graph.states,
+    found,
+    (id) => shapes[must(index, id)],
+    (bug, k) => drawnLabels[must(pathStepIndex, bug.path[k].step)],
+  );

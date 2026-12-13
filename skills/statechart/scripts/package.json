@@ -1,1 +1,11 @@
-ew0KICAibmFtZSI6ICJAY3Vyc29yLXNraWxsL3N0YXRlY2hhcnQiLA0KICAicHJpdmF0ZSI6IHRydWUsDQogICJ0eXBlIjogIm1vZHVsZSIsDQogICJzY3JpcHRzIjogew0KICAgICJ0ZXN0IjogIm5vZGUgLS1kaXNhYmxlLXdhcm5pbmc9RXhwZXJpbWVudGFsV2FybmluZyAtLXRlc3QgdGVzdC8qLnRlc3QudHMiDQogIH0sDQogICJkZXZEZXBlbmRlbmNpZXMiOiB7DQogICAgImZhc3QtY2hlY2siOiAiNC41LjMiDQogIH0NCn0NCg==
+{
+  "name": "@cursor-skill/statechart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "fast-check": "4.5.3"
+  }
+}

@@ -1,1 +1,23 @@
-c3RhdGVEaWFncmFtLXYyDQogIHN0YXRlICJMZWdlbmQiIGFzIGxlZ2VuZCB7DQogICAgbGcwOiBCcmVha3MgT25lT3JUaHJlZQ0KICAgIGxnMTogUGF0aCB0byB0aGUgT25lT3JUaHJlZSBidWcNCiAgfQ0KICBjbGFzcyBsZzAgYnJlYWtzDQogIGNsYXNzIGxnMSBidWdQYXRoDQogIHMwOiAwDQogIHMxOiAxDQogIHMyOiAzDQogIHMzOiAyDQogIFsqXSAtLT4gczANCiAgczAgLS0+IHMxOiBJbmMNCiAgczAgLS0+IHMyOiBBbHBoYQ0KICBzMSAtLT4gczA6IERvd24NCiAgczEgLS0+IHMzOiBJbmMNCiAgczIgLS0+IHMzOiBEb3duDQogIHMzIC0tPiBzMjogSW5jDQogIGNsYXNzRGVmIGJyZWFrcyBmaWxsOiNmZmVjZWUsc3Ryb2tlOiNlNzJlM2Isc3Ryb2tlLXdpZHRoOjIuNXB4LGNvbG9yOiNjZDI4MzQNCiAgY2xhc3MgczAgYnVnUGF0aA0KICBjbGFzcyBzMSBicmVha3MNCiAgY2xhc3MgczEgYnVnUGF0aA0KICBjbGFzcyBzMiBicmVha3MNCg==
+stateDiagram-v2
+  state "Legend" as legend {
+    lg0: Breaks OneOrThree
+    lg1: Path to the OneOrThree bug
+  }
+  class lg0 breaks
+  class lg1 bugPath
+  s0: 0
+  s1: 1
+  s2: 3
+  s3: 2
+  [*] --> s0
+  s0 --> s1: Inc
+  s0 --> s2: Alpha
+  s1 --> s0: Down
+  s1 --> s3: Inc
+  s2 --> s3: Down
+  s3 --> s2: Inc
+  classDef breaks fill:#ffecee,stroke:#e72e3b,stroke-width:2.5px,color:#cd2834
+  class s0 bugPath
+  class s1 breaks
+  class s1 bugPath
+  class s2 breaks

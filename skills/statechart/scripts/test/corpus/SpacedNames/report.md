@@ -1,1 +1,15 @@
-IyBTcGFjZWROYW1lcw0KDQpUTEMgcmVhY2hlZCA1IHN0YXRlcyBhbmQgNCBzdGVwcy4gVGhlIGNoYXJ0IGRyYXdzIDUgc3RhdGVzIGFuZCA0IGFycm93cy4NCg0KIyMgR29pbmcgYnJlYWtzDQpUaGUgc2hvcnRlc3QgcGF0aCBoYXMgMiBzdGVwczoNCjAuIHM9IiIgdD0ieiINCjEuIEdvOiBzPSJhIiB0PSJ6Ig0KMi4gU3RvcDogcz0iISIgdD0ieiINCg0KIyMgTm9EZWFkbG9jayBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyAyIHN0ZXBzOg0KMC4gcz0iIiB0PSJ6Ig0KMS4gR286IHM9ImEiIHQ9InoiDQoyLiBTdG9wOiBzPSIhIiB0PSJ6Ig0K
+# SpacedNames
+
+TLC reached 5 states and 4 steps. The chart draws 5 states and 4 arrows.
+
+## Going breaks
+The shortest path has 2 steps:
+0. s="" t="z"
+1. Go: s="a" t="z"
+2. Stop: s="!" t="z"
+
+## NoDeadlock breaks
+The shortest path has 2 steps:
+0. s="" t="z"
+1. Go: s="a" t="z"
+2. Stop: s="!" t="z"

@@ -1,1 +1,19 @@
-LS0tLSBNT0RVTEUgQ291bnRlckp1bXAgLS0tLQ0KRVhURU5EUyBOYXR1cmFscw0KDQpWQVJJQUJMRVMgeCwganVtcHMNCnZhcnMgPT0gPDx4LCBqdW1wcz4+DQoNCkluaXQgPT0geCA9IDAgL1wganVtcHMgPSAwDQoNClN0ZXAgPT0geCA8IDUgL1wgeCcgPSB4ICsgMSAvXCBVTkNIQU5HRUQganVtcHMNCkp1bXAgPT0geCcgPSB4ICsgMyAvXCBqdW1wcycgPSBqdW1wcyArIDENCg0KTmV4dCA9PSBTdGVwIFwvIEp1bXANCg0KU3BlYyA9PSBJbml0IC9cIFtdW05leHRdX3ZhcnMNCg0KTm9KdW1wcyA9PSBqdW1wcyA9IDANCg0KTm90VGhyZWUgPT0geCAjIDMNCj09PT0NCg==
+---- MODULE CounterJump ----
+EXTENDS Naturals
+
+VARIABLES x, jumps
+vars == <<x, jumps>>
+
+Init == x = 0 /\ jumps = 0
+
+Step == x < 5 /\ x' = x + 1 /\ UNCHANGED jumps
+Jump == x' = x + 3 /\ jumps' = jumps + 1
+
+Next == Step \/ Jump
+
+Spec == Init /\ [][Next]_vars
+
+NoJumps == jumps = 0
+
+NotThree == x # 3
+====

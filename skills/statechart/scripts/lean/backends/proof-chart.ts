@@ -1,1 +1,511 @@
-aW1wb3J0IHsNCiAgQkxPQ0tfSFlQUywNCiAgQkxPQ0tfTElORVMsDQogIGJyYW5jaFN0YXR1c09mLA0KICB0eXBlIEJ1ZGdldGVkQmxvY2tzLA0KICBieVRleHQsDQogIHR5cGUgQ2hlY2tlZExlYW5WaWV3LA0KICBjbGlwTGluZSwNCiAgdHlwZSBEb3VidEtpbmQsDQogIHR5cGUgRHJhd24sDQogIHR5cGUgRmFjdHMsDQogIHR5cGUgRmxvdywNCiAgdHlwZSBGbG93RWRnZSwNCiAgdHlwZSBGbG93Tm9kZSwNCiAgdHlwZSBGbG93U2hhcGUsDQogIHR5cGUgR29hbCwNCiAgdHlwZSBHb2FsSWQsDQogIGhhc1N1YnRyZWVNYXJrLA0KICBodW1hbkNhc2VUYWcsDQogIHR5cGUgSHlwLA0KICBpc1N5bnRoZXRpY05hdGl2ZUF4LA0KICB0eXBlIExlbW1hR3JhcGgsDQogIExJTkVfV0lEVEgsDQogIHR5cGUgU2NyaXB0LA0KICBzaG9ydE5hbWUsDQogIHR5cGUgU3RlcCwNCiAgdHlwZSBTdGVwSWQsDQogIHN0cmlwQ2FzZVByZWZpeCwNCn0gZnJvbSAiLi4vaXIudHMiOw0KDQpjb25zdCBoeXBTaWcgPSAoaDogSHlwKTogc3RyaW5nID0+IChoLnZhbHVlICE9PSB1bmRlZmluZWQgPyBgJHtoLnR5cGV9IDo9ICR7aC52YWx1ZX1gIDogaC50eXBlKTsNCg0KY29uc3QgaXNUeXBlQmluZGVyID0gKGg6IEh5cCk6IGJvb2xlYW4gPT4NCiAgaC50eXBlID09PSAiVHlwZSIgfHwNCiAgaC50eXBlLnN0YXJ0c1dpdGgoIlR5cGUgIikgfHwNCiAgaC50eXBlID09PSAiU29ydCIgfHwNCiAgaC50eXBlLnN0YXJ0c1dpdGgoIlNvcnQgIik7DQoNCmNvbnN0IGh5cExpbmUgPSAocHJlZml4OiBzdHJpbmcsIGg6IEh5cCk6IHN0cmluZyA9PiB7DQogIGNvbnN0IHJhdyA9DQogICAgaC52YWx1ZSAhPT0gdW5kZWZpbmVkDQogICAgICA/IGAke3ByZWZpeH0ke2gubmFtZX0gOiAke2gudHlwZX0gOj0gJHtoLnZhbHVlfWANCiAgICAgIDogYCR7cHJlZml4fSR7aC5uYW1lfSA6ICR7aC50eXBlfWA7DQogIHJldHVybiBjbGlwTGluZShyYXcsIExJTkVfV0lEVEgpOw0KfTsNCg0KZnVuY3Rpb24gbmV3QXNzdW1wdGlvbnMoaW5wdXQ6IHsNCiAgZW50cnlHb2FsOiBHb2FsOw0KICBwYXJlbnRMYXN0R29hbDogR29hbCB8IHVuZGVmaW5lZDsNCiAgaHlwczogcmVhZG9ubHkgSHlwW107DQp9KTogSHlwW10gew0KICBjb25zdCB7IGVudHJ5R29hbCwgcGFyZW50TGFzdEdvYWwsIGh5cHMgfSA9IGlucHV0Ow0KICBpZiAoIXBhcmVudExhc3RHb2FsKSByZXR1cm4gW107DQoNCiAgY29uc3QgcGFyZW50TWFwID0gbmV3IE1hcDxzdHJpbmcsIHN0cmluZz4oKTsNCiAgZm9yIChjb25zdCBoaWQgb2YgcGFyZW50TGFzdEdvYWwuaHlwcykgew0KICAgIGNvbnN0IGggPSBoeXBzW2hpZF07DQogICAgaWYgKGgpIHBhcmVudE1hcC5zZXQoaC5uYW1lLCBoeXBTaWcoaCkpOw0KICB9DQoNCiAgY29uc3QgYWRkZWQ6IEh5cFtdID0gW107DQogIGZvciAoY29uc3QgaGlkIG9mIGVudHJ5R29hbC5oeXBzKSB7DQogICAgY29uc3QgaCA9IGh5cHNbaGlkXTsNCiAgICBpZiAoIWggfHwgaXNUeXBlQmluZGVyKGgpKSBjb250aW51ZTsNCiAgICBjb25zdCBwcmV2ID0gcGFyZW50TWFwLmdldChoLm5hbWUpOw0KICAgIGlmIChwcmV2ID09PSB1bmRlZmluZWQgfHwgcHJldiAhPT0gaHlwU2lnKGgpKSBhZGRlZC5wdXNoKGgpOw0KICB9DQogIHJldHVybiBhZGRlZDsNCn0NCg0KZnVuY3Rpb24gb3JkZXJIeXBzRm9yRGlzcGxheShoeXBzOiByZWFkb25seSBIeXBbXSk6IEh5cFtdIHsNCiAgY29uc3QgbmFtZWQ6IEh5cFtdID0gW107DQogIGNvbnN0IGluYWNjZXNzaWJsZTogSHlwW10gPSBbXTsNCiAgZm9yIChjb25zdCBoIG9mIGh5cHMpIHsNCiAgICBpZiAoaC5uYW1lLmluY2x1ZGVzKCLinJ0iKSkgaW5hY2Nlc3NpYmxlLnB1c2goaCk7DQogICAgZWxzZSBuYW1lZC5wdXNoKGgpOw0KICB9DQogIHJldHVybiBbLi4ubmFtZWQsIC4uLmluYWNjZXNzaWJsZV07DQp9DQoNCmZ1bmN0aW9uIG1pZEJveEFzc3VtcHRpb25zKGlucHV0OiB7DQogIGVudHJ5R29hbDogR29hbDsNCiAgbGFzdEdvYWw6IEdvYWwgfCB1bmRlZmluZWQ7DQogIGVudHJ5QWRkZWQ6IHJlYWRvbmx5IEh5cFtdOw0KICBoeXBzOiByZWFkb25seSBIeXBbXTsNCn0pOiBIeXBbXSB7DQogIGNvbnN0IHsgZW50cnlHb2FsLCBsYXN0R29hbCwgZW50cnlBZGRlZCwgaHlwcyB9ID0gaW5wdXQ7DQogIGlmICghbGFzdEdvYWwgfHwgbGFzdEdvYWwuaWQgPT09IGVudHJ5R29hbC5pZCkgcmV0dXJuIFtdOw0KICBjb25zdCBlbnRyeUFkZGVkTmFtZXMgPSBuZXcgU2V0KGVudHJ5QWRkZWQubWFwKChoKSA9PiBoLm5hbWUpKTsNCiAgY29uc3QgcmF3ID0gbmV3QXNzdW1wdGlvbnMoeyBlbnRyeUdvYWw6IGxhc3RHb2FsLCBwYXJlbnRMYXN0R29hbDogZW50cnlHb2FsLCBoeXBzIH0pOw0KICByZXR1cm4gb3JkZXJIeXBzRm9yRGlzcGxheShyYXcuZmlsdGVyKChoKSA9PiAhZW50cnlBZGRlZE5hbWVzLmhhcyhoLm5hbWUpKSk7DQp9DQoNCmZ1bmN0aW9uIHRhY3RpY0xpbmVzKGJsb2NrOiBEcmF3biwgc3RlcEJ5SWQ6IFJlYWRvbmx5TWFwPFN0ZXBJZCwgU3RlcD4pOiBzdHJpbmdbXSB7DQogIGNvbnN0IHJhdzogc3RyaW5nW10gPSBbXTsNCiAgZm9yIChjb25zdCBzaWQgb2YgYmxvY2suc3RlcHMpIHsNCiAgICBjb25zdCBzdGVwID0gc3RlcEJ5SWQuZ2V0KHNpZCk7DQogICAgaWYgKCFzdGVwKSBjb250aW51ZTsNCiAgICBjb25zdCBpbmwgPSBibG9jay5pbmxpbmVkLmdldChzaWQpPy5maWx0ZXIoKHQpID0+ICFzdGVwLnRleHQuaW5jbHVkZXModCkpOw0KICAgIGNvbnN0IGZ1bGwgPSBpbmwgJiYgaW5sLmxlbmd0aCA+IDAgPyBgJHtzdGVwLnRleHR9IFske2lubC5qb2luKCI7ICIpfV1gIDogc3RlcC50ZXh0Ow0KICAgIHJhdy5wdXNoKGNsaXBMaW5lKGZ1bGwsIExJTkVfV0lEVEgpKTsNCiAgfQ0KICBpZiAocmF3Lmxlbmd0aCA+IEJMT0NLX0xJTkVTKSB7DQogICAgY29uc3Qga2VwdCA9IHJhdy5zbGljZSgwLCBCTE9DS19MSU5FUyAtIDEpOw0KICAgIGtlcHQucHVzaChg4oCmICske3Jhdy5sZW5ndGggLSAoQkxPQ0tfTElORVMgLSAxKX0gc3RlcHNgKTsNCiAgICByYXcubGVuZ3RoID0gMDsNCiAgICByYXcucHVzaCguLi5rZXB0KTsNCiAgfQ0KICBpZiAoYmxvY2suZXJyb3JMYWJlbCAhPT0gdW5kZWZpbmVkKSB7DQogICAgcmF3LnB1c2goY2xpcExpbmUoYGVycm9yOiAke2Jsb2NrLmVycm9yTGFiZWx9YCwgTElORV9XSURUSCkpOw0KICB9DQogIHJldHVybiByYXc7DQp9DQoNCmZ1bmN0aW9uIGludm9rZWRMZW1tYXMoaW5wdXQ6IHsNCiAgYmxvY2s6IERyYXduOw0KICBzdGVwQnlJZDogUmVhZG9ubHlNYXA8U3RlcElkLCBTdGVwPjsNCiAgZ3JhcGg6IExlbW1hR3JhcGg7DQp9KTogc3RyaW5nW10gew0KICBjb25zdCB0YXJnZXRVc2VyID0NCiAgICBpbnB1dC5ncmFwaC5sZW1tYXMuZ2V0KGlucHV0LmdyYXBoLnRhcmdldCk/LmRlY2wudXNlck5hbWUgPz8gaW5wdXQuZ3JhcGgudGFyZ2V0Ow0KICBjb25zdCBkb3QgPSB0YXJnZXRVc2VyLmluZGV4T2YoIi4iKTsNCiAgY29uc3QgcHJlZml4ID0gZG90ID09PSAtMSA/ICIiIDogdGFyZ2V0VXNlci5zbGljZSgwLCBkb3QgKyAxKTsNCiAgY29uc3QgY29sbGVjdEZyb21TdGVwcyA9IChzdGVwczogcmVhZG9ubHkgU3RlcElkW10pOiBTZXQ8c3RyaW5nPiA9PiB7DQogICAgY29uc3QgZm91bmQgPSBuZXcgU2V0PHN0cmluZz4oKTsNCiAgICBmb3IgKGNvbnN0IHNpZCBvZiBzdGVwcykgew0KICAgICAgY29uc3Qgc3RlcCA9IGlucHV0LnN0ZXBCeUlkLmdldChzaWQpOw0KICAgICAgaWYgKCFzdGVwKSBjb250aW51ZTsNCiAgICAgIGZvciAoY29uc3QgbmFtZSBvZiBzdGVwLm5hbWVzKSB7DQogICAgICAgIGlmIChuYW1lID09PSBpbnB1dC5ncmFwaC50YXJnZXQpIGNvbnRpbnVlOw0KICAgICAgICBpZiAoaXNTeW50aGV0aWNOYXRpdmVBeChuYW1lKSkgY29udGludWU7DQogICAgICAgIGNvbnN0IGxlbW1hID0gaW5wdXQuZ3JhcGgubGVtbWFzLmdldChuYW1lKTsNCiAgICAgICAgaWYgKCFsZW1tYSkgY29udGludWU7DQogICAgICAgIGNvbnN0IHUgPSBsZW1tYS5kZWNsLnVzZXJOYW1lOw0KICAgICAgICBjb25zdCBkaXNwbGF5ID0gcHJlZml4ICYmIHUuc3RhcnRzV2l0aChwcmVmaXgpID8gdS5zbGljZShwcmVmaXgubGVuZ3RoKSA6IHU7DQogICAgICAgIGZvdW5kLmFkZChkaXNwbGF5KTsNCiAgICAgIH0NCiAgICB9DQogICAgcmV0dXJuIGZvdW5kOw0KICB9Ow0KICBpZiAoaW5wdXQuYmxvY2suZGlmZmVyZW50R29hbHMgJiYgaW5wdXQuYmxvY2suZm9sZGVkRW50cmllcy5sZW5ndGggPiAxKSB7DQogICAgY29uc3Qgc2V0cyA9IGlucHV0LmJsb2NrLmZvbGRlZEVudHJpZXMubWFwKChlKSA9PiBjb2xsZWN0RnJvbVN0ZXBzKGUuc3RlcHMpKTsNCiAgICBjb25zdCBjb21tb24gPSBbLi4uc2V0c1swXV0uZmlsdGVyKChuYW1lKSA9PiBzZXRzLmV2ZXJ5KChzKSA9PiBzLmhhcyhuYW1lKSkpOw0KICAgIHJldHVybiBjb21tb24uc29ydChieVRleHQpOw0KICB9DQogIHJldHVybiBbLi4uY29sbGVjdEZyb21TdGVwcyhpbnB1dC5ibG9jay5zdGVwcyldLnNvcnQoYnlUZXh0KTsNCn0NCg0KZnVuY3Rpb24gcmVzdHNPbkJhZGdlKGtpbmRzOiBSZWFkb25seVNldDxEb3VidEtpbmQ+IHwgdW5kZWZpbmVkKTogc3RyaW5nIHsNCiAgaWYgKCFraW5kcyB8fCBraW5kcy5zaXplID09PSAwKSByZXR1cm4gIkRlcGVuZHMgb24gdW5wcm92ZW4gZ2FwIjsNCiAgY29uc3QgcGFydHM6IHN0cmluZ1tdID0gW107DQogIGlmIChraW5kcy5oYXMoInNvcnJ5IikpIHBhcnRzLnB1c2goInVucHJvdmVuIGdhcCIpOw0KICBpZiAoa2luZHMuaGFzKCJlcnJvciIpKSBwYXJ0cy5wdXNoKCJmYWlsaW5nIHN0ZXAiKTsNCiAgaWYgKGtpbmRzLmhhcygiYXhpb20iKSkgcGFydHMucHVzaCgiY3VzdG9tIGF4aW9tIik7DQogIGlmIChraW5kcy5oYXMoIm5hdGl2ZSIpKSBwYXJ0cy5wdXNoKCJuYXRpdmVfZGVjaWRlIik7DQogIGlmIChwYXJ0cy5sZW5ndGggPT09IDApIHJldHVybiAiRGVwZW5kcyBvbiB1bnByb3ZlbiBnYXAiOw0KICByZXR1cm4gYERlcGVuZHMgb24gJHtwYXJ0cy5qb2luKCIgLyAiKX1gOw0KfQ0KDQpmdW5jdGlvbiB0cnVzdEJhZGdlT2YoYmxvY2s6IERyYXduKTogc3RyaW5nIHwgdW5kZWZpbmVkIHsNCiAgaWYgKGJsb2NrLm1hcmtzLmhhcygiZXJyb3IiKSkgew0KICAgIHJldHVybiBibG9jay5lcnJvckxhYmVsDQogICAgICA/IGNsaXBMaW5lKGBGYWlsaW5nIHN0ZXA6ICR7YmxvY2suZXJyb3JMYWJlbH1gLCBMSU5FX1dJRFRIKQ0KICAgICAgOiAiRmFpbGluZyBzdGVwIjsNCiAgfQ0KICBpZiAoYmxvY2subWFya3MuaGFzKCJzb3JyeSIpKSByZXR1cm4gIlVucHJvdmVuIGdhcCAoc29ycnkpIjsNCiAgaWYgKGJsb2NrLm1hcmtzLmhhcygib3BlbiIpKSByZXR1cm4gIk9wZW4gZ29hbCI7DQogIGlmIChibG9jay5tYXJrcy5oYXMoInJlc3RzT24iKSkgcmV0dXJuIHJlc3RzT25CYWRnZShibG9jay5yZXN0c09uS2luZHMpOw0KICByZXR1cm4gdW5kZWZpbmVkOw0KfQ0KDQpleHBvcnQgZnVuY3Rpb24gYnVpbGRQcm9vZkNoYXJ0KGlucHV0OiB7DQogIGJ1ZGdldGVkOiBCdWRnZXRlZEJsb2NrczsNCiAgc2NyaXB0OiBTY3JpcHQ7DQogIGZhY3RzOiBGYWN0czsNCiAgZ3JhcGg6IExlbW1hR3JhcGg7DQogIHRhcmdldENsZWFuPzogYm9vbGVhbjsNCiAgYWxsb3dQcm92ZW4/OiBib29sZWFuOw0KICB0YWN0aWNzPzogYm9vbGVhbjsNCiAgdmlldz86IENoZWNrZWRMZWFuVmlldzsNCn0pOiBGbG93IHsNCiAgY29uc3Qgew0KICAgIGJ1ZGdldGVkLA0KICAgIHNjcmlwdCwNCiAgICBmYWN0cywNCiAgICBncmFwaCwNCiAgICB0YXJnZXRDbGVhbiA9IHRydWUsDQogICAgYWxsb3dQcm92ZW4gPSB0cnVlLA0KICAgIHRhY3RpY3MgPSBmYWxzZSwNCiAgICB2aWV3LA0KICB9ID0gaW5wdXQ7DQogIGNvbnN0IGdvYWxCeUlkID0gbmV3IE1hcDxHb2FsSWQsIEdvYWw+KCk7DQogIGZvciAoY29uc3QgZyBvZiBzY3JpcHQuZ29hbHMpIGdvYWxCeUlkLnNldChnLmlkLCBnKTsNCiAgY29uc3Qgc3RlcEJ5SWQgPSBuZXcgTWFwPFN0ZXBJZCwgU3RlcD4oKTsNCiAgZm9yIChjb25zdCBzIG9mIHNjcmlwdC5zdGVwcykgc3RlcEJ5SWQuc2V0KHMuaWQsIHMpOw0KDQogIGNvbnN0IGlzUGFydGlhbCA9IHNjcmlwdC5wYXJ0aWFsID09PSB0cnVlIHx8IGJ1ZGdldGVkLnJvb3RzLnNvbWUoKHIpID0+IHIucm9vdC53aGVyZSA9PT0gInRlcm0iKTsNCg0KICBjb25zdCBub2RlczogRmxvd05vZGVbXSA9IFtdOw0KICBjb25zdCBlZGdlczogRmxvd0VkZ2VbXSA9IFtdOw0KICBjb25zdCBncm91cHM6IHsgdGl0bGU6IHN0cmluZzsgbm9kZXM6IHN0cmluZ1tdIH1bXSA9IFtdOw0KICBjb25zdCB1c2VkQ2xhc3NlcyA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICBjb25zdCB1c2VkUmVzdHNPbktpbmRzID0gbmV3IFNldDxEb3VidEtpbmQ+KCk7DQogIGxldCBhbnlEaWZmZXJlbnRHb2FsRm9sZCA9IGZhbHNlOw0KICBsZXQgbmV4dElkID0gMDsNCg0KICBjb25zdCBlbWl0QmxvY2sgPSAoY3R4OiB7DQogICAgYmxvY2s6IERyYXduOw0KICAgIHN0YWJsZUlkOiBzdHJpbmc7DQogICAgcGFyZW50SWQ6IHN0cmluZyB8IHVuZGVmaW5lZDsNCiAgICBwYXJlbnRMYXN0R29hbDogR29hbCB8IHVuZGVmaW5lZDsNCiAgICBhbmNlc3RvclJhd1RhZ3M6IHJlYWRvbmx5IHN0cmluZ1tdOw0KICAgIGFuY2VzdG9yVGFpbnRlZDogYm9vbGVhbjsNCiAgICBkZXB0aDogbnVtYmVyOw0KICAgIGlzUm9vdDogYm9vbGVhbjsNCiAgICByb290V2hlcmU6ICJib2R5IiB8ICJ0ZXJtIiB8ICJ0ZXJtaW5hdGlvbiI7DQogICAgZ3JvdXBOb2Rlczogc3RyaW5nW107DQogIH0pOiB2b2lkID0+IHsNCiAgICBjb25zdCB7DQogICAgICBibG9jaywNCiAgICAgIHN0YWJsZUlkLA0KICAgICAgcGFyZW50SWQsDQogICAgICBwYXJlbnRMYXN0R29hbCwNCiAgICAgIGFuY2VzdG9yUmF3VGFncywNCiAgICAgIGFuY2VzdG9yVGFpbnRlZCwNCiAgICAgIGRlcHRoLA0KICAgICAgaXNSb290LA0KICAgICAgcm9vdFdoZXJlLA0KICAgICAgZ3JvdXBOb2RlcywNCiAgICB9ID0gY3R4Ow0KICAgIGNvbnN0IGlkID0gYGIke25leHRJZCsrfWA7DQogICAgZ3JvdXBOb2Rlcy5wdXNoKGlkKTsNCg0KICAgIGNvbnN0IGVudHJ5R29hbCA9IGdvYWxCeUlkLmdldChibG9jay5lbnRyeSk7DQogICAgY29uc3QgbGFzdEdvYWwgPSBnb2FsQnlJZC5nZXQoYmxvY2subGFzdCk7DQogICAgY29uc3Qgc3RhdHVzID0gYnJhbmNoU3RhdHVzT2YoYmxvY2subWFya3MpOw0KICAgIGNvbnN0IGlzTGVhZiA9IGJsb2NrLmludG8ubGVuZ3RoID09PSAwOw0KICAgIGNvbnN0IGJsb2NrQWxsb3dQcm92ZW4gPSBhbGxvd1Byb3ZlbiAmJiAhYW5jZXN0b3JUYWludGVkOw0KICAgIGNvbnN0IHJhd1ByaW1hcnlUYWcgPSBibG9jay50YWdzWzBdOw0KICAgIGNvbnN0IHN0cmlwcGVkUHJpbWFyeVRhZyA9DQogICAgICByYXdQcmltYXJ5VGFnICE9PSB1bmRlZmluZWQNCiAgICAgICAgPyBzdHJpcENhc2VQcmVmaXgoeyByYXdUYWc6IHJhd1ByaW1hcnlUYWcsIGFuY2VzdG9yVGFnczogYW5jZXN0b3JSYXdUYWdzIH0pDQogICAgICAgIDogdW5kZWZpbmVkOw0KICAgIGNvbnN0IGh1bWFuUHJpbWFyeVRhZyA9DQogICAgICBzdHJpcHBlZFByaW1hcnlUYWcgIT09IHVuZGVmaW5lZCA/IGh1bWFuQ2FzZVRhZyhzdHJpcHBlZFByaW1hcnlUYWcpIDogdW5kZWZpbmVkOw0KDQogICAgaWYgKGJsb2NrLnRpbWVzID4gMSAmJiBibG9jay5kaWZmZXJlbnRHb2FscykgYW55RGlmZmVyZW50R29hbEZvbGQgPSB0cnVlOw0KICAgIGlmIChibG9jay5tYXJrcy5oYXMoInJlc3RzT24iKSAmJiBibG9jay5yZXN0c09uS2luZHMpIHsNCiAgICAgIGZvciAoY29uc3QgayBvZiBibG9jay5yZXN0c09uS2luZHMpIHVzZWRSZXN0c09uS2luZHMuYWRkKGspOw0KICAgIH0NCg0KICAgIGNvbnN0IGxpbmVzOiBzdHJpbmdbXSA9IFtdOw0KDQogICAgaWYgKGJsb2NrLmhpZGRlbikgew0KICAgICAgaWYgKGJsb2NrLnRpbWVzID4gMSkgbGluZXMucHVzaChgw5cke2Jsb2NrLnRpbWVzfWApOw0KICAgICAgY29uc3Qgc3VmZml4ID0gdGFyZ2V0Q2xlYW4gJiYgYmxvY2tBbGxvd1Byb3ZlbiA/ICIsIGFsbCBwcm92ZW4iIDogIiI7DQogICAgICBsaW5lcy5wdXNoKA0KICAgICAgICBgJHtibG9jay5oaWRkZW4uc3RlcHN9ICR7YmxvY2suaGlkZGVuLnN0ZXBzID09PSAxID8gInN0ZXAiIDogInN0ZXBzIn0sICR7YmxvY2suaGlkZGVuLmNhc2VzfSAke2Jsb2NrLmhpZGRlbi5jYXNlcyA9PT0gMSA/ICJjYXNlIiA6ICJjYXNlcyJ9JHtzdWZmaXh9YCwNCiAgICAgICk7DQogICAgICB1c2VkQ2xhc3Nlcy5hZGQoInN0dWIiKTsNCiAgICAgIG5vZGVzLnB1c2goeyBpZCwgbGluZXMsIHNoYXBlOiAic3R1YiIsIGNsYXNzZXM6IFsic3R1YiJdIH0pOw0KICAgIH0gZWxzZSB7DQogICAgICBjb25zdCBlbnRyeUFkZGVkID0NCiAgICAgICAgZW50cnlHb2FsICYmICFibG9jay5kaWZmZXJlbnRHb2Fscw0KICAgICAgICAgID8gb3JkZXJIeXBzRm9yRGlzcGxheShuZXdBc3N1bXB0aW9ucyh7IGVudHJ5R29hbCwgcGFyZW50TGFzdEdvYWwsIGh5cHM6IHNjcmlwdC5oeXBzIH0pKQ0KICAgICAgICAgIDogW107DQogICAgICBjb25zdCBtaWRBZGRlZCA9DQogICAgICAgIGVudHJ5R29hbCAmJiAhYmxvY2suZGlmZmVyZW50R29hbHMNCiAgICAgICAgICA/IG1pZEJveEFzc3VtcHRpb25zKHsgZW50cnlHb2FsLCBsYXN0R29hbCwgZW50cnlBZGRlZCwgaHlwczogc2NyaXB0Lmh5cHMgfSkNCiAgICAgICAgICA6IFtdOw0KICAgICAgY29uc3QgYWxsQWRkZWQgPSBbLi4uZW50cnlBZGRlZCwgLi4ubWlkQWRkZWRdOw0KICAgICAgY29uc3QgdXNlZExlbW1hcyA9IGludm9rZWRMZW1tYXMoeyBibG9jaywgc3RlcEJ5SWQsIGdyYXBoIH0pOw0KICAgICAgY29uc3QgcmF3U3RlcFRleHRzID0gYmxvY2suc3RlcHMNCiAgICAgICAgLm1hcCgoc2lkKSA9PiBzdGVwQnlJZC5nZXQoc2lkKT8udGV4dCkNCiAgICAgICAgLmZpbHRlcigodCk6IHQgaXMgc3RyaW5nID0+IHQgIT09IHVuZGVmaW5lZCk7DQoNCiAgICAgIGNvbnN0IGJyYW5jaFZpZXcgPSB2aWV3Py5icmFuY2g/Lih7DQogICAgICAgIGlkOiBzdGFibGVJZCwNCiAgICAgICAgZ29hbDogYmxvY2suZGlmZmVyZW50R29hbHMgPyAiIiA6IChlbnRyeUdvYWw/LnRhcmdldCA/PyAiIiksDQogICAgICAgIG5ld0h5cHM6IGFsbEFkZGVkLm1hcCgoaCkgPT4gKHsgLi4uaCB9KSksDQogICAgICAgIHRhY3RpY3M6IFsuLi5yYXdTdGVwVGV4dHNdLA0KICAgICAgICBsZW1tYXM6IFsuLi51c2VkTGVtbWFzXSwNCiAgICAgICAgc3RhdHVzLA0KICAgICAgICBjYXNlVGFnOiBodW1hblByaW1hcnlUYWcsDQogICAgICAgIHJhd0Nhc2VUYWc6IHJhd1ByaW1hcnlUYWcsDQogICAgICAgIGRlcHRoLA0KICAgICAgICBpc1Jvb3QsDQogICAgICAgIGlzTGVhZiwNCiAgICAgICAgdGltZXM6IGJsb2NrLnRpbWVzLA0KICAgICAgfSk7DQoNCiAgICAgIGNvbnN0IGJhZGdlID0gdHJ1c3RCYWRnZU9mKGJsb2NrKTsNCg0KICAgICAgaWYgKGJyYW5jaFZpZXcgIT09IHVuZGVmaW5lZCkgew0KICAgICAgICBpZiAoYmxvY2sudGltZXMgPiAxKSBsaW5lcy5wdXNoKGDDlyR7YmxvY2sudGltZXN9YCk7DQogICAgICAgIGxpbmVzLnB1c2goY2xpcExpbmUoYnJhbmNoVmlldy5sYWJlbCwgMTIwKSk7DQogICAgICAgIGlmIChicmFuY2hWaWV3LmRldGFpbCAhPT0gdW5kZWZpbmVkKSB7DQogICAgICAgICAgbGluZXMucHVzaCgi4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAIik7DQogICAgICAgICAgbGluZXMucHVzaChjbGlwTGluZShicmFuY2hWaWV3LmRldGFpbCwgMTIwKSk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGJhZGdlICE9PSB1bmRlZmluZWQpIGxpbmVzLnB1c2goYmFkZ2UpOw0KICAgICAgfSBlbHNlIGlmICh0YWN0aWNzKSB7DQogICAgICAgIGlmIChibG9jay50aW1lcyA+IDEpIHsNCiAgICAgICAgICBjb25zdCBmb2xkZWRUYWdzID0gYmxvY2sudGFncw0KICAgICAgICAgICAgLm1hcCgodCkgPT4gaHVtYW5DYXNlVGFnKHN0cmlwQ2FzZVByZWZpeCh7IHJhd1RhZzogdCwgYW5jZXN0b3JUYWdzOiBhbmNlc3RvclJhd1RhZ3MgfSkpKQ0KICAgICAgICAgICAgLmpvaW4oIiwgIik7DQogICAgICAgICAgbGluZXMucHVzaCgNCiAgICAgICAgICAgIGNsaXBMaW5lKGDDlyR7YmxvY2sudGltZXN9JHtmb2xkZWRUYWdzID8gYCAoJHtmb2xkZWRUYWdzfSlgIDogIiJ9YCwgTElORV9XSURUSCksDQogICAgICAgICAgKTsNCiAgICAgICAgfQ0KICAgICAgICBjb25zdCBnb2FsTGluZXM6IHN0cmluZ1tdID0gW107DQogICAgICAgIGlmICghYmxvY2suZGlmZmVyZW50R29hbHMpIHsNCiAgICAgICAgICBjb25zdCBzaG93bkVudHJ5ID0gZW50cnlBZGRlZC5zbGljZSgwLCBCTE9DS19IWVBTKS5tYXAoKGgpID0+IGh5cExpbmUoIisgIiwgaCkpOw0KICAgICAgICAgIGNvbnN0IHJlbWFpbmluZ0J1ZGdldCA9IE1hdGgubWF4KDAsIEJMT0NLX0hZUFMgLSBzaG93bkVudHJ5Lmxlbmd0aCk7DQogICAgICAgICAgY29uc3Qgc2hvd25NaWQgPSBtaWRBZGRlZC5zbGljZSgwLCByZW1haW5pbmdCdWRnZXQpLm1hcCgoaCkgPT4gaHlwTGluZSgiKyAiLCBoKSk7DQogICAgICAgICAgY29uc3Qgb21pdHRlZEh5cHMgPSBhbGxBZGRlZC5sZW5ndGggLSBzaG93bkVudHJ5Lmxlbmd0aCAtIHNob3duTWlkLmxlbmd0aDsNCiAgICAgICAgICBmb3IgKGNvbnN0IGhsIG9mIHNob3duRW50cnkpIGdvYWxMaW5lcy5wdXNoKGhsKTsNCiAgICAgICAgICBpZiAoZW50cnlHb2FsICYmICghcGFyZW50TGFzdEdvYWwgfHwgZW50cnlHb2FsLnRhcmdldCAhPT0gcGFyZW50TGFzdEdvYWwudGFyZ2V0KSkgew0KICAgICAgICAgICAgZ29hbExpbmVzLnB1c2goY2xpcExpbmUoYOKKoiAke2VudHJ5R29hbC50YXJnZXR9YCwgTElORV9XSURUSCkpOw0KICAgICAgICAgIH0NCiAgICAgICAgICBmb3IgKGNvbnN0IGhsIG9mIHNob3duTWlkKSBnb2FsTGluZXMucHVzaChobCk7DQogICAgICAgICAgaWYgKG9taXR0ZWRIeXBzID4gMCkgew0KICAgICAgICAgICAgZ29hbExpbmVzLnB1c2goDQogICAgICAgICAgICAgIGArJHtvbWl0dGVkSHlwc30gbW9yZSAke29taXR0ZWRIeXBzID09PSAxID8gImFzc3VtcHRpb24iIDogImFzc3VtcHRpb25zIn1gLA0KICAgICAgICAgICAgKTsNCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgZm9yIChjb25zdCBnbCBvZiBnb2FsTGluZXMpIGxpbmVzLnB1c2goZ2wpOw0KICAgICAgICBjb25zdCB0TGluZXMgPSB0YWN0aWNMaW5lcyhibG9jaywgc3RlcEJ5SWQpOw0KICAgICAgICBpZiAoZ29hbExpbmVzLmxlbmd0aCA+IDAgJiYgdExpbmVzLmxlbmd0aCA+IDApIGxpbmVzLnB1c2goIuKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgCIpOw0KICAgICAgICBmb3IgKGNvbnN0IHRsIG9mIHRMaW5lcykgbGluZXMucHVzaCh0bCk7DQogICAgICAgIGlmIChiYWRnZSAhPT0gdW5kZWZpbmVkKSBsaW5lcy5wdXNoKGJhZGdlKTsNCiAgICAgICAgaWYgKGxpbmVzLmxlbmd0aCA9PT0gMCkgbGluZXMucHVzaCgiR29hbCIpOw0KICAgICAgfSBlbHNlIHsNCiAgICAgICAgaWYgKGJsb2NrLnRpbWVzID4gMSkgew0KICAgICAgICAgIGNvbnN0IGZvbGRlZFRhZ3MgPSBibG9jay50YWdzDQogICAgICAgICAgICAubWFwKCh0KSA9PiBodW1hbkNhc2VUYWcoc3RyaXBDYXNlUHJlZml4KHsgcmF3VGFnOiB0LCBhbmNlc3RvclRhZ3M6IGFuY2VzdG9yUmF3VGFncyB9KSkpDQogICAgICAgICAgICAuam9pbigiLCAiKTsNCiAgICAgICAgICBsaW5lcy5wdXNoKA0KICAgICAgICAgICAgY2xpcExpbmUoYMOXJHtibG9jay50aW1lc30ke2ZvbGRlZFRhZ3MgPyBgICgke2ZvbGRlZFRhZ3N9KWAgOiAiIn1gLCBMSU5FX1dJRFRIKSwNCiAgICAgICAgICApOw0KICAgICAgICB9DQogICAgICAgIGNvbnN0IHN1bW1hcnlMaW5lczogc3RyaW5nW10gPSBbXTsNCiAgICAgICAgaWYgKHVzZWRMZW1tYXMubGVuZ3RoID4gMCkgew0KICAgICAgICAgIGNvbnN0IHNob3duID0gdXNlZExlbW1hcy5zbGljZSgwLCAzKS5qb2luKCIsICIpOw0KICAgICAgICAgIGNvbnN0IGV4dHJhID0gdXNlZExlbW1hcy5sZW5ndGggPiAzID8gYCAoKyR7dXNlZExlbW1hcy5sZW5ndGggLSAzfSlgIDogIiI7DQogICAgICAgICAgc3VtbWFyeUxpbmVzLnB1c2goY2xpcExpbmUoYHVzZXMgJHtzaG93bn0ke2V4dHJhfWAsIExJTkVfV0lEVEgpKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoYmFkZ2UgIT09IHVuZGVmaW5lZCkgew0KICAgICAgICAgIHN1bW1hcnlMaW5lcy5wdXNoKGJhZGdlKTsNCiAgICAgICAgfSBlbHNlIGlmIChpc0xlYWYgJiYgYmxvY2tBbGxvd1Byb3Zlbikgew0KICAgICAgICAgIHN1bW1hcnlMaW5lcy5wdXNoKCJQcm92ZW4iKTsNCiAgICAgICAgfQ0KDQogICAgICAgIGNvbnN0IGNsYWltTGluZXM6IHN0cmluZ1tdID0gW107DQogICAgICAgIGlmICghYmxvY2suZGlmZmVyZW50R29hbHMpIHsNCiAgICAgICAgICBjb25zdCBzaG93bkVudHJ5ID0gZW50cnlBZGRlZC5zbGljZSgwLCBCTE9DS19IWVBTKS5tYXAoKGgpID0+IGh5cExpbmUoIisgIiwgaCkpOw0KICAgICAgICAgIGNvbnN0IHJlbWFpbmluZ0J1ZGdldCA9IE1hdGgubWF4KDAsIEJMT0NLX0hZUFMgLSBzaG93bkVudHJ5Lmxlbmd0aCk7DQogICAgICAgICAgY29uc3Qgc2hvd25NaWQgPSBtaWRBZGRlZC5zbGljZSgwLCByZW1haW5pbmdCdWRnZXQpLm1hcCgoaCkgPT4gaHlwTGluZSgiKyAiLCBoKSk7DQogICAgICAgICAgY29uc3Qgb21pdHRlZEh5cHMgPSBhbGxBZGRlZC5sZW5ndGggLSBzaG93bkVudHJ5Lmxlbmd0aCAtIHNob3duTWlkLmxlbmd0aDsNCiAgICAgICAgICBmb3IgKGNvbnN0IGhsIG9mIHNob3duRW50cnkpIGNsYWltTGluZXMucHVzaChobCk7DQogICAgICAgICAgaWYgKA0KICAgICAgICAgICAgZW50cnlHb2FsICYmDQogICAgICAgICAgICAoaXNSb290IHx8DQogICAgICAgICAgICAgICFwYXJlbnRMYXN0R29hbCB8fA0KICAgICAgICAgICAgICBlbnRyeUdvYWwudGFyZ2V0ICE9PSBwYXJlbnRMYXN0R29hbC50YXJnZXQgfHwNCiAgICAgICAgICAgICAgKHNob3duRW50cnkubGVuZ3RoID09PSAwICYmIHNob3duTWlkLmxlbmd0aCA9PT0gMCAmJiBzdW1tYXJ5TGluZXMubGVuZ3RoID09PSAwKSkNCiAgICAgICAgICApIHsNCiAgICAgICAgICAgIGNsYWltTGluZXMucHVzaChjbGlwTGluZShlbnRyeUdvYWwudGFyZ2V0LCBMSU5FX1dJRFRIKSk7DQogICAgICAgICAgfQ0KICAgICAgICAgIGZvciAoY29uc3QgaGwgb2Ygc2hvd25NaWQpIGNsYWltTGluZXMucHVzaChobCk7DQogICAgICAgICAgaWYgKG9taXR0ZWRIeXBzID4gMCkgew0KICAgICAgICAgICAgY2xhaW1MaW5lcy5wdXNoKA0KICAgICAgICAgICAgICBgKyR7b21pdHRlZEh5cHN9IG1vcmUgJHtvbWl0dGVkSHlwcyA9PT0gMSA/ICJhc3N1bXB0aW9uIiA6ICJhc3N1bXB0aW9ucyJ9YCwNCiAgICAgICAgICAgICk7DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGZvciAoY29uc3QgY2wgb2YgY2xhaW1MaW5lcykgbGluZXMucHVzaChjbCk7DQogICAgICAgIGlmICgoY2xhaW1MaW5lcy5sZW5ndGggPiAwIHx8IGJsb2NrLnRpbWVzID4gMSkgJiYgc3VtbWFyeUxpbmVzLmxlbmd0aCA+IDApIHsNCiAgICAgICAgICBsaW5lcy5wdXNoKCLilIDilIDilIDilIDilIDilIDilIDilIAiKTsNCiAgICAgICAgfQ0KICAgICAgICBmb3IgKGNvbnN0IHNsIG9mIHN1bW1hcnlMaW5lcykgbGluZXMucHVzaChzbCk7DQogICAgICAgIGlmIChsaW5lcy5sZW5ndGggPT09IDApDQogICAgICAgICAgbGluZXMucHVzaChpc0xlYWYgPyAoYmxvY2tBbGxvd1Byb3ZlbiA/ICJQcm92ZW4iIDogIlVudmVyaWZpZWQiKSA6ICJTdWJjYXNlIik7DQogICAgICB9DQoNCiAgICAgIGNvbnN0IGNsYXNzZXM6IHN0cmluZ1tdID0gW107DQogICAgICBpZiAoaXNSb290KSB7DQogICAgICAgIGlmIChyb290V2hlcmUgPT09ICJ0ZXJtaW5hdGlvbiIpIGNsYXNzZXMucHVzaCgidGVybVJvb3QiKTsNCiAgICAgICAgZWxzZSBjbGFzc2VzLnB1c2goaXNQYXJ0aWFsIHx8IHJvb3RXaGVyZSA9PT0gInRlcm0iID8gInN1YlJvb3QiIDogImdvYWxSb290Iik7DQogICAgICB9DQogICAgICBpZiAoYmxvY2subWFya3MuaGFzKCJlcnJvciIpKSBjbGFzc2VzLnB1c2goImVycm9yIik7DQogICAgICBlbHNlIGlmIChibG9jay5tYXJrcy5oYXMoInNvcnJ5IikpIGNsYXNzZXMucHVzaCgic29ycnkiKTsNCiAgICAgIGVsc2UgaWYgKGJsb2NrLm1hcmtzLmhhcygib3BlbiIpKSBjbGFzc2VzLnB1c2goIm9wZW4iKTsNCiAgICAgIGVsc2UgaWYgKGJsb2NrLm1hcmtzLmhhcygicmVzdHNPbiIpKSBjbGFzc2VzLnB1c2goInJlc3RzT24iKTsNCiAgICAgIGVsc2UgaWYgKGJsb2NrLnRpbWVzID4gMSkgY2xhc3Nlcy5wdXNoKCJmb2xkZWQiKTsNCiAgICAgIGVsc2UgaWYgKGlzTGVhZiAmJiAhaXNSb290ICYmIGJsb2NrQWxsb3dQcm92ZW4pIGNsYXNzZXMucHVzaCgiY2xvc2VkIik7DQoNCiAgICAgIGZvciAoY29uc3QgY2xzIG9mIGNsYXNzZXMpIHVzZWRDbGFzc2VzLmFkZChjbHMpOw0KDQogICAgICBjb25zdCBzaGFwZTogRmxvd1NoYXBlID0NCiAgICAgICAgYmxvY2subWFya3MuaGFzKCJlcnJvciIpIHx8IGJsb2NrLm1hcmtzLmhhcygic29ycnkiKSB8fCBibG9jay5tYXJrcy5oYXMoIm9wZW4iKQ0KICAgICAgICAgID8gImhleGFnb24iDQogICAgICAgICAgOiBpc1Jvb3QgfHwgKGlzTGVhZiAmJiBibG9jay5tYXJrcy5zaXplID09PSAwKQ0KICAgICAgICAgICAgPyAicm91bmQiDQogICAgICAgICAgICA6ICJib3giOw0KDQogICAgICBub2Rlcy5wdXNoKHsgaWQsIGxpbmVzLCBzaGFwZSwgY2xhc3NlcyB9KTsNCiAgICB9DQoNCiAgICBpZiAocGFyZW50SWQgIT09IHVuZGVmaW5lZCkgew0KICAgICAgbGV0IGVkZ2VMYWJlbDogc3RyaW5nIHwgdW5kZWZpbmVkOw0KICAgICAgaWYgKGJsb2NrLnRhZ3MubGVuZ3RoID4gMCkgew0KICAgICAgICBjb25zdCByZW5kZXJlZCA9IGJsb2NrLnRhZ3MubWFwKChyYXdUYWcpID0+IHsNCiAgICAgICAgICBjb25zdCBzdHJpcHBlZCA9IHN0cmlwQ2FzZVByZWZpeCh7IHJhd1RhZywgYW5jZXN0b3JUYWdzOiBhbmNlc3RvclJhd1RhZ3MgfSk7DQogICAgICAgICAgY29uc3QgY3VzdG9tID0gdmlldz8uY2FzZUxhYmVsPy4oc3RyaXBwZWQsIHsNCiAgICAgICAgICAgIGlkOiBzdGFibGVJZCwNCiAgICAgICAgICAgIHJhd1RhZywNCiAgICAgICAgICAgIHBhcmVudFRhZzogYW5jZXN0b3JSYXdUYWdzW2FuY2VzdG9yUmF3VGFncy5sZW5ndGggLSAxXSwNCiAgICAgICAgICAgIGdvYWw6IGVudHJ5R29hbD8udGFyZ2V0ID8/ICIiLA0KICAgICAgICAgICAgc3RhdHVzLA0KICAgICAgICAgICAgaXNMZWFmLA0KICAgICAgICAgIH0pOw0KICAgICAgICAgIHJldHVybiBjdXN0b20gPz8gaHVtYW5DYXNlVGFnKHN0cmlwcGVkKTsNCiAgICAgICAgfSk7DQogICAgICAgIGNvbnN0IGhhc0N1c3RvbSA9IHZpZXc/LmNhc2VMYWJlbCAhPT0gdW5kZWZpbmVkOw0KICAgICAgICBlZGdlTGFiZWwgPSBjbGlwTGluZShyZW5kZXJlZC5qb2luKCIsICIpLCBoYXNDdXN0b20gPyA2NCA6IDM2KTsNCiAgICAgIH0NCiAgICAgIGNvbnN0IHRoaWNrID0gaGFzU3VidHJlZU1hcmsoYmxvY2spIHx8IGJsb2NrLmVycm9yTGFiZWwgIT09IHVuZGVmaW5lZDsNCiAgICAgIGVkZ2VzLnB1c2goeyBmcm9tOiBwYXJlbnRJZCwgdG86IGlkLCBsYWJlbDogZWRnZUxhYmVsLCBkb3R0ZWQ6IGZhbHNlLCB0aGljayB9KTsNCiAgICB9DQoNCiAgICBjb25zdCBuZXh0QW5jZXN0b3JzID0NCiAgICAgIHJhd1ByaW1hcnlUYWcgIT09IHVuZGVmaW5lZCA/IFsuLi5hbmNlc3RvclJhd1RhZ3MsIHJhd1ByaW1hcnlUYWddIDogYW5jZXN0b3JSYXdUYWdzOw0KICAgIGNvbnN0IG5leHRBbmNlc3RvclRhaW50ZWQgPQ0KICAgICAgYW5jZXN0b3JUYWludGVkIHx8IGJsb2NrLm1hcmtzLnNpemUgPiAwIHx8IGJsb2NrLmVycm9yTGFiZWwgIT09IHVuZGVmaW5lZDsNCiAgICBmb3IgKGNvbnN0IFtjaSwgY2hpbGRdIG9mIGJsb2NrLmludG8uZW50cmllcygpKSB7DQogICAgICBlbWl0QmxvY2soew0KICAgICAgICBibG9jazogY2hpbGQsDQogICAgICAgIHN0YWJsZUlkOiBgJHtzdGFibGVJZH0uJHtjaX1gLA0KICAgICAgICBwYXJlbnRJZDogaWQsDQogICAgICAgIHBhcmVudExhc3RHb2FsOiBsYXN0R29hbCA/PyBlbnRyeUdvYWwsDQogICAgICAgIGFuY2VzdG9yUmF3VGFnczogbmV4dEFuY2VzdG9ycywNCiAgICAgICAgYW5jZXN0b3JUYWludGVkOiBuZXh0QW5jZXN0b3JUYWludGVkLA0KICAgICAgICBkZXB0aDogZGVwdGggKyAxLA0KICAgICAgICBpc1Jvb3Q6IGZhbHNlLA0KICAgICAgICByb290V2hlcmUsDQogICAgICAgIGdyb3VwTm9kZXMsDQogICAgICB9KTsNCiAgICB9DQogIH07DQoNCiAgZm9yIChjb25zdCBbaSwgZW50cnldIG9mIGJ1ZGdldGVkLnJvb3RzLmVudHJpZXMoKSkgew0KICAgIGNvbnN0IGdyb3VwTm9kZXM6IHN0cmluZ1tdID0gW107DQogICAgY29uc3Qgcm9vdFN0YWJsZUlkID0gYnVkZ2V0ZWQucm9vdHMubGVuZ3RoID09PSAxID8gInJvb3QiIDogYHJvb3Qke2l9YDsNCiAgICBlbWl0QmxvY2soew0KICAgICAgYmxvY2s6IGVudHJ5LmJsb2NrLA0KICAgICAgc3RhYmxlSWQ6IHJvb3RTdGFibGVJZCwNCiAgICAgIHBhcmVudElkOiB1bmRlZmluZWQsDQogICAgICBwYXJlbnRMYXN0R29hbDogdW5kZWZpbmVkLA0KICAgICAgYW5jZXN0b3JSYXdUYWdzOiBbXSwNCiAgICAgIGFuY2VzdG9yVGFpbnRlZDogZmFsc2UsDQogICAgICBkZXB0aDogMCwNCiAgICAgIGlzUm9vdDogdHJ1ZSwNCiAgICAgIHJvb3RXaGVyZTogZW50cnkucm9vdC53aGVyZSwNCiAgICAgIGdyb3VwTm9kZXMsDQogICAgfSk7DQogICAgaWYgKGJ1ZGdldGVkLnJvb3RzLmxlbmd0aCA+IDEpIHsNCiAgICAgIGNvbnN0IHRpdGxlID0NCiAgICAgICAgZW50cnkucm9vdC53aGVyZSA9PT0gInRlcm1pbmF0aW9uIg0KICAgICAgICAgID8gIlRlcm1pbmF0aW9uIHByb29mIg0KICAgICAgICAgIDogZW50cnkucm9vdC53aGVyZSA9PT0gInRlcm0iDQogICAgICAgICAgICA/IGBTdWItcHJvb2YgJHtpICsgMX1gDQogICAgICAgICAgICA6IGBDYXNlICR7aSArIDF9YDsNCiAgICAgIGdyb3Vwcy5wdXNoKHsgdGl0bGUsIG5vZGVzOiBncm91cE5vZGVzIH0pOw0KICAgIH0NCiAgfQ0KDQogIGNvbnN0IHJlc3RzT25MZWdlbmQgPSByZXN0c09uQmFkZ2UodXNlZFJlc3RzT25LaW5kcyk7DQogIGNvbnN0IGZvbGRlZExlZ2VuZCA9IGFueURpZmZlcmVudEdvYWxGb2xkDQogICAgPyAiRm9sZGVkIGJyYW5jaGVzIChzYW1lIHN0ZXBzKSINCiAgICA6ICJSZXBlYXRlZCBpZGVudGljYWwgYnJhbmNoZXMiOw0KDQogIGNvbnN0IGxlZ2VuZFNwZWNzOiBbc3RyaW5nLCBzdHJpbmddW10gPSBbDQogICAgWyJUaGVvcmVtIiwgImdvYWxSb290Il0sDQogICAgWyJTdWItcHJvb2Ygcm9vdCIsICJzdWJSb290Il0sDQogICAgWyJUZXJtaW5hdGlvbiBnb2FsIiwgInRlcm1Sb290Il0sDQogICAgWyJQcm92ZW4iLCAiY2xvc2VkIl0sDQogICAgWyJVbnByb3ZlbiBnYXAgKHNvcnJ5KSIsICJzb3JyeSJdLA0KICAgIFsiRmFpbGluZyBzdGVwIiwgImVycm9yIl0sDQogICAgWyJPcGVuIGdvYWwiLCAib3BlbiJdLA0KICAgIFtyZXN0c09uTGVnZW5kLCAicmVzdHNPbiJdLA0KICAgIFtmb2xkZWRMZWdlbmQsICJmb2xkZWQiXSwNCiAgICBbIkhpZGRlbiBkZXRhaWxzIiwgInN0dWIiXSwNCiAgXTsNCiAgY29uc3QgbGVnZW5kID0gbGVnZW5kU3BlY3MNCiAgICAuZmlsdGVyKChbLCBjbHNdKSA9PiB1c2VkQ2xhc3Nlcy5oYXMoY2xzKSkNCiAgICAubWFwKChbdGV4dCwgY2xzXSkgPT4gKHsgdGV4dCwgY2xzIH0pKTsNCiAgaWYgKGlzUGFydGlhbCkgew0KICAgIGxlZ2VuZC5wdXNoKHsgdGV4dDogIlBhcnRpYWwgcHJvb2Y6IHRlcm0tbW9kZSBwYXJ0cyBvbWl0dGVkIiwgY2xzOiAibm90ZSIgfSk7DQogIH0NCg0KICBjb25zdCBkZWZhdWx0VGl0bGUgPSBgJHtzaG9ydE5hbWUoZmFjdHMudGFyZ2V0KX0gLSBwcm9vZmA7DQogIHJldHVybiB7DQogICAgdGl0bGU6IHZpZXc/LnRpdGxlPy5wcm9vZiA/PyBkZWZhdWx0VGl0bGUsDQogICAgbm9kZXMsDQogICAgZWRnZXMsDQogICAgZ3JvdXBzLA0KICAgIGxlZ2VuZCwNCiAgfTsNCn0NCg==
+import {
+  BLOCK_HYPS,
+  BLOCK_LINES,
+  branchStatusOf,
+  type BudgetedBlocks,
+  byText,
+  type CheckedLeanView,
+  clipLine,
+  type DoubtKind,
+  type Drawn,
+  type Facts,
+  type Flow,
+  type FlowEdge,
+  type FlowNode,
+  type FlowShape,
+  type Goal,
+  type GoalId,
+  hasSubtreeMark,
+  humanCaseTag,
+  type Hyp,
+  isSyntheticNativeAx,
+  type LemmaGraph,
+  LINE_WIDTH,
+  type Script,
+  shortName,
+  type Step,
+  type StepId,
+  stripCasePrefix,
+} from "../ir.ts";
+
+const hypSig = (h: Hyp): string => (h.value !== undefined ? `${h.type} := ${h.value}` : h.type);
+
+const isTypeBinder = (h: Hyp): boolean =>
+  h.type === "Type" ||
+  h.type.startsWith("Type ") ||
+  h.type === "Sort" ||
+  h.type.startsWith("Sort ");
+
+const hypLine = (prefix: string, h: Hyp): string => {
+  const raw =
+    h.value !== undefined
+      ? `${prefix}${h.name} : ${h.type} := ${h.value}`
+      : `${prefix}${h.name} : ${h.type}`;
+  return clipLine(raw, LINE_WIDTH);
+};
+
+function newAssumptions(input: {
+  entryGoal: Goal;
+  parentLastGoal: Goal | undefined;
+  hyps: readonly Hyp[];
+}): Hyp[] {
+  const { entryGoal, parentLastGoal, hyps } = input;
+  if (!parentLastGoal) return [];
+
+  const parentMap = new Map<string, string>();
+  for (const hid of parentLastGoal.hyps) {
+    const h = hyps[hid];
+    if (h) parentMap.set(h.name, hypSig(h));
+  }
+
+  const added: Hyp[] = [];
+  for (const hid of entryGoal.hyps) {
+    const h = hyps[hid];
+    if (!h || isTypeBinder(h)) continue;
+    const prev = parentMap.get(h.name);
+    if (prev === undefined || prev !== hypSig(h)) added.push(h);
+  }
+  return added;
+}
+
+function orderHypsForDisplay(hyps: readonly Hyp[]): Hyp[] {
+  const named: Hyp[] = [];
+  const inaccessible: Hyp[] = [];
+  for (const h of hyps) {
+    if (h.name.includes("✝")) inaccessible.push(h);
+    else named.push(h);
+  }
+  return [...named, ...inaccessible];
+}
+
+function midBoxAssumptions(input: {
+  entryGoal: Goal;
+  lastGoal: Goal | undefined;
+  entryAdded: readonly Hyp[];
+  hyps: readonly Hyp[];
+}): Hyp[] {
+  const { entryGoal, lastGoal, entryAdded, hyps } = input;
+  if (!lastGoal || lastGoal.id === entryGoal.id) return [];
+  const entryAddedNames = new Set(entryAdded.map((h) => h.name));
+  const raw = newAssumptions({ entryGoal: lastGoal, parentLastGoal: entryGoal, hyps });
+  return orderHypsForDisplay(raw.filter((h) => !entryAddedNames.has(h.name)));
+}
+
+function tacticLines(block: Drawn, stepById: ReadonlyMap<StepId, Step>): string[] {
+  const raw: string[] = [];
+  for (const sid of block.steps) {
+    const step = stepById.get(sid);
+    if (!step) continue;
+    const inl = block.inlined.get(sid)?.filter((t) => !step.text.includes(t));
+    const full = inl && inl.length > 0 ? `${step.text} [${inl.join("; ")}]` : step.text;
+    raw.push(clipLine(full, LINE_WIDTH));
+  }
+  if (raw.length > BLOCK_LINES) {
+    const kept = raw.slice(0, BLOCK_LINES - 1);
+    kept.push(`… +${raw.length - (BLOCK_LINES - 1)} steps`);
+    raw.length = 0;
+    raw.push(...kept);
+  }
+  if (block.errorLabel !== undefined) {
+    raw.push(clipLine(`error: ${block.errorLabel}`, LINE_WIDTH));
+  }
+  return raw;
+}
+
+function invokedLemmas(input: {
+  block: Drawn;
+  stepById: ReadonlyMap<StepId, Step>;
+  graph: LemmaGraph;
+}): string[] {
+  const targetUser =
+    input.graph.lemmas.get(input.graph.target)?.decl.userName ?? input.graph.target;
+  const dot = targetUser.indexOf(".");
+  const prefix = dot === -1 ? "" : targetUser.slice(0, dot + 1);
+  const collectFromSteps = (steps: readonly StepId[]): Set<string> => {
+    const found = new Set<string>();
+    for (const sid of steps) {
+      const step = input.stepById.get(sid);
+      if (!step) continue;
+      for (const name of step.names) {
+        if (name === input.graph.target) continue;
+        if (isSyntheticNativeAx(name)) continue;
+        const lemma = input.graph.lemmas.get(name);
+        if (!lemma) continue;
+        const u = lemma.decl.userName;
+        const display = prefix && u.startsWith(prefix) ? u.slice(prefix.length) : u;
+        found.add(display);
+      }
+    }
+    return found;
+  };
+  if (input.block.differentGoals && input.block.foldedEntries.length > 1) {
+    const sets = input.block.foldedEntries.map((e) => collectFromSteps(e.steps));
+    const common = [...sets[0]].filter((name) => sets.every((s) => s.has(name)));
+    return common.sort(byText);
+  }
+  return [...collectFromSteps(input.block.steps)].sort(byText);
+}
+
+function restsOnBadge(kinds: ReadonlySet<DoubtKind> | undefined): string {
+  if (!kinds || kinds.size === 0) return "Depends on unproven gap";
+  const parts: string[] = [];
+  if (kinds.has("sorry")) parts.push("unproven gap");
+  if (kinds.has("error")) parts.push("failing step");
+  if (kinds.has("axiom")) parts.push("custom axiom");
+  if (kinds.has("native")) parts.push("native_decide");
+  if (parts.length === 0) return "Depends on unproven gap";
+  return `Depends on ${parts.join(" / ")}`;
+}
+
+function trustBadgeOf(block: Drawn): string | undefined {
+  if (block.marks.has("error")) {
+    return block.errorLabel
+      ? clipLine(`Failing step: ${block.errorLabel}`, LINE_WIDTH)
+      : "Failing step";
+  }
+  if (block.marks.has("sorry")) return "Unproven gap (sorry)";
+  if (block.marks.has("open")) return "Open goal";
+  if (block.marks.has("restsOn")) return restsOnBadge(block.restsOnKinds);
+  return undefined;
+}
+
+export function buildProofChart(input: {
+  budgeted: BudgetedBlocks;
+  script: Script;
+  facts: Facts;
+  graph: LemmaGraph;
+  targetClean?: boolean;
+  allowProven?: boolean;
+  tactics?: boolean;
+  view?: CheckedLeanView;
+}): Flow {
+  const {
+    budgeted,
+    script,
+    facts,
+    graph,
+    targetClean = true,
+    allowProven = true,
+    tactics = false,
+    view,
+  } = input;
+  const goalById = new Map<GoalId, Goal>();
+  for (const g of script.goals) goalById.set(g.id, g);
+  const stepById = new Map<StepId, Step>();
+  for (const s of script.steps) stepById.set(s.id, s);
+
+  const isPartial = script.partial === true || budgeted.roots.some((r) => r.root.where === "term");
+
+  const nodes: FlowNode[] = [];
+  const edges: FlowEdge[] = [];
+  const groups: { title: string; nodes: string[] }[] = [];
+  const usedClasses = new Set<string>();
+  const usedRestsOnKinds = new Set<DoubtKind>();
+  let anyDifferentGoalFold = false;
+  let nextId = 0;
+
+  const emitBlock = (ctx: {
+    block: Drawn;
+    stableId: string;
+    parentId: string | undefined;
+    parentLastGoal: Goal | undefined;
+    ancestorRawTags: readonly string[];
+    ancestorTainted: boolean;
+    depth: number;
+    isRoot: boolean;
+    rootWhere: "body" | "term" | "termination";
+    groupNodes: string[];
+  }): void => {
+    const {
+      block,
+      stableId,
+      parentId,
+      parentLastGoal,
+      ancestorRawTags,
+      ancestorTainted,
+      depth,
+      isRoot,
+      rootWhere,
+      groupNodes,
+    } = ctx;
+    const id = `b${nextId++}`;
+    groupNodes.push(id);
+
+    const entryGoal = goalById.get(block.entry);
+    const lastGoal = goalById.get(block.last);
+    const status = branchStatusOf(block.marks);
+    const isLeaf = block.into.length === 0;
+    const blockAllowProven = allowProven && !ancestorTainted;
+    const rawPrimaryTag = block.tags[0];
+    const strippedPrimaryTag =
+      rawPrimaryTag !== undefined
+        ? stripCasePrefix({ rawTag: rawPrimaryTag, ancestorTags: ancestorRawTags })
+        : undefined;
+    const humanPrimaryTag =
+      strippedPrimaryTag !== undefined ? humanCaseTag(strippedPrimaryTag) : undefined;
+
+    if (block.times > 1 && block.differentGoals) anyDifferentGoalFold = true;
+    if (block.marks.has("restsOn") && block.restsOnKinds) {
+      for (const k of block.restsOnKinds) usedRestsOnKinds.add(k);
+    }
+
+    const lines: string[] = [];
+
+    if (block.hidden) {
+      if (block.times > 1) lines.push(`×${block.times}`);
+      const suffix = targetClean && blockAllowProven ? ", all proven" : "";
+      lines.push(
+        `${block.hidden.steps} ${block.hidden.steps === 1 ? "step" : "steps"}, ${block.hidden.cases} ${block.hidden.cases === 1 ? "case" : "cases"}${suffix}`,
+      );
+      usedClasses.add("stub");
+      nodes.push({ id, lines, shape: "stub", classes: ["stub"] });
+    } else {
+      const entryAdded =
+        entryGoal && !block.differentGoals
+          ? orderHypsForDisplay(newAssumptions({ entryGoal, parentLastGoal, hyps: script.hyps }))
+          : [];
+      const midAdded =
+        entryGoal && !block.differentGoals
+          ? midBoxAssumptions({ entryGoal, lastGoal, entryAdded, hyps: script.hyps })
+          : [];
+      const allAdded = [...entryAdded, ...midAdded];
+      const usedLemmas = invokedLemmas({ block, stepById, graph });
+      const rawStepTexts = block.steps
+        .map((sid) => stepById.get(sid)?.text)
+        .filter((t): t is string => t !== undefined);
+
+      const branchView = view?.branch?.({
+        id: stableId,
+        goal: block.differentGoals ? "" : (entryGoal?.target ?? ""),
+        newHyps: allAdded.map((h) => ({ ...h })),
+        tactics: [...rawStepTexts],
+        lemmas: [...usedLemmas],
+        status,
+        caseTag: humanPrimaryTag,
+        rawCaseTag: rawPrimaryTag,
+        depth,
+        isRoot,
+        isLeaf,
+        times: block.times,
+      });
+
+      const badge = trustBadgeOf(block);
+
+      if (branchView !== undefined) {
+        if (block.times > 1) lines.push(`×${block.times}`);
+        lines.push(clipLine(branchView.label, 120));
+        if (branchView.detail !== undefined) {
+          lines.push("────────");
+          lines.push(clipLine(branchView.detail, 120));
+        }
+        if (badge !== undefined) lines.push(badge);
+      } else if (tactics) {
+        if (block.times > 1) {
+          const foldedTags = block.tags
+            .map((t) => humanCaseTag(stripCasePrefix({ rawTag: t, ancestorTags: ancestorRawTags })))
+            .join(", ");
+          lines.push(
+            clipLine(`×${block.times}${foldedTags ? ` (${foldedTags})` : ""}`, LINE_WIDTH),
+          );
+        }
+        const goalLines: string[] = [];
+        if (!block.differentGoals) {
+          const shownEntry = entryAdded.slice(0, BLOCK_HYPS).map((h) => hypLine("+ ", h));
+          const remainingBudget = Math.max(0, BLOCK_HYPS - shownEntry.length);
+          const shownMid = midAdded.slice(0, remainingBudget).map((h) => hypLine("+ ", h));
+          const omittedHyps = allAdded.length - shownEntry.length - shownMid.length;
+          for (const hl of shownEntry) goalLines.push(hl);
+          if (entryGoal && (!parentLastGoal || entryGoal.target !== parentLastGoal.target)) {
+            goalLines.push(clipLine(`⊢ ${entryGoal.target}`, LINE_WIDTH));
+          }
+          for (const hl of shownMid) goalLines.push(hl);
+          if (omittedHyps > 0) {
+            goalLines.push(
+              `+${omittedHyps} more ${omittedHyps === 1 ? "assumption" : "assumptions"}`,
+            );
+          }
+        }
+        for (const gl of goalLines) lines.push(gl);
+        const tLines = tacticLines(block, stepById);
+        if (goalLines.length > 0 && tLines.length > 0) lines.push("────────");
+        for (const tl of tLines) lines.push(tl);
+        if (badge !== undefined) lines.push(badge);
+        if (lines.length === 0) lines.push("Goal");
+      } else {
+        if (block.times > 1) {
+          const foldedTags = block.tags
+            .map((t) => humanCaseTag(stripCasePrefix({ rawTag: t, ancestorTags: ancestorRawTags })))
+            .join(", ");
+          lines.push(
+            clipLine(`×${block.times}${foldedTags ? ` (${foldedTags})` : ""}`, LINE_WIDTH),
+          );
+        }
+        const summaryLines: string[] = [];
+        if (usedLemmas.length > 0) {
+          const shown = usedLemmas.slice(0, 3).join(", ");
+          const extra = usedLemmas.length > 3 ? ` (+${usedLemmas.length - 3})` : "";
+          summaryLines.push(clipLine(`uses ${shown}${extra}`, LINE_WIDTH));
+        }
+        if (badge !== undefined) {
+          summaryLines.push(badge);
+        } else if (isLeaf && blockAllowProven) {
+          summaryLines.push("Proven");
+        }
+
+        const claimLines: string[] = [];
+        if (!block.differentGoals) {
+          const shownEntry = entryAdded.slice(0, BLOCK_HYPS).map((h) => hypLine("+ ", h));
+          const remainingBudget = Math.max(0, BLOCK_HYPS - shownEntry.length);
+          const shownMid = midAdded.slice(0, remainingBudget).map((h) => hypLine("+ ", h));
+          const omittedHyps = allAdded.length - shownEntry.length - shownMid.length;
+          for (const hl of shownEntry) claimLines.push(hl);
+          if (
+            entryGoal &&
+            (isRoot ||
+              !parentLastGoal ||
+              entryGoal.target !== parentLastGoal.target ||
+              (shownEntry.length === 0 && shownMid.length === 0 && summaryLines.length === 0))
+          ) {
+            claimLines.push(clipLine(entryGoal.target, LINE_WIDTH));
+          }
+          for (const hl of shownMid) claimLines.push(hl);
+          if (omittedHyps > 0) {
+            claimLines.push(
+              `+${omittedHyps} more ${omittedHyps === 1 ? "assumption" : "assumptions"}`,
+            );
+          }
+        }
+        for (const cl of claimLines) lines.push(cl);
+        if ((claimLines.length > 0 || block.times > 1) && summaryLines.length > 0) {
+          lines.push("────────");
+        }
+        for (const sl of summaryLines) lines.push(sl);
+        if (lines.length === 0)
+          lines.push(isLeaf ? (blockAllowProven ? "Proven" : "Unverified") : "Subcase");
+      }
+
+      const classes: string[] = [];
+      if (isRoot) {
+        if (rootWhere === "termination") classes.push("termRoot");
+        else classes.push(isPartial || rootWhere === "term" ? "subRoot" : "goalRoot");
+      }
+      if (block.marks.has("error")) classes.push("error");
+      else if (block.marks.has("sorry")) classes.push("sorry");
+      else if (block.marks.has("open")) classes.push("open");
+      else if (block.marks.has("restsOn")) classes.push("restsOn");
+      else if (block.times > 1) classes.push("folded");
+      else if (isLeaf && !isRoot && blockAllowProven) classes.push("closed");
+
+      for (const cls of classes) usedClasses.add(cls);
+
+      const shape: FlowShape =
+        block.marks.has("error") || block.marks.has("sorry") || block.marks.has("open")
+          ? "hexagon"
+          : isRoot || (isLeaf && block.marks.size === 0)
+            ? "round"
+            : "box";
+
+      nodes.push({ id, lines, shape, classes });
+    }
+
+    if (parentId !== undefined) {
+      let edgeLabel: string | undefined;
+      if (block.tags.length > 0) {
+        const rendered = block.tags.map((rawTag) => {
+          const stripped = stripCasePrefix({ rawTag, ancestorTags: ancestorRawTags });
+          const custom = view?.caseLabel?.(stripped, {
+            id: stableId,
+            rawTag,
+            parentTag: ancestorRawTags[ancestorRawTags.length - 1],
+            goal: entryGoal?.target ?? "",
+            status,
+            isLeaf,
+          });
+          return custom ?? humanCaseTag(stripped);
+        });
+        const hasCustom = view?.caseLabel !== undefined;
+        edgeLabel = clipLine(rendered.join(", "), hasCustom ? 64 : 36);
+      }
+      const thick = hasSubtreeMark(block) || block.errorLabel !== undefined;
+      edges.push({ from: parentId, to: id, label: edgeLabel, dotted: false, thick });
+    }
+
+    const nextAncestors =
+      rawPrimaryTag !== undefined ? [...ancestorRawTags, rawPrimaryTag] : ancestorRawTags;
+    const nextAncestorTainted =
+      ancestorTainted || block.marks.size > 0 || block.errorLabel !== undefined;
+    for (const [ci, child] of block.into.entries()) {
+      emitBlock({
+        block: child,
+        stableId: `${stableId}.${ci}`,
+        parentId: id,
+        parentLastGoal: lastGoal ?? entryGoal,
+        ancestorRawTags: nextAncestors,
+        ancestorTainted: nextAncestorTainted,
+        depth: depth + 1,
+        isRoot: false,
+        rootWhere,
+        groupNodes,
+      });
+    }
+  };
+
+  for (const [i, entry] of budgeted.roots.entries()) {
+    const groupNodes: string[] = [];
+    const rootStableId = budgeted.roots.length === 1 ? "root" : `root${i}`;
+    emitBlock({
+      block: entry.block,
+      stableId: rootStableId,
+      parentId: undefined,
+      parentLastGoal: undefined,
+      ancestorRawTags: [],
+      ancestorTainted: false,
+      depth: 0,
+      isRoot: true,
+      rootWhere: entry.root.where,
+      groupNodes,
+    });
+    if (budgeted.roots.length > 1) {
+      const title =
+        entry.root.where === "termination"
+          ? "Termination proof"
+          : entry.root.where === "term"
+            ? `Sub-proof ${i + 1}`
+            : `Case ${i + 1}`;
+      groups.push({ title, nodes: groupNodes });
+    }
+  }
+
+  const restsOnLegend = restsOnBadge(usedRestsOnKinds);
+  const foldedLegend = anyDifferentGoalFold
+    ? "Folded branches (same steps)"
+    : "Repeated identical branches";
+
+  const legendSpecs: [string, string][] = [
+    ["Theorem", "goalRoot"],
+    ["Sub-proof root", "subRoot"],
+    ["Termination goal", "termRoot"],
+    ["Proven", "closed"],
+    ["Unproven gap (sorry)", "sorry"],
+    ["Failing step", "error"],
+    ["Open goal", "open"],
+    [restsOnLegend, "restsOn"],
+    [foldedLegend, "folded"],
+    ["Hidden details", "stub"],
+  ];
+  const legend = legendSpecs
+    .filter(([, cls]) => usedClasses.has(cls))
+    .map(([text, cls]) => ({ text, cls }));
+  if (isPartial) {
+    legend.push({ text: "Partial proof: term-mode parts omitted", cls: "note" });
+  }
+
+  const defaultTitle = `${shortName(facts.target)} - proof`;
+  return {
+    title: view?.title?.proof ?? defaultTitle,
+    nodes,
+    edges,
+    groups,
+    legend,
+  };
+}

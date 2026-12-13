@@ -1,1 +1,12 @@
-IyBDb3VudGVySnVtcA0KDQpUTEMgcmVhY2hlZCA2IHN0YXRlcyBhbmQgNSBzdGVwcy4gVGhlIGNoYXJ0IGRyYXdzIDcgc3RhdGVzIGFuZCA2IGFycm93cy4NCjEgc3RhdGUgb3V0c2lkZSB0aGUgY29uc3RyYWludHMgZW5kcyBhIHJ1bGUncyBwYXRoLCBhbmQgdGhlIGNoYXJ0IGluY2x1ZGVzIGl0LiBUTEMgY2hlY2tzIHRoZSBydWxlcyBpbiBhIHN0YXRlIG91dHNpZGUgdGhlIGNvbnN0cmFpbnRzLCBidXQgaXQgZG9lcyBub3QgZXhwbG9yZSBwYXN0IGl0Lg0KDQojIyBOb3RUaHJlZSBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyAxIHN0ZXA6DQowLiBqdW1wcz0wIHg9MA0KMS4gSnVtcDoganVtcHM9MSB4PTMNCg0KIyMgUnVsZXMgdGhhdCBob2xkDQpOb0RlYWRsb2NrDQo=
+# CounterJump
+
+TLC reached 6 states and 5 steps. The chart draws 7 states and 6 arrows.
+1 state outside the constraints ends a rule's path, and the chart includes it. TLC checks the rules in a state outside the constraints, but it does not explore past it.
+
+## NotThree breaks
+The shortest path has 1 step:
+0. jumps=0 x=0
+1. Jump: jumps=1 x=3
+
+## Rules that hold
+NoDeadlock

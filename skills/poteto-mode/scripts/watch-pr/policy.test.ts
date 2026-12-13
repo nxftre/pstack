@@ -1,1 +1,482 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJidW46dGVzdCI7DQppbXBvcnQgeyBXYXRjaGVyUXVlcnlFcnJvciB9IGZyb20gIi4vZ2l0aHViLnRzIjsNCmltcG9ydCB7DQogIGFwcGx5UXVldWVTbmFwc2hvdCwNCiAgYXNzZXNzR2l0SHViTWVyZ2UsDQogIGNsYXNzaWZ5UHIsDQogIGNyZWF0ZVF1ZXVlU3RhdGUsDQogIGV2YWx1YXRlUXVldWUsDQogIHBsYW5RdWV1ZSwNCiAgcXVlcnlCYWNrb2ZmU2Vjb25kcywNCiAgcmVhZFNuYXBzaG90LA0KICBydW5RdWV1ZWQsDQogIHJ1blNpbXBsZSwNCiAgc2VsZWN0VGllck1ham9yU3RhY2tEZWNpc2lvbiwNCn0gZnJvbSAiLi9wb2xpY3kudHMiOw0KaW1wb3J0IHsNCiAgZmFrZVJlYWRlciwNCiAgZmFpbGVkQ2hlY2ssDQogIHBhc3NpbmdDaGVjaywNCiAgcGVuZGluZ0NoZWNrLA0KfSBmcm9tICIuL2Zha2VzLnRlc3QtaGVscGVyLnRzIjsNCmltcG9ydCB0eXBlIHsNCiAgR2l0SHViUmVhZGVyLA0KICBOb25FbXB0eSwNCiAgUG9sbGluZ09wdGlvbnMsDQogIFByQ29udGV4dCwNCiAgUHJvZ3Jlc3NWZXJkaWN0LA0KICBQdWxsUmVxdWVzdEZhY3RzLA0KICBSb2xsdXBTdGF0ZSwNCn0gZnJvbSAiLi90eXBlcy50cyI7DQppbXBvcnQgeyBwYXJzZVByTnVtYmVyIH0gZnJvbSAiLi90eXBlcy50cyI7DQoNCmNvbnN0IGNvbnRleHQgPSAobnVtYmVyOiBudW1iZXIpOiBQckNvbnRleHQgPT4gKHsNCiAgb3duZXI6ICJvd25lciIsDQogIHJlcG86ICJyZXBvIiwNCiAgbnVtYmVyOiBwYXJzZVByTnVtYmVyKG51bWJlciksDQp9KTsNCmNvbnN0IG9wdGlvbnMgPSB7DQogIGludGVydmFsOiAxMCwNCiAgc3dlZXBJbnRlcnZhbDogMzAwLA0KICB0aW1lb3V0OiAwLA0KICBtYXhRdWVyeUVycm9yczogNSwNCiAgYWxsb3dEcmFmdDogZmFsc2UsDQp9IHNhdGlzZmllcyBQb2xsaW5nT3B0aW9uczsNCg0KZGVzY3JpYmUoInJlYWRpbmVzcyB0cnV0aCB0YWJsZSIsICgpID0+IHsNCiAgaXQoImNvdmVycyBldmVyeSBzcGVjaWZpZWQgcm93IGFuZCBldmVyeSBVTktOT1dOIHJvbGx1cCB2YWx1ZSIsICgpID0+IHsNCiAgICBjb25zdCBjYXNlczogcmVhZG9ubHkgWw0KICAgICAgUHVsbFJlcXVlc3RGYWN0c1sibWVyZ2VTdGF0ZVN0YXR1cyJdLA0KICAgICAgUm9sbHVwU3RhdGUsDQogICAgICAiYWxsb3dlZCIgfCAicmVmdXNlZCIsDQogICAgXVtdID0gWw0KICAgICAgWyJCTE9DS0VEIiwgIkZBSUxVUkUiLCAicmVmdXNlZCJdLA0KICAgICAgWyJCTE9DS0VEIiwgIkVSUk9SIiwgInJlZnVzZWQiXSwNCiAgICAgIFsiQkxPQ0tFRCIsICJQRU5ESU5HIiwgImFsbG93ZWQiXSwNCiAgICAgIFsiVU5TVEFCTEUiLCAiRkFJTFVSRSIsICJhbGxvd2VkIl0sDQogICAgICBbIlVOS05PV04iLCAiRVJST1IiLCAiYWxsb3dlZCJdLA0KICAgICAgWyJVTktOT1dOIiwgIkVYUEVDVEVEIiwgImFsbG93ZWQiXSwNCiAgICAgIFsiVU5LTk9XTiIsICJGQUlMVVJFIiwgImFsbG93ZWQiXSwNCiAgICAgIFsiVU5LTk9XTiIsICJQRU5ESU5HIiwgImFsbG93ZWQiXSwNCiAgICAgIFsiVU5LTk9XTiIsICJTVUNDRVNTIiwgImFsbG93ZWQiXSwNCiAgICAgIFsiVU5LTk9XTiIsIG51bGwsICJhbGxvd2VkIl0sDQogICAgICBbIkNMRUFOIiwgIlNVQ0NFU1MiLCAiYWxsb3dlZCJdLA0KICAgIF07DQogICAgZm9yIChjb25zdCBbbWVyZ2VTdGF0ZVN0YXR1cywgaGVhZFJvbGx1cFN0YXRlLCBleHBlY3RlZF0gb2YgY2FzZXMpIHsNCiAgICAgIGV4cGVjdCgNCiAgICAgICAgYXNzZXNzR2l0SHViTWVyZ2UoeyBtZXJnZVN0YXRlU3RhdHVzLCBoZWFkUm9sbHVwU3RhdGUgfSkua2luZA0KICAgICAgKS50b0JlKGV4cGVjdGVkKTsNCiAgICB9DQogIH0pOw0KDQogIGl0KCJ0dXJucyBhIGNsZWFuIHZpc2libGUgbGlzdCBwbHVzIEdpdEh1YiByZWZ1c2FsIGludG8gYW4gZXhwbGljaXQgQ0kgYmxvY2tlciIsIGFzeW5jICgpID0+IHsNCiAgICBjb25zdCByZWFkZXIgPSBmYWtlUmVhZGVyKHsNCiAgICAgIGZhY3RzOiB7IG1lcmdlU3RhdGVTdGF0dXM6ICJCTE9DS0VEIiB9LA0KICAgICAgZmFzdFBhdGg6IHsga2luZDogImNoZWNrcyIsIGNoZWNrczogW3Bhc3NpbmdDaGVjaygpXSB9LA0KICAgICAgY29tbWl0Um9sbHVwczogW3sgb2lkOiAiaGVhZCIsIHN0YXRlOiAiRkFJTFVSRSIgfV0sDQogICAgfSk7DQogICAgY29uc3Qgc25hcHNob3QgPSBhd2FpdCByZWFkU25hcHNob3Qoew0KICAgICAgcmVhZGVyLA0KICAgICAgY29udGV4dDogY29udGV4dCgxKSwNCiAgICAgIHBlbmRpbmdIaXN0b3J5OiAiaW5jbHVkZSIsDQogICAgICBhbGxvd0RyYWZ0OiBmYWxzZSwNCiAgICB9KTsNCiAgICBleHBlY3Qoc25hcHNob3Qua2luZCkudG9CZSgib3BlbiIpOw0KICAgIGlmIChzbmFwc2hvdC5raW5kICE9PSAib3BlbiIpIHRocm93IG5ldyBFcnJvcigiZXhwZWN0ZWQgb3BlbiBzbmFwc2hvdCIpOw0KICAgIGV4cGVjdChzbmFwc2hvdC5jaS5raW5kKS50b0JlKCJjaS1naXRodWItcmVqZWN0ZWQiKTsNCiAgICBleHBlY3QoY2xhc3NpZnlQcihzbmFwc2hvdCkpLnRvTWF0Y2hPYmplY3Qoew0KICAgICAga2luZDogImJsb2NrZXIiLA0KICAgICAgYmxvY2tlcjogeyBraW5kOiAiZmFpbGluZy1jaGVja3MiIH0sDQogICAgfSk7DQogIH0pOw0KfSk7DQoNCmRlc2NyaWJlKCJzbmFwc2hvdCBxdWVyeSBwbGFubmluZyIsICgpID0+IHsNCiAgaXQoImRvZXMgbm90IHF1ZXJ5IGNvbW1pdCByb2xsdXBzIHdoaWxlIHF1ZXVlZCBjaGVja3MgYXJlIHBlbmRpbmciLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcmVhZGVyID0gZmFrZVJlYWRlcih7DQogICAgICBmYXN0UGF0aDogeyBraW5kOiAiY2hlY2tzIiwgY2hlY2tzOiBbcGVuZGluZ0NoZWNrKCldIH0sDQogICAgfSk7DQogICAgY29uc3Qgc25hcHNob3QgPSBhd2FpdCByZWFkU25hcHNob3Qoew0KICAgICAgcmVhZGVyLA0KICAgICAgY29udGV4dDogY29udGV4dCgyKSwNCiAgICAgIHBlbmRpbmdIaXN0b3J5OiAib21pdCIsDQogICAgICBhbGxvd0RyYWZ0OiBmYWxzZSwNCiAgICB9KTsNCiAgICBleHBlY3Qoc25hcHNob3Qua2luZCkudG9CZSgib3BlbiIpOw0KICAgIGlmIChzbmFwc2hvdC5raW5kICE9PSAib3BlbiIpIHRocm93IG5ldyBFcnJvcigiZXhwZWN0ZWQgb3BlbiBzbmFwc2hvdCIpOw0KICAgIGV4cGVjdChzbmFwc2hvdC5jaS5raW5kKS50b0JlKCJjaS1wZW5kaW5nIik7DQogICAgZXhwZWN0KHJlYWRlci5jYWxscykudG9FcXVhbChbDQogICAgICAicHVsbFJlcXVlc3QiLA0KICAgICAgInJldmlld1RocmVhZFBhZ2U6bnVsbCIsDQogICAgICAiY2hlY2tzRmFzdFBhdGgiLA0KICAgIF0pOw0KICB9KTsNCg0KICBpdCgicXVlcmllcyByb2xsdXBzIGZvciBzZXR0bGVkIGFuZCBmYWlsZWQgbGlzdHMiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3Qgc2V0dGxlZCA9IGZha2VSZWFkZXIoKTsNCiAgICBhd2FpdCByZWFkU25hcHNob3Qoew0KICAgICAgcmVhZGVyOiBzZXR0bGVkLA0KICAgICAgY29udGV4dDogY29udGV4dCgzKSwNCiAgICAgIHBlbmRpbmdIaXN0b3J5OiAib21pdCIsDQogICAgICBhbGxvd0RyYWZ0OiBmYWxzZSwNCiAgICB9KTsNCiAgICBleHBlY3Qoc2V0dGxlZC5jYWxscykudG9Db250YWluKCJjb21taXRSb2xsdXBzIik7DQoNCiAgICBjb25zdCBmYWlsZWQgPSBmYWtlUmVhZGVyKHsNCiAgICAgIGZhc3RQYXRoOiB7IGtpbmQ6ICJjaGVja3MiLCBjaGVja3M6IFtmYWlsZWRDaGVjaygpXSB9LA0KICAgIH0pOw0KICAgIGF3YWl0IHJlYWRTbmFwc2hvdCh7DQogICAgICByZWFkZXI6IGZhaWxlZCwNCiAgICAgIGNvbnRleHQ6IGNvbnRleHQoNCksDQogICAgICBwZW5kaW5nSGlzdG9yeTogIm9taXQiLA0KICAgICAgYWxsb3dEcmFmdDogZmFsc2UsDQogICAgfSk7DQogICAgZXhwZWN0KGZhaWxlZC5jYWxscykudG9Db250YWluKCJjb21taXRSb2xsdXBzIik7DQogIH0pOw0KDQogIGl0KCJzaG9ydC1jaXJjdWl0cyBtZXJnZWQgcm93cyBiZWZvcmUgdGhyZWFkcyBhbmQgY2hlY2tzIiwgYXN5bmMgKCkgPT4gew0KICAgIGNvbnN0IHJlYWRlciA9IGZha2VSZWFkZXIoew0KICAgICAgZmFjdHM6IHsgc3RhdGU6ICJNRVJHRUQiLCBtZXJnZWRBdDogIjIwMjYtMDctMjZUMDA6MDA6MDBaIiB9LA0KICAgIH0pOw0KICAgIGV4cGVjdCgNCiAgICAgICgNCiAgICAgICAgYXdhaXQgcmVhZFNuYXBzaG90KHsNCiAgICAgICAgICByZWFkZXIsDQogICAgICAgICAgY29udGV4dDogY29udGV4dCg1KSwNCiAgICAgICAgICBwZW5kaW5nSGlzdG9yeTogImluY2x1ZGUiLA0KICAgICAgICAgIGFsbG93RHJhZnQ6IGZhbHNlLA0KICAgICAgICB9KQ0KICAgICAgKS5raW5kDQogICAgKS50b0JlKCJtZXJnZWQiKTsNCiAgICBleHBlY3QocmVhZGVyLmNhbGxzKS50b0VxdWFsKFsicHVsbFJlcXVlc3QiXSk7DQogIH0pOw0KfSk7DQoNCml0KCJzY2FucyBzdGFja3MgdGllci1tYWpvciBzbyBhbiB1cHN0YWNrIGNvbmZsaWN0IG91dHJhbmtzIGZyb250aWVyIENJIiwgYXN5bmMgKCkgPT4gew0KICBjb25zdCBmcm9udGllciA9IGF3YWl0IHJlYWRTbmFwc2hvdCh7DQogICAgcmVhZGVyOiBmYWtlUmVhZGVyKHsNCiAgICAgIGZhc3RQYXRoOiB7IGtpbmQ6ICJjaGVja3MiLCBjaGVja3M6IFtmYWlsZWRDaGVjaygpXSB9LA0KICAgICAgY29tbWl0Um9sbHVwczogW3sgb2lkOiAiaGVhZCIsIHN0YXRlOiAiRkFJTFVSRSIgfV0sDQogICAgfSksDQogICAgY29udGV4dDogY29udGV4dCgxMCksDQogICAgcGVuZGluZ0hpc3Rvcnk6ICJvbWl0IiwNCiAgICBhbGxvd0RyYWZ0OiBmYWxzZSwNCiAgfSk7DQogIGNvbnN0IHVwc3RhY2sgPSBhd2FpdCByZWFkU25hcHNob3Qoew0KICAgIHJlYWRlcjogZmFrZVJlYWRlcih7IGZhY3RzOiB7IG1lcmdlYWJsZTogIkNPTkZMSUNUSU5HIiB9IH0pLA0KICAgIGNvbnRleHQ6IGNvbnRleHQoMTEpLA0KICAgIHBlbmRpbmdIaXN0b3J5OiAib21pdCIsDQogICAgYWxsb3dEcmFmdDogZmFsc2UsDQogIH0pOw0KICBjb25zdCBkZWNpc2lvbiA9IHNlbGVjdFRpZXJNYWpvclN0YWNrRGVjaXNpb24oW2Zyb250aWVyLCB1cHN0YWNrXSk7DQogIGV4cGVjdChkZWNpc2lvbikudG9NYXRjaE9iamVjdCh7DQogICAga2luZDogImJsb2NrZXIiLA0KICAgIGJsb2NrZXI6IHsga2luZDogIm1lcmdlLWNvbmZsaWN0cyIsIHByOiB7IG51bWJlcjogMTEgfSB9LA0KICB9KTsNCn0pOw0KDQppdCgiYXR0cmlidXRlcyBhIHN0YWNrIHdhaXQgdG8gdGhlIFBSIHdob3NlIGNoZWNrcyBhcmUgcGVuZGluZywgbm90IHRoZSBib3R0b20iLCBhc3luYyAoKSA9PiB7DQogIGNvbnN0IHJlYWR5Qm90dG9tID0gYXdhaXQgcmVhZFNuYXBzaG90KHsNCiAgICByZWFkZXI6IGZha2VSZWFkZXIoKSwNCiAgICBjb250ZXh0OiBjb250ZXh0KDIwKSwNCiAgICBwZW5kaW5nSGlzdG9yeTogIm9taXQiLA0KICAgIGFsbG93RHJhZnQ6IGZhbHNlLA0KICB9KTsNCiAgY29uc3QgcGVuZGluZ1Vwc3RhY2sgPSBhd2FpdCByZWFkU25hcHNob3Qoew0KICAgIHJlYWRlcjogZmFrZVJlYWRlcih7DQogICAgICBmYXN0UGF0aDogeyBraW5kOiAiY2hlY2tzIiwgY2hlY2tzOiBbcGVuZGluZ0NoZWNrKCJ1cHN0YWNrLWJ1aWxkIildIH0sDQogICAgfSksDQogICAgY29udGV4dDogY29udGV4dCgyMSksDQogICAgcGVuZGluZ0hpc3Rvcnk6ICJvbWl0IiwNCiAgICBhbGxvd0RyYWZ0OiBmYWxzZSwNCiAgfSk7DQogIGNvbnN0IGRlY2lzaW9uID0gc2VsZWN0VGllck1ham9yU3RhY2tEZWNpc2lvbihbcmVhZHlCb3R0b20sIHBlbmRpbmdVcHN0YWNrXSk7DQogIGV4cGVjdChkZWNpc2lvbikudG9NYXRjaE9iamVjdCh7DQogICAga2luZDogIndhaXRpbmciLA0KICAgIGZyb250aWVyOiB7IG51bWJlcjogMjEgfSwNCiAgICBwZW5kaW5nOiBbeyBuYW1lOiAidXBzdGFjay1idWlsZCIgfV0sDQogIH0pOw0KfSk7DQoNCml0KCJ3YWl0cyBvbiBhIGRyYWZ0IHdoaWxlIGNoZWNrcyBhcmUgcGVuZGluZywgdGhlbiByZXBvcnRzIHRoZSBkcmFmdCBnYXRlIiwgYXN5bmMgKCkgPT4gew0KICBjb25zdCBwZW5kaW5nID0gYXdhaXQgcmVhZFNuYXBzaG90KHsNCiAgICByZWFkZXI6IGZha2VSZWFkZXIoew0KICAgICAgZmFjdHM6IHsgaXNEcmFmdDogdHJ1ZSB9LA0KICAgICAgZmFzdFBhdGg6IHsga2luZDogImNoZWNrcyIsIGNoZWNrczogW3BlbmRpbmdDaGVjaygpXSB9LA0KICAgIH0pLA0KICAgIGNvbnRleHQ6IGNvbnRleHQoMTIpLA0KICAgIHBlbmRpbmdIaXN0b3J5OiAib21pdCIsDQogICAgYWxsb3dEcmFmdDogZmFsc2UsDQogIH0pOw0KICBleHBlY3QoY2xhc3NpZnlQcihwZW5kaW5nKS5raW5kKS50b0JlKCJ3YWl0aW5nIik7DQoNCiAgY29uc3Qgc2V0dGxlZCA9IGF3YWl0IHJlYWRTbmFwc2hvdCh7DQogICAgcmVhZGVyOiBmYWtlUmVhZGVyKHsgZmFjdHM6IHsgaXNEcmFmdDogdHJ1ZSB9IH0pLA0KICAgIGNvbnRleHQ6IGNvbnRleHQoMTIpLA0KICAgIHBlbmRpbmdIaXN0b3J5OiAib21pdCIsDQogICAgYWxsb3dEcmFmdDogZmFsc2UsDQogIH0pOw0KICBleHBlY3QoY2xhc3NpZnlQcihzZXR0bGVkKSkudG9NYXRjaE9iamVjdCh7DQogICAga2luZDogImJsb2NrZXIiLA0KICAgIGJsb2NrZXI6IHsga2luZDogIm1lcmdlLWdhdGUiLCByZWFzb246ICJkcmFmdC1wciIgfSwNCiAgfSk7DQp9KTsNCg0KZGVzY3JpYmUoInF1ZXVlZC1zdGFjayBjYWRlbmNlIiwgKCkgPT4gew0KICBhc3luYyBmdW5jdGlvbiBvcGVuU25hcHNob3QocHI6IFByQ29udGV4dCkgew0KICAgIHJldHVybiByZWFkU25hcHNob3Qoew0KICAgICAgcmVhZGVyOiBmYWtlUmVhZGVyKCksDQogICAgICBjb250ZXh0OiBwciwNCiAgICAgIHBlbmRpbmdIaXN0b3J5OiAib21pdCIsDQogICAgICBhbGxvd0RyYWZ0OiBmYWxzZSwNCiAgICB9KTsNCiAgfQ0KDQogIGl0KCJkcm9wcyBhIHN3ZWVwIGhlYWQgb25seSBhZnRlciBpdHMgc25hcHNob3Qgc3VjY2VlZHMiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcXVldWUgPSBbDQogICAgICBjb250ZXh0KDIwKSwNCiAgICAgIGNvbnRleHQoMjEpLA0KICAgICAgY29udGV4dCgyMiksDQogICAgXSBzYXRpc2ZpZXMgTm9uRW1wdHk8UHJDb250ZXh0PjsNCiAgICBsZXQgc3RhdGUgPSBjcmVhdGVRdWV1ZVN0YXRlKHF1ZXVlLCAwKTsNCiAgICBjb25zdCBmaXJzdCA9IGF3YWl0IG9wZW5TbmFwc2hvdChxdWV1ZVswXSk7DQogICAgc3RhdGUgPSBhcHBseVF1ZXVlU25hcHNob3Qoc3RhdGUsIGZpcnN0LCAwLCBvcHRpb25zKS5zdGF0ZTsNCiAgICBleHBlY3Qoc3RhdGUud29yaykudG9NYXRjaE9iamVjdCh7DQogICAgICBraW5kOiAid2hvbGUtc3RhY2stc3dlZXAiLA0KICAgICAgcmVtYWluaW5nOiBbeyBudW1iZXI6IDIxIH0sIHsgbnVtYmVyOiAyMiB9XSwNCiAgICB9KTsNCiAgICBjb25zdCBzZWNvbmQgPSBhd2FpdCBvcGVuU25hcHNob3QocXVldWVbMV0pOw0KICAgIHN0YXRlID0gYXBwbHlRdWV1ZVNuYXBzaG90KHN0YXRlLCBzZWNvbmQsIDYwLCBvcHRpb25zKS5zdGF0ZTsNCiAgICBleHBlY3Qoc3RhdGUud29yaykudG9NYXRjaE9iamVjdCh7DQogICAgICBraW5kOiAid2hvbGUtc3RhY2stc3dlZXAiLA0KICAgICAgcmVtYWluaW5nOiBbeyBudW1iZXI6IDIyIH1dLA0KICAgIH0pOw0KICB9KTsNCg0KICBpdCgicmVzdW1lcyB0aGUgc3dlZXAgYXQgdGhlIFBSIHdob3NlIHJlYWQgZmFpbGVkIiwgYXN5bmMgKCkgPT4gew0KICAgIGNvbnN0IG1pZGRsZSA9IGNvbnRleHQoMjEpOw0KICAgIGNvbnN0IGJhc2UgPSBmYWtlUmVhZGVyKCk7DQogICAgbGV0IGZhaWxOZXh0ID0gdHJ1ZTsNCiAgICBjb25zdCB0aW1lbGluZTogc3RyaW5nW10gPSBbXTsNCiAgICBjb25zdCByZWFkZXIgPSB7DQogICAgICAuLi5iYXNlLA0KICAgICAgYXN5bmMgcHVsbFJlcXVlc3QocHI6IFByQ29udGV4dCkgew0KICAgICAgICBpZiAocHIubnVtYmVyID09PSBtaWRkbGUubnVtYmVyICYmIGZhaWxOZXh0KSB7DQogICAgICAgICAgZmFpbE5leHQgPSBmYWxzZTsNCiAgICAgICAgICB0aW1lbGluZS5wdXNoKGBmYWlsOiR7cHIubnVtYmVyfWApOw0KICAgICAgICAgIHRocm93IG5ldyBXYXRjaGVyUXVlcnlFcnJvcih7DQogICAgICAgICAgICBraW5kOiAiY29tbWFuZC1leGl0IiwNCiAgICAgICAgICAgIHJldHJ5YWJsZTogdHJ1ZSwNCiAgICAgICAgICAgIGRldGFpbDogInJhdGUgbGltaXRlZCIsDQogICAgICAgICAgICBjb2RlOiAxLA0KICAgICAgICAgIH0pOw0KICAgICAgICB9DQogICAgICAgIHRpbWVsaW5lLnB1c2goYHJlYWQ6JHtwci5udW1iZXJ9YCk7DQogICAgICAgIHJldHVybiBiYXNlLnB1bGxSZXF1ZXN0KHByKTsNCiAgICAgIH0sDQogICAgfSBzYXRpc2ZpZXMgR2l0SHViUmVhZGVyOw0KICAgIGxldCBub3cgPSAwOw0KICAgIGxldCBzbGVlcHMgPSAwOw0KICAgIGNvbnN0IHJ1bm5pbmcgPSBydW5RdWV1ZWQoew0KICAgICAgZGVwZW5kZW5jaWVzOiB7DQogICAgICAgIHJlYWRlciwNCiAgICAgICAgY2xvY2s6IHsNCiAgICAgICAgICBub3c6ICgpID0+IG5vdywNCiAgICAgICAgICBvYnNlcnZlZEF0OiAoKSA9PiAiMjAyNi0wNy0yNlQwMDowMDowMC4wMDBaIiwNCiAgICAgICAgICBhc3luYyBzbGVlcChzZWNvbmRzKSB7DQogICAgICAgICAgICB0aW1lbGluZS5wdXNoKCJzbGVlcCIpOw0KICAgICAgICAgICAgbm93ICs9IHNlY29uZHM7DQogICAgICAgICAgICBzbGVlcHMgKz0gMTsNCiAgICAgICAgICAgIGlmIChzbGVlcHMgPT09IDIpIHRocm93IG5ldyBFcnJvcigic3RvcCBhZnRlciByZXN1bWUgcHJvb2YiKTsNCiAgICAgICAgICB9LA0KICAgICAgICB9LA0KICAgICAgICBlbWl0KHZlcmRpY3QpIHsNCiAgICAgICAgICB0aW1lbGluZS5wdXNoKGBlbWl0OiR7dmVyZGljdC5raW5kfWApOw0KICAgICAgICB9LA0KICAgICAgfSwNCiAgICAgIGNvbnRleHRzOiBbY29udGV4dCgyMCksIG1pZGRsZSwgY29udGV4dCgyMildLA0KICAgICAgb3B0aW9ucywNCiAgICB9KTsNCiAgICBhd2FpdCBleHBlY3QocnVubmluZykucmVqZWN0cy50b1Rocm93KCJzdG9wIGFmdGVyIHJlc3VtZSBwcm9vZiIpOw0KICAgIGV4cGVjdCh0aW1lbGluZSkudG9FcXVhbChbDQogICAgICAiZW1pdDpRVUVVRSIsDQogICAgICAicmVhZDoyMCIsDQogICAgICAiZmFpbDoyMSIsDQogICAgICAiZW1pdDpSRVRSWSIsDQogICAgICAic2xlZXAiLA0KICAgICAgInJlYWQ6MjEiLA0KICAgICAgInJlYWQ6MjIiLA0KICAgICAgImVtaXQ6U1RBVFVTIiwNCiAgICAgICJlbWl0OldBSVRJTkciLA0KICAgICAgInNsZWVwIiwNCiAgICBdKTsNCiAgfSk7DQoNCiAgaXQoImVtaXRzIGEgY29tcGxldGVkIHN3ZWVwIG9ubHkgYWZ0ZXIgaXRzIGZpbmFsIHN1Y2Nlc3NmdWwgc25hcHNob3QiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcXVldWUgPSBbY29udGV4dCgzMCksIGNvbnRleHQoMzEpXSBzYXRpc2ZpZXMgTm9uRW1wdHk8UHJDb250ZXh0PjsNCiAgICBsZXQgc3RhdGUgPSBjcmVhdGVRdWV1ZVN0YXRlKHF1ZXVlLCAwKTsNCiAgICBjb25zdCBmaXJzdCA9IGFwcGx5UXVldWVTbmFwc2hvdCgNCiAgICAgIHN0YXRlLA0KICAgICAgYXdhaXQgb3BlblNuYXBzaG90KHF1ZXVlWzBdKSwNCiAgICAgIDAsDQogICAgICBvcHRpb25zDQogICAgKTsNCiAgICBleHBlY3QoZmlyc3QuY29tcGxldGVkU3dlZXBSb3dzKS50b0JlTnVsbCgpOw0KICAgIHN0YXRlID0gZmlyc3Quc3RhdGU7DQogICAgY29uc3Qgc2Vjb25kID0gYXBwbHlRdWV1ZVNuYXBzaG90KA0KICAgICAgc3RhdGUsDQogICAgICBhd2FpdCBvcGVuU25hcHNob3QocXVldWVbMV0pLA0KICAgICAgNSwNCiAgICAgIG9wdGlvbnMNCiAgICApOw0KICAgIGV4cGVjdCgNCiAgICAgIHNlY29uZC5jb21wbGV0ZWRTd2VlcFJvd3M/Lm1hcCgocm93KSA9PiBOdW1iZXIocm93LmNvbnRleHQubnVtYmVyKSkNCiAgICApLnRvRXF1YWwoWzMwLCAzMV0pOw0KICAgIGV4cGVjdChzZWNvbmQuc3RhdGUubmV4dFN3ZWVwQXQpLnRvQmUoMzA1KTsNCiAgfSk7DQoNCiAgaXQoIkFEVkFOQ0UgY29udGludWVzIGRpcmVjdGx5IHRvIHRoZSBuZXcgZnJvbnRpZXIgd2l0aG91dCBzbGVlcGluZyIsIGFzeW5jICgpID0+IHsNCiAgICBjb25zdCBvbmUgPSBjb250ZXh0KDQwKTsNCiAgICBjb25zdCB0d28gPSBjb250ZXh0KDQxKTsNCiAgICBjb25zdCBiYXNlID0gZmFrZVJlYWRlcigpOw0KICAgIGNvbnN0IHJlYWRzID0gbmV3IE1hcDxudW1iZXIsIG51bWJlcj4oKTsNCiAgICBjb25zdCB0aW1lbGluZTogc3RyaW5nW10gPSBbXTsNCiAgICBjb25zdCByZWFkZXIgPSB7DQogICAgICAuLi5iYXNlLA0KICAgICAgYXN5bmMgcHVsbFJlcXVlc3QocHI6IFByQ29udGV4dCkgew0KICAgICAgICB0aW1lbGluZS5wdXNoKGByZWFkOiR7cHIubnVtYmVyfWApOw0KICAgICAgICBjb25zdCBmYWN0cyA9IGF3YWl0IGJhc2UucHVsbFJlcXVlc3QocHIpOw0KICAgICAgICBjb25zdCBjb3VudCA9IChyZWFkcy5nZXQocHIubnVtYmVyKSA/PyAwKSArIDE7DQogICAgICAgIHJlYWRzLnNldChwci5udW1iZXIsIGNvdW50KTsNCiAgICAgICAgcmV0dXJuIHByLm51bWJlciA9PT0gb25lLm51bWJlciAmJiBjb3VudCA+IDENCiAgICAgICAgICA/IHsNCiAgICAgICAgICAgICAgLi4uZmFjdHMsDQogICAgICAgICAgICAgIHN0YXRlOiAiTUVSR0VEIiBhcyBjb25zdCwNCiAgICAgICAgICAgICAgbWVyZ2VkQXQ6ICIyMDI2LTA3LTI2VDAwOjAwOjAwWiIsDQogICAgICAgICAgICB9DQogICAgICAgICAgOiBmYWN0czsNCiAgICAgIH0sDQogICAgfSBzYXRpc2ZpZXMgR2l0SHViUmVhZGVyOw0KICAgIGxldCBub3cgPSAwOw0KICAgIGxldCBzbGVlcHMgPSAwOw0KICAgIGNvbnN0IGVtaXR0ZWQ6IFByb2dyZXNzVmVyZGljdFtdID0gW107DQogICAgY29uc3QgcnVubmluZyA9IHJ1blF1ZXVlZCh7DQogICAgICBkZXBlbmRlbmNpZXM6IHsNCiAgICAgICAgcmVhZGVyLA0KICAgICAgICBjbG9jazogew0KICAgICAgICAgIG5vdzogKCkgPT4gbm93LA0KICAgICAgICAgIG9ic2VydmVkQXQ6ICgpID0+ICIyMDI2LTA3LTI2VDAwOjAwOjAwLjAwMFoiLA0KICAgICAgICAgIGFzeW5jIHNsZWVwKHNlY29uZHMpIHsNCiAgICAgICAgICAgIHRpbWVsaW5lLnB1c2goInNsZWVwIik7DQogICAgICAgICAgICBub3cgKz0gc2Vjb25kczsNCiAgICAgICAgICAgIHNsZWVwcyArPSAxOw0KICAgICAgICAgICAgaWYgKHNsZWVwcyA9PT0gMikgdGhyb3cgbmV3IEVycm9yKCJzdG9wIGFmdGVyIGFkdmFuY2UgcHJvb2YiKTsNCiAgICAgICAgICB9LA0KICAgICAgICB9LA0KICAgICAgICBlbWl0KHZlcmRpY3QpIHsNCiAgICAgICAgICBlbWl0dGVkLnB1c2godmVyZGljdCk7DQogICAgICAgICAgdGltZWxpbmUucHVzaChgZW1pdDoke3ZlcmRpY3Qua2luZH1gKTsNCiAgICAgICAgfSwNCiAgICAgIH0sDQogICAgICBjb250ZXh0czogW29uZSwgdHdvXSwNCiAgICAgIG9wdGlvbnMsDQogICAgfSk7DQogICAgYXdhaXQgZXhwZWN0KHJ1bm5pbmcpLnJlamVjdHMudG9UaHJvdygic3RvcCBhZnRlciBhZHZhbmNlIHByb29mIik7DQogICAgZXhwZWN0KGVtaXR0ZWQuc29tZSgoZXZlbnQpID0+IGV2ZW50LmtpbmQgPT09ICJBRFZBTkNFIikpLnRvQmUodHJ1ZSk7DQogICAgY29uc3QgZmlyc3RTbGVlcCA9IHRpbWVsaW5lLmluZGV4T2YoInNsZWVwIik7DQogICAgZXhwZWN0KHRpbWVsaW5lLnNsaWNlKGZpcnN0U2xlZXAsIGZpcnN0U2xlZXAgKyA1KSkudG9FcXVhbChbDQogICAgICAic2xlZXAiLA0KICAgICAgInJlYWQ6NDAiLA0KICAgICAgImVtaXQ6QURWQU5DRSIsDQogICAgICAicmVhZDo0MSIsDQogICAgICAiZW1pdDpXQUlUSU5HIiwNCiAgICBdKTsNCiAgfSk7DQoNCiAgaXQoImRlZHVwbGljYXRlcyBpZGVudGljYWwgd2FpdHMgYW5kIHNjaGVkdWxlcyB0aGUgbmV4dCBkdWUgc3dlZXAiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcXVldWUgPSBbY29udGV4dCg1MCldIHNhdGlzZmllcyBOb25FbXB0eTxQckNvbnRleHQ+Ow0KICAgIGxldCBzdGF0ZSA9IGNyZWF0ZVF1ZXVlU3RhdGUocXVldWUsIDApOw0KICAgIHN0YXRlID0gYXBwbHlRdWV1ZVNuYXBzaG90KA0KICAgICAgc3RhdGUsDQogICAgICBhd2FpdCBvcGVuU25hcHNob3QocXVldWVbMF0pLA0KICAgICAgMCwNCiAgICAgIG9wdGlvbnMNCiAgICApLnN0YXRlOw0KICAgIGNvbnN0IGZpcnN0ID0gZXZhbHVhdGVRdWV1ZShzdGF0ZSwgMCwgb3B0aW9ucyk7DQogICAgZXhwZWN0KGZpcnN0LmtpbmQpLnRvQmUoIndhaXRpbmciKTsNCiAgICBpZiAoZmlyc3Qua2luZCAhPT0gIndhaXRpbmciKSB0aHJvdyBuZXcgRXJyb3IoImV4cGVjdGVkIHdhaXRpbmciKTsNCiAgICBleHBlY3QoZmlyc3QuZW1pdCkudG9CZSh0cnVlKTsNCiAgICBjb25zdCBzZWNvbmQgPSBldmFsdWF0ZVF1ZXVlKGZpcnN0LnN0YXRlLCAxMCwgb3B0aW9ucyk7DQogICAgZXhwZWN0KHNlY29uZC5raW5kKS50b0JlKCJ3YWl0aW5nIik7DQogICAgaWYgKHNlY29uZC5raW5kICE9PSAid2FpdGluZyIpIHRocm93IG5ldyBFcnJvcigiZXhwZWN0ZWQgd2FpdGluZyIpOw0KICAgIGV4cGVjdChzZWNvbmQuZW1pdCkudG9CZShmYWxzZSk7DQogICAgZXhwZWN0KHBsYW5RdWV1ZShzZWNvbmQuc3RhdGUsIDMwMCkud29yaz8ua2luZCkudG9CZSgid2hvbGUtc3RhY2stc3dlZXAiKTsNCiAgfSk7DQp9KTsNCg0KaXQoInVzZXMgdGhlIHNwZWNpZmllZCByZXRyeSBmbG9vciBhbmQgY2FwIiwgKCkgPT4gew0KICBleHBlY3QocXVlcnlCYWNrb2ZmU2Vjb25kcygxLCAxKSkudG9CZSg2MCk7DQogIGV4cGVjdChxdWVyeUJhY2tvZmZTZWNvbmRzKDEsIDIpKS50b0JlKDEyMCk7DQogIGV4cGVjdChxdWVyeUJhY2tvZmZTZWNvbmRzKDYwLCA0KSkudG9CZSgzMDApOw0KfSk7DQoNCg0KZGVzY3JpYmUoInBvbGxpbmcgZGVhZGxpbmUgc2xlZXBzIiwgKCkgPT4gew0KICBmb3IgKGNvbnN0IG1vZGUgb2YgWyJzaW5nbGUiLCAicXVldWVkLXN0YWNrIiwgInF1ZXJ5LXJldHJ5Il0gYXMgY29uc3QpIHsNCiAgICBpdChgY2FwcyAke21vZGV9IHNsZWVwcyBhdCB0aGUgY29uZmlndXJlZCBkZWFkbGluZWAsIGFzeW5jICgpID0+IHsNCiAgICAgIGxldCBub3cgPSAwOw0KICAgICAgY29uc3Qgc2xlZXBzOiBudW1iZXJbXSA9IFtdOw0KICAgICAgY29uc3QgcGVuZGluZyA9IGZha2VSZWFkZXIoeyBmYXN0UGF0aDogeyBraW5kOiAiY2hlY2tzIiwgY2hlY2tzOiBbcGVuZGluZ0NoZWNrKCldIH0gfSk7DQogICAgICBjb25zdCByZWFkZXIgPSBtb2RlID09PSAicXVlcnktcmV0cnkiDQogICAgICAgID8geyAuLi5wZW5kaW5nLCBhc3luYyBwdWxsUmVxdWVzdCgpOiBQcm9taXNlPFB1bGxSZXF1ZXN0RmFjdHM+IHsNCiAgICAgICAgICB0aHJvdyBuZXcgV2F0Y2hlclF1ZXJ5RXJyb3IoeyBraW5kOiAiY29tbWFuZC1leGl0IiwgcmV0cnlhYmxlOiB0cnVlLCBjb2RlOiAxLCBkZXRhaWw6ICJ0ZW1wb3JhcnkgZmFpbHVyZSIgfSk7DQogICAgICAgIH0gfQ0KICAgICAgICA6IHBlbmRpbmc7DQogICAgICBjb25zdCBkZXBlbmRlbmNpZXMgPSB7DQogICAgICAgIHJlYWRlciwNCiAgICAgICAgY2xvY2s6IHsNCiAgICAgICAgICBub3c6ICgpID0+IG5vdywNCiAgICAgICAgICBvYnNlcnZlZEF0OiAoKSA9PiAiMjAyNi0wNy0yNlQwMDowMDowMC4wMDBaIiwNCiAgICAgICAgICBhc3luYyBzbGVlcChzZWNvbmRzOiBudW1iZXIpIHsgc2xlZXBzLnB1c2goc2Vjb25kcyk7IG5vdyArPSBzZWNvbmRzOyB9LA0KICAgICAgICB9LA0KICAgICAgICBlbWl0KCkge30sDQogICAgICB9Ow0KICAgICAgY29uc3QgcG9sbGluZyA9IHsgLi4ub3B0aW9ucywgaW50ZXJ2YWw6IDYwLCB0aW1lb3V0OiA1IH07DQogICAgICBjb25zdCByZXN1bHQgPSBtb2RlID09PSAicXVldWVkLXN0YWNrIg0KICAgICAgICA/IGF3YWl0IHJ1blF1ZXVlZCh7IGRlcGVuZGVuY2llcywgY29udGV4dHM6IFtjb250ZXh0KDEpXSwgb3B0aW9uczogcG9sbGluZyB9KQ0KICAgICAgICA6IGF3YWl0IHJ1blNpbXBsZSh7IGRlcGVuZGVuY2llcywgY29udGV4dHM6IFtjb250ZXh0KDEpXSwgbW9kZTogInNpbmdsZSIsIHN0YXR1c09ubHk6IGZhbHNlLCBvcHRpb25zOiBwb2xsaW5nIH0pOw0KICAgICAgZXhwZWN0KHJlc3VsdC5raW5kKS50b0JlKCJUSU1FT1VUIik7DQogICAgICBleHBlY3Qoc2xlZXBzKS50b0VxdWFsKFs1XSk7DQogICAgICBleHBlY3Qobm93KS50b0JlKDUpOw0KICAgIH0pOw0KICB9DQogIGl0KCJwcmVzZXJ2ZXMgdGhlIHBvbGxpbmcgaW50ZXJ2YWwgd2hlbiB0aGUgZGVhZGxpbmUgaXMgZGlzYWJsZWQiLCBhc3luYyAoKSA9PiB7DQogICAgbGV0IG5vdyA9IDA7DQogICAgbGV0IHJlYWRzID0gMDsNCiAgICBjb25zdCBzbGVlcHM6IG51bWJlcltdID0gW107DQogICAgY29uc3QgcGVuZGluZyA9IGZha2VSZWFkZXIoeyBmYXN0UGF0aDogeyBraW5kOiAiY2hlY2tzIiwgY2hlY2tzOiBbcGVuZGluZ0NoZWNrKCldIH0gfSk7DQogICAgY29uc3QgcGFzc2VkID0gZmFrZVJlYWRlcih7IGZhc3RQYXRoOiB7IGtpbmQ6ICJjaGVja3MiLCBjaGVja3M6IFtwYXNzaW5nQ2hlY2soKV0gfSB9KTsNCiAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBydW5TaW1wbGUoew0KICAgICAgZGVwZW5kZW5jaWVzOiB7DQogICAgICAgIHJlYWRlcjogew0KICAgICAgICAgIC4uLnBlbmRpbmcsDQogICAgICAgICAgYXN5bmMgY2hlY2tzRmFzdFBhdGgocHIpIHsNCiAgICAgICAgICAgIHJlYWRzICs9IDE7DQogICAgICAgICAgICByZXR1cm4gcmVhZHMgPT09IDEgPyBwZW5kaW5nLmNoZWNrc0Zhc3RQYXRoKHByKSA6IHBhc3NlZC5jaGVja3NGYXN0UGF0aChwcik7DQogICAgICAgICAgfSwNCiAgICAgICAgfSwNCiAgICAgICAgY2xvY2s6IHsNCiAgICAgICAgICBub3c6ICgpID0+IG5vdywNCiAgICAgICAgICBvYnNlcnZlZEF0OiAoKSA9PiAiMjAyNi0wNy0yNlQwMDowMDowMC4wMDBaIiwNCiAgICAgICAgICBhc3luYyBzbGVlcChzZWNvbmRzKSB7IHNsZWVwcy5wdXNoKHNlY29uZHMpOyBub3cgKz0gc2Vjb25kczsgfSwNCiAgICAgICAgfSwNCiAgICAgICAgZW1pdCgpIHt9LA0KICAgICAgfSwNCiAgICAgIGNvbnRleHRzOiBbY29udGV4dCgxKV0sIG1vZGU6ICJzaW5nbGUiLCBzdGF0dXNPbmx5OiBmYWxzZSwNCiAgICAgIG9wdGlvbnM6IHsgLi4ub3B0aW9ucywgaW50ZXJ2YWw6IDYwLCB0aW1lb3V0OiAwIH0sDQogICAgfSk7DQogICAgZXhwZWN0KHJlc3VsdC5raW5kKS50b0JlKCJSRUFEWSIpOw0KICAgIGV4cGVjdChzbGVlcHMpLnRvRXF1YWwoWzYwXSk7DQogIH0pOw0KDQp9KTsNCg==
+import { describe, expect, it } from "bun:test";
+import { WatcherQueryError } from "./github.ts";
+import {
+  applyQueueSnapshot,
+  assessGitHubMerge,
+  classifyPr,
+  createQueueState,
+  evaluateQueue,
+  planQueue,
+  queryBackoffSeconds,
+  readSnapshot,
+  runQueued,
+  runSimple,
+  selectTierMajorStackDecision,
+} from "./policy.ts";
+import {
+  fakeReader,
+  failedCheck,
+  passingCheck,
+  pendingCheck,
+} from "./fakes.test-helper.ts";
+import type {
+  GitHubReader,
+  NonEmpty,
+  PollingOptions,
+  PrContext,
+  ProgressVerdict,
+  PullRequestFacts,
+  RollupState,
+} from "./types.ts";
+import { parsePrNumber } from "./types.ts";
+
+const context = (number: number): PrContext => ({
+  owner: "owner",
+  repo: "repo",
+  number: parsePrNumber(number),
+});
+const options = {
+  interval: 10,
+  sweepInterval: 300,
+  timeout: 0,
+  maxQueryErrors: 5,
+  allowDraft: false,
+} satisfies PollingOptions;
+
+describe("readiness truth table", () => {
+  it("covers every specified row and every UNKNOWN rollup value", () => {
+    const cases: readonly [
+      PullRequestFacts["mergeStateStatus"],
+      RollupState,
+      "allowed" | "refused",
+    ][] = [
+      ["BLOCKED", "FAILURE", "refused"],
+      ["BLOCKED", "ERROR", "refused"],
+      ["BLOCKED", "PENDING", "allowed"],
+      ["UNSTABLE", "FAILURE", "allowed"],
+      ["UNKNOWN", "ERROR", "allowed"],
+      ["UNKNOWN", "EXPECTED", "allowed"],
+      ["UNKNOWN", "FAILURE", "allowed"],
+      ["UNKNOWN", "PENDING", "allowed"],
+      ["UNKNOWN", "SUCCESS", "allowed"],
+      ["UNKNOWN", null, "allowed"],
+      ["CLEAN", "SUCCESS", "allowed"],
+    ];
+    for (const [mergeStateStatus, headRollupState, expected] of cases) {
+      expect(
+        assessGitHubMerge({ mergeStateStatus, headRollupState }).kind
+      ).toBe(expected);
+    }
+  });
+
+  it("turns a clean visible list plus GitHub refusal into an explicit CI blocker", async () => {
+    const reader = fakeReader({
+      facts: { mergeStateStatus: "BLOCKED" },
+      fastPath: { kind: "checks", checks: [passingCheck()] },
+      commitRollups: [{ oid: "head", state: "FAILURE" }],
+    });
+    const snapshot = await readSnapshot({
+      reader,
+      context: context(1),
+      pendingHistory: "include",
+      allowDraft: false,
+    });
+    expect(snapshot.kind).toBe("open");
+    if (snapshot.kind !== "open") throw new Error("expected open snapshot");
+    expect(snapshot.ci.kind).toBe("ci-github-rejected");
+    expect(classifyPr(snapshot)).toMatchObject({
+      kind: "blocker",
+      blocker: { kind: "failing-checks" },
+    });
+  });
+});
+
+describe("snapshot query planning", () => {
+  it("does not query commit rollups while queued checks are pending", async () => {
+    const reader = fakeReader({
+      fastPath: { kind: "checks", checks: [pendingCheck()] },
+    });
+    const snapshot = await readSnapshot({
+      reader,
+      context: context(2),
+      pendingHistory: "omit",
+      allowDraft: false,
+    });
+    expect(snapshot.kind).toBe("open");
+    if (snapshot.kind !== "open") throw new Error("expected open snapshot");
+    expect(snapshot.ci.kind).toBe("ci-pending");
+    expect(reader.calls).toEqual([
+      "pullRequest",
+      "reviewThreadPage:null",
+      "checksFastPath",
+    ]);
+  });
+
+  it("queries rollups for settled and failed lists", async () => {
+    const settled = fakeReader();
+    await readSnapshot({
+      reader: settled,
+      context: context(3),
+      pendingHistory: "omit",
+      allowDraft: false,
+    });
+    expect(settled.calls).toContain("commitRollups");
+
+    const failed = fakeReader({
+      fastPath: { kind: "checks", checks: [failedCheck()] },
+    });
+    await readSnapshot({
+      reader: failed,
+      context: context(4),
+      pendingHistory: "omit",
+      allowDraft: false,
+    });
+    expect(failed.calls).toContain("commitRollups");
+  });
+
+  it("short-circuits merged rows before threads and checks", async () => {
+    const reader = fakeReader({
+      facts: { state: "MERGED", mergedAt: "2026-07-26T00:00:00Z" },
+    });
+    expect(
+      (
+        await readSnapshot({
+          reader,
+          context: context(5),
+          pendingHistory: "include",
+          allowDraft: false,
+        })
+      ).kind
+    ).toBe("merged");
+    expect(reader.calls).toEqual(["pullRequest"]);
+  });
+});
+
+it("scans stacks tier-major so an upstack conflict outranks frontier CI", async () => {
+  const frontier = await readSnapshot({
+    reader: fakeReader({
+      fastPath: { kind: "checks", checks: [failedCheck()] },
+      commitRollups: [{ oid: "head", state: "FAILURE" }],
+    }),
+    context: context(10),
+    pendingHistory: "omit",
+    allowDraft: false,
+  });
+  const upstack = await readSnapshot({
+    reader: fakeReader({ facts: { mergeable: "CONFLICTING" } }),
+    context: context(11),
+    pendingHistory: "omit",
+    allowDraft: false,
+  });
+  const decision = selectTierMajorStackDecision([frontier, upstack]);
+  expect(decision).toMatchObject({
+    kind: "blocker",
+    blocker: { kind: "merge-conflicts", pr: { number: 11 } },
+  });
+});
+
+it("attributes a stack wait to the PR whose checks are pending, not the bottom", async () => {
+  const readyBottom = await readSnapshot({
+    reader: fakeReader(),
+    context: context(20),
+    pendingHistory: "omit",
+    allowDraft: false,
+  });
+  const pendingUpstack = await readSnapshot({
+    reader: fakeReader({
+      fastPath: { kind: "checks", checks: [pendingCheck("upstack-build")] },
+    }),
+    context: context(21),
+    pendingHistory: "omit",
+    allowDraft: false,
+  });
+  const decision = selectTierMajorStackDecision([readyBottom, pendingUpstack]);
+  expect(decision).toMatchObject({
+    kind: "waiting",
+    frontier: { number: 21 },
+    pending: [{ name: "upstack-build" }],
+  });
+});
+
+it("waits on a draft while checks are pending, then reports the draft gate", async () => {
+  const pending = await readSnapshot({
+    reader: fakeReader({
+      facts: { isDraft: true },
+      fastPath: { kind: "checks", checks: [pendingCheck()] },
+    }),
+    context: context(12),
+    pendingHistory: "omit",
+    allowDraft: false,
+  });
+  expect(classifyPr(pending).kind).toBe("waiting");
+
+  const settled = await readSnapshot({
+    reader: fakeReader({ facts: { isDraft: true } }),
+    context: context(12),
+    pendingHistory: "omit",
+    allowDraft: false,
+  });
+  expect(classifyPr(settled)).toMatchObject({
+    kind: "blocker",
+    blocker: { kind: "merge-gate", reason: "draft-pr" },
+  });
+});
+
+describe("queued-stack cadence", () => {
+  async function openSnapshot(pr: PrContext) {
+    return readSnapshot({
+      reader: fakeReader(),
+      context: pr,
+      pendingHistory: "omit",
+      allowDraft: false,
+    });
+  }
+
+  it("drops a sweep head only after its snapshot succeeds", async () => {
+    const queue = [
+      context(20),
+      context(21),
+      context(22),
+    ] satisfies NonEmpty<PrContext>;
+    let state = createQueueState(queue, 0);
+    const first = await openSnapshot(queue[0]);
+    state = applyQueueSnapshot(state, first, 0, options).state;
+    expect(state.work).toMatchObject({
+      kind: "whole-stack-sweep",
+      remaining: [{ number: 21 }, { number: 22 }],
+    });
+    const second = await openSnapshot(queue[1]);
+    state = applyQueueSnapshot(state, second, 60, options).state;
+    expect(state.work).toMatchObject({
+      kind: "whole-stack-sweep",
+      remaining: [{ number: 22 }],
+    });
+  });
+
+  it("resumes the sweep at the PR whose read failed", async () => {
+    const middle = context(21);
+    const base = fakeReader();
+    let failNext = true;
+    const timeline: string[] = [];
+    const reader = {
+      ...base,
+      async pullRequest(pr: PrContext) {
+        if (pr.number === middle.number && failNext) {
+          failNext = false;
+          timeline.push(`fail:${pr.number}`);
+          throw new WatcherQueryError({
+            kind: "command-exit",
+            retryable: true,
+            detail: "rate limited",
+            code: 1,
+          });
+        }
+        timeline.push(`read:${pr.number}`);
+        return base.pullRequest(pr);
+      },
+    } satisfies GitHubReader;
+    let now = 0;
+    let sleeps = 0;
+    const running = runQueued({
+      dependencies: {
+        reader,
+        clock: {
+          now: () => now,
+          observedAt: () => "2026-07-26T00:00:00.000Z",
+          async sleep(seconds) {
+            timeline.push("sleep");
+            now += seconds;
+            sleeps += 1;
+            if (sleeps === 2) throw new Error("stop after resume proof");
+          },
+        },
+        emit(verdict) {
+          timeline.push(`emit:${verdict.kind}`);
+        },
+      },
+      contexts: [context(20), middle, context(22)],
+      options,
+    });
+    await expect(running).rejects.toThrow("stop after resume proof");
+    expect(timeline).toEqual([
+      "emit:QUEUE",
+      "read:20",
+      "fail:21",
+      "emit:RETRY",
+      "sleep",
+      "read:21",
+      "read:22",
+      "emit:STATUS",
+      "emit:WAITING",
+      "sleep",
+    ]);
+  });
+
+  it("emits a completed sweep only after its final successful snapshot", async () => {
+    const queue = [context(30), context(31)] satisfies NonEmpty<PrContext>;
+    let state = createQueueState(queue, 0);
+    const first = applyQueueSnapshot(
+      state,
+      await openSnapshot(queue[0]),
+      0,
+      options
+    );
+    expect(first.completedSweepRows).toBeNull();
+    state = first.state;
+    const second = applyQueueSnapshot(
+      state,
+      await openSnapshot(queue[1]),
+      5,
+      options
+    );
+    expect(
+      second.completedSweepRows?.map((row) => Number(row.context.number))
+    ).toEqual([30, 31]);
+    expect(second.state.nextSweepAt).toBe(305);
+  });
+
+  it("ADVANCE continues directly to the new frontier without sleeping", async () => {
+    const one = context(40);
+    const two = context(41);
+    const base = fakeReader();
+    const reads = new Map<number, number>();
+    const timeline: string[] = [];
+    const reader = {
+      ...base,
+      async pullRequest(pr: PrContext) {
+        timeline.push(`read:${pr.number}`);
+        const facts = await base.pullRequest(pr);
+        const count = (reads.get(pr.number) ?? 0) + 1;
+        reads.set(pr.number, count);
+        return pr.number === one.number && count > 1
+          ? {
+              ...facts,
+              state: "MERGED" as const,
+              mergedAt: "2026-07-26T00:00:00Z",
+            }
+          : facts;
+      },
+    } satisfies GitHubReader;
+    let now = 0;
+    let sleeps = 0;
+    const emitted: ProgressVerdict[] = [];
+    const running = runQueued({
+      dependencies: {
+        reader,
+        clock: {
+          now: () => now,
+          observedAt: () => "2026-07-26T00:00:00.000Z",
+          async sleep(seconds) {
+            timeline.push("sleep");
+            now += seconds;
+            sleeps += 1;
+            if (sleeps === 2) throw new Error("stop after advance proof");
+          },
+        },
+        emit(verdict) {
+          emitted.push(verdict);
+          timeline.push(`emit:${verdict.kind}`);
+        },
+      },
+      contexts: [one, two],
+      options,
+    });
+    await expect(running).rejects.toThrow("stop after advance proof");
+    expect(emitted.some((event) => event.kind === "ADVANCE")).toBe(true);
+    const firstSleep = timeline.indexOf("sleep");
+    expect(timeline.slice(firstSleep, firstSleep + 5)).toEqual([
+      "sleep",
+      "read:40",
+      "emit:ADVANCE",
+      "read:41",
+      "emit:WAITING",
+    ]);
+  });
+
+  it("deduplicates identical waits and schedules the next due sweep", async () => {
+    const queue = [context(50)] satisfies NonEmpty<PrContext>;
+    let state = createQueueState(queue, 0);
+    state = applyQueueSnapshot(
+      state,
+      await openSnapshot(queue[0]),
+      0,
+      options
+    ).state;
+    const first = evaluateQueue(state, 0, options);
+    expect(first.kind).toBe("waiting");
+    if (first.kind !== "waiting") throw new Error("expected waiting");
+    expect(first.emit).toBe(true);
+    const second = evaluateQueue(first.state, 10, options);
+    expect(second.kind).toBe("waiting");
+    if (second.kind !== "waiting") throw new Error("expected waiting");
+    expect(second.emit).toBe(false);
+    expect(planQueue(second.state, 300).work?.kind).toBe("whole-stack-sweep");
+  });
+});
+
+it("uses the specified retry floor and cap", () => {
+  expect(queryBackoffSeconds(1, 1)).toBe(60);
+  expect(queryBackoffSeconds(1, 2)).toBe(120);
+  expect(queryBackoffSeconds(60, 4)).toBe(300);
+});
+
+
+describe("polling deadline sleeps", () => {
+  for (const mode of ["single", "queued-stack", "query-retry"] as const) {
+    it(`caps ${mode} sleeps at the configured deadline`, async () => {
+      let now = 0;
+      const sleeps: number[] = [];
+      const pending = fakeReader({ fastPath: { kind: "checks", checks: [pendingCheck()] } });
+      const reader = mode === "query-retry"
+        ? { ...pending, async pullRequest(): Promise<PullRequestFacts> {
+          throw new WatcherQueryError({ kind: "command-exit", retryable: true, code: 1, detail: "temporary failure" });
+        } }
+        : pending;
+      const dependencies = {
+        reader,
+        clock: {
+          now: () => now,
+          observedAt: () => "2026-07-26T00:00:00.000Z",
+          async sleep(seconds: number) { sleeps.push(seconds); now += seconds; },
+        },
+        emit() {},
+      };
+      const polling = { ...options, interval: 60, timeout: 5 };
+      const result = mode === "queued-stack"
+        ? await runQueued({ dependencies, contexts: [context(1)], options: polling })
+        : await runSimple({ dependencies, contexts: [context(1)], mode: "single", statusOnly: false, options: polling });
+      expect(result.kind).toBe("TIMEOUT");
+      expect(sleeps).toEqual([5]);
+      expect(now).toBe(5);
+    });
+  }
+  it("preserves the polling interval when the deadline is disabled", async () => {
+    let now = 0;
+    let reads = 0;
+    const sleeps: number[] = [];
+    const pending = fakeReader({ fastPath: { kind: "checks", checks: [pendingCheck()] } });
+    const passed = fakeReader({ fastPath: { kind: "checks", checks: [passingCheck()] } });
+    const result = await runSimple({
+      dependencies: {
+        reader: {
+          ...pending,
+          async checksFastPath(pr) {
+            reads += 1;
+            return reads === 1 ? pending.checksFastPath(pr) : passed.checksFastPath(pr);
+          },
+        },
+        clock: {
+          now: () => now,
+          observedAt: () => "2026-07-26T00:00:00.000Z",
+          async sleep(seconds) { sleeps.push(seconds); now += seconds; },
+        },
+        emit() {},
+      },
+      contexts: [context(1)], mode: "single", statusOnly: false,
+      options: { ...options, interval: 60, timeout: 0 },
+    });
+    expect(result.kind).toBe("READY");
+    expect(sleeps).toEqual([60]);
+  });
+
+});

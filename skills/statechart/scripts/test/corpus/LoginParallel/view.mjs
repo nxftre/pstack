@@ -1,1 +1,1 @@
-ZXhwb3J0IGNvbnN0IHN0YXRlID0gKHYpID0+ICh7IFNlc3Npb246IHYuc2Vzc2lvbiwgVHJpZXM6IHYud3JvbmdUcmllcyB9KTsNCg==
+export const state = (v) => ({ Session: v.session, Tries: v.wrongTries });

@@ -1,1 +1,11 @@
-LS0tLSBNT0RVTEUgQ291bnRlckxvb3AgLS0tLQ0KRVhURU5EUyBOYXR1cmFscw0KVkFSSUFCTEUgeA0KdmFycyA9PSA8PHg+Pg0KSW5pdCA9PSB4ID0gMA0KVXAgPT0geCA8IDIgL1wgeCcgPSB4ICsgMQ0KQmFjayA9PSB4ID0gMiAvXCB4JyA9IDENCk5leHQgPT0gVXAgXC8gQmFjaw0KU3BlYyA9PSBJbml0IC9cIFtdW05leHRdX3ZhcnMgL1wgV0ZfdmFycyhOZXh0KQ0KUmVhY2hlc1RocmVlID09IDw+KHggPSAzKQ0KPT09PQ0K
+---- MODULE CounterLoop ----
+EXTENDS Naturals
+VARIABLE x
+vars == <<x>>
+Init == x = 0
+Up == x < 2 /\ x' = x + 1
+Back == x = 2 /\ x' = 1
+Next == Up \/ Back
+Spec == Init /\ [][Next]_vars /\ WF_vars(Next)
+ReachesThree == <>(x = 3)
+====

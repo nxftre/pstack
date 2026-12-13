@@ -1,1 +1,16 @@
-bmFtZXNwYWNlIEJyYW5jaEZvbGQNCg0KaW5kdWN0aXZlIENvbG9yIHdoZXJlDQogIHwgcmVkDQogIHwgZ3JlZW4NCiAgfCBibHVlDQoNCmRlZiBzY29yZSA6IENvbG9yIOKGkiBOYXQNCiAgfCAucmVkID0+IDENCiAgfCAuZ3JlZW4gPT4gMQ0KICB8IC5ibHVlID0+IDENCg0KdGhlb3JlbSBtYWluIChjIDogQ29sb3IpIDogc2NvcmUgYyA9IDEgOj0gYnkNCiAgY2FzZXMgYyA8Oz4gc2ltcCBbc2NvcmVdDQoNCmVuZCBCcmFuY2hGb2xkDQo=
+namespace BranchFold
+
+inductive Color where
+  | red
+  | green
+  | blue
+
+def score : Color → Nat
+  | .red => 1
+  | .green => 1
+  | .blue => 1
+
+theorem main (c : Color) : score c = 1 := by
+  cases c <;> simp [score]
+
+end BranchFold

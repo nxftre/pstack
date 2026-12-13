@@ -1,1 +1,86 @@
-aW1wb3J0IHsNCiAgYnlUZXh0LA0KICB0eXBlIEZhY3RzLA0KICB0eXBlIEdvYWwsDQogIHR5cGUgR29hbElkLA0KICB0eXBlIExlbW1hR3JhcGgsDQogIHR5cGUgUHJvb2ZUcmVlLA0KICB0eXBlIFNjcmlwdCwNCn0gZnJvbSAiLi4vaXIudHMiOw0KDQpleHBvcnQgZnVuY3Rpb24gY2hlY2tBeGlvbXMoaW5wdXQ6IHsgZmFjdHM6IEZhY3RzOyBncmFwaDogTGVtbWFHcmFwaCB9KTogdm9pZCB7DQogIGNvbnN0IHsgZmFjdHMsIGdyYXBoIH0gPSBpbnB1dDsNCiAgY29uc3QgZHJhd24gPSBuZXcgU2V0PHN0cmluZz4oKTsNCiAgY29uc3Qgc2VlbiA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICBjb25zdCBzdGFjayA9IFtncmFwaC50YXJnZXRdOw0KDQogIHdoaWxlIChzdGFjay5sZW5ndGggPiAwKSB7DQogICAgY29uc3QgbmFtZSA9IHN0YWNrLnBvcCgpITsNCiAgICBpZiAoc2Vlbi5oYXMobmFtZSkpIGNvbnRpbnVlOw0KICAgIHNlZW4uYWRkKG5hbWUpOw0KICAgIGNvbnN0IGxlbW1hID0gZ3JhcGgubGVtbWFzLmdldChuYW1lKTsNCiAgICBpZiAoIWxlbW1hKSBjb250aW51ZTsNCiAgICBpZiAobGVtbWEuZGVjbC5raW5kID09PSAiYXhpb20iKSBkcmF3bi5hZGQobGVtbWEuZGVjbC5uYW1lKTsNCiAgICBmb3IgKGNvbnN0IGF4IG9mIGxlbW1hLmF4aW9tcykgZHJhd24uYWRkKGF4KTsNCiAgICBmb3IgKGNvbnN0IGVkZ2Ugb2YgbGVtbWEudG8pIHN0YWNrLnB1c2goZWRnZS5uYW1lKTsNCiAgfQ0KDQogIGNvbnN0IGV4cGVjdGVkID0gbmV3IFNldChmYWN0cy5heGlvbXMpOw0KICBjb25zdCBtaXNzaW5nID0gWy4uLmV4cGVjdGVkXS5maWx0ZXIoKGF4KSA9PiAhZHJhd24uaGFzKGF4KSkuc29ydChieVRleHQpOw0KICBjb25zdCBleHRyYSA9IFsuLi5kcmF3bl0uZmlsdGVyKChheCkgPT4gIWV4cGVjdGVkLmhhcyhheCkpLnNvcnQoYnlUZXh0KTsNCiAgaWYgKG1pc3NpbmcubGVuZ3RoID4gMCB8fCBleHRyYS5sZW5ndGggPiAwKSB7DQogICAgY29uc3QgcGFydHM6IHN0cmluZ1tdID0gW107DQogICAgaWYgKG1pc3NpbmcubGVuZ3RoID4gMCkgcGFydHMucHVzaChgbWlzc2luZyBbJHttaXNzaW5nLmpvaW4oIiwgIil9XWApOw0KICAgIGlmIChleHRyYS5sZW5ndGggPiAwKSBwYXJ0cy5wdXNoKGBleHRyYSBbJHtleHRyYS5qb2luKCIsICIpfV1gKTsNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgQXhpb20gY2hlY2sgZmFpbGVkIGZvciAke2ZhY3RzLnRhcmdldH06IGRyYXduIGxlbW1hIGdyYXBoIGRpc2FncmVlcyB3aXRoIExlYW4uY29sbGVjdEF4aW9tcyAoJHtwYXJ0cy5qb2luKCI7ICIpfSkuYCwNCiAgICApOw0KICB9DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBjaGVja1RyZWUoaW5wdXQ6IHsgc2NyaXB0OiBTY3JpcHQ7IHRyZWU6IFByb29mVHJlZSB9KTogdm9pZCB7DQogIGNvbnN0IHsgc2NyaXB0LCB0cmVlIH0gPSBpbnB1dDsNCiAgY29uc3QgZ29hbEJ5SWQgPSBuZXcgTWFwPEdvYWxJZCwgR29hbD4oKTsNCiAgZm9yIChjb25zdCBnIG9mIHNjcmlwdC5nb2FscykgZ29hbEJ5SWQuc2V0KGcuaWQsIGcpOw0KDQogIGNvbnN0IHBhcmVudE9mID0gbmV3IE1hcDxHb2FsSWQsIEdvYWxJZCB8ICJyb290Ij4oKTsNCiAgY29uc3QgdmlzaXRpbmcgPSBuZXcgU2V0PEdvYWxJZD4oKTsNCg0KICBjb25zdCB3YWxrID0gKGdpZDogR29hbElkLCBwYXJlbnQ6IEdvYWxJZCB8ICJyb290Iik6IHZvaWQgPT4gew0KICAgIGNvbnN0IGdvYWwgPSBnb2FsQnlJZC5nZXQoZ2lkKTsNCiAgICBpZiAoIWdvYWwpIHRocm93IG5ldyBFcnJvcihgUHJvb2YgdHJlZSBjaGVjayBmYWlsZWQ6IHVua25vd24gZ29hbCAke2dpZH0uYCk7DQogICAgaWYgKGdvYWwuZmluYWwgPT09ICJnb25lIikgew0KICAgICAgdGhyb3cgbmV3IEVycm9yKA0KICAgICAgICBgUHJvb2YgdHJlZSBjaGVjayBmYWlsZWQ6IHJlYWNoYWJsZSBnb2FsICR7Z2lkfSBpcyBnb25lIGluIHRoZSByb290IE1ldGF2YXJDb250ZXh0LmAsDQogICAgICApOw0KICAgIH0NCiAgICBpZiAodmlzaXRpbmcuaGFzKGdpZCkpIHsNCiAgICAgIHRocm93IG5ldyBFcnJvcihgUHJvb2YgdHJlZSBjaGVjayBmYWlsZWQ6IGN5Y2xlIHRocm91Z2ggZ29hbCAke2dpZH0uYCk7DQogICAgfQ0KICAgIGNvbnN0IGV4aXN0aW5nID0gcGFyZW50T2YuZ2V0KGdpZCk7DQogICAgaWYgKGV4aXN0aW5nICE9PSB1bmRlZmluZWQpIHsNCiAgICAgIHRocm93IG5ldyBFcnJvcigNCiAgICAgICAgYFByb29mIHRyZWUgY2hlY2sgZmFpbGVkOiBnb2FsICR7Z2lkfSBoYXMgbXVsdGlwbGUgcGFyZW50cyAoJHtTdHJpbmcoZXhpc3RpbmcpfSBhbmQgJHtTdHJpbmcocGFyZW50KX0pLmAsDQogICAgICApOw0KICAgIH0NCiAgICBwYXJlbnRPZi5zZXQoZ2lkLCBwYXJlbnQpOw0KDQogICAgY29uc3QgY2xvc2UgPSB0cmVlLmNsb3Nlcy5nZXQoZ2lkKTsNCiAgICBpZiAoY2xvc2UpIHsNCiAgICAgIGlmIChnb2FsLmZpbmFsID09PSAib3BlbiIpIHsNCiAgICAgICAgdGhyb3cgbmV3IEVycm9yKA0KICAgICAgICAgIGBQcm9vZiB0cmVlIGNoZWNrIGZhaWxlZDogZ29hbCAke2dpZH0gaXMgY2xvc2VkIGJ5IHN0ZXAgJHtjbG9zZS5zdGVwfSBidXQgcmVtYWlucyBvcGVuIGluIHRoZSByb290IE1ldGF2YXJDb250ZXh0LmAsDQogICAgICAgICk7DQogICAgICB9DQogICAgICB2aXNpdGluZy5hZGQoZ2lkKTsNCiAgICAgIGZvciAoY29uc3QgY2hpbGQgb2YgY2xvc2Uub3BlbnMpIHdhbGsoY2hpbGQsIGdpZCk7DQogICAgICB2aXNpdGluZy5kZWxldGUoZ2lkKTsNCiAgICB9IGVsc2UgaWYgKGdvYWwuZmluYWwgPT09ICJhc3NpZ25lZCIgJiYgZ29hbC5jbG9zZWRCeSA9PT0gInByb29mIikgew0KICAgICAgdGhyb3cgbmV3IEVycm9yKA0KICAgICAgICBgUHJvb2YgdHJlZSBjaGVjayBmYWlsZWQ6IGxlYWYgZ29hbCAke2dpZH0gaXMgcHJvdmVkIGluIHRoZSByb290IE1ldGF2YXJDb250ZXh0IGJ1dCBoYXMgbm8gY2xvc2luZyBzdGVwLmAsDQogICAgICApOw0KICAgIH0NCiAgfTsNCg0KICBmb3IgKGNvbnN0IHJvb3Qgb2YgdHJlZS5yb290cykgd2Fsayhyb290LmdvYWwsICJyb290Iik7DQp9DQo=
+import {
+  byText,
+  type Facts,
+  type Goal,
+  type GoalId,
+  type LemmaGraph,
+  type ProofTree,
+  type Script,
+} from "../ir.ts";
+
+export function checkAxioms(input: { facts: Facts; graph: LemmaGraph }): void {
+  const { facts, graph } = input;
+  const drawn = new Set<string>();
+  const seen = new Set<string>();
+  const stack = [graph.target];
+
+  while (stack.length > 0) {
+    const name = stack.pop()!;
+    if (seen.has(name)) continue;
+    seen.add(name);
+    const lemma = graph.lemmas.get(name);
+    if (!lemma) continue;
+    if (lemma.decl.kind === "axiom") drawn.add(lemma.decl.name);
+    for (const ax of lemma.axioms) drawn.add(ax);
+    for (const edge of lemma.to) stack.push(edge.name);
+  }
+
+  const expected = new Set(facts.axioms);
+  const missing = [...expected].filter((ax) => !drawn.has(ax)).sort(byText);
+  const extra = [...drawn].filter((ax) => !expected.has(ax)).sort(byText);
+  if (missing.length > 0 || extra.length > 0) {
+    const parts: string[] = [];
+    if (missing.length > 0) parts.push(`missing [${missing.join(", ")}]`);
+    if (extra.length > 0) parts.push(`extra [${extra.join(", ")}]`);
+    throw new Error(
+      `Axiom check failed for ${facts.target}: drawn lemma graph disagrees with Lean.collectAxioms (${parts.join("; ")}).`,
+    );
+  }
+}
+
+export function checkTree(input: { script: Script; tree: ProofTree }): void {
+  const { script, tree } = input;
+  const goalById = new Map<GoalId, Goal>();
+  for (const g of script.goals) goalById.set(g.id, g);
+
+  const parentOf = new Map<GoalId, GoalId | "root">();
+  const visiting = new Set<GoalId>();
+
+  const walk = (gid: GoalId, parent: GoalId | "root"): void => {
+    const goal = goalById.get(gid);
+    if (!goal) throw new Error(`Proof tree check failed: unknown goal ${gid}.`);
+    if (goal.final === "gone") {
+      throw new Error(
+        `Proof tree check failed: reachable goal ${gid} is gone in the root MetavarContext.`,
+      );
+    }
+    if (visiting.has(gid)) {
+      throw new Error(`Proof tree check failed: cycle through goal ${gid}.`);
+    }
+    const existing = parentOf.get(gid);
+    if (existing !== undefined) {
+      throw new Error(
+        `Proof tree check failed: goal ${gid} has multiple parents (${String(existing)} and ${String(parent)}).`,
+      );
+    }
+    parentOf.set(gid, parent);
+
+    const close = tree.closes.get(gid);
+    if (close) {
+      if (goal.final === "open") {
+        throw new Error(
+          `Proof tree check failed: goal ${gid} is closed by step ${close.step} but remains open in the root MetavarContext.`,
+        );
+      }
+      visiting.add(gid);
+      for (const child of close.opens) walk(child, gid);
+      visiting.delete(gid);
+    } else if (goal.final === "assigned" && goal.closedBy === "proof") {
+      throw new Error(
+        `Proof tree check failed: leaf goal ${gid} is proved in the root MetavarContext but has no closing step.`,
+      );
+    }
+  };
+
+  for (const root of tree.roots) walk(root.goal, "root");
+}

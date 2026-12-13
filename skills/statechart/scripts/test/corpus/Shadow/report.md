@@ -1,1 +1,8 @@
-IyBTaGFkb3cNCg0KVExDIHJlYWNoZWQgNCBzdGF0ZXMgYW5kIDMgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyA0IHN0YXRlcyBhbmQgMyBhcnJvd3MuDQoNCiMjIFJ1bGVzIHRoYXQgaG9sZA0KU2hhZG93LCBTaGFkZSwgSG9sZA0KVExDIGNoZWNrZWQgU2hhZGUgb25seSBpbiB0aGUgaW5pdGlhbCBzdGF0ZXMsIGJlY2F1c2UgaXQgaGFzIG5vIFtdLCA8Piwgb3Igfj4uIExpc3QgaXQgYXMgYW4gSU5WQVJJQU5UIHRvIGNoZWNrIGV2ZXJ5IHN0YXRlLg0KVExDIGNoZWNrZWQgSG9sZCBvbmx5IGluIHRoZSBpbml0aWFsIHN0YXRlcywgYmVjYXVzZSBpdCBoYXMgbm8gW10sIDw+LCBvciB+Pi4gTGlzdCBpdCBhcyBhbiBJTlZBUklBTlQgdG8gY2hlY2sgZXZlcnkgc3RhdGUuDQo=
+# Shadow
+
+TLC reached 4 states and 3 steps. The chart draws 4 states and 3 arrows.
+
+## Rules that hold
+Shadow, Shade, Hold
+TLC checked Shade only in the initial states, because it has no [], <>, or ~>. List it as an INVARIANT to check every state.
+TLC checked Hold only in the initial states, because it has no [], <>, or ~>. List it as an INVARIANT to check every state.

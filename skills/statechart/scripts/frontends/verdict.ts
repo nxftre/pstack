@@ -1,1 +1,40 @@
-aW1wb3J0IHsgRUMsIHR5cGUgUGFydCB9IGZyb20gIi4uL2lyLnRzIjsNCmltcG9ydCB7IHRleHRPZiB9IGZyb20gIi4vbWVzc2FnZXMudHMiOw0KDQpleHBvcnQgdHlwZSBCcmVhayA9DQogIHwgeyBraW5kOiAiZGVhZGxvY2siIH0NCiAgfCB7IGtpbmQ6ICJ0ZW1wb3JhbCIgfQ0KICB8IHsga2luZDogImludmFyaWFudCIgfCAicHJvcGVydHkiOyBuYW1lOiBzdHJpbmcgfTsNCg0KY29uc3QgTkFNRUQgPSBuZXcgTWFwPG51bWJlciwgWyJpbnZhcmlhbnQiIHwgInByb3BlcnR5IiwgUmVnRXhwXT4oWw0KICBbRUMuVExDX0lOVkFSSUFOVF9WSU9MQVRFRF9JTklUSUFMLCBbImludmFyaWFudCIsIC9eSW52YXJpYW50ICguKykgaXMgdmlvbGF0ZWQgYnkgdGhlIGluaXRpYWwvXV0sDQogIFtFQy5UTENfSU5WQVJJQU5UX1ZJT0xBVEVEX0JFSEFWSU9SLCBbImludmFyaWFudCIsIC9eSW52YXJpYW50ICguKykgaXMgdmlvbGF0ZWRcLiQvbV1dLA0KICBbRUMuVExDX1BST1BFUlRZX1ZJT0xBVEVEX0lOSVRJQUwsIFsicHJvcGVydHkiLCAvXlByb3BlcnR5ICguKykgaXMgdmlvbGF0ZWQgYnkgdGhlIGluaXRpYWwvXV0sDQogIFtFQy5UTENfQUNUSU9OX1BST1BFUlRZX1ZJT0xBVEVEX0JFSEFWSU9SLCBbInByb3BlcnR5IiwgL15BY3Rpb24gcHJvcGVydHkgKC4rKSBpcyB2aW9sYXRlZFwuJC9tXV0sDQpdKTsNCg0KY29uc3QgRElTVElOQ1QgPSBuZXcgTWFwPG51bWJlciwgUmVnRXhwPihbDQogIFtFQy5UTENfSU5JVF9HRU5FUkFURUQxLCAvKFxkKykgZGlzdGluY3Qgc3RhdGVzPyBnZW5lcmF0ZWQvXSwNCiAgW0VDLlRMQ19JTklUX0dFTkVSQVRFRDIsIC93aXRoIChcZCspIG9mIHRoZW0gZGlzdGluY3QvXSwNCiAgW0VDLlRMQ19TVEFUUywgLyhcZCspIGRpc3RpbmN0IHN0YXRlcyBmb3VuZC9dLA0KXSk7DQoNCmV4cG9ydCBmdW5jdGlvbiByZWFkVmVyZGljdChtZXNzYWdlczogSXRlcmFibGU8UGFydD4pIHsNCiAgbGV0IGJyb2tlOiBCcmVhayB8IHVuZGVmaW5lZDsNCiAgbGV0IGRpc3RpbmN0ID0gMDsNCiAgbGV0IGluaXRpYWwgPSAwOw0KICBmb3IgKGNvbnN0IG0gb2YgbWVzc2FnZXMpIHsNCiAgICBpZiAodHlwZW9mIG0gPT09ICJzdHJpbmciKSBjb250aW51ZTsNCiAgICBjb25zdCBjb3VudCA9IERJU1RJTkNULmdldChtLmNvZGUpPy5leGVjKHRleHRPZihtKSk7DQogICAgaWYgKGNvdW50KSBkaXN0aW5jdCA9IE1hdGgubWF4KGRpc3RpbmN0LCBOdW1iZXIoY291bnRbMV0pKTsNCiAgICBpZiAobS5jb2RlID09PSBFQy5UTENfSU5JVF9HRU5FUkFURUQxIHx8IG0uY29kZSA9PT0gRUMuVExDX0lOSVRfR0VORVJBVEVEMikNCiAgICAgIGluaXRpYWwgPSBOdW1iZXIoLyhcZCspICg/OmRpc3RpbmN0ICk/c3RhdGVzPyBnZW5lcmF0ZWQvLmV4ZWModGV4dE9mKG0pKT8uWzFdID8/IDApOw0KICAgIGlmIChicm9rZSkgY29udGludWU7DQogICAgaWYgKG0uY29kZSA9PT0gRUMuVExDX0RFQURMT0NLX1JFQUNIRUQpIGJyb2tlID0geyBraW5kOiAiZGVhZGxvY2siIH07DQogICAgZWxzZSBpZiAobS5jb2RlID09PSBFQy5UTENfVEVNUE9SQUxfUFJPUEVSVFlfVklPTEFURUQpIGJyb2tlID0geyBraW5kOiAidGVtcG9yYWwiIH07DQogICAgY29uc3QgbmFtZWQgPSBOQU1FRC5nZXQobS5jb2RlKTsNCiAgICBjb25zdCBuYW1lID0gbmFtZWQ/LlsxXS5leGVjKHRleHRPZihtKSk/LlsxXTsNCiAgICBpZiAobmFtZWQgJiYgbmFtZSkgYnJva2UgPSB7IGtpbmQ6IG5hbWVkWzBdLCBuYW1lIH07DQogIH0NCiAgcmV0dXJuIHsgYnJva2UsIGRpc3RpbmN0LCBpbml0aWFsIH07DQp9DQo=
+import { EC, type Part } from "../ir.ts";
+import { textOf } from "./messages.ts";
+
+export type Break =
+  | { kind: "deadlock" }
+  | { kind: "temporal" }
+  | { kind: "invariant" | "property"; name: string };
+
+const NAMED = new Map<number, ["invariant" | "property", RegExp]>([
+  [EC.TLC_INVARIANT_VIOLATED_INITIAL, ["invariant", /^Invariant (.+) is violated by the initial/]],
+  [EC.TLC_INVARIANT_VIOLATED_BEHAVIOR, ["invariant", /^Invariant (.+) is violated\.$/m]],
+  [EC.TLC_PROPERTY_VIOLATED_INITIAL, ["property", /^Property (.+) is violated by the initial/]],
+  [EC.TLC_ACTION_PROPERTY_VIOLATED_BEHAVIOR, ["property", /^Action property (.+) is violated\.$/m]],
+]);
+
+const DISTINCT = new Map<number, RegExp>([
+  [EC.TLC_INIT_GENERATED1, /(\d+) distinct states? generated/],
+  [EC.TLC_INIT_GENERATED2, /with (\d+) of them distinct/],
+  [EC.TLC_STATS, /(\d+) distinct states found/],
+]);
+
+export function readVerdict(messages: Iterable<Part>) {
+  let broke: Break | undefined;
+  let distinct = 0;
+  let initial = 0;
+  for (const m of messages) {
+    if (typeof m === "string") continue;
+    const count = DISTINCT.get(m.code)?.exec(textOf(m));
+    if (count) distinct = Math.max(distinct, Number(count[1]));
+    if (m.code === EC.TLC_INIT_GENERATED1 || m.code === EC.TLC_INIT_GENERATED2)
+      initial = Number(/(\d+) (?:distinct )?states? generated/.exec(textOf(m))?.[1] ?? 0);
+    if (broke) continue;
+    if (m.code === EC.TLC_DEADLOCK_REACHED) broke = { kind: "deadlock" };
+    else if (m.code === EC.TLC_TEMPORAL_PROPERTY_VIOLATED) broke = { kind: "temporal" };
+    const named = NAMED.get(m.code);
+    const name = named?.[1].exec(textOf(m))?.[1];
+    if (named && name) broke = { kind: named[0], name };
+  }
+  return { broke, distinct, initial };
+}

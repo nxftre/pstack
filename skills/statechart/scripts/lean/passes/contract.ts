@@ -1,1 +1,163 @@
-aW1wb3J0IHsNCiAgYnlUZXh0LA0KICB0eXBlIERlY2wsDQogIHR5cGUgRmFjdHMsDQogIHR5cGUgTGVtbWEsDQogIHR5cGUgTGVtbWFHcmFwaCwNCiAgdHlwZSBMZW1tYVNvcnJ5LA0KICB0eXBlIE91dHNpZGUsDQogIHNvcnRVbmlxdWUsDQogIHR5cGUgVGhyb3VnaCwNCn0gZnJvbSAiLi4vaXIudHMiOw0KDQpmdW5jdGlvbiBjaGVja0FjeWNsaWMobGVtbWFzOiBSZWFkb25seU1hcDxzdHJpbmcsIExlbW1hPiwgc3RhcnQ6IHN0cmluZyk6IHZvaWQgew0KICBjb25zdCBzdGF0ZSA9IG5ldyBNYXA8c3RyaW5nLCAxIHwgMj4oKTsNCiAgY29uc3Qgc3RhY2s6IHN0cmluZ1tdID0gW107DQogIGNvbnN0IHZpc2l0ID0gKG5hbWU6IHN0cmluZyk6IHZvaWQgPT4gew0KICAgIHN0YXRlLnNldChuYW1lLCAxKTsNCiAgICBzdGFjay5wdXNoKG5hbWUpOw0KICAgIGNvbnN0IGxlbW1hID0gbGVtbWFzLmdldChuYW1lKTsNCiAgICBpZiAobGVtbWEpIHsNCiAgICAgIGZvciAoY29uc3QgZWRnZSBvZiBsZW1tYS50bykgew0KICAgICAgICBjb25zdCBtYXJrID0gc3RhdGUuZ2V0KGVkZ2UubmFtZSk7DQogICAgICAgIGlmIChtYXJrID09PSAxKSB7DQogICAgICAgICAgY29uc3QgYXQgPSBzdGFjay5pbmRleE9mKGVkZ2UubmFtZSk7DQogICAgICAgICAgY29uc3QgY3ljbGUgPSBbLi4uc3RhY2suc2xpY2UoYXQpLCBlZGdlLm5hbWVdLmpvaW4oIiAtPiAiKTsNCiAgICAgICAgICB0aHJvdyBuZXcgRXJyb3IoYEN5Y2xlIGluIHZpc2libGUgbGVtbWEgZ3JhcGg6ICR7Y3ljbGV9LmApOw0KICAgICAgICB9DQogICAgICAgIGlmIChtYXJrID09PSB1bmRlZmluZWQpIHZpc2l0KGVkZ2UubmFtZSk7DQogICAgICB9DQogICAgfQ0KICAgIHN0YWNrLnBvcCgpOw0KICAgIHN0YXRlLnNldChuYW1lLCAyKTsNCiAgfTsNCiAgdmlzaXQoc3RhcnQpOw0KfQ0KDQpleHBvcnQgZnVuY3Rpb24gY29udHJhY3QoZmFjdHM6IEZhY3RzKTogTGVtbWFHcmFwaCB7DQogIGNvbnN0IGRlY2xzID0gbmV3IE1hcDxzdHJpbmcsIERlY2w+KCk7DQogIGZvciAoY29uc3QgZCBvZiBmYWN0cy5kZWNscykgZGVjbHMuc2V0KGQubmFtZSwgZCk7DQogIGNvbnN0IG91dHNpZGUgPSBuZXcgTWFwPHN0cmluZywgT3V0c2lkZT4oKTsNCiAgZm9yIChjb25zdCBvIG9mIGZhY3RzLm91dHNpZGUpIG91dHNpZGUuc2V0KG8ubmFtZSwgbyk7DQoNCiAgY29uc3Qgcm9vdERlY2wgPSBkZWNscy5nZXQoZmFjdHMudGFyZ2V0KTsNCiAgaWYgKCFyb290RGVjbCkgdGhyb3cgbmV3IEVycm9yKGBUYXJnZXQgZGVjbGFyYXRpb24gJHtmYWN0cy50YXJnZXR9IGlzIG1pc3NpbmcgZnJvbSBkZWNscy5gKTsNCiAgaWYgKCFyb290RGVjbC52aXNpYmxlKQ0KICAgIHRocm93IG5ldyBFcnJvcihgVGFyZ2V0IGRlY2xhcmF0aW9uICR7ZmFjdHMudGFyZ2V0fSBtdXN0IGJlIHZpc2libGUgaW4gZGVjbHMuYCk7DQoNCiAgY29uc3QgbGVtbWFzID0gbmV3IE1hcDxzdHJpbmcsIExlbW1hPigpOw0KICBjb25zdCBxdWV1ZTogc3RyaW5nW10gPSBbZmFjdHMudGFyZ2V0XTsNCiAgY29uc3QgcXVldWVkID0gbmV3IFNldDxzdHJpbmc+KFtmYWN0cy50YXJnZXRdKTsNCg0KICB3aGlsZSAocXVldWUubGVuZ3RoID4gMCkgew0KICAgIGNvbnN0IG5hbWUgPSBxdWV1ZS5zaGlmdCgpITsNCiAgICBjb25zdCBkZWNsID0gZGVjbHMuZ2V0KG5hbWUpOw0KICAgIGlmICghZGVjbCkgY29udGludWU7DQoNCiAgICBjb25zdCB0byA9IG5ldyBNYXA8c3RyaW5nLCBUaHJvdWdoPigpOw0KICAgIGNvbnN0IGxpYnJhcnkgPSBuZXcgU2V0PHN0cmluZz4oKTsNCiAgICBjb25zdCBheGlvbXMgPSBuZXcgU2V0PHN0cmluZz4oKTsNCiAgICBjb25zdCBzb3JyaWVzOiBMZW1tYVNvcnJ5W10gPSBbXTsNCiAgICBjb25zdCBzZWVuU29ycmllcyA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICAgIGNvbnN0IHB1c2hTb3JyeSA9IChlbnRyeTogTGVtbWFTb3JyeSwgbW9kOiBzdHJpbmcpOiB2b2lkID0+IHsNCiAgICAgIGNvbnN0IGtleSA9IGVudHJ5LmF0DQogICAgICAgID8gYCR7bW9kfVwwJHtlbnRyeS5pbn1cMCR7ZW50cnkuc3ludGhldGljfVwwJHtlbnRyeS5hdC5saW5lfToke2VudHJ5LmF0LmNvbHVtbn1gDQogICAgICAgIDogYCR7bW9kfVwwJHtlbnRyeS5pbn1cMCR7ZW50cnkuc3ludGhldGljfVwwYDsNCiAgICAgIGlmIChzZWVuU29ycmllcy5oYXMoa2V5KSkgcmV0dXJuOw0KICAgICAgc2VlblNvcnJpZXMuYWRkKGtleSk7DQogICAgICBzb3JyaWVzLnB1c2goZW50cnkpOw0KICAgIH07DQogICAgZm9yIChjb25zdCBzIG9mIGRlY2wuc29ycmllcykgew0KICAgICAgcHVzaFNvcnJ5KA0KICAgICAgICB7DQogICAgICAgICAgaW46IHMuaW4gPz8gZGVjbC51c2VyTmFtZSwNCiAgICAgICAgICBzeW50aGV0aWM6IHMuc3ludGhldGljLA0KICAgICAgICAgIGF0OiBzLmF0LA0KICAgICAgICB9LA0KICAgICAgICBkZWNsLm1vZHVsZSwNCiAgICAgICk7DQogICAgfQ0KDQogICAgaWYgKGRlY2wua2luZCA9PT0gImF4aW9tIikgYXhpb21zLmFkZChkZWNsLm5hbWUpOw0KDQogICAgY29uc3QgaGlkZGVuVGhyb3VnaCA9IG5ldyBNYXA8c3RyaW5nLCBUaHJvdWdoPigpOw0KICAgIGNvbnN0IGhpZGRlblNvcnJpZXNTZWVuID0gbmV3IFNldDxzdHJpbmc+KCk7DQogICAgY29uc3Qgb3V0c2lkZVNvcnJpZXNTZWVuID0gbmV3IFNldDxzdHJpbmc+KCk7DQogICAgY29uc3Qgd29yazogeyByZWY6IHN0cmluZzsgdGhyb3VnaDogVGhyb3VnaCB9W10gPSBkZWNsLnVzZXMubWFwKChyZWYpID0+ICh7DQogICAgICByZWYsDQogICAgICB0aHJvdWdoOiAicHJvb2YiLA0KICAgIH0pKTsNCg0KICAgIHdoaWxlICh3b3JrLmxlbmd0aCA+IDApIHsNCiAgICAgIGNvbnN0IGl0ZW0gPSB3b3JrLnNoaWZ0KCkhOw0KICAgICAgY29uc3Qgc3ViID0gZGVjbHMuZ2V0KGl0ZW0ucmVmKTsNCiAgICAgIGlmIChzdWIpIHsNCiAgICAgICAgaWYgKHN1Yi52aXNpYmxlKSB7DQogICAgICAgICAgaWYgKHN1Yi5uYW1lID09PSBkZWNsLm5hbWUpIGNvbnRpbnVlOw0KICAgICAgICAgIGNvbnN0IHByZXYgPSB0by5nZXQoc3ViLm5hbWUpOw0KICAgICAgICAgIGlmIChwcmV2ID09PSB1bmRlZmluZWQgfHwgaXRlbS50aHJvdWdoID09PSAicHJvb2YiKSB0by5zZXQoc3ViLm5hbWUsIGl0ZW0udGhyb3VnaCk7DQogICAgICAgICAgaWYgKCFxdWV1ZWQuaGFzKHN1Yi5uYW1lKSkgew0KICAgICAgICAgICAgcXVldWVkLmFkZChzdWIubmFtZSk7DQogICAgICAgICAgICBxdWV1ZS5wdXNoKHN1Yi5uYW1lKTsNCiAgICAgICAgICB9DQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgY29uc3QgbmV4dFRocm91Z2g6IFRocm91Z2ggPQ0KICAgICAgICAgICAgaXRlbS50aHJvdWdoID09PSAiZGVmaW5pdGlvbiIgfHwgc3ViLmlzVXNlckRlZiA/ICJkZWZpbml0aW9uIiA6ICJwcm9vZiI7DQogICAgICAgICAgaWYgKCFoaWRkZW5Tb3JyaWVzU2Vlbi5oYXMoc3ViLm5hbWUpKSB7DQogICAgICAgICAgICBoaWRkZW5Tb3JyaWVzU2Vlbi5hZGQoc3ViLm5hbWUpOw0KICAgICAgICAgICAgZm9yIChjb25zdCBzIG9mIHN1Yi5zb3JyaWVzKSB7DQogICAgICAgICAgICAgIHB1c2hTb3JyeSgNCiAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICBpbjogcy5pbiA/PyAoc3ViLmlzVXNlckRlZiA/IHN1Yi51c2VyTmFtZSA6IGRlY2wudXNlck5hbWUpLA0KICAgICAgICAgICAgICAgICAgc3ludGhldGljOiBzLnN5bnRoZXRpYywNCiAgICAgICAgICAgICAgICAgIGF0OiBzLmF0LA0KICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgc3ViLm1vZHVsZSwNCiAgICAgICAgICAgICAgKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICB9DQogICAgICAgICAgY29uc3QgcHJldiA9IGhpZGRlblRocm91Z2guZ2V0KHN1Yi5uYW1lKTsNCiAgICAgICAgICBpZiAocHJldiA9PT0gInByb29mIiB8fCBwcmV2ID09PSBuZXh0VGhyb3VnaCkgY29udGludWU7DQogICAgICAgICAgaGlkZGVuVGhyb3VnaC5zZXQoc3ViLm5hbWUsIG5leHRUaHJvdWdoKTsNCiAgICAgICAgICBmb3IgKGNvbnN0IG5leHRSZWYgb2Ygc3ViLnVzZXMpIHdvcmsucHVzaCh7IHJlZjogbmV4dFJlZiwgdGhyb3VnaDogbmV4dFRocm91Z2ggfSk7DQogICAgICAgIH0NCiAgICAgICAgY29udGludWU7DQogICAgICB9DQogICAgICBjb25zdCBleHQgPSBvdXRzaWRlLmdldChpdGVtLnJlZik7DQogICAgICBpZiAoZXh0KSB7DQogICAgICAgIGlmIChleHQua2luZCA9PT0gInRoZW9yZW0iKSBsaWJyYXJ5LmFkZChleHQubmFtZSk7DQogICAgICAgIGZvciAoY29uc3QgYXggb2YgZXh0LmF4aW9tcykgYXhpb21zLmFkZChheCk7DQogICAgICAgIGlmICgNCiAgICAgICAgICBleHQubmFtZSAhPT0gInNvcnJ5QXgiICYmDQogICAgICAgICAgZXh0LmF4aW9tcy5pbmNsdWRlcygic29ycnlBeCIpICYmDQogICAgICAgICAgIW91dHNpZGVTb3JyaWVzU2Vlbi5oYXMoZXh0Lm5hbWUpDQogICAgICAgICkgew0KICAgICAgICAgIG91dHNpZGVTb3JyaWVzU2Vlbi5hZGQoZXh0Lm5hbWUpOw0KICAgICAgICAgIHB1c2hTb3JyeSgNCiAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgaW46IGAke2V4dC5uYW1lfSAoJHtleHQuaG9tZX0pYCwNCiAgICAgICAgICAgICAgc3ludGhldGljOiBmYWxzZSwNCiAgICAgICAgICAgICAgYXQ6IHVuZGVmaW5lZCwNCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICBleHQuaG9tZSwNCiAgICAgICAgICApOw0KICAgICAgICB9DQogICAgICB9DQogICAgfQ0KDQogICAgY29uc3QgZWRnZXMgPSBbLi4udG8uZW50cmllcygpXQ0KICAgICAgLnNvcnQoKFthXSwgW2JdKSA9PiBieVRleHQoYSwgYikpDQogICAgICAubWFwKChbZWRnZU5hbWUsIHRocm91Z2hdKSA9PiAoeyBuYW1lOiBlZGdlTmFtZSwgdGhyb3VnaCB9KSk7DQoNCiAgICBsZW1tYXMuc2V0KG5hbWUsIHsNCiAgICAgIGRlY2wsDQogICAgICB0bzogZWRnZXMsDQogICAgICBsaWJyYXJ5OiBzb3J0VW5pcXVlKGxpYnJhcnkpLA0KICAgICAgYXhpb21zOiBzb3J0VW5pcXVlKGF4aW9tcyksDQogICAgICBzb3JyaWVzLA0KICAgIH0pOw0KICB9DQoNCiAgY2hlY2tBY3ljbGljKGxlbW1hcywgZmFjdHMudGFyZ2V0KTsNCiAgcmV0dXJuIHsgdGFyZ2V0OiBmYWN0cy50YXJnZXQsIGxlbW1hcywgcmVkdWNlZEVkZ2VzOiAwIH07DQp9DQo=
+import {
+  byText,
+  type Decl,
+  type Facts,
+  type Lemma,
+  type LemmaGraph,
+  type LemmaSorry,
+  type Outside,
+  sortUnique,
+  type Through,
+} from "../ir.ts";
+
+function checkAcyclic(lemmas: ReadonlyMap<string, Lemma>, start: string): void {
+  const state = new Map<string, 1 | 2>();
+  const stack: string[] = [];
+  const visit = (name: string): void => {
+    state.set(name, 1);
+    stack.push(name);
+    const lemma = lemmas.get(name);
+    if (lemma) {
+      for (const edge of lemma.to) {
+        const mark = state.get(edge.name);
+        if (mark === 1) {
+          const at = stack.indexOf(edge.name);
+          const cycle = [...stack.slice(at), edge.name].join(" -> ");
+          throw new Error(`Cycle in visible lemma graph: ${cycle}.`);
+        }
+        if (mark === undefined) visit(edge.name);
+      }
+    }
+    stack.pop();
+    state.set(name, 2);
+  };
+  visit(start);
+}
+
+export function contract(facts: Facts): LemmaGraph {
+  const decls = new Map<string, Decl>();
+  for (const d of facts.decls) decls.set(d.name, d);
+  const outside = new Map<string, Outside>();
+  for (const o of facts.outside) outside.set(o.name, o);
+
+  const rootDecl = decls.get(facts.target);
+  if (!rootDecl) throw new Error(`Target declaration ${facts.target} is missing from decls.`);
+  if (!rootDecl.visible)
+    throw new Error(`Target declaration ${facts.target} must be visible in decls.`);
+
+  const lemmas = new Map<string, Lemma>();
+  const queue: string[] = [facts.target];
+  const queued = new Set<string>([facts.target]);
+
+  while (queue.length > 0) {
+    const name = queue.shift()!;
+    const decl = decls.get(name);
+    if (!decl) continue;
+
+    const to = new Map<string, Through>();
+    const library = new Set<string>();
+    const axioms = new Set<string>();
+    const sorries: LemmaSorry[] = [];
+    const seenSorries = new Set<string>();
+    const pushSorry = (entry: LemmaSorry, mod: string): void => {
+      const key = entry.at
+        ? `${mod}\0${entry.in}\0${entry.synthetic}\0${entry.at.line}:${entry.at.column}`
+        : `${mod}\0${entry.in}\0${entry.synthetic}\0`;
+      if (seenSorries.has(key)) return;
+      seenSorries.add(key);
+      sorries.push(entry);
+    };
+    for (const s of decl.sorries) {
+      pushSorry(
+        {
+          in: s.in ?? decl.userName,
+          synthetic: s.synthetic,
+          at: s.at,
+        },
+        decl.module,
+      );
+    }
+
+    if (decl.kind === "axiom") axioms.add(decl.name);
+
+    const hiddenThrough = new Map<string, Through>();
+    const hiddenSorriesSeen = new Set<string>();
+    const outsideSorriesSeen = new Set<string>();
+    const work: { ref: string; through: Through }[] = decl.uses.map((ref) => ({
+      ref,
+      through: "proof",
+    }));
+
+    while (work.length > 0) {
+      const item = work.shift()!;
+      const sub = decls.get(item.ref);
+      if (sub) {
+        if (sub.visible) {
+          if (sub.name === decl.name) continue;
+          const prev = to.get(sub.name);
+          if (prev === undefined || item.through === "proof") to.set(sub.name, item.through);
+          if (!queued.has(sub.name)) {
+            queued.add(sub.name);
+            queue.push(sub.name);
+          }
+        } else {
+          const nextThrough: Through =
+            item.through === "definition" || sub.isUserDef ? "definition" : "proof";
+          if (!hiddenSorriesSeen.has(sub.name)) {
+            hiddenSorriesSeen.add(sub.name);
+            for (const s of sub.sorries) {
+              pushSorry(
+                {
+                  in: s.in ?? (sub.isUserDef ? sub.userName : decl.userName),
+                  synthetic: s.synthetic,
+                  at: s.at,
+                },
+                sub.module,
+              );
+            }
+          }
+          const prev = hiddenThrough.get(sub.name);
+          if (prev === "proof" || prev === nextThrough) continue;
+          hiddenThrough.set(sub.name, nextThrough);
+          for (const nextRef of sub.uses) work.push({ ref: nextRef, through: nextThrough });
+        }
+        continue;
+      }
+      const ext = outside.get(item.ref);
+      if (ext) {
+        if (ext.kind === "theorem") library.add(ext.name);
+        for (const ax of ext.axioms) axioms.add(ax);
+        if (
+          ext.name !== "sorryAx" &&
+          ext.axioms.includes("sorryAx") &&
+          !outsideSorriesSeen.has(ext.name)
+        ) {
+          outsideSorriesSeen.add(ext.name);
+          pushSorry(
+            {
+              in: `${ext.name} (${ext.home})`,
+              synthetic: false,
+              at: undefined,
+            },
+            ext.home,
+          );
+        }
+      }
+    }
+
+    const edges = [...to.entries()]
+      .sort(([a], [b]) => byText(a, b))
+      .map(([edgeName, through]) => ({ name: edgeName, through }));
+
+    lemmas.set(name, {
+      decl,
+      to: edges,
+      library: sortUnique(library),
+      axioms: sortUnique(axioms),
+      sorries,
+    });
+  }
+
+  checkAcyclic(lemmas, facts.target);
+  return { target: facts.target, lemmas, reducedEdges: 0 };
+}

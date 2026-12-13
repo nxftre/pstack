@@ -1,1 +1,53 @@
-IyBQcm9tcHRzIHdvcnRoIGNvcHlpbmcNCg0KU3dhcCBpbiB0aGUgcmVhbCBwYXRocywgc2tpbGxzLCBhbmQgZG9uZSBjaGVja3MuIEluZm9ybWFsIHdvcmRpbmcgd29ya3MuDQoNCiMjIFVuZGVyc3RhbmQNCg0KLSBgL3BvdGV0by1tb2RlIHJlYWQgPHRocmVhZD4uIHJlc3RhdGUgdGhlIHVuZGVybHlpbmcgaXNzdWUgaW4geW91ciBvd24gd29yZHMsIGluIHBsYWluIGVuZ2xpc2guYA0KLSBgL2luLXlvdXItb3duLXdvcmRzIDxsb25nIG9yIG1lc3N5IGFzaz5gDQotIGAvc2hhcnBlbiA8dGhlIHByb21wdCB5b3UncmUgYWJvdXQgdG8gc2VuZD5gDQotIGAvcmVmcmFtZSA8d2hhdCB5b3UncmUgYnVpbGRpbmcsIGluIHlvdXIgb3duIHdvcmRzPmANCi0gYC9wb3RldG8tbW9kZSBpbnZlc3RpZ2F0ZSB3aHkgPHN5bXB0b20+LiBnaXZlIG1lIHdoYXQgd2Uga25vdywgd2hhdCBkYXRhIHlvdSB1c2VkLCBhbmQgeW91ciBiZXN0IGh5cG90aGVzZXMuIGRvbid0IGNoYW5nZSBhbnkgY29kZSB5ZXQuYA0KLSBgdXNlIC9ob3cgdG8gdW5kZXJzdGFuZCA8c3Vic3lzdGVtPi4gdGhlbiB1c2UgL3doeSB0byBmaW5kIG91dCB3aHkgaXQgYnJva2UgcmVjZW50bHkuYA0KLSBgL3JlY2FsbCBteSB3b3JrIG9uIDx0b3BpYz4gZnJvbSBsYXN0IHdlZWssIHRoZW4gcmVhZCA8aXNzdWU+LmANCi0gYC90ZWFjaCBtZSB3aHkgeW91IGltcGxlbWVudGVkIGl0IHRoaXMgd2F5IGFuZCBub3QgPG90aGVyIHdheT4uIHdoYXQgZGlkIHlvdSB0cmFkZSBvZmY/YA0KLSBgL3BvdGV0by1tb2RlIHRha2Ugb3ZlciB0aGlzIGJyYW5jaC4gcmVhZCB0aGUgZGVjaXNpb24gbG9nLCBmaW5kIHdoYXQncyBkb25lLCBhbmQgY29udGludWUuIGRvbid0IHJlZG8gZmluaXNoZWQgd29yay5gDQoNCiMjIEJ1aWxkDQoNCi0gQnVnOiBgL3BvdGV0by1tb2RlIDxzeW1wdG9tPi4gcmVwcm8gZmlyc3QsIHRoZW4gZml4IGFuZCB2ZXJpZnkuYA0KLSBCdWcgaW4gYW4gYXBwOiBgL3BvdGV0by1tb2RlIHJlcHJvIHRoaXMgd2l0aCAvdmVyaWZ5LTxhcHA+LiBpZiBpdCByZXByb3Mgb24gbWFpbiwgZml4IGl0IGFuZCBzaG93IG1lIGEgdmlkZW8gYXMgcHJvb2YuYA0KLSBCdWcgd2l0aCBhIGNoZWFwIHRlc3Q6IGAvcG90ZXRvLW1vZGUgcmVwcm8gPGJ1Zz4gZmlyc3QuIGlmIHRoZXJlJ3MgYSBjaGVhcCB0ZXN0IHBhdGgsIC90ZGQgaXQuIHRoZW4gZml4IGFuZCByZXJ1bi5gDQotIEZlYXR1cmU6IGAvcG90ZXRvLW1vZGUgYWRkIDxiZWhhdmlvcj4uIDxjdXJyZW50IG91dHB1dD4gc3RheXMgYnl0ZS1pZGVudGljYWwuIHZlcmlmeSBib3RoLmANCi0gUmVmYWN0b3I6IGAvcG90ZXRvLW1vZGUgbW92ZSA8Y29kZT4gaW50byBvbmUgbW9kdWxlLCB6ZXJvIGJlaGF2aW9yIGNoYW5nZS4gcmVjb3JkIHRoZSBjdXJyZW50IG91dHB1dCBmaXJzdCBhbmQgcHJvdmUgaXQncyB1bmNoYW5nZWQgYWZ0ZXIuYA0KLSBQZXJmOiBgL3BvdGV0by1tb2RlIDxvcGVyYXRpb24+IHRha2VzIDx0aW1lPiBvbiA8Zml4dHVyZT4uIHRyYWNlIGl0LCBmaXggdGhlIG1lYXN1cmVkIGNhdXNlLCBzaG93IG1lIGJlZm9yZSBhbmQgYWZ0ZXIuYA0KDQojIyBEZXNpZ24gYW5kIHBsYW4NCg0KLSBgL3BvdGV0by1tb2RlIHByb3RvdHlwZSBhIGZldyBvcHRpb25zIGZvciA8ZmVhdHVyZT4uIHRha2Ugc2NyZWVuc2hvdHMgb3IgdmlkZW9zIGZvciBtZSB0byBjb21wYXJlLmANCi0gYC9wb3RldG8tbW9kZSB3ZSBuZWVkIDxmZWF0dXJlPi4gL2FyY2hpdGVjdCBpdCBmaXJzdCwgYW5kIGFuc3dlciBvcGVuIHF1ZXN0aW9ucyB3aXRoIHByb3RvdHlwZXMuIGxldCBtZSByZXZpZXcgYmVmb3JlIHByb2NlZWRpbmcuYA0KLSBgL3BvdGV0by1tb2RlIHdyaXRlIGEgdHV0b3JpYWwgZm9yIGhvdyBpIHdvdWxkIHVzZSA8bmV3IHBhY2thZ2U+IGZpcnN0LiB0aGVuIC90ZWFjaCBtZSB3aHkgaXQgYmVhdHMgdGhlIGN1cnJlbnQgb25lLmANCi0gYGFzayAvYXJlbmEgZm9yIGEgc2Vjb25kIG9waW5pb24gb24gdGhpcyB0aHJlYWQgYW5kIG91ciBhcHByb2FjaC5gDQotIGAvcG90ZXRvLW1vZGUgdHVybiB0aGlzIGRlc2lnbiBpbnRvIGEgcGxhbi4gc21hbGwgdmVyaWZpYWJsZSBQUnMsIGVhY2ggd2l0aCBpdHMgb3duIHZlcmlmaWNhdGlvbiBzdGVwcy5gDQotIGAvcG90ZXRvLW1vZGUgcGxhbiB0aGUgbWlncmF0aW9uIG9mIDxsaWJyYXJ5PiB0byA8dGFyZ2V0Pi4gc21hbGwgdmVyaWZpYWJsZSBQUnMuIHRoZSByZXN1bHQgbXVzdCBtYXRjaCB0aGUgb3JpZ2luYWwgZXhhY3RseSwgYnVncyBpbmNsdWRlZC5gDQoNCiMjIFJldmlldyBhbmQgc2hpcA0KDQotIGAvaW50ZXJyb2dhdGUgdGhlIHdob2xlIGJyYW5jaCwgYnV0IHNrZXB0aWNhbGx5LiBkb24ndCBjaGFuZ2UgYW55dGhpbmcgeWV0LiBubyBuaXRwaWNrcyB1bmxlc3MgaXQncyBhIHJlYWwgYnVnIG9yIHJlZ3Jlc3Npb24uYCBSZWFkIHRoZSBEcm9wcGVkIGxpc3QgdG9vLg0KLSBgL25vLXByb3NlIDxkaXIgb3IgcmVwbz5gIGF1ZGl0cyBhZ2VudC1mYWNpbmcgbWFya2Rvd24sIGVuY29kZXMgZW5mb3JjZWFibGUgcnVsZXMgaW4gY29kZSBhbmQgbGludHMsIGFuZCBwcnVuZXMgdGhlIHJlc3QgYnkgYmxpbmRlZCBhYmxhdGlvbi4NCi0gYC9jcmVhdGUtZm9ybWFsLXZlcmlmaWNhdGlvbi1za2lsbCBwcm92ZSA8cHJvcGVydHk+IGhvbGRzIGluIDxtb2R1bGU+LCBldmVuIHdoZW4gPHN0ZXBzPiBpbnRlcmxlYXZlIG9yIHJldHJ5LmAgQWZ0ZXIgbWVyZ2VzIG9yIHJlZmFjdG9ycyBpbiB0aGF0IGNvZGU6IGAvbWFpbnRhaW4tZm9ybWFsLXZlcmlmaWNhdGlvbi1za2lsbGAuDQotIGAvc3dhcm0gY2hlY2sgZXZlcnkgcGFja2FnZSB1bmRlciA8ZGlyPiBhZ2FpbnN0IGl0cyBjaGVjayBzY3JpcHQuIG9uZSB3b3JrZXIgcGVyIHBhY2thZ2UuIG9uZSByZXBvcnQuYA0KLSBgL3BvdGV0by1tb2RlIG9wZW4gdGhlIHByLiBzbWFsbCBvcmRlcmVkIGNvbW1pdHMsIGV2aWRlbmNlIGluIHRoZSBkZXNjcmlwdGlvbi5gDQotIGAvcG90ZXRvLW1vZGUgYmFieXNpdCB0aGlzIHByLiBnZXQgaXQgZ3JlZW4uYCBGb3Igc3RhdHVzIG9ubHk6IGAvcG90ZXRvLW1vZGUgY2hlY2sgb24gcHIgPG51bWJlcj4uIGFueXRoaW5nIG91dHN0YW5kaW5nP2ANCi0gYC9wb3RldG8tbW9kZSBsYW5kIHRoZSBzdGFjay5gDQoNCiMjIEF3YXkgYW5kIGJhY2sNCg0KLSBgL3BvdGV0by1tb2RlIGltIGdvaW5nIHRvIGJlZC4gPGdvYWw+IGluIGEgZnJlc2ggd29ya3RyZWUgb2ZmIDxiYXNlPi4gZG9uZSBtZWFucyA8Y2hlY2tzPi4ga2VlcCBhIGRlY2lzaW9uIGxvZy4gZG9uJ3QgYXNrIG1lIGJlZm9yZSBjb21taXR0aW5nLiAvbG9vcCB1bnRpbCBkb25lLiBpZiB5b3UncmUgdHJ1bHkgc3R1Y2sgYWZ0ZXIgYSBmZXcgaG91cnMsIHN0b3AgYW5kIHdyaXRlIHVwIHdoeS5gDQotIGAvc2hvdy1tZS15b3VyLXdvcmsgY2F0Y2ggbWUgdXAgb24gd2hhdCB5b3UgZGlkIGxhc3QgbmlnaHQuYCBSZWFkIGl0cyBBdHRlbnRpb24gc2VjdGlvbiBmaXJzdC4NCi0gYC9rZXRjaHVwYCBjYXRjaGVzIHlvdSB1cCBvbiB0aGlzIGNoYXQgc2luY2UgeW91ciBsYXN0IG1lc3NhZ2UgYW5kIGxpc3RzIGV2ZXJ5IGNhbGwgdGhhdCB3YWl0cyBvbiB5b3UuDQotIGAvcG90ZXRvLW1vZGUgZnVsbCBhdXRvcGlsb3Qgb24gdGhpcyBxdWV1ZS4gZWFjaCBpdGVtIGlzIGluZGVwZW5kZW50LmANCi0gYC9wb3RldG8tbW9kZSBhdXRvcGlsb3QgdGhlc2UgY2hhbmdlcywgYnV0IGRvbid0IG1lcmdlLiBpJ2xsIGxhbmQgdGhlbS5gDQotIGAvcmVmbGVjdCBjYXB0dXJlIHdoYXQgd2UgbGVhcm5lZCBzbyB0aGUgbmV4dCBydW4gZG9lc24ndCByZXBlYXQgaXQuYCBBcHByb3ZlIG9ubHkgZWRpdHMgdGhhdCBjaGFuZ2UgYSBmdXR1cmUgZGVjaXNpb24uDQotIGAvYnJvYCByZXN0YXRlcyB0aGUgbGFzdCByZXBseSBpbiBwbGFpbiB3b3Jkcy4NCg==
+# Prompts worth copying
+
+Swap in the real paths, skills, and done checks. Informal wording works.
+
+## Understand
+
+- `/poteto-mode read <thread>. restate the underlying issue in your own words, in plain english.`
+- `/in-your-own-words <long or messy ask>`
+- `/sharpen <the prompt you're about to send>`
+- `/reframe <what you're building, in your own words>`
+- `/poteto-mode investigate why <symptom>. give me what we know, what data you used, and your best hypotheses. don't change any code yet.`
+- `use /how to understand <subsystem>. then use /why to find out why it broke recently.`
+- `/recall my work on <topic> from last week, then read <issue>.`
+- `/teach me why you implemented it this way and not <other way>. what did you trade off?`
+- `/poteto-mode take over this branch. read the decision log, find what's done, and continue. don't redo finished work.`
+
+## Build
+
+- Bug: `/poteto-mode <symptom>. repro first, then fix and verify.`
+- Bug in an app: `/poteto-mode repro this with /verify-<app>. if it repros on main, fix it and show me a video as proof.`
+- Bug with a cheap test: `/poteto-mode repro <bug> first. if there's a cheap test path, /tdd it. then fix and rerun.`
+- Feature: `/poteto-mode add <behavior>. <current output> stays byte-identical. verify both.`
+- Refactor: `/poteto-mode move <code> into one module, zero behavior change. record the current output first and prove it's unchanged after.`
+- Perf: `/poteto-mode <operation> takes <time> on <fixture>. trace it, fix the measured cause, show me before and after.`
+
+## Design and plan
+
+- `/poteto-mode prototype a few options for <feature>. take screenshots or videos for me to compare.`
+- `/poteto-mode we need <feature>. /architect it first, and answer open questions with prototypes. let me review before proceeding.`
+- `/poteto-mode write a tutorial for how i would use <new package> first. then /teach me why it beats the current one.`
+- `ask /arena for a second opinion on this thread and our approach.`
+- `/poteto-mode turn this design into a plan. small verifiable PRs, each with its own verification steps.`
+- `/poteto-mode plan the migration of <library> to <target>. small verifiable PRs. the result must match the original exactly, bugs included.`
+
+## Review and ship
+
+- `/interrogate the whole branch, but skeptically. don't change anything yet. no nitpicks unless it's a real bug or regression.` Read the Dropped list too.
+- `/no-prose <dir or repo>` audits agent-facing markdown, encodes enforceable rules in code and lints, and prunes the rest by blinded ablation.
+- `/create-formal-verification-skill prove <property> holds in <module>, even when <steps> interleave or retry.` After merges or refactors in that code: `/maintain-formal-verification-skill`.
+- `/swarm check every package under <dir> against its check script. one worker per package. one report.`
+- `/poteto-mode open the pr. small ordered commits, evidence in the description.`
+- `/poteto-mode babysit this pr. get it green.` For status only: `/poteto-mode check on pr <number>. anything outstanding?`
+- `/poteto-mode land the stack.`
+
+## Away and back
+
+- `/poteto-mode im going to bed. <goal> in a fresh worktree off <base>. done means <checks>. keep a decision log. don't ask me before committing. /loop until done. if you're truly stuck after a few hours, stop and write up why.`
+- `/show-me-your-work catch me up on what you did last night.` Read its Attention section first.
+- `/ketchup` catches you up on this chat since your last message and lists every call that waits on you.
+- `/poteto-mode full autopilot on this queue. each item is independent.`
+- `/poteto-mode autopilot these changes, but don't merge. i'll land them.`
+- `/reflect capture what we learned so the next run doesn't repeat it.` Approve only edits that change a future decision.
+- `/bro` restates the last reply in plain words.

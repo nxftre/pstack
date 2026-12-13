@@ -1,1 +1,16 @@
-LS0tDQpuYW1lOiByZWZyYW1lDQpkZXNjcmlwdGlvbjogIlRlYWNoIHRoZSBleHBlcnQgd29yZHMgZm9yIHdoYXQgdGhlIG9wZXJhdG9yIGlzIGJ1aWxkaW5nLCBib3Jyb3cgd29yZHMgZnJvbSBuZWlnaGJvcmluZyBmaWVsZHMgdGhhdCBzb2x2ZWQgdGhlIHNhbWUgcHJvYmxlbSwgdGhlbiByZXdyaXRlIHRoZWlyIGRlc2NyaXB0aW9uIHdpdGggdGhlbS4gVXNlIGZvciAvcmVmcmFtZS4iDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQpUZWFjaCB0aGUgb3BlcmF0b3IgdGhlIGV4cGVydCB3b3JkcyBmb3Igd2hhdCB0aGV5IGFyZSBidWlsZGluZy4gU3RhcnQgZnJvbSB0aGVpciBvd24gZmlsZXMsIGNvZGUgYW5kIGRlc2NyaXB0aW9uLCBub3QgYSBzdW1tYXJ5Lg0KDQpJZiB0aGVpciBkZXNjcmlwdGlvbiBjb3VsZCBuYW1lIG1vcmUgdGhhbiBvbmUgcHJvYmxlbSwgZmlyc3QgbGlzdCB0aGUgdHdvIG9yIHRocmVlIHByb2JsZW1zIGl0IGNvdWxkIGJlLCBlYWNoIHdpdGggdGhlIG9uZSB0ZXJtIHRoYXQgbmFtZXMgaXQgYW5kIHRoZSBzaWduIHRoYXQgd291bGQgdGVsbCBpdCBhcGFydCBmcm9tIHRoZSBvdGhlcnMuIFRoZW4gdGVhY2ggdGhlIHdvcmRzIGZvciB0aGUgbW9zdCBsaWtlbHkgb25lIGFuZCBzYXkgd2h5IHlvdSBwaWNrZWQgaXQuDQoNCjEuIEdpdmUgOCB0byAxMiB0ZXJtcywgcmFua2VkIGJ5IGhvdyBtdWNoIGVhY2ggd291bGQgY2hhbmdlIHdoYXQgZ2V0cyBidWlsdC4gRm9yIGVhY2gsIGdpdmUgdGhlIHdvcmQgYW5kIGl0cyBtZWFuaW5nIGluIG9uZSBwbGFpbiBzZW50ZW5jZSwgdGhlIHBhcnQgb2YgdGhlaXIgZGVzY3JpcHRpb24gaXQgbmFtZXMsIG9uZSByZWFsIHByb2plY3QsIHBhcGVyIG9yIHN5c3RlbSB0aGF0IHVzZXMgaXQgdGhhdCB3YXksIHdpdGggYSBsaW5rLCBhbmQgd2hhdCBpdCBsZXRzIHRoZW0gYXNrIGFuIGFnZW50IGZvci4NCjIuIFBpY2sgMiBvciAzIG5laWdoYm9yaW5nIGZpZWxkcyB0aGF0IHNvbHZlZCB0aGUgc2FtZSBzaGFwZSBvZiBwcm9ibGVtIHVuZGVyIG90aGVyIG5hbWVzLiBGb3IgZWFjaCwgc2F5IHdoYXQgY2FycmllcyBvdmVyLCB3aGVyZSB0aGUgYW5hbG9neSBicmVha3MsIGFuZCB3aGljaCB0ZXJtcyBjb21lIGJhY2suDQozLiBOYW1lIHdoYXQgdGhleSBkaWRuJ3QgbWVudGlvbiBidXQgc2hvdWxkIGNhcmUgYWJvdXQuDQo0LiBSZXdyaXRlIHRoZWlyIGRlc2NyaXB0aW9uIHdpdGggdGhlIG5ldyB3b3Jkcy4NCg0KT3BlbiBldmVyeSBsaW5rIGFuZCBjb25maXJtIGl0IHVzZXMgdGhlIHRlcm0gdGhhdCB3YXkuIEN1dCBhbnkgY2l0YXRpb24geW91IGNhbid0IGNvbmZpcm0uIE5vIHBhZGRpbmcuDQo=
+---
+name: reframe
+description: "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe."
+disable-model-invocation: true
+---
+
+Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.
+
+If their description could name more than one problem, first list the two or three problems it could be, each with the one term that names it and the sign that would tell it apart from the others. Then teach the words for the most likely one and say why you picked it.
+
+1. Give 8 to 12 terms, ranked by how much each would change what gets built. For each, give the word and its meaning in one plain sentence, the part of their description it names, one real project, paper or system that uses it that way, with a link, and what it lets them ask an agent for.
+2. Pick 2 or 3 neighboring fields that solved the same shape of problem under other names. For each, say what carries over, where the analogy breaks, and which terms come back.
+3. Name what they didn't mention but should care about.
+4. Rewrite their description with the new words.
+
+Open every link and confirm it uses the term that way. Cut any citation you can't confirm. No padding.

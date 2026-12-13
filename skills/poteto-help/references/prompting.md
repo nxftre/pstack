@@ -1,1 +1,51 @@
-IyBXb3JkIHRoZSBwcm9tcHQNCg0KQSBwcm9tcHQgc3RhdGVzIHRoZSBpbnRlbnQgYW5kIHRoZSBjaGVjayBmb3IgZG9uZS4gVGhlIHBsYXlib29rIHN1cHBsaWVzIHRoZSBzdGVwcywgc28gYSBmZXcgcGxhaW4gc2VudGVuY2VzIGJlYXQgYSBzcGVjLg0KDQojIyBQdXQgaW4NCg0KLSBUaGUgZ29hbC4gU2F5IHdoYXQgaXMgd3Jvbmcgb3Igd2hhdCB0aGUgdXNlciB3YW50cy4NCi0gVGhlIGRvbmUgY2hlY2suIEl0IGNhbiBwYXNzIG9yIGZhaWwuICJNYWtlIGl0IGJldHRlciIgYW5kIGEgZHVyYXRpb24gYXJlIG5vdCBjaGVja3MuDQotIFRoZSBwcm9vZiB0byBzaG93LiBBc2sgZm9yIHRoZSByZWFsIGNvbW1hbmQgb3V0cHV0LCBhIHZpZGVvIG9mIHRoZSBmbG93LCB0aGUgc3RvcmVkIHZhbHVlLCBvciBhIGJlZm9yZSBhbmQgYWZ0ZXIgbnVtYmVyLg0KLSBXaGF0IHRoZSB1c2VyIGFscmVhZHkga25vd3MuIEEgc3ltcHRvbSwgYSByZXBybyBzdGVwLCBhIGxvZywgb3IgYSBsaW5rIHNhdmVzIHRoZSBhZ2VudCBhIHNlYXJjaC4NCi0gVGhlIHJlYWwgY29uc3RyYWludHMuICJyZXBybyBmaXJzdCIsICJkb24ndCBjaGFuZ2UgYW55IGNvZGUgeWV0IiwgInplcm8gYmVoYXZpb3IgY2hhbmdlIiwgYW5kICJsZXQgbWUgcmV2aWV3IGJlZm9yZSBwcm9jZWVkaW5nIiBlYWNoIGNoYW5nZSB3aGF0IHRoZSBhZ2VudCBkb2VzLg0KDQojIyBMZWF2ZSBvdXQNCg0KLSBUaGUgaG93LiBTYXkgd2hhdCB0byBhY2hpZXZlLCBhbmQgbGVhdmUgdGhlIGFnZW50IHJvb20gdG8gZmluZCBhIGJldHRlciB3YXkuDQotIEEgbGlzdCBvZiBza2lsbHMgb3Igc3RlcHMuIEEgaGFuZC13cml0dGVuIG9yZGVyIGRyb3BzIG9yIHJlb3JkZXJzIHN0ZXBzIHRoZSBwbGF5Ym9vayBrZWVwcy4gTmFtZSBhIHNraWxsIG9ubHkgdG8gb3ZlcnJpZGUgb25lIGNob2ljZS4NCi0gVGhlIHVzZXIncyB0aGVvcnkgb2YgdGhlIGNhdXNlLCB1bnRpbCB0aGUgYWdlbnQgcmVzdGF0ZXMgdGhlIHByb2JsZW0uIEEgc3RhdGVkIGd1ZXNzIG5hcnJvd3MgdGhlIHNlYXJjaC4NCg0KIyMgTG9hZCB0aGUgY29udGV4dCBmaXJzdA0KDQotIEZvciBhIG5vaXN5IHJlcG9ydCwgYXNrIHRoZSBhZ2VudCB0byByZXN0YXRlIHRoZSB1bmRlcmx5aW5nIGlzc3VlIGluIGl0cyBvd24gd29yZHMgYW5kIGluIHBsYWluIEVuZ2xpc2ggYmVmb3JlIGl0IGRvZXMgYW55dGhpbmcgZWxzZS4gQSBtaXNyZWFkaW5nIHNob3dzIHVwIGJlZm9yZSBhbnkgY29kZSBleGlzdHMuDQotIEluIGEgZnJlc2ggY2hhdCwgYC9yZWNhbGxgIGVhcmxpZXIgd29yayBvbiB0aGUgdG9waWMuIE9sZCBjaGF0cyBob2xkIGNvbnRleHQgdGhhdCB0aGUgbmV3IGFnZW50IGxhY2tzLg0KLSBCZWZvcmUgYSBjaGFuZ2UgdG8gdW5mYW1pbGlhciBjb2RlLCBhc2sgYC9ob3dgIGZvciB0aGUgbWVjaGFuaWNzIGFuZCBgL3doeWAgZm9yIHRoZSByZWFzb25zLiBBbiBhZ2VudCB3aXRoIG5vIHRyYWNlZCBtb2RlbCBmaXhlcyB0aGUgc3ltcHRvbSBhdCB0aGUgZmlyc3QgcGxhdXNpYmxlIHNwb3QuDQotIEFzayBgL3RlYWNoYCB0byBtYWtlIHRoZSBjYXNlIGZvciBhIGNob2ljZSwgYXMgaW4gImNvbnZpbmNlIG1lIGl0IGZpeGVzIHRoZSBjYXVzZSBhbmQgbm90IHRoZSBzeW1wdG9tIi4gQSBjYXNlIGlzIGVhc2llciB0byBjaGVjayB0aGFuIGEgc3VtbWFyeS4NCg0KIyMgRGVzaWduIGJlZm9yZSB0aGUgcGxhbg0KDQotIE5ldmVyIHRha2UgdGhlIGZpcnN0IGRlc2lnbi4gQXNrIGZvciBwcm90b3R5cGVzIG9mIGEgZmV3IG9wdGlvbnMsIHdpdGggc2NyZWVuc2hvdHMgb3IgdmlkZW9zIGZvciBVSSwgYW5kIHBpY2sgZnJvbSB0aGUgZXZpZGVuY2UuDQotIExldCBwcm90b3R5cGVzIGFuc3dlciB0aGUgb3BlbiBxdWVzdGlvbnMuIERvbid0IHJldmlldyBhbiBhYnN0cmFjdCBwbGFuIGFkdmVyc2FyaWFsbHksIGJlY2F1c2UgcmV2aWV3ZXJzIGludmVudCByaXNrcyB0aGF0IG5ldmVyIGhhcHBlbi4NCi0gRm9yIGEgc2hhcmVkIHBhY2thZ2Ugb3IgQVBJLCBhc2sgZm9yIHRoZSBSRUFETUUgb3IgYSB0dXRvcmlhbCBmaXJzdCwgdGhlbiB3b3JrIGJhY2sgdG8gdGhlIGNvZGUuIFRoZSBkb2MgYmVjb21lcyB0aGUgdGFyZ2V0IHRoZSBhZ2VudCBjaGVja3MgaXRzZWxmIGFnYWluc3QuDQotIEFzayBmb3IgdGhlIHBsYW4gb25seSBhZnRlciB0aGUgZGVzaWduIGlzIHNldHRsZWQuIEVhY2ggc3RlcCBvZiB0aGUgcGxhbiBlbmRzIGluIGEgY2hlY2suDQoNCiMjIEZvbGxvdyB1cCBzaG9ydA0KDQotICJkbyBpdCIsICJjb250aW51ZSIsIGFuZCAia2VlcCBnb2luZyB1bnRpbCBkb25lIiBhcmUgd2hvbGUgcHJvbXB0cyBvbmNlIHRoZSBjaGF0IGhvbGRzIHRoZSB0YXNrLg0KLSBTdGFydCB3aXRoICJuZXcgdGFzayIgd2hlbiB0aGUgc3ViamVjdCBjaGFuZ2VzLiBPdGhlcndpc2UgdGhlIG1vZGUgdHJlYXRzIHRoZSBtZXNzYWdlIGFzIHRoZSBuZXh0IHN0ZXAuDQoNCiMjIEJlZm9yZSBzdGVwcGluZyBhd2F5DQoNCi0gU2F5ICJpbSBnb2luZyB0byBiZWQiIG9yICJpbSBzdGVwcGluZyBhd2F5IiBzbyB0aGUgYWdlbnQgc3RvcHMgYXNraW5nLg0KLSBXcml0ZSBkb25lIGFzIGNoZWNrcyBldmVyeSBpdGVyYXRpb24gY2FuIHJ1biwgYW5kIGdpdmUgYC9sb29wYCB0aGF0IHByZWRpY2F0ZS4NCi0gQXNrIGZvciBhIGZyZXNoIHdvcmt0cmVlIG9mZiBhIG5hbWVkIGJhc2UuDQotIFByZS1hbnN3ZXIgd2hhdCB0aGUgYWdlbnQgd291bGQgc3RvcCBmb3IsIHN1Y2ggYXMgImRvbid0IGFzayBtZSBiZWZvcmUgY29tbWl0dGluZyIuDQotIEFzayBmb3IgYSBkZWNpc2lvbiBsb2cgdG8gYXVkaXQgbGF0ZXIuDQotIEdpdmUgYW4gZXhpdDogImlmIHlvdSdyZSB0cnVseSBzdHVjayBhZnRlciBhIGZldyBob3Vycywgc3RvcCBhbmQgd3JpdGUgdXAgd2h5Ii4NCg0KIyMgU3RlZXIgaW4gb25lIGxpbmUNCg0KLSBSZXN0YXRlIHRoZSBnb2FsOiAiaSBzYWlkIHRoZSBnb2FsIGlzIHRvIHJlcHJvLiBpIGRpZCBub3QgYXNrIGZvciBhIGZpeCB5ZXQuIg0KLSBOYW1lIHRoZSBwcmluY2lwbGU6ICJhcHBseSBwcm92ZSBpdCB3b3Jrcy4gc2hvdyBtZSB0aGUgcmVhbCBvdXRwdXQsIG5vdCB0aGUgYnVpbGQgbG9nLiINCi0gQSBwcmluY2lwbGUgbmFtZSB3b3JrcyBiZWNhdXNlIHRoZSBhZ2VudCBhbHJlYWR5IHJlYWQgdGhlIHJ1bGUuIEl0cyByZXBseSBuYW1lcyB0aGUgZGVjaXNpb24gdGhlIHJ1bGUgY2hhbmdlZC4NCg==
+# Word the prompt
+
+A prompt states the intent and the check for done. The playbook supplies the steps, so a few plain sentences beat a spec.
+
+## Put in
+
+- The goal. Say what is wrong or what the user wants.
+- The done check. It can pass or fail. "Make it better" and a duration are not checks.
+- The proof to show. Ask for the real command output, a video of the flow, the stored value, or a before and after number.
+- What the user already knows. A symptom, a repro step, a log, or a link saves the agent a search.
+- The real constraints. "repro first", "don't change any code yet", "zero behavior change", and "let me review before proceeding" each change what the agent does.
+
+## Leave out
+
+- The how. Say what to achieve, and leave the agent room to find a better way.
+- A list of skills or steps. A hand-written order drops or reorders steps the playbook keeps. Name a skill only to override one choice.
+- The user's theory of the cause, until the agent restates the problem. A stated guess narrows the search.
+
+## Load the context first
+
+- For a noisy report, ask the agent to restate the underlying issue in its own words and in plain English before it does anything else. A misreading shows up before any code exists.
+- In a fresh chat, `/recall` earlier work on the topic. Old chats hold context that the new agent lacks.
+- Before a change to unfamiliar code, ask `/how` for the mechanics and `/why` for the reasons. An agent with no traced model fixes the symptom at the first plausible spot.
+- Ask `/teach` to make the case for a choice, as in "convince me it fixes the cause and not the symptom". A case is easier to check than a summary.
+
+## Design before the plan
+
+- Never take the first design. Ask for prototypes of a few options, with screenshots or videos for UI, and pick from the evidence.
+- Let prototypes answer the open questions. Don't review an abstract plan adversarially, because reviewers invent risks that never happen.
+- For a shared package or API, ask for the README or a tutorial first, then work back to the code. The doc becomes the target the agent checks itself against.
+- Ask for the plan only after the design is settled. Each step of the plan ends in a check.
+
+## Follow up short
+
+- "do it", "continue", and "keep going until done" are whole prompts once the chat holds the task.
+- Start with "new task" when the subject changes. Otherwise the mode treats the message as the next step.
+
+## Before stepping away
+
+- Say "im going to bed" or "im stepping away" so the agent stops asking.
+- Write done as checks every iteration can run, and give `/loop` that predicate.
+- Ask for a fresh worktree off a named base.
+- Pre-answer what the agent would stop for, such as "don't ask me before committing".
+- Ask for a decision log to audit later.
+- Give an exit: "if you're truly stuck after a few hours, stop and write up why".
+
+## Steer in one line
+
+- Restate the goal: "i said the goal is to repro. i did not ask for a fix yet."
+- Name the principle: "apply prove it works. show me the real output, not the build log."
+- A principle name works because the agent already read the rule. Its reply names the decision the rule changed.

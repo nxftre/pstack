@@ -1,1 +1,323 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHsgdGVzdCB9IGZyb20gIm5vZGU6dGVzdCI7DQppbXBvcnQgeyBwYXJzZUZhY3RzIH0gZnJvbSAiLi4vbGVhbi9mcm9udGVuZHMvZmFjdHMudHMiOw0KaW1wb3J0IHsgdHlwZSBEZWNsLCB0eXBlIEZhY3RzLCBGT1JNQVRfVkVSU0lPTiwgdHlwZSBPdXRzaWRlLCBTVVBQT1JURURfTEVBTiB9IGZyb20gIi4uL2xlYW4vaXIudHMiOw0KaW1wb3J0IHsgYnVkZ2V0TGVtbWFzIH0gZnJvbSAiLi4vbGVhbi9wYXNzZXMvYnVkZ2V0LnRzIjsNCmltcG9ydCB7IGNoZWNrQXhpb21zIH0gZnJvbSAiLi4vbGVhbi9wYXNzZXMvY2hlY2sudHMiOw0KaW1wb3J0IHsgY29udHJhY3QgfSBmcm9tICIuLi9sZWFuL3Bhc3Nlcy9jb250cmFjdC50cyI7DQppbXBvcnQgeyByZWR1Y2VMZW1tYXMgfSBmcm9tICIuLi9sZWFuL3Bhc3Nlcy9yZWR1Y2UudHMiOw0KaW1wb3J0IHsgYW5hbHl6ZVRydXN0IH0gZnJvbSAiLi4vbGVhbi9wYXNzZXMvdHJ1c3QudHMiOw0KaW1wb3J0IHsgY29tcGlsZUxlYW4gfSBmcm9tICIuLi9sZWFuL3BpcGVsaW5lLnRzIjsNCmltcG9ydCB7IGFzc2VydFN1cHBvcnRlZExlYW4sIG1pc2VMZWFuVG9vbCwgcGFyc2VMZWFuVG9vbGNoYWluIH0gZnJvbSAiLi4vbGVhbi90b29sY2hhaW4udHMiOw0KDQpjb25zdCBtYWtlRGVjbCA9IChuYW1lOiBzdHJpbmcsIG92ZXJyaWRlczogUGFydGlhbDxEZWNsPiA9IHt9KTogRGVjbCA9PiAoew0KICBuYW1lLA0KICB1c2VyTmFtZTogbmFtZSwNCiAga2luZDogInRoZW9yZW0iLA0KICB2aXNpYmxlOiB0cnVlLA0KICBpc1VzZXJEZWY6IGZhbHNlLA0KICBtb2R1bGU6ICJNIiwNCiAgbGluZTogMSwNCiAgZG9jOiB1bmRlZmluZWQsDQogIHN0YXRlbWVudDogIlRydWUiLA0KICBncm91cDogW25hbWVdLA0KICB1c2VzOiBbXSwNCiAgc29ycmllczogW10sDQogIC4uLm92ZXJyaWRlcywNCn0pOw0KDQpjb25zdCBtYWtlRmFjdHMgPSAoaW5wdXQ6IHsNCiAgdGFyZ2V0OiBzdHJpbmc7DQogIGF4aW9tcz86IHN0cmluZ1tdOw0KICBkZWNsczogRGVjbFtdOw0KICBvdXRzaWRlPzogT3V0c2lkZVtdOw0KfSk6IEZhY3RzID0+ICh7DQogIGZvcm1hdDogRk9STUFUX1ZFUlNJT04sDQogIGxlYW46IFNVUFBPUlRFRF9MRUFOLA0KICBmaWxlOiAiTS5sZWFuIiwNCiAgbW9kdWxlOiAiTSIsDQogIHBhY2thZ2U6ICJwa2ciLA0KICB0YXJnZXQ6IGlucHV0LnRhcmdldCwNCiAgdGFyZ2V0U3BhbjogeyBsaW5lOiAxLCBjb2x1bW46IDAsIGVuZExpbmU6IDEsIGVuZENvbHVtbjogMTAgfSwNCiAgYXhpb21zOiBpbnB1dC5heGlvbXMgPz8gW10sDQogIGRlY2xzOiBpbnB1dC5kZWNscywNCiAgb3V0c2lkZTogaW5wdXQub3V0c2lkZSA/PyBbXSwNCiAgc2NyaXB0OiB1bmRlZmluZWQsDQogIG1lc3NhZ2VzOiBbXSwNCn0pOw0KDQp0ZXN0KCJjb250cmFjdCBicmlkZ2VzIGNvbXBpbGVyIGF1eGlsaWFyaWVzIHNvbGlkbHkgYW5kIHVzZXIgZGVmcyB3aXRoIGRvdHRlZCBlZGdlcyIsICgpID0+IHsNCiAgY29uc3QgZmFjdHMgPSBtYWtlRmFjdHMoew0KICAgIHRhcmdldDogIk0udG9wIiwNCiAgICBheGlvbXM6IFsiQ2xhc3NpY2FsLmNob2ljZSIsICJwcm9wZXh0Il0sDQogICAgZGVjbHM6IFsNCiAgICAgIG1ha2VEZWNsKCJNLnRvcCIsIHsgdXNlczogWyJNLnRvcC5fcHJvb2ZfMSIsICJNLm15RGVmIl0gfSksDQogICAgICBtYWtlRGVjbCgiTS50b3AuX3Byb29mXzEiLCB7DQogICAgICAgIHZpc2libGU6IGZhbHNlLA0KICAgICAgICBpc1VzZXJEZWY6IGZhbHNlLA0KICAgICAgICB1c2VzOiBbIk0uZnJvbVByb29mIiwgIkNsYXNzaWNhbC5wcm9wRGVjaWRhYmxlIl0sDQogICAgICB9KSwNCiAgICAgIG1ha2VEZWNsKCJNLm15RGVmIiwgew0KICAgICAgICBraW5kOiAiZGVmIiwNCiAgICAgICAgdmlzaWJsZTogZmFsc2UsDQogICAgICAgIGlzVXNlckRlZjogdHJ1ZSwNCiAgICAgICAgdXNlczogWyJNLmZyb21EZWYiXSwNCiAgICAgIH0pLA0KICAgICAgbWFrZURlY2woIk0uZnJvbVByb29mIiksDQogICAgICBtYWtlRGVjbCgiTS5mcm9tRGVmIiksDQogICAgXSwNCiAgICBvdXRzaWRlOiBbDQogICAgICB7DQogICAgICAgIG5hbWU6ICJDbGFzc2ljYWwucHJvcERlY2lkYWJsZSIsDQogICAgICAgIGtpbmQ6ICJkZWYiLA0KICAgICAgICBob21lOiAiSW5pdC5DbGFzc2ljYWwiLA0KICAgICAgICBheGlvbXM6IFsiQ2xhc3NpY2FsLmNob2ljZSIsICJwcm9wZXh0Il0sDQogICAgICB9LA0KICAgIF0sDQogIH0pOw0KDQogIGNvbnN0IGdyYXBoID0gY29udHJhY3QoZmFjdHMpOw0KICBjaGVja0F4aW9tcyh7IGZhY3RzLCBncmFwaCB9KTsNCiAgY29uc3QgdG9wID0gZ3JhcGgubGVtbWFzLmdldCgiTS50b3AiKTsNCiAgYXNzZXJ0Lm9rKHRvcCk7DQogIGFzc2VydC5kZWVwRXF1YWwodG9wLnRvLCBbDQogICAgeyBuYW1lOiAiTS5mcm9tRGVmIiwgdGhyb3VnaDogImRlZmluaXRpb24iIH0sDQogICAgeyBuYW1lOiAiTS5mcm9tUHJvb2YiLCB0aHJvdWdoOiAicHJvb2YiIH0sDQogIF0pOw0KICBhc3NlcnQuZGVlcEVxdWFsKHRvcC5heGlvbXMsIFsiQ2xhc3NpY2FsLmNob2ljZSIsICJwcm9wZXh0Il0pOw0KfSk7DQoNCnRlc3QoImNvbnRyYWN0IGJyaWRnZXMgY3ljbGVzIGFtb25nIGhpZGRlbiBpbmR1Y3RpdmVzIGFuZCBjb25zdHJ1Y3RvcnMgd2l0aG91dCBsb29waW5nIiwgKCkgPT4gew0KICBjb25zdCBmYWN0cyA9IG1ha2VGYWN0cyh7DQogICAgdGFyZ2V0OiAiTS50b3AiLA0KICAgIGRlY2xzOiBbDQogICAgICBtYWtlRGVjbCgiTS50b3AiLCB7IHVzZXM6IFsiTS5UcmVlIl0gfSksDQogICAgICBtYWtlRGVjbCgiTS5UcmVlIiwgew0KICAgICAgICBraW5kOiAiaW5kdWN0aXZlIiwNCiAgICAgICAgdmlzaWJsZTogZmFsc2UsDQogICAgICAgIGlzVXNlckRlZjogdHJ1ZSwNCiAgICAgICAgdXNlczogWyJNLlRyZWUubm9kZSJdLA0KICAgICAgfSksDQogICAgICBtYWtlRGVjbCgiTS5UcmVlLm5vZGUiLCB7DQogICAgICAgIGtpbmQ6ICJjb25zdHJ1Y3RvciIsDQogICAgICAgIHZpc2libGU6IGZhbHNlLA0KICAgICAgICBpc1VzZXJEZWY6IGZhbHNlLA0KICAgICAgICB1c2VzOiBbIk0uVHJlZSIsICJNLmxlYWZMZW1tYSJdLA0KICAgICAgfSksDQogICAgICBtYWtlRGVjbCgiTS5sZWFmTGVtbWEiKSwNCiAgICBdLA0KICB9KTsNCg0KICBjb25zdCBncmFwaCA9IGNvbnRyYWN0KGZhY3RzKTsNCiAgYXNzZXJ0LmRlZXBFcXVhbChncmFwaC5sZW1tYXMuZ2V0KCJNLnRvcCIpPy50bywgW3sgbmFtZTogIk0ubGVhZkxlbW1hIiwgdGhyb3VnaDogImRlZmluaXRpb24iIH1dKTsNCn0pOw0KDQp0ZXN0KCJjb250cmFjdCByZWplY3RzIHRoZW9yZW0tdG8tdGhlb3JlbSBjeWNsZXMiLCAoKSA9PiB7DQogIGNvbnN0IGZhY3RzID0gbWFrZUZhY3RzKHsNCiAgICB0YXJnZXQ6ICJNLmEiLA0KICAgIGRlY2xzOiBbbWFrZURlY2woIk0uYSIsIHsgdXNlczogWyJNLmIiXSB9KSwgbWFrZURlY2woIk0uYiIsIHsgdXNlczogWyJNLmEiXSB9KV0sDQogIH0pOw0KICBhc3NlcnQudGhyb3dzKCgpID0+IGNvbnRyYWN0KGZhY3RzKSwgL0N5Y2xlIGluIHZpc2libGUgbGVtbWEgZ3JhcGgvKTsNCn0pOw0KDQp0ZXN0KCJ0cnVzdCBkaXN0aW5ndWlzaGVzIHNvcnJ5LCBzeW50aGV0aWMgZXJyb3IsIG5hdGl2ZSBheGlvbXMsIGN1c3RvbSBheGlvbXMsIGFuZCBzdGFuZGFyZCBheGlvbXMiLCAoKSA9PiB7DQogIGNvbnN0IGZhY3RzID0gbWFrZUZhY3RzKHsNCiAgICB0YXJnZXQ6ICJNLnRvcCIsDQogICAgYXhpb21zOiBbInByb3BleHQiLCAic29ycnlBeCIsICJMZWFuLm9mUmVkdWNlQm9vbCIsICJNLnRvcC5fbmF0aXZlLmRlY2lkZS5heF8xIiwgIk0uY3VzdG9tQXgiXSwNCiAgICBkZWNsczogWw0KICAgICAgbWFrZURlY2woIk0udG9wIiwgew0KICAgICAgICB1c2VzOiBbIk0uaGFzU29ycnkiLCAiTS5oYXNFcnIiLCAiTS50b3AuX25hdGl2ZS5kZWNpZGUuYXhfMSIsICJNLmN1c3RvbUF4IiwgInByb3BleHQiXSwNCiAgICAgIH0pLA0KICAgICAgbWFrZURlY2woIk0uaGFzU29ycnkiLCB7DQogICAgICAgIHVzZXM6IFsic29ycnlBeCJdLA0KICAgICAgICBzb3JyaWVzOiBbeyBzeW50aGV0aWM6IGZhbHNlLCBhdDogeyBsaW5lOiAxMiwgY29sdW1uOiA0IH0gfV0sDQogICAgICB9KSwNCiAgICAgIG1ha2VEZWNsKCJNLmhhc0VyciIsIHsNCiAgICAgICAgdXNlczogWyJzb3JyeUF4Il0sDQogICAgICAgIHNvcnJpZXM6IFt7IHN5bnRoZXRpYzogdHJ1ZSwgYXQ6IHsgbGluZTogMjAsIGNvbHVtbjogMiB9IH1dLA0KICAgICAgfSksDQogICAgICBtYWtlRGVjbCgiTS50b3AuX25hdGl2ZS5kZWNpZGUuYXhfMSIsIHsNCiAgICAgICAga2luZDogImF4aW9tIiwNCiAgICAgICAgdXNlczogWyJMZWFuLm9mUmVkdWNlQm9vbCJdLA0KICAgICAgfSksDQogICAgICBtYWtlRGVjbCgiTS5jdXN0b21BeCIsIHsga2luZDogImF4aW9tIiB9KSwNCiAgICBdLA0KICAgIG91dHNpZGU6IFsNCiAgICAgIHsgbmFtZTogInByb3BleHQiLCBraW5kOiAiYXhpb20iLCBob21lOiAiSW5pdC5Db3JlIiwgYXhpb21zOiBbInByb3BleHQiXSB9LA0KICAgICAgeyBuYW1lOiAic29ycnlBeCIsIGtpbmQ6ICJheGlvbSIsIGhvbWU6ICJJbml0LlByZWx1ZGUiLCBheGlvbXM6IFsic29ycnlBeCJdIH0sDQogICAgICB7DQogICAgICAgIG5hbWU6ICJMZWFuLm9mUmVkdWNlQm9vbCIsDQogICAgICAgIGtpbmQ6ICJheGlvbSIsDQogICAgICAgIGhvbWU6ICJJbml0LkRhdGEuQm9vbCIsDQogICAgICAgIGF4aW9tczogWyJMZWFuLm9mUmVkdWNlQm9vbCJdLA0KICAgICAgfSwNCiAgICBdLA0KICB9KTsNCg0KICBjb25zdCBncmFwaCA9IGNvbnRyYWN0KGZhY3RzKTsNCiAgY2hlY2tBeGlvbXMoeyBmYWN0cywgZ3JhcGggfSk7DQogIGNvbnN0IHRydXN0ID0gYW5hbHl6ZVRydXN0KGdyYXBoKTsNCiAgY29uc3Qga2luZHMgPSB0cnVzdC5wYXRocy5tYXAoKHApID0+IHAuZG91YnQua2luZCkuc29ydCgpOw0KICBhc3NlcnQuZGVlcEVxdWFsKGtpbmRzLCBbImF4aW9tIiwgImVycm9yIiwgIm5hdGl2ZSIsICJuYXRpdmUiLCAic29ycnkiXSk7DQogIGFzc2VydC5lcXVhbCgNCiAgICB0cnVzdC5wYXRocy5zb21lKChwKSA9PiBwLmRvdWJ0LmtpbmQgPT09ICJheGlvbSIgJiYgcC5kb3VidC5uYW1lID09PSAicHJvcGV4dCIpLA0KICAgIGZhbHNlLA0KICApOw0KfSk7DQoNCnRlc3QoInJlZHVjZSByZW1vdmVzIHNhbWUtdGhyb3VnaCB0cmFuc2l0aXZlIGVkZ2VzIHdoaWxlIHByZXNlcnZpbmcgZG91YnQgcGF0aHMgYW5kIGNyb3NzLWtpbmQgZWRnZXMiLCAoKSA9PiB7DQogIGNvbnN0IGZhY3RzID0gbWFrZUZhY3RzKHsNCiAgICB0YXJnZXQ6ICJNLnRvcCIsDQogICAgYXhpb21zOiBbIk0uYmFkQXgiXSwNCiAgICBkZWNsczogWw0KICAgICAgbWFrZURlY2woIk0udG9wIiwgeyB1c2VzOiBbIk0uYSIsICJNLmIiLCAiTS5iYWQiLCAiTS5kRGVmIiwgIk0ubWlkIl0gfSksDQogICAgICBtYWtlRGVjbCgiTS5hIiwgeyB1c2VzOiBbIk0uYiJdIH0pLA0KICAgICAgbWFrZURlY2woIk0uYiIsIHsgdXNlczogWyJNLmMiXSB9KSwNCiAgICAgIG1ha2VEZWNsKCJNLmMiKSwNCiAgICAgIG1ha2VEZWNsKCJNLmREZWYiLCB7IGtpbmQ6ICJkZWYiLCB2aXNpYmxlOiBmYWxzZSwgaXNVc2VyRGVmOiB0cnVlLCB1c2VzOiBbIk0uYyJdIH0pLA0KICAgICAgbWFrZURlY2woIk0ubWlkIiwgeyB1c2VzOiBbIk0uYmFkIl0gfSksDQogICAgICBtYWtlRGVjbCgiTS5iYWQiLCB7IHVzZXM6IFsiTS5iYWRBeCJdIH0pLA0KICAgICAgbWFrZURlY2woIk0uYmFkQXgiLCB7IGtpbmQ6ICJheGlvbSIgfSksDQogICAgXSwNCiAgfSk7DQoNCiAgY29uc3QgZ3JhcGggPSBjb250cmFjdChmYWN0cyk7DQogIGNvbnN0IHRydXN0ID0gYW5hbHl6ZVRydXN0KGdyYXBoKTsNCiAgY29uc3QgcmVkdWNlZCA9IHJlZHVjZUxlbW1hcyh7IGdyYXBoLCB0cnVzdCB9KTsNCg0KICBhc3NlcnQuZXF1YWwocmVkdWNlZC5yZWR1Y2VkRWRnZXMsIDEpOw0KICBjb25zdCB0b3BFZGdlcyA9IHJlZHVjZWQubGVtbWFzLmdldCgiTS50b3AiKT8udG8gPz8gW107DQogIGFzc2VydC5lcXVhbCgNCiAgICB0b3BFZGdlcy5zb21lKChlKSA9PiBlLm5hbWUgPT09ICJNLmIiKSwNCiAgICBmYWxzZSwNCiAgKTsNCiAgYXNzZXJ0LmVxdWFsKA0KICAgIHRvcEVkZ2VzLnNvbWUoKGUpID0+IGUubmFtZSA9PT0gIk0uYmFkIiksDQogICAgdHJ1ZSwNCiAgKTsNCiAgYXNzZXJ0LmVxdWFsKA0KICAgIHRvcEVkZ2VzLnNvbWUoKGUpID0+IGUubmFtZSA9PT0gIk0uYyIgJiYgZS50aHJvdWdoID09PSAiZGVmaW5pdGlvbiIpLA0KICAgIHRydWUsDQogICk7DQp9KTsNCg0KdGVzdCgiYnVkZ2V0TGVtbWFzIGtlZXBzIHRhcmdldCBhbmQgYWxsIGRvdWJ0IHBhdGhzIGV2ZW4gcGFzdCB0aGUgbGltaXQgYW5kIGNvdW50cyBjdXQgY2hpbGRyZW4iLCAoKSA9PiB7DQogIGNvbnN0IGRlY2xzOiBEZWNsW10gPSBbDQogICAgbWFrZURlY2woIk0udG9wIiwgeyB1c2VzOiBbIk0uZDEiLCAiTS5jMSIsICJNLmMyIiwgIk0uYzMiLCAiTS5jNCJdIH0pLA0KICAgIG1ha2VEZWNsKCJNLmQxIiwgeyB1c2VzOiBbIk0uZDIiXSB9KSwNCiAgICBtYWtlRGVjbCgiTS5kMiIsIHsgdXNlczogWyJNLmJhZEF4Il0gfSksDQogICAgbWFrZURlY2woIk0uYmFkQXgiLCB7IGtpbmQ6ICJheGlvbSIgfSksDQogICAgbWFrZURlY2woIk0uYzEiKSwNCiAgICBtYWtlRGVjbCgiTS5jMiIpLA0KICAgIG1ha2VEZWNsKCJNLmMzIiksDQogICAgbWFrZURlY2woIk0uYzQiKSwNCiAgXTsNCiAgY29uc3QgZmFjdHMgPSBtYWtlRmFjdHMoeyB0YXJnZXQ6ICJNLnRvcCIsIGF4aW9tczogWyJNLmJhZEF4Il0sIGRlY2xzIH0pOw0KICBjb25zdCBncmFwaCA9IGNvbnRyYWN0KGZhY3RzKTsNCiAgY29uc3QgdHJ1c3QgPSBhbmFseXplVHJ1c3QoZ3JhcGgpOw0KICBjb25zdCBidWRnZXRlZCA9IGJ1ZGdldExlbW1hcyh7IGdyYXBoLCB0cnVzdCwgbGltaXQ6IDUgfSk7DQoNCiAgYXNzZXJ0Lm9rKGJ1ZGdldGVkLmtlcHQuaGFzKCJNLnRvcCIpKTsNCiAgYXNzZXJ0Lm9rKGJ1ZGdldGVkLmtlcHQuaGFzKCJNLmQxIikpOw0KICBhc3NlcnQub2soYnVkZ2V0ZWQua2VwdC5oYXMoIk0uZDIiKSk7DQogIGFzc2VydC5vayhidWRnZXRlZC5rZXB0LmhhcygiTS5iYWRBeCIpKTsNCiAgYXNzZXJ0LmVxdWFsKGJ1ZGdldGVkLmtlcHQuc2l6ZSwgNSk7DQogIGFzc2VydC5lcXVhbChidWRnZXRlZC5jdXQsIDMpOw0KICBhc3NlcnQuZXF1YWwoYnVkZ2V0ZWQuaGlkZGVuLmdldCgiTS50b3AiKSwgMyk7DQoNCiAgY29uc3Qgc2hhcmVkRG91YnREZWNsczogRGVjbFtdID0gWw0KICAgIG1ha2VEZWNsKCJNLnRvcCIsIHsgdXNlczogWyJNLnMxIiwgIk0uYzEiLCAiTS5jMiIsICJNLmMzIiwgIk0uejEiXSB9KSwNCiAgICBtYWtlRGVjbCgiTS5zMSIsIHsNCiAgICAgIHVzZXM6IFsic29ycnlBeCJdLA0KICAgICAgc29ycmllczogW3sgc3ludGhldGljOiBmYWxzZSwgYXQ6IHsgbGluZTogMTAsIGNvbHVtbjogMiB9IH1dLA0KICAgIH0pLA0KICAgIG1ha2VEZWNsKCJNLnoxIiwgeyB1c2VzOiBbIk0uczIiXSB9KSwNCiAgICBtYWtlRGVjbCgiTS5zMiIsIHsNCiAgICAgIHVzZXM6IFsic29ycnlBeCJdLA0KICAgICAgc29ycmllczogW3sgc3ludGhldGljOiBmYWxzZSwgYXQ6IHsgbGluZTogMTAsIGNvbHVtbjogMiB9IH1dLA0KICAgIH0pLA0KICAgIG1ha2VEZWNsKCJNLmMxIiksDQogICAgbWFrZURlY2woIk0uYzIiKSwNCiAgICBtYWtlRGVjbCgiTS5jMyIpLA0KICBdOw0KICBjb25zdCBzaGFyZWRGYWN0cyA9IG1ha2VGYWN0cyh7DQogICAgdGFyZ2V0OiAiTS50b3AiLA0KICAgIGF4aW9tczogWyJzb3JyeUF4Il0sDQogICAgZGVjbHM6IHNoYXJlZERvdWJ0RGVjbHMsDQogICAgb3V0c2lkZTogW3sgbmFtZTogInNvcnJ5QXgiLCBraW5kOiAiYXhpb20iLCBob21lOiAiSW5pdC5QcmVsdWRlIiwgYXhpb21zOiBbInNvcnJ5QXgiXSB9XSwNCiAgfSk7DQogIGNvbnN0IHNoYXJlZEdyYXBoID0gY29udHJhY3Qoc2hhcmVkRmFjdHMpOw0KICBjb25zdCBzaGFyZWRUcnVzdCA9IGFuYWx5emVUcnVzdChzaGFyZWRHcmFwaCk7DQogIGNvbnN0IHNoYXJlZEJ1ZGdldCA9IGJ1ZGdldExlbW1hcyh7IGdyYXBoOiBzaGFyZWRHcmFwaCwgdHJ1c3Q6IHNoYXJlZFRydXN0LCBsaW1pdDogMyB9KTsNCiAgYXNzZXJ0Lm9rKHNoYXJlZEJ1ZGdldC5rZXB0LmhhcygiTS5zMSIpKTsNCiAgYXNzZXJ0Lm9rKHNoYXJlZEJ1ZGdldC5rZXB0LmhhcygiTS5zMiIpKTsNCiAgYXNzZXJ0Lm9rKHNoYXJlZEJ1ZGdldC5rZXB0LmhhcygiTS56MSIpKTsNCn0pOw0KDQp0ZXN0KCJjaGVja0F4aW9tcyBmYWlscyBsb3VkbHkgb24gbWlzc2luZyBvciBleHRyYSBheGlvbXMiLCAoKSA9PiB7DQogIGNvbnN0IGZhY3RzID0gbWFrZUZhY3RzKHsNCiAgICB0YXJnZXQ6ICJNLnRvcCIsDQogICAgYXhpb21zOiBbInByb3BleHQiLCAiQ2xhc3NpY2FsLmNob2ljZSJdLA0KICAgIGRlY2xzOiBbbWFrZURlY2woIk0udG9wIiwgeyB1c2VzOiBbInByb3BleHQiXSB9KV0sDQogICAgb3V0c2lkZTogW3sgbmFtZTogInByb3BleHQiLCBraW5kOiAiYXhpb20iLCBob21lOiAiSW5pdC5Db3JlIiwgYXhpb21zOiBbInByb3BleHQiXSB9XSwNCiAgfSk7DQogIGNvbnN0IGdyYXBoID0gY29udHJhY3QoZmFjdHMpOw0KICBhc3NlcnQudGhyb3dzKCgpID0+IGNoZWNrQXhpb21zKHsgZmFjdHMsIGdyYXBoIH0pLCAvbWlzc2luZyBcW0NsYXNzaWNhbFwuY2hvaWNlXF0vKTsNCn0pOw0KDQp0ZXN0KCJjb21waWxlTGVhbiBwcm9kdWNlcyBjbGVhbiBvdXRwdXQgd2l0aCBleGl0IDAgYW5kIGRvdWJ0IG91dHB1dCB3aXRoIGV4aXQgMSIsICgpID0+IHsNCiAgY29uc3QgY2xlYW4gPSBtYWtlRmFjdHMoew0KICAgIHRhcmdldDogIkRlbW8ubWFpbiIsDQogICAgYXhpb21zOiBbInByb3BleHQiXSwNCiAgICBkZWNsczogWw0KICAgICAgbWFrZURlY2woIkRlbW8ubWFpbiIsIHsNCiAgICAgICAgZG9jOiAiTWFpbiByZXN1bHQuIEV4dHJhIGRldGFpbHMuIiwNCiAgICAgICAgdXNlczogWyJEZW1vLmhlbHBlciIsICJwcm9wZXh0Il0sDQogICAgICB9KSwNCiAgICAgIG1ha2VEZWNsKCJEZW1vLmhlbHBlciIpLA0KICAgIF0sDQogICAgb3V0c2lkZTogW3sgbmFtZTogInByb3BleHQiLCBraW5kOiAiYXhpb20iLCBob21lOiAiSW5pdC5Db3JlIiwgYXhpb21zOiBbInByb3BleHQiXSB9XSwNCiAgfSk7DQogIGNvbnN0IG91dENsZWFuID0gY29tcGlsZUxlYW4oY2xlYW4pOw0KICBhc3NlcnQuZXF1YWwob3V0Q2xlYW4uZXhpdCwgMCk7DQogIGFzc2VydC5kZWVwRXF1YWwoWy4uLm91dENsZWFuLmZpbGVzLmtleXMoKV0uc29ydCgpLCBbImZhY3RzLmpzb24iLCAibGVtbWFzLm1tZCIsICJyZXBvcnQubWQiXSk7DQogIGFzc2VydC5tYXRjaChvdXRDbGVhbi5yZXBvcnQsIC9DbGVhblwuIENsb3NlZCBwcm9vZi8pOw0KDQogIGNvbnN0IGRpcnR5ID0gbWFrZUZhY3RzKHsNCiAgICB0YXJnZXQ6ICJEZW1vLm1haW4iLA0KICAgIGF4aW9tczogWyJzb3JyeUF4Il0sDQogICAgZGVjbHM6IFsNCiAgICAgIG1ha2VEZWNsKCJEZW1vLm1haW4iLCB7IHVzZXM6IFsiRGVtby5oZWxwZXIiXSB9KSwNCiAgICAgIG1ha2VEZWNsKCJEZW1vLmhlbHBlciIsIHsNCiAgICAgICAgdXNlczogWyJzb3JyeUF4Il0sDQogICAgICAgIHNvcnJpZXM6IFt7IHN5bnRoZXRpYzogZmFsc2UsIGF0OiB7IGxpbmU6IDUsIGNvbHVtbjogMiB9IH1dLA0KICAgICAgfSksDQogICAgXSwNCiAgICBvdXRzaWRlOiBbeyBuYW1lOiAic29ycnlBeCIsIGtpbmQ6ICJheGlvbSIsIGhvbWU6ICJJbml0LlByZWx1ZGUiLCBheGlvbXM6IFsic29ycnlBeCJdIH1dLA0KICB9KTsNCiAgY29uc3Qgb3V0RGlydHkgPSBjb21waWxlTGVhbihkaXJ0eSk7DQogIGFzc2VydC5lcXVhbChvdXREaXJ0eS5leGl0LCAxKTsNCiAgYXNzZXJ0Lm1hdGNoKG91dERpcnR5LnJlcG9ydCwgLyMjIERvdWJ0IHBhdGhzLyk7DQogIGFzc2VydC5tYXRjaChvdXREaXJ0eS5maWxlcy5nZXQoImxlbW1hcy5tbWQiKSA/PyAiIiwgL24wID09PiBuMS8pOw0KICBhc3NlcnQubWF0Y2gob3V0RGlydHkuZmlsZXMuZ2V0KCJsZW1tYXMubW1kIikgPz8gIiIsIC9jbGFzcyBuMSBzb3JyeS8pOw0KfSk7DQoNCnRlc3QoInBhcnNlRmFjdHMgcmVqZWN0cyB3cm9uZyBmb3JtYXQgdmVyc2lvbiBhbmQgbWFsZm9ybWVkIGZpZWxkcyIsICgpID0+IHsNCiAgYXNzZXJ0LnRocm93cygoKSA9PiBwYXJzZUZhY3RzKCJ7IiksIC9DYW5ub3QgcGFyc2UgZmFjdHMgSlNPTi8pOw0KICBhc3NlcnQudGhyb3dzKCgpID0+IHBhcnNlRmFjdHMoSlNPTi5zdHJpbmdpZnkoeyBmb3JtYXQ6IDIgfSkpLCAvYXQgZm9ybWF0OiBleHBlY3RlZCAxLyk7DQogIGFzc2VydC50aHJvd3MoDQogICAgKCkgPT4gcGFyc2VGYWN0cyhKU09OLnN0cmluZ2lmeSh7IGZvcm1hdDogMSwgbGVhbjogMTIzIH0pKSwNCiAgICAvYXQgbGVhbjogZXhwZWN0ZWQgYSBzdHJpbmcvLA0KICApOw0KfSk7DQoNCnRlc3QoInRvb2xjaGFpbiBwYXJzZXIgYWNjZXB0cyB2NC4zNC4xIGFuZCByZWplY3RzIHVuc3VwcG9ydGVkIHBpbnMiLCAoKSA9PiB7DQogIGFzc2VydC5lcXVhbChwYXJzZUxlYW5Ub29sY2hhaW4oImxlYW5wcm92ZXIvbGVhbjQ6djQuMzQuMVxuIiksICJ2NC4zNC4xIik7DQogIGFzc2VydC5lcXVhbChwYXJzZUxlYW5Ub29sY2hhaW4oIjQuMzQuMVxuIiksICJ2NC4zNC4xIik7DQogIGFzc2VydC5lcXVhbChhc3NlcnRTdXBwb3J0ZWRMZWFuKCJ2NC4zNC4xIiksICJ2NC4zNC4xIik7DQogIGFzc2VydC50aHJvd3MoKCkgPT4gYXNzZXJ0U3VwcG9ydGVkTGVhbigidjQuMzIuMiIpLCAvVW5zdXBwb3J0ZWQgTGVhbiB0b29sY2hhaW4vKTsNCiAgY29uc3QgdG9vbCA9IG1pc2VMZWFuVG9vbCh7IHZlcnNpb246ICJ2NC4zNC4xIiwgcGxhdGZvcm06ICJsaW51eF94ODZfNjQiIH0pOw0KICBhc3NlcnQub2soDQogICAgdG9vbCAmJiB0b29sLmluY2x1ZGVzKCIzMDEzYWJhMDJiYjhiZjMxYjFjZjhjOWQ5NTZkNjBmYjk1YmIxYzEwOTIwZGZlOTFhYmNhYTU5Y2I0NjFkZGFjIiksDQogICk7DQp9KTsNCg==
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { parseFacts } from "../lean/frontends/facts.ts";
+import { type Decl, type Facts, FORMAT_VERSION, type Outside, SUPPORTED_LEAN } from "../lean/ir.ts";
+import { budgetLemmas } from "../lean/passes/budget.ts";
+import { checkAxioms } from "../lean/passes/check.ts";
+import { contract } from "../lean/passes/contract.ts";
+import { reduceLemmas } from "../lean/passes/reduce.ts";
+import { analyzeTrust } from "../lean/passes/trust.ts";
+import { compileLean } from "../lean/pipeline.ts";
+import { assertSupportedLean, miseLeanTool, parseLeanToolchain } from "../lean/toolchain.ts";
+
+const makeDecl = (name: string, overrides: Partial<Decl> = {}): Decl => ({
+  name,
+  userName: name,
+  kind: "theorem",
+  visible: true,
+  isUserDef: false,
+  module: "M",
+  line: 1,
+  doc: undefined,
+  statement: "True",
+  group: [name],
+  uses: [],
+  sorries: [],
+  ...overrides,
+});
+
+const makeFacts = (input: {
+  target: string;
+  axioms?: string[];
+  decls: Decl[];
+  outside?: Outside[];
+}): Facts => ({
+  format: FORMAT_VERSION,
+  lean: SUPPORTED_LEAN,
+  file: "M.lean",
+  module: "M",
+  package: "pkg",
+  target: input.target,
+  targetSpan: { line: 1, column: 0, endLine: 1, endColumn: 10 },
+  axioms: input.axioms ?? [],
+  decls: input.decls,
+  outside: input.outside ?? [],
+  script: undefined,
+  messages: [],
+});
+
+test("contract bridges compiler auxiliaries solidly and user defs with dotted edges", () => {
+  const facts = makeFacts({
+    target: "M.top",
+    axioms: ["Classical.choice", "propext"],
+    decls: [
+      makeDecl("M.top", { uses: ["M.top._proof_1", "M.myDef"] }),
+      makeDecl("M.top._proof_1", {
+        visible: false,
+        isUserDef: false,
+        uses: ["M.fromProof", "Classical.propDecidable"],
+      }),
+      makeDecl("M.myDef", {
+        kind: "def",
+        visible: false,
+        isUserDef: true,
+        uses: ["M.fromDef"],
+      }),
+      makeDecl("M.fromProof"),
+      makeDecl("M.fromDef"),
+    ],
+    outside: [
+      {
+        name: "Classical.propDecidable",
+        kind: "def",
+        home: "Init.Classical",
+        axioms: ["Classical.choice", "propext"],
+      },
+    ],
+  });
+
+  const graph = contract(facts);
+  checkAxioms({ facts, graph });
+  const top = graph.lemmas.get("M.top");
+  assert.ok(top);
+  assert.deepEqual(top.to, [
+    { name: "M.fromDef", through: "definition" },
+    { name: "M.fromProof", through: "proof" },
+  ]);
+  assert.deepEqual(top.axioms, ["Classical.choice", "propext"]);
+});
+
+test("contract bridges cycles among hidden inductives and constructors without looping", () => {
+  const facts = makeFacts({
+    target: "M.top",
+    decls: [
+      makeDecl("M.top", { uses: ["M.Tree"] }),
+      makeDecl("M.Tree", {
+        kind: "inductive",
+        visible: false,
+        isUserDef: true,
+        uses: ["M.Tree.node"],
+      }),
+      makeDecl("M.Tree.node", {
+        kind: "constructor",
+        visible: false,
+        isUserDef: false,
+        uses: ["M.Tree", "M.leafLemma"],
+      }),
+      makeDecl("M.leafLemma"),
+    ],
+  });
+
+  const graph = contract(facts);
+  assert.deepEqual(graph.lemmas.get("M.top")?.to, [{ name: "M.leafLemma", through: "definition" }]);
+});
+
+test("contract rejects theorem-to-theorem cycles", () => {
+  const facts = makeFacts({
+    target: "M.a",
+    decls: [makeDecl("M.a", { uses: ["M.b"] }), makeDecl("M.b", { uses: ["M.a"] })],
+  });
+  assert.throws(() => contract(facts), /Cycle in visible lemma graph/);
+});
+
+test("trust distinguishes sorry, synthetic error, native axioms, custom axioms, and standard axioms", () => {
+  const facts = makeFacts({
+    target: "M.top",
+    axioms: ["propext", "sorryAx", "Lean.ofReduceBool", "M.top._native.decide.ax_1", "M.customAx"],
+    decls: [
+      makeDecl("M.top", {
+        uses: ["M.hasSorry", "M.hasErr", "M.top._native.decide.ax_1", "M.customAx", "propext"],
+      }),
+      makeDecl("M.hasSorry", {
+        uses: ["sorryAx"],
+        sorries: [{ synthetic: false, at: { line: 12, column: 4 } }],
+      }),
+      makeDecl("M.hasErr", {
+        uses: ["sorryAx"],
+        sorries: [{ synthetic: true, at: { line: 20, column: 2 } }],
+      }),
+      makeDecl("M.top._native.decide.ax_1", {
+        kind: "axiom",
+        uses: ["Lean.ofReduceBool"],
+      }),
+      makeDecl("M.customAx", { kind: "axiom" }),
+    ],
+    outside: [
+      { name: "propext", kind: "axiom", home: "Init.Core", axioms: ["propext"] },
+      { name: "sorryAx", kind: "axiom", home: "Init.Prelude", axioms: ["sorryAx"] },
+      {
+        name: "Lean.ofReduceBool",
+        kind: "axiom",
+        home: "Init.Data.Bool",
+        axioms: ["Lean.ofReduceBool"],
+      },
+    ],
+  });
+
+  const graph = contract(facts);
+  checkAxioms({ facts, graph });
+  const trust = analyzeTrust(graph);
+  const kinds = trust.paths.map((p) => p.doubt.kind).sort();
+  assert.deepEqual(kinds, ["axiom", "error", "native", "native", "sorry"]);
+  assert.equal(
+    trust.paths.some((p) => p.doubt.kind === "axiom" && p.doubt.name === "propext"),
+    false,
+  );
+});
+
+test("reduce removes same-through transitive edges while preserving doubt paths and cross-kind edges", () => {
+  const facts = makeFacts({
+    target: "M.top",
+    axioms: ["M.badAx"],
+    decls: [
+      makeDecl("M.top", { uses: ["M.a", "M.b", "M.bad", "M.dDef", "M.mid"] }),
+      makeDecl("M.a", { uses: ["M.b"] }),
+      makeDecl("M.b", { uses: ["M.c"] }),
+      makeDecl("M.c"),
+      makeDecl("M.dDef", { kind: "def", visible: false, isUserDef: true, uses: ["M.c"] }),
+      makeDecl("M.mid", { uses: ["M.bad"] }),
+      makeDecl("M.bad", { uses: ["M.badAx"] }),
+      makeDecl("M.badAx", { kind: "axiom" }),
+    ],
+  });
+
+  const graph = contract(facts);
+  const trust = analyzeTrust(graph);
+  const reduced = reduceLemmas({ graph, trust });
+
+  assert.equal(reduced.reducedEdges, 1);
+  const topEdges = reduced.lemmas.get("M.top")?.to ?? [];
+  assert.equal(
+    topEdges.some((e) => e.name === "M.b"),
+    false,
+  );
+  assert.equal(
+    topEdges.some((e) => e.name === "M.bad"),
+    true,
+  );
+  assert.equal(
+    topEdges.some((e) => e.name === "M.c" && e.through === "definition"),
+    true,
+  );
+});
+
+test("budgetLemmas keeps target and all doubt paths even past the limit and counts cut children", () => {
+  const decls: Decl[] = [
+    makeDecl("M.top", { uses: ["M.d1", "M.c1", "M.c2", "M.c3", "M.c4"] }),
+    makeDecl("M.d1", { uses: ["M.d2"] }),
+    makeDecl("M.d2", { uses: ["M.badAx"] }),
+    makeDecl("M.badAx", { kind: "axiom" }),
+    makeDecl("M.c1"),
+    makeDecl("M.c2"),
+    makeDecl("M.c3"),
+    makeDecl("M.c4"),
+  ];
+  const facts = makeFacts({ target: "M.top", axioms: ["M.badAx"], decls });
+  const graph = contract(facts);
+  const trust = analyzeTrust(graph);
+  const budgeted = budgetLemmas({ graph, trust, limit: 5 });
+
+  assert.ok(budgeted.kept.has("M.top"));
+  assert.ok(budgeted.kept.has("M.d1"));
+  assert.ok(budgeted.kept.has("M.d2"));
+  assert.ok(budgeted.kept.has("M.badAx"));
+  assert.equal(budgeted.kept.size, 5);
+  assert.equal(budgeted.cut, 3);
+  assert.equal(budgeted.hidden.get("M.top"), 3);
+
+  const sharedDoubtDecls: Decl[] = [
+    makeDecl("M.top", { uses: ["M.s1", "M.c1", "M.c2", "M.c3", "M.z1"] }),
+    makeDecl("M.s1", {
+      uses: ["sorryAx"],
+      sorries: [{ synthetic: false, at: { line: 10, column: 2 } }],
+    }),
+    makeDecl("M.z1", { uses: ["M.s2"] }),
+    makeDecl("M.s2", {
+      uses: ["sorryAx"],
+      sorries: [{ synthetic: false, at: { line: 10, column: 2 } }],
+    }),
+    makeDecl("M.c1"),
+    makeDecl("M.c2"),
+    makeDecl("M.c3"),
+  ];
+  const sharedFacts = makeFacts({
+    target: "M.top",
+    axioms: ["sorryAx"],
+    decls: sharedDoubtDecls,
+    outside: [{ name: "sorryAx", kind: "axiom", home: "Init.Prelude", axioms: ["sorryAx"] }],
+  });
+  const sharedGraph = contract(sharedFacts);
+  const sharedTrust = analyzeTrust(sharedGraph);
+  const sharedBudget = budgetLemmas({ graph: sharedGraph, trust: sharedTrust, limit: 3 });
+  assert.ok(sharedBudget.kept.has("M.s1"));
+  assert.ok(sharedBudget.kept.has("M.s2"));
+  assert.ok(sharedBudget.kept.has("M.z1"));
+});
+
+test("checkAxioms fails loudly on missing or extra axioms", () => {
+  const facts = makeFacts({
+    target: "M.top",
+    axioms: ["propext", "Classical.choice"],
+    decls: [makeDecl("M.top", { uses: ["propext"] })],
+    outside: [{ name: "propext", kind: "axiom", home: "Init.Core", axioms: ["propext"] }],
+  });
+  const graph = contract(facts);
+  assert.throws(() => checkAxioms({ facts, graph }), /missing \[Classical\.choice\]/);
+});
+
+test("compileLean produces clean output with exit 0 and doubt output with exit 1", () => {
+  const clean = makeFacts({
+    target: "Demo.main",
+    axioms: ["propext"],
+    decls: [
+      makeDecl("Demo.main", {
+        doc: "Main result. Extra details.",
+        uses: ["Demo.helper", "propext"],
+      }),
+      makeDecl("Demo.helper"),
+    ],
+    outside: [{ name: "propext", kind: "axiom", home: "Init.Core", axioms: ["propext"] }],
+  });
+  const outClean = compileLean(clean);
+  assert.equal(outClean.exit, 0);
+  assert.deepEqual([...outClean.files.keys()].sort(), ["facts.json", "lemmas.mmd", "report.md"]);
+  assert.match(outClean.report, /Clean\. Closed proof/);
+
+  const dirty = makeFacts({
+    target: "Demo.main",
+    axioms: ["sorryAx"],
+    decls: [
+      makeDecl("Demo.main", { uses: ["Demo.helper"] }),
+      makeDecl("Demo.helper", {
+        uses: ["sorryAx"],
+        sorries: [{ synthetic: false, at: { line: 5, column: 2 } }],
+      }),
+    ],
+    outside: [{ name: "sorryAx", kind: "axiom", home: "Init.Prelude", axioms: ["sorryAx"] }],
+  });
+  const outDirty = compileLean(dirty);
+  assert.equal(outDirty.exit, 1);
+  assert.match(outDirty.report, /## Doubt paths/);
+  assert.match(outDirty.files.get("lemmas.mmd") ?? "", /n0 ==> n1/);
+  assert.match(outDirty.files.get("lemmas.mmd") ?? "", /class n1 sorry/);
+});
+
+test("parseFacts rejects wrong format version and malformed fields", () => {
+  assert.throws(() => parseFacts("{"), /Cannot parse facts JSON/);
+  assert.throws(() => parseFacts(JSON.stringify({ format: 2 })), /at format: expected 1/);
+  assert.throws(
+    () => parseFacts(JSON.stringify({ format: 1, lean: 123 })),
+    /at lean: expected a string/,
+  );
+});
+
+test("toolchain parser accepts v4.34.1 and rejects unsupported pins", () => {
+  assert.equal(parseLeanToolchain("leanprover/lean4:v4.34.1\n"), "v4.34.1");
+  assert.equal(parseLeanToolchain("4.34.1\n"), "v4.34.1");
+  assert.equal(assertSupportedLean("v4.34.1"), "v4.34.1");
+  assert.throws(() => assertSupportedLean("v4.32.2"), /Unsupported Lean toolchain/);
+  const tool = miseLeanTool({ version: "v4.34.1", platform: "linux_x86_64" });
+  assert.ok(
+    tool && tool.includes("3013aba02bb8bf31b1cf8c9d956d60fb95bb1c10920dfe91abcaa59cb461ddac"),
+  );
+});

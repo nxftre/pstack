@@ -1,1 +1,70 @@
-QCFAIUBTVEFSVE1TRyAyMjYyOjAgQCFAIUANClRMQzIgVmVyc2lvbiAyLjE5IG9mIDA4IEF1Z3VzdCAyMDI0IChyZXY6IDVhNDc4MDIpDQpAIUAhQEVORE1TRyAyMjYyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDI0MDE6MyBAIUAhQA0KUGxlYXNlIHJ1biB0aGUgSmF2YSBWTSB3aGljaCBleGVjdXRlcyBUTEMgd2l0aCBhIHRocm91Z2hwdXQgb3B0aW1pemVkIGdhcmJhZ2UgY29sbGVjdG9yIGJ5IHBhc3NpbmcgdGhlICItWFg6K1VzZVBhcmFsbGVsR0MiIHByb3BlcnR5Lg0KQCFAIUBFTkRNU0cgMjQwMSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg3OjAgQCFAIUANClJ1bm5pbmcgYnJlYWR0aC1maXJzdCBzZWFyY2ggTW9kZWwtQ2hlY2tpbmcgd2l0aCBmcCAwIGFuZCBzZWVkIDg3Njg0NTk0NjUwMjQzMTcxNjYgd2l0aCAxIHdvcmtlciBvbiA4IGNvcmVzIHdpdGggMjM4ODhNQiBoZWFwIGFuZCA2NE1CIG9mZmhlYXAgbWVtb3J5IFtwaWQ6IDU3OTYzM10gKExpbnV4IDYuMTIuOTQrIGFtZDY0LCBFY2xpcHNlIEFkb3B0aXVtIDI1LjAuNSB4ODZfNjQsIE1TQkRpc2tGUFNldCwgRGlza1N0YXRlUXVldWUpLg0KQCFAIUBFTkRNU0cgMjE4NyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjIwOjAgQCFAIUANClN0YXJ0aW5nIFNBTlkuLi4NCkAhQCFARU5ETVNHIDIyMjAgQCFAIUANClBhcnNpbmcgZmlsZSAvYWdlbnQvcmVwb3MvcGx1Z2lucy9wc3RhY2svc2tpbGxzL3N0YXRlY2hhcnQvc2NyaXB0cy90ZXN0L2NvcnB1cy9QaWNrV29ya2VyL1BpY2tXb3JrZXIudGxhDQpQYXJzaW5nIGZpbGUgL3RtcC9zdGF0ZWNoYXJ0LVcwdXJrRC9zdGF0ZWNoYXJ0LUpGQTFIRC90bXAtdmVyZGljdC0xL1RMQy50bGENClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtVzB1cmtEL3N0YXRlY2hhcnQtSkZBMUhEL3RtcC12ZXJkaWN0LTEvTmF0dXJhbHMudGxhDQpQYXJzaW5nIGZpbGUgL3RtcC9zdGF0ZWNoYXJ0LVcwdXJrRC9zdGF0ZWNoYXJ0LUpGQTFIRC90bXAtdmVyZGljdC0xL1NlcXVlbmNlcy50bGENClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtVzB1cmtEL3N0YXRlY2hhcnQtSkZBMUhEL3RtcC12ZXJkaWN0LTEvRmluaXRlU2V0cy50bGENClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIE5hdHVyYWxzDQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBTZXF1ZW5jZXMNClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIEZpbml0ZVNldHMNClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIFRMQw0KU2VtYW50aWMgcHJvY2Vzc2luZyBvZiBtb2R1bGUgUGlja1dvcmtlcg0KQCFAIUBTVEFSVE1TRyAyMjE5OjAgQCFAIUANClNBTlkgZmluaXNoZWQuDQpAIUAhQEVORE1TRyAyMjE5IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxODU6MCBAIUAhQA0KU3RhcnRpbmcuLi4gKDIwMjYtMTAtMjYgMjE6NDY6MjgpDQpAIUAhQEVORE1TRyAyMTg1IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyNzk6MyBAIUAhQA0KRGVjbGFyaW5nIHN5bW1ldHJ5IGR1cmluZyBsaXZlbmVzcyBjaGVja2luZyBpcyBkYW5nZXJvdXMuIEl0IG1pZ2h0IGNhdXNlIFRMQyB0byBtaXNzIHZpb2xhdGlvbnMgb2YgdGhlIHN0YXRlZCBsaXZlbmVzcyBwcm9wZXJ0aWVzLiBQbGVhc2UgY2hlY2sgbGl2ZW5lc3Mgd2l0aG91dCBzeW1tZXRyeSBkZWZpbmVkLg0KQCFAIUBFTkRNU0cgMjI3OSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjEyOjAgQCFAIUANCkltcGxpZWQtdGVtcG9yYWwgY2hlY2tpbmctLXNhdGlzZmlhYmlsaXR5IHByb2JsZW0gaGFzIDEgYnJhbmNoZXMuDQpAIUAhQEVORE1TRyAyMjEyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxODk6MCBAIUAhQA0KQ29tcHV0aW5nIGluaXRpYWwgc3RhdGVzLi4uDQpAIUAhQEVORE1TRyAyMTg5IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxOTA6MCBAIUAhQA0KRmluaXNoZWQgY29tcHV0aW5nIGluaXRpYWwgc3RhdGVzOiAxIGRpc3RpbmN0IHN0YXRlIGdlbmVyYXRlZCBhdCAyMDI2LTEwLTI2IDIxOjQ2OjI4Lg0KQCFAIUBFTkRNU0cgMjE5MCBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjAwOjAgQCFAIUANClByb2dyZXNzKDIpIGF0IDIwMjYtMTAtMjYgMjE6NDY6Mjg6IDMgc3RhdGVzIGdlbmVyYXRlZCwgMiBkaXN0aW5jdCBzdGF0ZXMgZm91bmQsIDAgc3RhdGVzIGxlZnQgb24gcXVldWUuDQpAIUAhQEVORE1TRyAyMjAwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxOTI6MCBAIUAhQA0KQ2hlY2tpbmcgdGVtcG9yYWwgcHJvcGVydGllcyBmb3IgdGhlIGNvbXBsZXRlIHN0YXRlIHNwYWNlIHdpdGggMiB0b3RhbCBkaXN0aW5jdCBzdGF0ZXMgYXQgKDIwMjYtMTAtMjYgMjE6NDY6MjgpDQpAIUAhQEVORE1TRyAyMTkyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyNjc6MCBAIUAhQA0KRmluaXNoZWQgY2hlY2tpbmcgdGVtcG9yYWwgcHJvcGVydGllcyBpbiAwMHMgYXQgMjAyNi0xMC0yNiAyMTo0NjoyOA0KQCFAIUBFTkRNU0cgMjI2NyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTkzOjAgQCFAIUANCk1vZGVsIGNoZWNraW5nIGNvbXBsZXRlZC4gTm8gZXJyb3IgaGFzIGJlZW4gZm91bmQuDQogIEVzdGltYXRlcyBvZiB0aGUgcHJvYmFiaWxpdHkgdGhhdCBUTEMgZGlkIG5vdCBjaGVjayBhbGwgcmVhY2hhYmxlIHN0YXRlcw0KICBiZWNhdXNlIHR3byBkaXN0aW5jdCBzdGF0ZXMgaGFkIHRoZSBzYW1lIGZpbmdlcnByaW50Og0KICBjYWxjdWxhdGVkIChvcHRpbWlzdGljKTogIHZhbCA9IDEuMUUtMTkNCkAhQCFARU5ETVNHIDIxOTMgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIwMDowIEAhQCFADQpQcm9ncmVzcygyKSBhdCAyMDI2LTEwLTI2IDIxOjQ2OjI4OiAzIHN0YXRlcyBnZW5lcmF0ZWQgKDQ4NiBzL21pbiksIDIgZGlzdGluY3Qgc3RhdGVzIGZvdW5kICgzMjQgZHMvbWluKSwgMCBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4NCkAhQCFARU5ETVNHIDIyMDAgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5OTowIEAhQCFADQozIHN0YXRlcyBnZW5lcmF0ZWQsIDIgZGlzdGluY3Qgc3RhdGVzIGZvdW5kLCAwIHN0YXRlcyBsZWZ0IG9uIHF1ZXVlLg0KQCFAIUBFTkRNU0cgMjE5OSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTk0OjAgQCFAIUANClRoZSBkZXB0aCBvZiB0aGUgY29tcGxldGUgc3RhdGUgZ3JhcGggc2VhcmNoIGlzIDIuDQpAIUAhQEVORE1TRyAyMTk0IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyNjg6MCBAIUAhQA0KVGhlIGF2ZXJhZ2Ugb3V0ZGVncmVlIG9mIHRoZSBjb21wbGV0ZSBzdGF0ZSBncmFwaCBpcyAxIChtaW5pbXVtIGlzIDAsIHRoZSBtYXhpbXVtIDEgYW5kIHRoZSA5NXRoIHBlcmNlbnRpbGUgaXMgMSkuDQpAIUAhQEVORE1TRyAyMjY4IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxODY6MCBAIUAhQA0KRmluaXNoZWQgaW4gMzc0bXMgYXQgKDIwMjYtMTAtMjYgMjE6NDY6MjgpDQpAIUAhQEVORE1TRyAyMTg2IEAhQCFADQo=
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2401:3 @!@!@
+Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+@!@!@ENDMSG 2401 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 0 and seed 8768459465024317166 with 1 worker on 8 cores with 23888MB heap and 64MB offheap memory [pid: 579633] (Linux 6.12.94+ amd64, Eclipse Adoptium 25.0.5 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/PickWorker/PickWorker.tla
+Parsing file /tmp/statechart-W0urkD/statechart-JFA1HD/tmp-verdict-1/TLC.tla
+Parsing file /tmp/statechart-W0urkD/statechart-JFA1HD/tmp-verdict-1/Naturals.tla
+Parsing file /tmp/statechart-W0urkD/statechart-JFA1HD/tmp-verdict-1/Sequences.tla
+Parsing file /tmp/statechart-W0urkD/statechart-JFA1HD/tmp-verdict-1/FiniteSets.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module PickWorker
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-10-26 21:46:28)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2279:3 @!@!@
+Declaring symmetry during liveness checking is dangerous. It might cause TLC to miss violations of the stated liveness properties. Please check liveness without symmetry defined.
+@!@!@ENDMSG 2279 @!@!@
+@!@!@STARTMSG 2212:0 @!@!@
+Implied-temporal checking--satisfiability problem has 1 branches.
+@!@!@ENDMSG 2212 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-10-26 21:46:28.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(2) at 2026-10-26 21:46:28: 3 states generated, 2 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2192:0 @!@!@
+Checking temporal properties for the complete state space with 2 total distinct states at (2026-10-26 21:46:28)
+@!@!@ENDMSG 2192 @!@!@
+@!@!@STARTMSG 2267:0 @!@!@
+Finished checking temporal properties in 00s at 2026-10-26 21:46:28
+@!@!@ENDMSG 2267 @!@!@
+@!@!@STARTMSG 2193:0 @!@!@
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.1E-19
+@!@!@ENDMSG 2193 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(2) at 2026-10-26 21:46:28: 3 states generated (486 s/min), 2 distinct states found (324 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+3 states generated, 2 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 2.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2268:0 @!@!@
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 1 and the 95th percentile is 1).
+@!@!@ENDMSG 2268 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 374ms at (2026-10-26 21:46:28)
+@!@!@ENDMSG 2186 @!@!@

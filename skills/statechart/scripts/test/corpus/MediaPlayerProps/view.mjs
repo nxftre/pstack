@@ -1,1 +1,3 @@
-ZXhwb3J0IGNvbnN0IHN0YXRlID0gKHYpID0+ICh7IFBsYXliYWNrOiB2LnBsYXliYWNrLCBWb2x1bWU6IHYudm9sdW1lIH0pOw0KZXhwb3J0IGNvbnN0IHN0ZXAgPSAoYWN0aW9uKSA9Pg0KICBhY3Rpb24ucmVwbGFjZSgvKD88PVthLXpdKSg/PVtBLVowLTldKXwoPzw9W0EtWl0pKD89W0EtWl1bYS16XSkvZywgIiAiKS50b0xvd2VyQ2FzZSgpOw0K
+export const state = (v) => ({ Playback: v.playback, Volume: v.volume });
+export const step = (action) =>
+  action.replace(/(?<=[a-z])(?=[A-Z0-9])|(?<=[A-Z])(?=[A-Z][a-z])/g, " ").toLowerCase();

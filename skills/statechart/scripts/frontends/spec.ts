@@ -1,1 +1,114 @@
-aW1wb3J0IHR5cGUgeyBDb25maWcsIENvbmZpZ1NlY3Rpb24sIFNwZWMgfSBmcm9tICIuLi9pci50cyI7DQppbXBvcnQgeyBOQU1FIH0gZnJvbSAiLi9jb25maWcudHMiOw0KDQpleHBvcnQgdHlwZSBDaGVja3MgPSBQaWNrPFNwZWMsICJpbnZhcmlhbnRzIiB8ICJwcm9wZXJ0aWVzIiB8ICJkZWFkbG9jayIgfCAid3JpdHRlbiI+Ow0KDQpleHBvcnQgZnVuY3Rpb24gcmVhZENoZWNrcyh7IGNvbmZpZ0ZpbGUsIGNvbmZpZyB9OiB7IGNvbmZpZ0ZpbGU6IHN0cmluZzsgY29uZmlnOiBDb25maWcgfSk6IENoZWNrcyB7DQogIGNvbnN0IHJlZnVzZSA9ICh3b3Jkczogc3RyaW5nKSA9PiBuZXcgRXJyb3IoYFRMQyByZWZ1c2VzIHRoZSBjb25maWcgJHtjb25maWdGaWxlfS4gJHt3b3Jkc31gKTsNCiAgaWYgKGNvbmZpZy5zcGVjICYmIChjb25maWcuaW5pdCB8fCBjb25maWcubmV4dCkpDQogICAgdGhyb3cgcmVmdXNlKCJUaGUgY29uZmlndXJhdGlvbiBmaWxlIGNhbm5vdCBzcGVjaWZ5IGJvdGggSU5JVC9ORVhUIGFuZCBTUEVDSUZJQ0FUSU9OIGZpZWxkcy4iKTsNCiAgaWYgKCFjb25maWcuc3BlYyAmJiAhY29uZmlnLmluaXQpDQogICAgdGhyb3cgcmVmdXNlKCJUaGUgY29uZmlndXJhdGlvbiBmaWxlIGRpZCBub3Qgc3BlY2lmeSB0aGUgaW5pdGlhbCBzdGF0ZSBwcmVkaWNhdGUuIik7DQogIGNvbnN0IHdyaXR0ZW46IENvbmZpZ1NlY3Rpb25bXSA9IFtdOw0KICBmb3IgKGNvbnN0IHMgb2YgY29uZmlnLnNlY3Rpb25zKQ0KICAgIGlmICghWyJJTlZBUklBTlQiLCAiUFJPUEVSVFkiLCAiQ0hFQ0tfREVBRExPQ0siXS5pbmNsdWRlcyhzLmtleSkpIHdyaXR0ZW4ucHVzaChzKTsNCiAgcmV0dXJuIHsNCiAgICBpbnZhcmlhbnRzOiBjb25maWcuaW52YXJpYW50cywNCiAgICBwcm9wZXJ0aWVzOiBjb25maWcucHJvcGVydGllcywNCiAgICBkZWFkbG9jazogY29uZmlnLmNoZWNrRGVhZGxvY2sgIT09IGZhbHNlLA0KICAgIHdyaXR0ZW4sDQogIH07DQp9DQoNCnR5cGUgWG1sTm9kZSA9IHsgdGFnOiBzdHJpbmc7IHRleHQ6IHN0cmluZzsgY2hpbGRyZW46IFhtbE5vZGVbXSB9Ow0KDQpjb25zdCBFTlRJVElFUzogeyBbbmFtZTogc3RyaW5nXTogc3RyaW5nIH0gPSB7IGFtcDogIiYiLCBhcG9zOiAiJyIsIGd0OiAiPiIsIGx0OiAiPCIsIHF1b3Q6ICciJyB9Ow0KDQpjb25zdCBkZWNvZGUgPSAodGV4dDogc3RyaW5nKSA9Pg0KICB0ZXh0LnJlcGxhY2UoLyYoI3g/KT8oXHcrKTsvZywgKF8sIG51bWJlcjogc3RyaW5nIHwgdW5kZWZpbmVkLCBuYW1lOiBzdHJpbmcpID0+DQogICAgbnVtYmVyDQogICAgICA/IFN0cmluZy5mcm9tQ29kZVBvaW50KE51bWJlci5wYXJzZUludChuYW1lLCBudW1iZXIgPT09ICIjeCIgPyAxNiA6IDEwKSkNCiAgICAgIDogRU5USVRJRVNbbmFtZV0sDQogICk7DQoNCmZ1bmN0aW9uIHBhcnNlWG1sKHhtbDogc3RyaW5nKSB7DQogIGNvbnN0IGRvY3VtZW50OiBYbWxOb2RlID0geyB0YWc6ICIiLCB0ZXh0OiAiIiwgY2hpbGRyZW46IFtdIH07DQogIGNvbnN0IG9wZW4gPSBbZG9jdW1lbnRdOw0KICBmb3IgKGNvbnN0IFssIGNsb3NlLCB0YWcsIGVtcHR5LCB0ZXh0XSBvZiB4bWwubWF0Y2hBbGwoDQogICAgLzwoXC8/KShbXlxzLz4/IV0rKVtePl0qPyhcLz8pPnw8Wz8hXVtePl0qPnwoW148XSspL2csDQogICkpIHsNCiAgICBjb25zdCBwYXJlbnQgPSBvcGVuW29wZW4ubGVuZ3RoIC0gMV07DQogICAgaWYgKHRleHQgIT09IHVuZGVmaW5lZCkgcGFyZW50LnRleHQgKz0gZGVjb2RlKHRleHQpOw0KICAgIGVsc2UgaWYgKGNsb3NlKSBvcGVuLnBvcCgpOw0KICAgIGVsc2UgaWYgKHRhZykgew0KICAgICAgY29uc3Qgbm9kZTogWG1sTm9kZSA9IHsgdGFnLCB0ZXh0OiAiIiwgY2hpbGRyZW46IFtdIH07DQogICAgICBwYXJlbnQuY2hpbGRyZW4ucHVzaChub2RlKTsNCiAgICAgIGlmICghZW1wdHkpIG9wZW4ucHVzaChub2RlKTsNCiAgICB9DQogIH0NCiAgcmV0dXJuIGRvY3VtZW50Ow0KfQ0KDQpjb25zdCBjaGlsZCA9IChub2RlOiBYbWxOb2RlIHwgdW5kZWZpbmVkLCB0YWc6IHN0cmluZykgPT4gbm9kZT8uY2hpbGRyZW4uZmluZCgoYykgPT4gYy50YWcgPT09IHRhZyk7DQpjb25zdCB0ZXh0T2YgPSAobm9kZTogWG1sTm9kZSB8IHVuZGVmaW5lZCwgdGFnOiBzdHJpbmcpID0+IGNoaWxkKG5vZGUsIHRhZyk/LnRleHQgPz8gIiI7DQoNCmV4cG9ydCB0eXBlIFNhbnkgPSB7DQogIHZhcmlhYmxlczogc3RyaW5nW107DQogIGRlZmluaXRpb25zOiBNYXA8c3RyaW5nLCBYbWxOb2RlPjsNCn07DQoNCmNvbnN0IFZBUklBQkxFX0tJTkQgPSAiMyI7DQoNCmV4cG9ydCBmdW5jdGlvbiByZWFkU2FueSh4bWw6IHN0cmluZyk6IFNhbnkgew0KICBjb25zdCBtb2R1bGVzID0gY2hpbGQocGFyc2VYbWwoeG1sKSwgIm1vZHVsZXMiKTsNCiAgY29uc3Qgc3ltYm9scyA9IG5ldyBNYXA8c3RyaW5nLCBYbWxOb2RlPigpOw0KICBmb3IgKGNvbnN0IGVudHJ5IG9mIGNoaWxkKG1vZHVsZXMsICJjb250ZXh0Iik/LmNoaWxkcmVuID8/IFtdKQ0KICAgIHN5bWJvbHMuc2V0KHRleHRPZihlbnRyeSwgIlVJRCIpLCBlbnRyeS5jaGlsZHJlblsxXSk7DQogIGNvbnN0IHJvb3QgPSB0ZXh0T2YobW9kdWxlcywgIlJvb3RNb2R1bGUiKTsNCiAgbGV0IG1vZHVsZTogWG1sTm9kZSB8IHVuZGVmaW5lZDsNCiAgZm9yIChjb25zdCBub2RlIG9mIHN5bWJvbHMudmFsdWVzKCkpDQogICAgaWYgKG5vZGUudGFnID09PSAiTW9kdWxlTm9kZSIgJiYgdGV4dE9mKG5vZGUsICJ1bmlxdWVuYW1lIikgPT09IHJvb3QpIG1vZHVsZSA9IG5vZGU7DQogIGNvbnN0IGRlZmluaXRpb25zID0gbmV3IE1hcDxzdHJpbmcsIFhtbE5vZGU+KCk7DQogIGNvbnN0IHZhcmlhYmxlczogeyB1aWQ6IG51bWJlcjsgbmFtZTogc3RyaW5nIH1bXSA9IFtdOw0KICBmb3IgKGNvbnN0IHJlZiBvZiBtb2R1bGU/LmNoaWxkcmVuID8/IFtdKSB7DQogICAgaWYgKHJlZi50YWcgIT09ICJPcERlY2xOb2RlUmVmIiAmJiByZWYudGFnICE9PSAiVXNlckRlZmluZWRPcEtpbmRSZWYiKSBjb250aW51ZTsNCiAgICBjb25zdCB1aWQgPSB0ZXh0T2YocmVmLCAiVUlEIik7DQogICAgY29uc3Qgbm9kZSA9IHN5bWJvbHMuZ2V0KHVpZCk7DQogICAgaWYgKCFub2RlKSBjb250aW51ZTsNCiAgICBjb25zdCBuYW1lID0gdGV4dE9mKG5vZGUsICJ1bmlxdWVuYW1lIik7DQogICAgZGVmaW5pdGlvbnMuc2V0KG5hbWUsIG5vZGUpOw0KICAgIGlmIChub2RlLnRhZyA9PT0gIk9wRGVjbE5vZGUiICYmIHRleHRPZihub2RlLCAia2luZCIpID09PSBWQVJJQUJMRV9LSU5EKQ0KICAgICAgdmFyaWFibGVzLnB1c2goeyB1aWQ6IE51bWJlcih1aWQpLCBuYW1lIH0pOw0KICB9DQogIHZhcmlhYmxlcy5zb3J0KChhLCBiKSA9PiBhLnVpZCAtIGIudWlkKTsNCiAgcmV0dXJuIHsgdmFyaWFibGVzOiB2YXJpYWJsZXMubWFwKCh2KSA9PiB2Lm5hbWUpLCBkZWZpbml0aW9ucyB9Ow0KfQ0KDQpleHBvcnQgZnVuY3Rpb24gcmVhZFNwZWMoew0KICBtb2R1bGUsDQogIHNhbnksDQogIGNoZWNrcywNCn06IHsNCiAgbW9kdWxlOiBzdHJpbmc7DQogIHNhbnk6IFNhbnk7DQogIGNoZWNrczogQ2hlY2tzOw0KfSk6IFNwZWMgew0KICByZXR1cm4geyBtb2R1bGUsIHZhcmlhYmxlczogc2FueS52YXJpYWJsZXMsIC4uLmNoZWNrcyB9Ow0KfQ0KDQpjb25zdCBTVEFURV9MRVZFTCA9IDE7DQoNCmV4cG9ydCBmdW5jdGlvbiBpbml0aWFsT25seVByb3BlcnRpZXMoeyBkZWZpbml0aW9ucyB9OiBTYW55LCB7IHdyaXR0ZW4sIHByb3BlcnRpZXMgfTogU3BlYykgew0KICBjb25zdCByZXBsYWNlZCA9IG5ldyBNYXA8c3RyaW5nLCBzdHJpbmc+KCk7DQogIGZvciAoY29uc3QgcyBvZiB3cml0dGVuKQ0KICAgIGlmIChzLmtleSA9PT0gIkNPTlNUQU5UIikNCiAgICAgIGZvciAobGV0IGkgPSAxOyBpICsgMSA8IHMudG9rZW5zLmxlbmd0aDsgaSsrKQ0KICAgICAgICBpZiAocy50b2tlbnNbaV0gPT09ICI8LSIgJiYgTkFNRS50ZXN0KHMudG9rZW5zW2kgKyAxXSkpDQogICAgICAgICAgcmVwbGFjZWQuc2V0KHMudG9rZW5zW2kgLSAxXSwgcy50b2tlbnNbaSArIDFdKTsNCiAgY29uc3QgbmFtZXMgPSBuZXcgU2V0PHN0cmluZz4oKTsNCiAgZm9yIChjb25zdCBuYW1lIG9mIHByb3BlcnRpZXMpIHsNCiAgICBjb25zdCBkZWZpbml0aW9uID0gZGVmaW5pdGlvbnMuZ2V0KHJlcGxhY2VkLmdldChuYW1lKSA/PyBuYW1lKTsNCiAgICBpZiAoZGVmaW5pdGlvbiAmJiBOdW1iZXIodGV4dE9mKGRlZmluaXRpb24sICJsZXZlbCIpKSA8PSBTVEFURV9MRVZFTCkgbmFtZXMuYWRkKG5hbWUpOw0KICB9DQogIHJldHVybiBuYW1lczsNCn0NCg==
+import type { Config, ConfigSection, Spec } from "../ir.ts";
+import { NAME } from "./config.ts";
+
+export type Checks = Pick<Spec, "invariants" | "properties" | "deadlock" | "written">;
+
+export function readChecks({ configFile, config }: { configFile: string; config: Config }): Checks {
+  const refuse = (words: string) => new Error(`TLC refuses the config ${configFile}. ${words}`);
+  if (config.spec && (config.init || config.next))
+    throw refuse("The configuration file cannot specify both INIT/NEXT and SPECIFICATION fields.");
+  if (!config.spec && !config.init)
+    throw refuse("The configuration file did not specify the initial state predicate.");
+  const written: ConfigSection[] = [];
+  for (const s of config.sections)
+    if (!["INVARIANT", "PROPERTY", "CHECK_DEADLOCK"].includes(s.key)) written.push(s);
+  return {
+    invariants: config.invariants,
+    properties: config.properties,
+    deadlock: config.checkDeadlock !== false,
+    written,
+  };
+}
+
+type XmlNode = { tag: string; text: string; children: XmlNode[] };
+
+const ENTITIES: { [name: string]: string } = { amp: "&", apos: "'", gt: ">", lt: "<", quot: '"' };
+
+const decode = (text: string) =>
+  text.replace(/&(#x?)?(\w+);/g, (_, number: string | undefined, name: string) =>
+    number
+      ? String.fromCodePoint(Number.parseInt(name, number === "#x" ? 16 : 10))
+      : ENTITIES[name],
+  );
+
+function parseXml(xml: string) {
+  const document: XmlNode = { tag: "", text: "", children: [] };
+  const open = [document];
+  for (const [, close, tag, empty, text] of xml.matchAll(
+    /<(\/?)([^\s/>?!]+)[^>]*?(\/?)>|<[?!][^>]*>|([^<]+)/g,
+  )) {
+    const parent = open[open.length - 1];
+    if (text !== undefined) parent.text += decode(text);
+    else if (close) open.pop();
+    else if (tag) {
+      const node: XmlNode = { tag, text: "", children: [] };
+      parent.children.push(node);
+      if (!empty) open.push(node);
+    }
+  }
+  return document;
+}
+
+const child = (node: XmlNode | undefined, tag: string) => node?.children.find((c) => c.tag === tag);
+const textOf = (node: XmlNode | undefined, tag: string) => child(node, tag)?.text ?? "";
+
+export type Sany = {
+  variables: string[];
+  definitions: Map<string, XmlNode>;
+};
+
+const VARIABLE_KIND = "3";
+
+export function readSany(xml: string): Sany {
+  const modules = child(parseXml(xml), "modules");
+  const symbols = new Map<string, XmlNode>();
+  for (const entry of child(modules, "context")?.children ?? [])
+    symbols.set(textOf(entry, "UID"), entry.children[1]);
+  const root = textOf(modules, "RootModule");
+  let module: XmlNode | undefined;
+  for (const node of symbols.values())
+    if (node.tag === "ModuleNode" && textOf(node, "uniquename") === root) module = node;
+  const definitions = new Map<string, XmlNode>();
+  const variables: { uid: number; name: string }[] = [];
+  for (const ref of module?.children ?? []) {
+    if (ref.tag !== "OpDeclNodeRef" && ref.tag !== "UserDefinedOpKindRef") continue;
+    const uid = textOf(ref, "UID");
+    const node = symbols.get(uid);
+    if (!node) continue;
+    const name = textOf(node, "uniquename");
+    definitions.set(name, node);
+    if (node.tag === "OpDeclNode" && textOf(node, "kind") === VARIABLE_KIND)
+      variables.push({ uid: Number(uid), name });
+  }
+  variables.sort((a, b) => a.uid - b.uid);
+  return { variables: variables.map((v) => v.name), definitions };
+}
+
+export function readSpec({
+  module,
+  sany,
+  checks,
+}: {
+  module: string;
+  sany: Sany;
+  checks: Checks;
+}): Spec {
+  return { module, variables: sany.variables, ...checks };
+}
+
+const STATE_LEVEL = 1;
+
+export function initialOnlyProperties({ definitions }: Sany, { written, properties }: Spec) {
+  const replaced = new Map<string, string>();
+  for (const s of written)
+    if (s.key === "CONSTANT")
+      for (let i = 1; i + 1 < s.tokens.length; i++)
+        if (s.tokens[i] === "<-" && NAME.test(s.tokens[i + 1]))
+          replaced.set(s.tokens[i - 1], s.tokens[i + 1]);
+  const names = new Set<string>();
+  for (const name of properties) {
+    const definition = definitions.get(replaced.get(name) ?? name);
+    if (definition && Number(textOf(definition, "level")) <= STATE_LEVEL) names.add(name);
+  }
+  return names;
+}

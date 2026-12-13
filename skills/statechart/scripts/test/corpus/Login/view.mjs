@@ -1,1 +1,1 @@
-ZXhwb3J0IGNvbnN0IHN0YXRlID0gKHYpID0+IHYubWFpbi5zcGxpdCgiLiIpOw0K
+export const state = (v) => v.main.split(".");

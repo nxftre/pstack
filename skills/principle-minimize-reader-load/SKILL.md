@@ -1,1 +1,15 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtbWluaW1pemUtcmVhZGVyLWxvYWQNCmRlc2NyaXB0aW9uOiAiQXBwbHkgd2hlbiByZXZpZXdpbmcgb3Igc2hhcGluZyBjb2RlIHRoYXQncyBoYXJkIHRvIHRyYWNlLiBDb3VudCBsYXllcnMgYmV0d2VlbiBxdWVzdGlvbiBhbmQgYW5zd2VyLCBhbmQgaGlkZGVuIHN0YXRlIGluIHRoZSByZWFkZXIncyBoZWFkOyBjb2xsYXBzZSBvbmUtY2FsbGVyIHdyYXBwZXJzIGFuZCBzaHJpbmsgbXV0YWJsZSBzY29wZS4iDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQojIE1pbmltaXplIFJlYWRlciBMb2FkDQoNClJlYWRlciBsb2FkIGlzIHRoZSB3b3JrIGEgcmVhZGVyIG11c3QgZG8gdG8gdW5kZXJzdGFuZCBjb2RlLiBJdCBoYXMgdHdvIGluZGVwZW5kZW50IGF4ZXM6IGxheWVycyB0byB0cmFjZSBiZXR3ZWVuIHRoZSBxdWVzdGlvbiBhbmQgdGhlIGFuc3dlciwgYW5kIGhpZGRlbiBvciBtdXRhYmxlIHN0YXRlIHRvIGhvbGQgaW4gdGhlaXIgaGVhZC4gR3VhcmQgYm90aC4NCg0KLSBDb2xsYXBzZSBsYXllcnMgdGhhdCBvbmx5IGZvcndhcmQ6IHdyYXBwZXJzIHdpdGggb25lIGNhbGxlciwgYWRhcHRlcnMgd2l0aCBubyBzZWNvbmQgaW1wbGVtZW50YXRpb24sIHBhc3MtdGhyb3VnaCBtZXRob2RzLiBJbmxpbmUgdGhlbS4NCi0gU2hyaW5rIHN0YXRlIHNjb3BlOiByZXR1cm5zIG92ZXIgbXV0YXRpb25zLCBsb2NhbHMgb3ZlciBmaWVsZHMsIGZpZWxkcyBvdmVyIG1vZHVsZSBzdGF0ZSwgbW9kdWxlIHN0YXRlIG92ZXIgZ2xvYmFscy4gRGVyaXZlIGluc3RlYWQgb2Ygc3luYy4NCi0gTmFtZSBhbiBpbnZhcmlhbnQgb25jZSBhdCB0aGUgYm91bmRhcnksIG5vdCBpbiBldmVyeSBjb25zdW1lci4NCg0KVGhlIHRlc3Q6IGNhbiBhIG5ldyByZWFkZXIgYW5zd2VyICJ3aGVyZSBkb2VzIFggY29tZSBmcm9tPyIgYW5kICJ3aGF0IGNhbiBjaGFuZ2UgWD8iIGluIHVuZGVyIDMwIHNlY29uZHM/IElmIG5vdCwgY3V0IGxheWVycyBvciBjdXQgc3RhdGUuDQo=
+---
+name: principle-minimize-reader-load
+description: "Apply when reviewing or shaping code that's hard to trace. Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope."
+disable-model-invocation: true
+---
+
+# Minimize Reader Load
+
+Reader load is the work a reader must do to understand code. It has two independent axes: layers to trace between the question and the answer, and hidden or mutable state to hold in their head. Guard both.
+
+- Collapse layers that only forward: wrappers with one caller, adapters with no second implementation, pass-through methods. Inline them.
+- Shrink state scope: returns over mutations, locals over fields, fields over module state, module state over globals. Derive instead of sync.
+- Name an invariant once at the boundary, not in every consumer.
+
+The test: can a new reader answer "where does X come from?" and "what can change X?" in under 30 seconds? If not, cut layers or cut state.

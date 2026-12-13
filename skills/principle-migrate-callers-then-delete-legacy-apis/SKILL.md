@@ -1,1 +1,14 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtbWlncmF0ZS1jYWxsZXJzLXRoZW4tZGVsZXRlLWxlZ2FjeS1hcGlzDQpkZXNjcmlwdGlvbjogIkFwcGx5IHdoZW4gaW50cm9kdWNpbmcgYSBuZXcgaW50ZXJuYWwgQVBJIHdoaWxlIG9sZCBjYWxsZXJzIHN0aWxsIGV4aXN0LiBNaWdyYXRlIGNhbGxlcnMgYW5kIGRlbGV0ZSB0aGUgb2xkIEFQSSBpbiB0aGUgc2FtZSB3YXZlIGluc3RlYWQgb2YgcHJlc2VydmluZyBjb21wYXRpYmlsaXR5IGxheWVycy4iDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQojIE1pZ3JhdGUgQ2FsbGVycyBUaGVuIERlbGV0ZSBMZWdhY3kgQVBJcw0KDQotIFVwZGF0ZSB0ZXN0cyB0byBhc3NlcnQgdGhlIG5ldyBjb250cmFjdCwgYW5kIGRlbGV0ZSB0ZXN0cyB0aGF0IG9ubHkgcHJvdGVjdCBwcmUtcmVmYWN0b3IgaW1wbGVtZW50YXRpb24gZGV0YWlscw0KDQoqKldoZW4gdGhpcyBhcHBsaWVzOioqDQotIE5vIGV4dGVybmFsIHVzZXJzIGRlcGVuZCBvbiBiYWNrd2FyZCBjb21wYXRpYmlsaXR5DQotIFRoZSBwcm9qZWN0IGNhbiBhYnNvcmIgY29vcmRpbmF0ZWQgYnJlYWtpbmcgY2hhbmdlcw0KLSBUaGUgbmV3IEFQSSBpcyBwYXJ0IG9mIGEgc2ltcGxpZmljYXRpb24gb3IgcmVmYWN0b3IgaW5pdGlhdGl2ZQ0K
+---
+name: principle-migrate-callers-then-delete-legacy-apis
+description: "Apply when introducing a new internal API while old callers still exist. Migrate callers and delete the old API in the same wave instead of preserving compatibility layers."
+disable-model-invocation: true
+---
+
+# Migrate Callers Then Delete Legacy APIs
+
+- Update tests to assert the new contract, and delete tests that only protect pre-refactor implementation details
+
+**When this applies:**
+- No external users depend on backward compatibility
+- The project can absorb coordinated breaking changes
+- The new API is part of a simplification or refactor initiative

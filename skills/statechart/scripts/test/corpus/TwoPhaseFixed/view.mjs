@@ -1,1 +1,1 @@
-ZXhwb3J0IGNvbnN0IHN0YXRlID0gKHYpID0+ICh7IE1hbmFnZXI6IHYudG1TdGF0ZSwgcjE6IHYucm1TdGF0ZS5yMSwgcjI6IHYucm1TdGF0ZS5yMiB9KTsNCg==
+export const state = (v) => ({ Manager: v.tmState, r1: v.rmState.r1, r2: v.rmState.r2 });

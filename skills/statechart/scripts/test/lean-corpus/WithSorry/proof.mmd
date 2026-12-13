@@ -1,1 +1,23 @@
-LS0tDQp0aXRsZTogIm1haW4gLSBwcm9vZiINCi0tLQ0KZmxvd2NoYXJ0IFREDQogIGIwKCJuICsgMSAjNjI7IDAiKQ0KICBiMVsidXNlcyBiYWRfaGVscGVyPGJyLz5EZXBlbmRzIG9uIHVucHJvdmVuIGdhcCJdDQogIGIye3siVW5wcm92ZW4gZ2FwIChzb3JyeSkifX0NCiAgYjAgPT0+fCJXaGVuIHRydWUifCBiMQ0KICBiMCA9PT58IldoZW4gZmFsc2UifCBiMg0KICBzdWJncmFwaCBsZyBbIkxlZ2VuZCJdDQogICAgbGcwWyJUaGVvcmVtIl0NCiAgICBsZzFbIlVucHJvdmVuIGdhcCAoc29ycnkpIl0NCiAgICBsZzJbIkRlcGVuZHMgb24gdW5wcm92ZW4gZ2FwIl0NCiAgZW5kDQogIGNsYXNzRGVmIGdvYWxSb290IGZpbGw6I2U4ZjJmZixzdHJva2U6IzE2ODBmMyxzdHJva2Utd2lkdGg6MnB4LGNvbG9yOiMwZDRlYTYNCiAgY2xhc3NEZWYgc29ycnkgZmlsbDojZmZlY2VlLHN0cm9rZTojZTcyZTNiLHN0cm9rZS13aWR0aDoyLjVweCxjb2xvcjojY2QyODM0DQogIGNsYXNzRGVmIHJlc3RzT24gZmlsbDojZmZmM2U2LHN0cm9rZTojZTg3MzBjLHN0cm9rZS13aWR0aDoyLjVweCxjb2xvcjojYjg1YTA2DQogIGNsYXNzIGIwIGdvYWxSb290DQogIGNsYXNzIGIxIHJlc3RzT24NCiAgY2xhc3MgYjIgc29ycnkNCiAgY2xhc3MgbGcwIGdvYWxSb290DQogIGNsYXNzIGxnMSBzb3JyeQ0KICBjbGFzcyBsZzIgcmVzdHNPbg0K
+---
+title: "main - proof"
+---
+flowchart TD
+  b0("n + 1 #62; 0")
+  b1["uses bad_helper<br/>Depends on unproven gap"]
+  b2{{"Unproven gap (sorry)"}}
+  b0 ==>|"When true"| b1
+  b0 ==>|"When false"| b2
+  subgraph lg ["Legend"]
+    lg0["Theorem"]
+    lg1["Unproven gap (sorry)"]
+    lg2["Depends on unproven gap"]
+  end
+  classDef goalRoot fill:#e8f2ff,stroke:#1680f3,stroke-width:2px,color:#0d4ea6
+  classDef sorry fill:#ffecee,stroke:#e72e3b,stroke-width:2.5px,color:#cd2834
+  classDef restsOn fill:#fff3e6,stroke:#e8730c,stroke-width:2.5px,color:#b85a06
+  class b0 goalRoot
+  class b1 restsOn
+  class b2 sorry
+  class lg0 goalRoot
+  class lg1 sorry
+  class lg2 restsOn

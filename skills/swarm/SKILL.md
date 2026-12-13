@@ -1,1 +1,43 @@
-LS0tDQpuYW1lOiBzd2FybQ0KZGVzY3JpcHRpb246ICJGYW4gb3V0IE4gcGFyYWxsZWwgd29ya2VycywgZHJhaW4gdGhlbSwgYW5kIHJldHVybiBvbmUgcmVwb3J0LiBVc2UgZm9yIC9zd2FybSwgJ3N3YXJtIHRoaXMnLCBvciBwYXJhbGxlbCBjb3ZlcmFnZSwgcmFjZXMsIGdhdW50bGV0cywgYW5kIGV4cGxvcmF0aW9uLiINCmRpc2FibGUtbW9kZWwtaW52b2NhdGlvbjogdHJ1ZQ0KLS0tDQoNCiMgU3dhcm0NCg0KIyMgU3RhcnQNCg0KT3BlbiBhIHRvZG9saXN0IHdpdGggb25lIGVudHJ5IHBlciBwaGFzZSBiZWZvcmUgbGF1bmNoaW5nIGFueXRoaW5nLg0KDQoxLiBGcmFtZQ0KMi4gRmFuIG91dA0KMy4gQWdncmVnYXRlDQo0LiBSZXBvcnQNCg0KIyMgUGhhc2UgQTogRnJhbWUNCg0KMS4gU3RhdGUgdGhlIGRvbmUgcHJlZGljYXRlIGFuZCB0aGUgYXJ0aWZhY3Qgb3IgcmVwb3J0IHRoZSBzd2FybSBtdXN0IHJldHVybi4NCjIuIENob29zZSB0aGUgc2hhcGUuIFBhcnRpdGlvbiBpbnRvIHNsaWNlcywgcmFjZSBOIHdvcmtlcnMgb24gaWRlbnRpY2FsIGJyaWVmcywgb3IgbWl4IGJvdGguIEZvciBhIHJhY2Ugb3IgbWl4ZWQgc2hhcGUsIGRlY2xhcmUgYGZpcnN0IHBhc3NgLCBgcmFuayBhbGxgLCBvciBgYmVzdC1vZmAgYmVmb3JlIHNwYXduaW5nLg0KMy4gUGljayB0aGUgd29ya2VyIG1vZGVsIGZyb20gdGhlIGBzd2FybSB3b3JrZXJzYCBsaW5lIGluIHRoZSBwc3RhY2sgc2V0dGluZ3MgZmlsZSAoYH4vLmN1cnNvci9ydWxlcy9wc3RhY2stbW9kZWxzLm1kY2AgaW4gQ3Vyc29yLCBgfi8uY2xhdWRlL3J1bGVzL3BzdGFjay1tb2RlbHMubWRgIGluIENsYXVkZSBDb2RlLCBgfi8uYWdlbnRzL3BzdGFjay1tb2RlbHMubWRgIGluIG90aGVyIGhhcm5lc3NlcykuIElmIHRoZSBmaWxlIG9yIHRoYXQgbGluZSBpcyBtaXNzaW5nLCB1c2UgYGNsYXVkZS1vcHVzLTUtNS1oaWdoLWZhc3RgLiBGb3IgYGF1dG9gIG9yIGBpbmhlcml0LXBhcmVudGAsIG9taXQgYG1vZGVsYCBzbyB0aGUgd29ya2VycyBydW4gb24gdGhlIHBhcmVudCBtb2RlbC4gSWYgeW91ciBzdWJhZ2VudCB0b29sIHJlamVjdHMgYSBzbHVnLCB1c2UgdGhlIGRlZmF1bHQgYW5kIHNheSBzby4gSWYgaXQgcmVqZWN0cyB0aGUgZGVmYXVsdCwgdXNlIHRoZSBjbG9zZXN0IHZhbGlkIHNsdWcgb2YgdGhlIHNhbWUgZmFtaWx5IGZyb20gaXRzIGVycm9yIG1lc3NhZ2Ugb3IgeW91ciBoYXJuZXNzJ3MgbW9kZWwgbGlzdC4gRm9yIGEgbW9kZWwgcmFjZSwgbmFtZSBlYWNoIGFybSdzIG1vZGVsIHVwIGZyb250LiBQaWNrIGVhY2ggc3ViYWdlbnQncyByZWFzb25pbmcgbGV2ZWwgZm9yIHRoZSBqb2IsIHBlciB0aGUgU3ViYWdlbnRzIHNlY3Rpb24gb2YgdGhlICoqcG90ZXRvLW1vZGUqKiBza2lsbC4NCjQuIEdpdmUgZWFjaCB3b3JrZXIgaXRzIG93biB3cml0YWJsZSBvdXRwdXQgd2hlbiBpdCB3cml0ZXMuIFdoZW4gd29ya2VycyB2ZXJpZnkgb3IgbWVhc3VyZSBjb21taXRzLCBlYWNoIGJyaWVmIG5hbWVzIHRoZSBleGFjdCBTSEFzLiBBIG1lYXN1cmVtZW50IGJyaWVmIGFsc28gbmFtZXMgdGhlIG1ldGhvZCAoc2FtcGxlIGNvdW50LCB3aGF0IG9uZSBzYW1wbGUgaXMsIG9yZGVyKS4gVGhlIHdvcmtlciByZWNvcmRzIGJvdGggaW4gaXRzIHJlc3VsdC4NCg0KIyMgUGhhc2UgQjogRmFuIG91dA0KDQpTcGF3biBhbGwgTiB3b3JrZXJzIGluIG9uZSBtZXNzYWdlIHdpdGggYHN1YmFnZW50X3R5cGU6IGdlbmVyYWxQdXJwb3NlYCwgYGVudmlyb25tZW50OiAiY2xvdWQiYCwgYHJ1bl9pbl9iYWNrZ3JvdW5kOiB0cnVlYCwgYW5kIHRoZSBzdGVwIDMgbW9kZWwsIGxlZnQgdW5zZXQgZm9yIGBhdXRvYCBvciBgaW5oZXJpdC1wYXJlbnRgLiBVc2UgYGVudmlyb25tZW50OiAibG9jYWwiYCBvbmx5IHdoZW4gdGhlIHdvcmtlciBuZWVkcyBhY2Nlc3MgdG8gc29tZXRoaW5nIG9uIHRoZSB1c2VyJ3MgY29tcHV0ZXIuDQoNCldoZW4gYSB3b3JrZXIgbXVzdCBzdGFydCBmcm9tIGEgbm9uLWRlZmF1bHQgcHVzaGVkIGJyYW5jaCwgcGFzcyBgY2xvdWRfYmFzZV9icmFuY2hgLg0KDQoqKk90aGVyIGhhcm5lc3Nlcy4qKiBUaGVzZSBwYXJhbWV0ZXJzIGJlbG9uZyB0byBDdXJzb3IncyBgVGFza2AgdG9vbCwgYW5kIGBlbnZpcm9ubWVudDogImNsb3VkImAgcnVucyBhIEN1cnNvciBjbG91ZCBhZ2VudC4gSW4gYW5vdGhlciBoYXJuZXNzLCB1c2UgaXRzIHN1YmFnZW50IHRvb2w6IGBBZ2VudGAgaW4gQ2xhdWRlIENvZGUgKGBzdWJhZ2VudF90eXBlOiBnZW5lcmFsLXB1cnBvc2VgKSwgYHRhc2tgIGluIE9wZW5Db2RlIChgc3ViYWdlbnRfdHlwZTogZ2VuZXJhbGApLCBgc3Bhd25fYWdlbnRgIGluIENvZGV4LiBXb3JrZXJzIHJ1biBsb2NhbGx5IHRoZXJlLCBzbyBnaXZlIGVhY2ggb25lIGl0cyBvd24gd29ya3RyZWUgb3Igb3V0cHV0IHBhdGguIEtlZXAgdGhlIGJyaWVmIGFuZCB0aGUgbW9kZWwuIERyb3AgcGFyYW1ldGVycyB5b3VyIHRvb2wgZG9lc24ndCBoYXZlLiBJZiB5b3VyIGhhcm5lc3MgaGFzIG5vIHN1YmFnZW50IHRvb2wsIGFzIGluIFBpIHdpdGhvdXQgYW4gZXh0ZW5zaW9uLCBydW4gdGhlIHdvcmtlcnMgeW91cnNlbGYsIG9uZSBhZnRlciBhbm90aGVyLg0KDQpFdmVyeSBicmllZiBzdGFuZHMgYWxvbmUuIEluY2x1ZGUgdGhlIGdvYWwsIHNjb3BlLCBleGFjdCBzbGljZSBvciByYWNlIGFybSwgaG93IHRvIHZlcmlmeSwgYW5kIHdoYXQgdG8gcmVwb3J0LiBSZXBvcnRzIHVzZSBgUEFTU2AsIGBJU1NVRVNgLCBvciBgQkxPQ0tFRGAgd2l0aCBldmlkZW5jZS4gQSB3b3JrZXIgdGhhdCBjYW4gcHJvdmUgYSBkZWZlY3QgcmVwb3J0cyBgSVNTVUVTYCBhbmQgbGlzdHMgZXZlcnkgaXNzdWUgaXQgY2FuIHByb3ZlLCBub3Qgb25seSB0aGUgZmlyc3QuDQoNCklmIGEgd29ya2VyIGRyb3BzIG91dCwgcHJvY2VlZCB3aXRoIE4tMSBhbmQgbm90ZSBpdC4NCg0KIyMgUGhhc2UgQzogQWdncmVnYXRlDQoNClJlYWQgdGhlIHRlcm1pbmFsIHJlc3VsdHMuIERyb3AgYSByZXN1bHQgdGhhdCBkb2VzIG5vdCByZWNvcmQgdGhlIFNIQXMgYW5kIG1ldGhvZCBpdHMgYnJpZWYgbmFtZXMsIGFuZCByZXNwYXduIHRoYXQgd29ya2VyIG9uY2UuIEFmdGVyIGEgc2Vjb25kIG1pc3MsIHJlY29yZCBhIGdhcC4gQSBnYXAgZG9lcyBub3QgY291bnQgYXMgYSBwYXNzLiBGb3IgY292ZXJhZ2UsIGV2ZXJ5IHJlcXVpcmVkIHNsaWNlIG5lZWRzIGEgcmVzdWx0LiBGb3IgYSByYWNlLCBhcHBseSB0aGUgc2VsZWN0aW9uIHJ1bGUgZGVjbGFyZWQgdXAgZnJvbnQuIFVzZSBmaXJzdCBwYXNzLCByYW5rIGFsbCwgb3IgYmVzdC1vZi4gRG8gbm90IHBhc3RlIHJhdyB3b3JrZXIgZHVtcHMuDQoNCiMjIFBoYXNlIEQ6IFJlcG9ydA0KDQpSZXR1cm4gb25lIGNvbnNvbGlkYXRlZCBpbi1jaGF0IHJlcG9ydCB3aXRoIGEgcmVzdWx0IHRhYmxlLCBpc3N1ZSBvbmUtbGluZXJzLCBnYXBzIG9yIGRyb3BvdXRzLCBhbmQgdGhlIHJhY2UgcnVsZSB3aGVuIHVzZWQuDQo=
+---
+name: swarm
+description: "Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration."
+disable-model-invocation: true
+---
+
+# Swarm
+
+## Start
+
+Open a todolist with one entry per phase before launching anything.
+
+1. Frame
+2. Fan out
+3. Aggregate
+4. Report
+
+## Phase A: Frame
+
+1. State the done predicate and the artifact or report the swarm must return.
+2. Choose the shape. Partition into slices, race N workers on identical briefs, or mix both. For a race or mixed shape, declare `first pass`, `rank all`, or `best-of` before spawning.
+3. Pick the worker model from the `swarm workers` line in the pstack settings file (`~/.cursor/rules/pstack-models.mdc` in Cursor, `~/.claude/rules/pstack-models.md` in Claude Code, `~/.agents/pstack-models.md` in other harnesses). If the file or that line is missing, use `claude-opus-5-5-high-fast`. For `auto` or `inherit-parent`, omit `model` so the workers run on the parent model. If your subagent tool rejects a slug, use the default and say so. If it rejects the default, use the closest valid slug of the same family from its error message or your harness's model list. For a model race, name each arm's model up front. Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill.
+4. Give each worker its own writable output when it writes. When workers verify or measure commits, each brief names the exact SHAs. A measurement brief also names the method (sample count, what one sample is, order). The worker records both in its result.
+
+## Phase B: Fan out
+
+Spawn all N workers in one message with `subagent_type: generalPurpose`, `environment: "cloud"`, `run_in_background: true`, and the step 3 model, left unset for `auto` or `inherit-parent`. Use `environment: "local"` only when the worker needs access to something on the user's computer.
+
+When a worker must start from a non-default pushed branch, pass `cloud_base_branch`.
+
+**Other harnesses.** These parameters belong to Cursor's `Task` tool, and `environment: "cloud"` runs a Cursor cloud agent. In another harness, use its subagent tool: `Agent` in Claude Code (`subagent_type: general-purpose`), `task` in OpenCode (`subagent_type: general`), `spawn_agent` in Codex. Workers run locally there, so give each one its own worktree or output path. Keep the brief and the model. Drop parameters your tool doesn't have. If your harness has no subagent tool, as in Pi without an extension, run the workers yourself, one after another.
+
+Every brief stands alone. Include the goal, scope, exact slice or race arm, how to verify, and what to report. Reports use `PASS`, `ISSUES`, or `BLOCKED` with evidence. A worker that can prove a defect reports `ISSUES` and lists every issue it can prove, not only the first.
+
+If a worker drops out, proceed with N-1 and note it.
+
+## Phase C: Aggregate
+
+Read the terminal results. Drop a result that does not record the SHAs and method its brief names, and respawn that worker once. After a second miss, record a gap. A gap does not count as a pass. For coverage, every required slice needs a result. For a race, apply the selection rule declared up front. Use first pass, rank all, or best-of. Do not paste raw worker dumps.
+
+## Phase D: Report
+
+Return one consolidated in-chat report with a result table, issue one-liners, gaps or dropouts, and the race rule when used.

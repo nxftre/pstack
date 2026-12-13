@@ -1,1 +1,11 @@
-LS0tLSBNT0RVTEUgQ291bnRlck9yZGVyIC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNClZBUklBQkxFIHgNCkluaXQgPT0geCA9IDANCkEgPT0geCA9IDAgL1wgeCcgPSAxDQpCID09IHggPSAwIC9cIHgnID0gOQ0KTmV4dCA9PSBCIFwvIEENClNwZWMgPT0gSW5pdCAvXCBbXVtOZXh0XV94DQpTbWFsbCA9PSB4IDwgNQ0KRXZlbiA9PSB4ICUgMiA9IDANCj09PT0NCg==
+---- MODULE CounterOrder ----
+EXTENDS Naturals
+VARIABLE x
+Init == x = 0
+A == x = 0 /\ x' = 1
+B == x = 0 /\ x' = 9
+Next == B \/ A
+Spec == Init /\ [][Next]_x
+Small == x < 5
+Even == x % 2 = 0
+====

@@ -1,1 +1,62 @@
-aW1wb3J0IHsgY3JlYXRlSGFzaCB9IGZyb20gIm5vZGU6Y3J5cHRvIjsNCmltcG9ydCB7IGV4aXN0c1N5bmMsIHJlYWRGaWxlU3luYywgd3JpdGVGaWxlU3luYyB9IGZyb20gIm5vZGU6ZnMiOw0KaW1wb3J0IHsgam9pbiB9IGZyb20gIm5vZGU6cGF0aCI7DQoNCmNvbnN0IHNjcmlwdHNEaXJlY3RvcnkgPSBpbXBvcnQubWV0YS5kaXI7DQpjb25zdCBub2RlTW9kdWxlc0RpcmVjdG9yeSA9IGpvaW4oc2NyaXB0c0RpcmVjdG9yeSwgIm5vZGVfbW9kdWxlcyIpOw0KY29uc3QgY29tbWFuZGVyUGFja2FnZVBhdGggPSBqb2luKA0KICBub2RlTW9kdWxlc0RpcmVjdG9yeSwNCiAgImNvbW1hbmRlciIsDQogICJwYWNrYWdlLmpzb24iDQopOw0KY29uc3QgaW5zdGFsbEtleVBhdGggPSBqb2luKA0KICBub2RlTW9kdWxlc0RpcmVjdG9yeSwNCiAgIi5wb3RldG8tbW9kZS10b29scy1pbnN0YWxsLWtleSINCik7DQoNCmZ1bmN0aW9uIGN1cnJlbnRJbnN0YWxsS2V5KCk6IHN0cmluZyB7DQogIHJldHVybiBjcmVhdGVIYXNoKCJzaGEyNTYiKQ0KICAgIC51cGRhdGUocmVhZEZpbGVTeW5jKGpvaW4oc2NyaXB0c0RpcmVjdG9yeSwgInBhY2thZ2UuanNvbiIpKSkNCiAgICAudXBkYXRlKCJcMCIpDQogICAgLnVwZGF0ZShyZWFkRmlsZVN5bmMoam9pbihzY3JpcHRzRGlyZWN0b3J5LCAiYnVuLmxvY2siKSkpDQogICAgLmRpZ2VzdCgiaGV4Iik7DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBlbnN1cmVEZXBlbmRlbmNpZXNJbnN0YWxsZWQoKTogdm9pZCB7DQogIGNvbnN0IGluc3RhbGxLZXkgPSBjdXJyZW50SW5zdGFsbEtleSgpOw0KICBpZiAoDQogICAgZXhpc3RzU3luYyhjb21tYW5kZXJQYWNrYWdlUGF0aCkgJiYNCiAgICBleGlzdHNTeW5jKGluc3RhbGxLZXlQYXRoKSAmJg0KICAgIHJlYWRGaWxlU3luYyhpbnN0YWxsS2V5UGF0aCwgInV0ZjgiKS50cmltKCkgPT09IGluc3RhbGxLZXkNCiAgKSB7DQogICAgcmV0dXJuOw0KICB9DQoNCiAgY29uc3QgcmVzdWx0ID0gQnVuLnNwYXduU3luYygNCiAgICBbcHJvY2Vzcy5leGVjUGF0aCwgImluc3RhbGwiLCAiLS1mcm96ZW4tbG9ja2ZpbGUiXSwNCiAgICB7IGN3ZDogc2NyaXB0c0RpcmVjdG9yeSB9DQogICk7DQogIGlmIChyZXN1bHQuZXhpdENvZGUgIT09IDApIHsNCiAgICBwcm9jZXNzLnN0ZG91dC53cml0ZShyZXN1bHQuc3Rkb3V0KTsNCiAgICBwcm9jZXNzLnN0ZGVyci53cml0ZShyZXN1bHQuc3RkZXJyKTsNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgYnVuIGluc3RhbGwgLS1mcm96ZW4tbG9ja2ZpbGUgZXhpdGVkIHdpdGggc3RhdHVzICR7cmVzdWx0LmV4aXRDb2RlfWANCiAgICApOw0KICB9DQogIGlmICghZXhpc3RzU3luYyhjb21tYW5kZXJQYWNrYWdlUGF0aCkpIHsNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICAiYnVuIGluc3RhbGwgLS1mcm96ZW4tbG9ja2ZpbGUgY29tcGxldGVkIHdpdGhvdXQgaW5zdGFsbGluZyBjb21tYW5kZXIiDQogICAgKTsNCiAgfQ0KDQogIHdyaXRlRmlsZVN5bmMoaW5zdGFsbEtleVBhdGgsIGAke2luc3RhbGxLZXl9XG5gKTsNCg0KICBjb25zdCByZXN0YXJ0ZWQgPSBCdW4uc3Bhd25TeW5jKFtwcm9jZXNzLmV4ZWNQYXRoLCAuLi5wcm9jZXNzLmFyZ3Yuc2xpY2UoMSldLCB7DQogICAgY3dkOiBwcm9jZXNzLmN3ZCgpLA0KICAgIGVudjogcHJvY2Vzcy5lbnYsDQogICAgc3RkaW46ICJpbmhlcml0IiwNCiAgICBzdGRvdXQ6ICJpbmhlcml0IiwNCiAgICBzdGRlcnI6ICJpbmhlcml0IiwNCiAgfSk7DQogIHByb2Nlc3MuZXhpdChyZXN0YXJ0ZWQuZXhpdENvZGUgPz8gMSk7DQp9DQo=
+import { createHash } from "node:crypto";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
+const scriptsDirectory = import.meta.dir;
+const nodeModulesDirectory = join(scriptsDirectory, "node_modules");
+const commanderPackagePath = join(
+  nodeModulesDirectory,
+  "commander",
+  "package.json"
+);
+const installKeyPath = join(
+  nodeModulesDirectory,
+  ".poteto-mode-tools-install-key"
+);
+
+function currentInstallKey(): string {
+  return createHash("sha256")
+    .update(readFileSync(join(scriptsDirectory, "package.json")))
+    .update("\0")
+    .update(readFileSync(join(scriptsDirectory, "bun.lock")))
+    .digest("hex");
+}
+
+export function ensureDependenciesInstalled(): void {
+  const installKey = currentInstallKey();
+  if (
+    existsSync(commanderPackagePath) &&
+    existsSync(installKeyPath) &&
+    readFileSync(installKeyPath, "utf8").trim() === installKey
+  ) {
+    return;
+  }
+
+  const result = Bun.spawnSync(
+    [process.execPath, "install", "--frozen-lockfile"],
+    { cwd: scriptsDirectory }
+  );
+  if (result.exitCode !== 0) {
+    process.stdout.write(result.stdout);
+    process.stderr.write(result.stderr);
+    throw new Error(
+      `bun install --frozen-lockfile exited with status ${result.exitCode}`
+    );
+  }
+  if (!existsSync(commanderPackagePath)) {
+    throw new Error(
+      "bun install --frozen-lockfile completed without installing commander"
+    );
+  }
+
+  writeFileSync(installKeyPath, `${installKey}\n`);
+
+  const restarted = Bun.spawnSync([process.execPath, ...process.argv.slice(1)], {
+    cwd: process.cwd(),
+    env: process.env,
+    stdin: "inherit",
+    stdout: "inherit",
+    stderr: "inherit",
+  });
+  process.exit(restarted.exitCode ?? 1);
+}

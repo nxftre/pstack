@@ -1,1 +1,10 @@
-LS0tLSBNT0RVTEUgQ291bnRlckluc3RhbmNlIC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNClZBUklBQkxFIHgNCnZhcnMgPT0gPDx4Pj4NCkMgPT0gSU5TVEFOQ0UgQ291bnRlclN0ZXBzDQpJbml0ID09IHggPSAwDQpOZXh0ID09IEMhVXAgXC8gQyFCYWNrDQpTcGVjID09IEluaXQgL1wgW11bTmV4dF1fdmFycyAvXCBXRl92YXJzKE5leHQpDQpSZWFjaGVzVGhyZWUgPT0gPD4oeCA9IDMpDQo9PT09DQo=
+---- MODULE CounterInstance ----
+EXTENDS Naturals
+VARIABLE x
+vars == <<x>>
+C == INSTANCE CounterSteps
+Init == x = 0
+Next == C!Up \/ C!Back
+Spec == Init /\ [][Next]_vars /\ WF_vars(Next)
+ReachesThree == <>(x = 3)
+====

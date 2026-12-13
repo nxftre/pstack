@@ -1,1 +1,37 @@
-aW1wb3J0IHR5cGUgeyBCbG9jaywgR29hbElkLCBQcm9vZlRyZWUsIFJvb3RCbG9jaywgU3RlcElkIH0gZnJvbSAiLi4vaXIudHMiOw0KDQpleHBvcnQgZnVuY3Rpb24gYnVpbGRCbG9ja3ModHJlZTogUHJvb2ZUcmVlKTogUm9vdEJsb2NrW10gew0KICBjb25zdCBidWlsZEZyb20gPSAoZW50cnk6IEdvYWxJZCk6IEJsb2NrID0+IHsNCiAgICBjb25zdCBzdGVwczogU3RlcElkW10gPSBbXTsNCiAgICBsZXQgY3VyID0gZW50cnk7DQogICAgbGV0IGludG86IEJsb2NrW10gPSBbXTsNCg0KICAgIGZvciAoOzspIHsNCiAgICAgIGNvbnN0IGNsb3NlID0gdHJlZS5jbG9zZXMuZ2V0KGN1cik7DQogICAgICBpZiAoIWNsb3NlKSBicmVhazsNCiAgICAgIHN0ZXBzLnB1c2goY2xvc2Uuc3RlcCk7DQogICAgICBpZiAoY2xvc2Uub3BlbnMubGVuZ3RoID09PSAwKSBicmVhazsNCiAgICAgIGlmIChjbG9zZS5vcGVucy5sZW5ndGggPT09IDEpIHsNCiAgICAgICAgY3VyID0gY2xvc2Uub3BlbnNbMF07DQogICAgICAgIGNvbnRpbnVlOw0KICAgICAgfQ0KICAgICAgaW50byA9IGNsb3NlLm9wZW5zLm1hcCgoY2hpbGRHb2FsKSA9PiBidWlsZEZyb20oY2hpbGRHb2FsKSk7DQogICAgICBicmVhazsNCiAgICB9DQoNCiAgICByZXR1cm4gew0KICAgICAgZW50cnksDQogICAgICBzdGVwcywNCiAgICAgIGlubGluZWQ6IG5ldyBNYXAoKSwNCiAgICAgIGVycm9yTGFiZWw6IHVuZGVmaW5lZCwNCiAgICAgIGxhc3Q6IGN1ciwNCiAgICAgIGludG8sDQogICAgICBtYXJrczogbmV3IFNldCgpLA0KICAgIH07DQogIH07DQoNCiAgcmV0dXJuIHRyZWUucm9vdHMubWFwKChyb290KSA9PiAoew0KICAgIHJvb3QsDQogICAgYmxvY2s6IGJ1aWxkRnJvbShyb290LmdvYWwpLA0KICB9KSk7DQp9DQo=
+import type { Block, GoalId, ProofTree, RootBlock, StepId } from "../ir.ts";
+
+export function buildBlocks(tree: ProofTree): RootBlock[] {
+  const buildFrom = (entry: GoalId): Block => {
+    const steps: StepId[] = [];
+    let cur = entry;
+    let into: Block[] = [];
+
+    for (;;) {
+      const close = tree.closes.get(cur);
+      if (!close) break;
+      steps.push(close.step);
+      if (close.opens.length === 0) break;
+      if (close.opens.length === 1) {
+        cur = close.opens[0];
+        continue;
+      }
+      into = close.opens.map((childGoal) => buildFrom(childGoal));
+      break;
+    }
+
+    return {
+      entry,
+      steps,
+      inlined: new Map(),
+      errorLabel: undefined,
+      last: cur,
+      into,
+      marks: new Set(),
+    };
+  };
+
+  return tree.roots.map((root) => ({
+    root,
+    block: buildFrom(root.goal),
+  }));
+}

@@ -1,1 +1,359 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHsgc3Bhd24sIHNwYXduU3luYyB9IGZyb20gIm5vZGU6Y2hpbGRfcHJvY2VzcyI7DQppbXBvcnQgeyBvbmNlIH0gZnJvbSAibm9kZTpldmVudHMiOw0KaW1wb3J0IGZzIGZyb20gIm5vZGU6ZnMiOw0KaW1wb3J0IG9zIGZyb20gIm5vZGU6b3MiOw0KaW1wb3J0IHBhdGggZnJvbSAibm9kZTpwYXRoIjsNCmltcG9ydCB7IHRlc3QgfSBmcm9tICJub2RlOnRlc3QiOw0KaW1wb3J0IHsgc2V0VGltZW91dCBhcyBzbGVlcCB9IGZyb20gIm5vZGU6dGltZXJzL3Byb21pc2VzIjsNCmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICJub2RlOnVybCI7DQppbXBvcnQgeyBleHRyYWN0RmFjdHMgfSBmcm9tICIuLi9sZWFuL3J1bi50cyI7DQoNCmNvbnN0IGhlcmUgPSBwYXRoLmRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKTsNCmNvbnN0IGNvcnB1cyA9IHBhdGguam9pbihoZXJlLCAibGVhbi1jb3JwdXMiKTsNCmNvbnN0IGVudHJ5VHMgPSBwYXRoLmpvaW4oaGVyZSwgIi4uL3N0YXRlY2hhcnQudHMiKTsNCmNvbnN0IGxhdW5jaGVyID0gcGF0aC5qb2luKGhlcmUsICIuLi9zdGF0ZWNoYXJ0Iik7DQpjb25zdCByZWFkID0gKGZpbGU6IHN0cmluZykgPT4gZnMucmVhZEZpbGVTeW5jKGZpbGUsICJ1dGY4Iik7DQoNCmZ1bmN0aW9uIHJ1bkNsaShpbnB1dDogew0KICBhcmdzOiBzdHJpbmdbXTsNCiAgZW52PzogTm9kZUpTLlByb2Nlc3NFbnY7DQogIGNvbW1hbmQ/OiBzdHJpbmdbXTsNCiAgY3dkPzogc3RyaW5nOw0KfSkgew0KICBjb25zdCBbZmlsZSwgLi4ucHJlZml4XSA9IGlucHV0LmNvbW1hbmQgPz8gW3Byb2Nlc3MuZXhlY1BhdGgsIGVudHJ5VHNdOw0KICByZXR1cm4gc3Bhd25TeW5jKGZpbGUsIFsuLi5wcmVmaXgsIC4uLmlucHV0LmFyZ3NdLCB7DQogICAgZW5jb2Rpbmc6ICJ1dGY4IiwNCiAgICBjd2Q6IGlucHV0LmN3ZCwNCiAgICBlbnY6IHsgLi4ucHJvY2Vzcy5lbnYsIC4uLmlucHV0LmVudiB9LA0KICB9KTsNCn0NCg0KZm9yIChjb25zdCBuYW1lIG9mIGZzLnJlYWRkaXJTeW5jKGNvcnB1cykuc29ydCgpKSB7DQogIGNvbnN0IGRpciA9IHBhdGguam9pbihjb3JwdXMsIG5hbWUpOw0KICBpZiAoIWZzLnN0YXRTeW5jKGRpcikuaXNEaXJlY3RvcnkoKSkgY29udGludWU7DQoNCiAgdGVzdChgbGVhbiBjb3JwdXMgcmVwbGF5OiAke25hbWV9IG1hdGNoZXMgZ29sZGVuIHJlcG9ydCwgY2hhcnRzLCBhbmQgZXhpdCBjb2RlYCwgKCkgPT4gew0KICAgIGNvbnN0IHRtcCA9IGZzLm1rZHRlbXBTeW5jKHBhdGguam9pbihvcy50bXBkaXIoKSwgInN0YXRlY2hhcnQtbGVhbi1jbGktIikpOw0KICAgIHRyeSB7DQogICAgICBjb25zdCBvdXQgPSBwYXRoLmpvaW4odG1wLCAib3V0Iik7DQogICAgICBjb25zdCByID0gcnVuQ2xpKHsNCiAgICAgICAgYXJnczogW3BhdGguam9pbihkaXIsIGAke25hbWV9LmxlYW5gKSwgIm1haW4iLCAiLS1vdXQiLCBvdXRdLA0KICAgICAgICBlbnY6IHsgU1RBVEVDSEFSVF9MRUFOX1JFUExBWTogZGlyIH0sDQogICAgICB9KTsNCiAgICAgIGNvbnN0IGV4cGVjdGVkRXhpdCA9IE51bWJlcihyZWFkKHBhdGguam9pbihkaXIsICJleHBlY3RlZC5leGl0IikpLnRyaW0oKSk7DQogICAgICBhc3NlcnQuZXF1YWwoci5zdGRlcnIsICIiKTsNCiAgICAgIGFzc2VydC5lcXVhbChyLnN0YXR1cywgZXhwZWN0ZWRFeGl0KTsNCiAgICAgIGFzc2VydC5lcXVhbChyZWFkKHBhdGguam9pbihvdXQsICJyZXBvcnQubWQiKSksIHJlYWQocGF0aC5qb2luKGRpciwgInJlcG9ydC5tZCIpKSk7DQogICAgICBhc3NlcnQuZXF1YWwocmVhZChwYXRoLmpvaW4ob3V0LCAibGVtbWFzLm1tZCIpKSwgcmVhZChwYXRoLmpvaW4oZGlyLCAibGVtbWFzLm1tZCIpKSk7DQogICAgICBhc3NlcnQuZXF1YWwocmVhZChwYXRoLmpvaW4ob3V0LCAiZmFjdHMuanNvbiIpKSwgcmVhZChwYXRoLmpvaW4oZGlyLCAiZmFjdHMuanNvbiIpKSk7DQogICAgICBjb25zdCBleHBlY3RlZFByb29mID0gcGF0aC5qb2luKGRpciwgInByb29mLm1tZCIpOw0KICAgICAgaWYgKGZzLmV4aXN0c1N5bmMoZXhwZWN0ZWRQcm9vZikpIHsNCiAgICAgICAgY29uc3QgcHJvb2ZUZXh0ID0gcmVhZChwYXRoLmpvaW4ob3V0LCAicHJvb2YubW1kIikpOw0KICAgICAgICBhc3NlcnQuZXF1YWwocHJvb2ZUZXh0LCByZWFkKGV4cGVjdGVkUHJvb2YpKTsNCiAgICAgICAgaWYgKGV4cGVjdGVkRXhpdCA9PT0gMSkgew0KICAgICAgICAgIGFzc2VydC5tYXRjaCgNCiAgICAgICAgICAgIHByb29mVGV4dCwNCiAgICAgICAgICAgIC9eIHsyfWNsYXNzIGJcZCsgKD86c29ycnl8ZXJyb3J8b3BlbnxyZXN0c09uKSQvbSwNCiAgICAgICAgICAgIGAke25hbWV9OiBleGl0IDEgcHJvb2YubW1kIG11c3QgY2FycnkgYXQgbGVhc3Qgb25lIG1hcmtlZCBibG9ja2AsDQogICAgICAgICAgKTsNCiAgICAgICAgfQ0KICAgICAgfSBlbHNlIHsNCiAgICAgICAgYXNzZXJ0LmVxdWFsKGZzLmV4aXN0c1N5bmMocGF0aC5qb2luKG91dCwgInByb29mLm1tZCIpKSwgZmFsc2UpOw0KICAgICAgfQ0KICAgICAgYXNzZXJ0Lm9rKHIuc3Rkb3V0LmluY2x1ZGVzKGBXcm90ZSAke291dH1gKSk7DQogICAgfSBmaW5hbGx5IHsNCiAgICAgIGZzLnJtU3luYyh0bXAsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsNCiAgICB9DQogIH0pOw0KfQ0KDQp0ZXN0KCJQT1NJWCBsYXVuY2hlciBkaXNwYXRjaGVzIC5sZWFuIGZpbGVzIGFuZCB3cml0ZXMgZGVmYXVsdCA8c2hvcnQtbmFtZT4tcHJvb2YgZm9sZGVyIiwgKCkgPT4gew0KICBjb25zdCB0bXAgPSBmcy5ta2R0ZW1wU3luYyhwYXRoLmpvaW4ob3MudG1wZGlyKCksICJzdGF0ZWNoYXJ0LWxlYW4tbGF1bmNoZXItIikpOw0KICB0cnkgew0KICAgIGNvbnN0IGxlYW5QYXRoID0gcGF0aC5qb2luKHRtcCwgIkNsZWFuLmxlYW4iKTsNCiAgICBmcy53cml0ZUZpbGVTeW5jKGxlYW5QYXRoLCAiIik7DQogICAgY29uc3QgciA9IHJ1bkNsaSh7DQogICAgICBjb21tYW5kOiBbbGF1bmNoZXJdLA0KICAgICAgYXJnczogW2xlYW5QYXRoLCAiQ2xlYW4ubWFpbiJdLA0KICAgICAgZW52OiB7IFNUQVRFQ0hBUlRfTEVBTl9SRVBMQVk6IHBhdGguam9pbihjb3JwdXMsICJDbGVhbiIpIH0sDQogICAgfSk7DQogICAgYXNzZXJ0LmVxdWFsKHIuc3RkZXJyLCAiIik7DQogICAgYXNzZXJ0LmVxdWFsKHIuc3RhdHVzLCAwKTsNCiAgICBjb25zdCBkZWZhdWx0T3V0ID0gcGF0aC5qb2luKHRtcCwgIm1haW4tcHJvb2YiKTsNCiAgICBhc3NlcnQuZGVlcEVxdWFsKGZzLnJlYWRkaXJTeW5jKGRlZmF1bHRPdXQpLnNvcnQoKSwgWw0KICAgICAgImZhY3RzLmpzb24iLA0KICAgICAgImxlbW1hcy5tbWQiLA0KICAgICAgInByb29mLm1tZCIsDQogICAgICAicmVwb3J0Lm1kIiwNCiAgICBdKTsNCg0KICAgIGNvbnN0IG1pc21hdGNoID0gcnVuQ2xpKHsNCiAgICAgIGFyZ3M6IFtwYXRoLmpvaW4odG1wLCAiT3RoZXIubGVhbiIpLCAid3JvbmdfdGhtIiwgIi0tb3V0IiwgcGF0aC5qb2luKHRtcCwgImJhZC1yZXBsYXkiKV0sDQogICAgICBlbnY6IHsgU1RBVEVDSEFSVF9MRUFOX1JFUExBWTogcGF0aC5qb2luKGNvcnB1cywgIkNsZWFuIikgfSwNCiAgICB9KTsNCiAgICBhc3NlcnQuZXF1YWwobWlzbWF0Y2guc3RhdHVzLCAyKTsNCiAgICBhc3NlcnQubWF0Y2gobWlzbWF0Y2guc3RkZXJyLCAvZG8gbm90IG1hdGNoIHJlcXVlc3RlZC8pOw0KICB9IGZpbmFsbHkgew0KICAgIGZzLnJtU3luYyh0bXAsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsNCiAgfQ0KfSk7DQoNCnRlc3QoImxlYW4gQ0xJIHJlamVjdHMgYmFkIGFyZ3VtZW50cywgVExBLW9ubHkgZmxhZ3MsIGFuZCB1bnN1cHBvcnRlZCBsZWFuLXRvb2xjaGFpbiBwaW5zIHdpdGggZXhpdCAyIiwgKCkgPT4gew0KICBjb25zdCB0bXAgPSBmcy5ta2R0ZW1wU3luYyhwYXRoLmpvaW4ob3MudG1wZGlyKCksICJzdGF0ZWNoYXJ0LWxlYW4tZXJyLSIpKTsNCiAgdHJ5IHsNCiAgICBjb25zdCBsZWFuUGF0aCA9IHBhdGguam9pbih0bXAsICJCYWQubGVhbiIpOw0KICAgIGZzLndyaXRlRmlsZVN5bmMobGVhblBhdGgsICJ0aGVvcmVtIHQgOiBUcnVlIDo9IHRyaXZpYWxcbiIpOw0KDQogICAgY29uc3Qgbm9UaG0gPSBydW5DbGkoeyBhcmdzOiBbbGVhblBhdGhdIH0pOw0KICAgIGFzc2VydC5lcXVhbChub1RobS5zdGF0dXMsIDIpOw0KICAgIGFzc2VydC5tYXRjaChub1RobS5zdGRlcnIsIC9HaXZlIEZJTEVcLmxlYW4gYW5kIFRIRU9SRU1cLltcc1xTXSpVc2FnZTovKTsNCg0KICAgIGNvbnN0IGV4dHJhQXJnID0gcnVuQ2xpKHsgYXJnczogW2xlYW5QYXRoLCAiYSIsICJiIl0gfSk7DQogICAgYXNzZXJ0LmVxdWFsKGV4dHJhQXJnLnN0YXR1cywgMik7DQogICAgYXNzZXJ0Lm1hdGNoKGV4dHJhQXJnLnN0ZGVyciwgL0dpdmUgRklMRVwubGVhbiBhbmQgVEhFT1JFTVwuLyk7DQoNCiAgICBjb25zdCB3aXRoQ29uZmlnID0gcnVuQ2xpKHsgYXJnczogW2xlYW5QYXRoLCAidCIsICItLWNvbmZpZyIsICJ4LmNmZyJdIH0pOw0KICAgIGFzc2VydC5lcXVhbCh3aXRoQ29uZmlnLnN0YXR1cywgMik7DQogICAgYXNzZXJ0Lm1hdGNoKHdpdGhDb25maWcuc3RkZXJyLCAvLS1jb25maWcgYXBwbGllcyBvbmx5IHRvIFRMQVwrIHNwZWNzXC4vKTsNCg0KICAgIGNvbnN0IG1pc3NpbmdWaWV3ID0gcnVuQ2xpKHsgYXJnczogW2xlYW5QYXRoLCAidCIsICItLXZpZXciLCBwYXRoLmpvaW4odG1wLCAibWlzc2luZy5tanMiKV0gfSk7DQogICAgYXNzZXJ0LmVxdWFsKG1pc3NpbmdWaWV3LnN0YXR1cywgMik7DQogICAgYXNzZXJ0Lm1hdGNoKG1pc3NpbmdWaWV3LnN0ZGVyciwgL0Nhbm5vdCBmaW5kIHRoZSB2aWV3IGZpbGUvKTsNCg0KICAgIGNvbnN0IHRsYVdpdGhUYWN0aWNzID0gcnVuQ2xpKHsgYXJnczogW3BhdGguam9pbih0bXAsICJTcGVjLnRsYSIpLCAiLS10YWN0aWNzIl0gfSk7DQogICAgYXNzZXJ0LmVxdWFsKHRsYVdpdGhUYWN0aWNzLnN0YXR1cywgMik7DQogICAgYXNzZXJ0Lm1hdGNoKHRsYVdpdGhUYWN0aWNzLnN0ZGVyciwgLy0tdGFjdGljcyBhcHBsaWVzIG9ubHkgdG8gTGVhbiBmaWxlc1wuLyk7DQoNCiAgICBjb25zdCBtaXNzaW5nID0gcnVuQ2xpKHsgYXJnczogW3BhdGguam9pbih0bXAsICJOb3BlLmxlYW4iKSwgInQiXSB9KTsNCiAgICBhc3NlcnQuZXF1YWwobWlzc2luZy5zdGF0dXMsIDIpOw0KICAgIGFzc2VydC5tYXRjaChtaXNzaW5nLnN0ZGVyciwgL0Nhbm5vdCBmaW5kIExlYW4gZmlsZS8pOw0KDQogICAgZnMud3JpdGVGaWxlU3luYyhwYXRoLmpvaW4odG1wLCAibGVhbi10b29sY2hhaW4iKSwgImxlYW5wcm92ZXIvbGVhbjQ6djQuMzIuMlxuIik7DQogICAgY29uc3QgYmFkUGluID0gcnVuQ2xpKHsgYXJnczogW2xlYW5QYXRoLCAidCIsICItLW91dCIsIHBhdGguam9pbih0bXAsICJvdXQiKV0gfSk7DQogICAgYXNzZXJ0LmVxdWFsKGJhZFBpbi5zdGF0dXMsIDIpOw0KICAgIGFzc2VydC5tYXRjaChiYWRQaW4uc3RkZXJyLCAvVW5zdXBwb3J0ZWQgTGVhbiB0b29sY2hhaW4gdjRcLjMyXC4yLyk7DQogICAgYXNzZXJ0LmVxdWFsKGZzLmV4aXN0c1N5bmMocGF0aC5qb2luKHRtcCwgIm91dCIpKSwgZmFsc2UpOw0KICB9IGZpbmFsbHkgew0KICAgIGZzLnJtU3luYyh0bXAsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsNCiAgfQ0KfSk7DQoNCnRlc3QoImxlYW4gQ0xJIGVuZm9yY2VzIC0tb3V0IHNhZmV0eSBmb3Igbm9uLWVtcHR5IGRpciwgZXhpc3RpbmcgZmlsZSwgYnJva2VuIGxpbmssIGFuZCBlbXB0eSBkaXIiLCAoKSA9PiB7DQogIGNvbnN0IHRtcCA9IGZzLm1rZHRlbXBTeW5jKHBhdGguam9pbihvcy50bXBkaXIoKSwgInN0YXRlY2hhcnQtbGVhbi1vdXQtIikpOw0KICB0cnkgew0KICAgIGNvbnN0IGxlYW5QYXRoID0gcGF0aC5qb2luKHRtcCwgIkNsZWFuLmxlYW4iKTsNCiAgICBmcy53cml0ZUZpbGVTeW5jKGxlYW5QYXRoLCAiIik7DQogICAgY29uc3QgcmVwbGF5ID0geyBTVEFURUNIQVJUX0xFQU5fUkVQTEFZOiBwYXRoLmpvaW4oY29ycHVzLCAiQ2xlYW4iKSB9Ow0KDQogICAgY29uc3Qgbm9uRW1wdHkgPSBwYXRoLmpvaW4odG1wLCAibm9uZW1wdHkiKTsNCiAgICBmcy5ta2RpclN5bmMobm9uRW1wdHkpOw0KICAgIGZzLndyaXRlRmlsZVN5bmMocGF0aC5qb2luKG5vbkVtcHR5LCAia2VlcC50eHQiKSwgInNhZmUiKTsNCiAgICBjb25zdCByTm9uRW1wdHkgPSBydW5DbGkoeyBhcmdzOiBbbGVhblBhdGgsICJtYWluIiwgIi0tb3V0Iiwgbm9uRW1wdHldLCBlbnY6IHJlcGxheSB9KTsNCiAgICBhc3NlcnQuZXF1YWwock5vbkVtcHR5LnN0YXR1cywgMik7DQogICAgYXNzZXJ0Lm1hdGNoKHJOb25FbXB0eS5zdGRlcnIsIC9pcyBub3QgZW1wdHlcLiBJdCBoYXMga2VlcFwudHh0XC4vKTsNCiAgICBhc3NlcnQuZXF1YWwocmVhZChwYXRoLmpvaW4obm9uRW1wdHksICJrZWVwLnR4dCIpKSwgInNhZmUiKTsNCg0KICAgIGNvbnN0IGZpbGVPdXQgPSBwYXRoLmpvaW4odG1wLCAiZmlsZW91dCIpOw0KICAgIGZzLndyaXRlRmlsZVN5bmMoZmlsZU91dCwgImtlZXAiKTsNCiAgICBjb25zdCByRmlsZSA9IHJ1bkNsaSh7IGFyZ3M6IFtsZWFuUGF0aCwgIm1haW4iLCAiLS1vdXQiLCBmaWxlT3V0XSwgZW52OiByZXBsYXkgfSk7DQogICAgYXNzZXJ0LmVxdWFsKHJGaWxlLnN0YXR1cywgMik7DQogICAgYXNzZXJ0Lm1hdGNoKHJGaWxlLnN0ZGVyciwgL2Nhbm5vdCBiZSB0aGUgb3V0cHV0IGZvbGRlci8pOw0KDQogICAgY29uc3QgYnJva2VuTGluayA9IHBhdGguam9pbih0bXAsICJicm9rZW4iKTsNCiAgICBmcy5zeW1saW5rU3luYyhwYXRoLmpvaW4odG1wLCAibWlzc2luZy10YXJnZXQiKSwgYnJva2VuTGluayk7DQogICAgY29uc3QgckxpbmsgPSBydW5DbGkoeyBhcmdzOiBbbGVhblBhdGgsICJtYWluIiwgIi0tb3V0IiwgYnJva2VuTGlua10sIGVudjogcmVwbGF5IH0pOw0KICAgIGFzc2VydC5lcXVhbChyTGluay5zdGF0dXMsIDIpOw0KICAgIGFzc2VydC5tYXRjaChyTGluay5zdGRlcnIsIC9icm9rZW4gbGluay8pOw0KDQogICAgY29uc3QgZW1wdHlEaXIgPSBwYXRoLmpvaW4odG1wLCAiZW1wdHkiKTsNCiAgICBmcy5ta2RpclN5bmMoZW1wdHlEaXIpOw0KICAgIGNvbnN0IHJFbXB0eSA9IHJ1bkNsaSh7IGFyZ3M6IFtsZWFuUGF0aCwgIm1haW4iLCAiLS1vdXQiLCBlbXB0eURpcl0sIGVudjogcmVwbGF5IH0pOw0KICAgIGFzc2VydC5lcXVhbChyRW1wdHkuc3RhdHVzLCAwKTsNCiAgICBhc3NlcnQub2soZnMuZXhpc3RzU3luYyhwYXRoLmpvaW4oZW1wdHlEaXIsICJsZW1tYXMubW1kIikpKTsNCiAgfSBmaW5hbGx5IHsNCiAgICBmcy5ybVN5bmModG1wLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSk7DQogIH0NCn0pOw0KDQpmb3IgKGNvbnN0IFtzaWcsIGV4cGVjdGVkQ29kZV0gb2YgWw0KICBbIlNJR0lOVCIsIDEzMF0sDQogIFsiU0lHVEVSTSIsIDE0M10sDQpdIGFzIGNvbnN0KSB7DQogIHRlc3QoYGxlYW4gQ0xJIGNsZWFucyB1cCBjaGlsZCBncm91cCBhbmQgd3JpdGVzIG5vdGhpbmcgb24gJHtzaWd9IChleGl0ICR7ZXhwZWN0ZWRDb2RlfSlgLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgdG1wID0gZnMubWtkdGVtcFN5bmMocGF0aC5qb2luKG9zLnRtcGRpcigpLCAic3RhdGVjaGFydC1sZWFuLXNpZy0iKSk7DQogICAgdHJ5IHsNCiAgICAgIGNvbnN0IGxlYW5QYXRoID0gcGF0aC5qb2luKHRtcCwgIlNsb3cubGVhbiIpOw0KICAgICAgZnMud3JpdGVGaWxlU3luYyhsZWFuUGF0aCwgInRoZW9yZW0gdCA6IFRydWUgOj0gdHJpdmlhbFxuIik7DQogICAgICBjb25zdCBtYXJrZXIgPSBwYXRoLmpvaW4odG1wLCAic3RhcnRlZC5waWQiKTsNCiAgICAgIGNvbnN0IGZha2VFeHRyYWN0b3IgPSBwYXRoLmpvaW4odG1wLCAic2xvdy1leHRyYWN0Lm1qcyIpOw0KICAgICAgZnMud3JpdGVGaWxlU3luYygNCiAgICAgICAgZmFrZUV4dHJhY3RvciwNCiAgICAgICAgYGltcG9ydCBmcyBmcm9tICJub2RlOmZzIjtcbmZzLndyaXRlRmlsZVN5bmMoJHtKU09OLnN0cmluZ2lmeShtYXJrZXIpfSwgU3RyaW5nKHByb2Nlc3MucGlkKSk7XG5zZXRJbnRlcnZhbCgoKSA9PiB7fSwgMTAwMCk7XG5gLA0KICAgICAgKTsNCiAgICAgIGNvbnN0IG91dCA9IHBhdGguam9pbih0bXAsICJvdXQiKTsNCiAgICAgIGNvbnN0IGNoaWxkID0gc3Bhd24ocHJvY2Vzcy5leGVjUGF0aCwgW2VudHJ5VHMsIGxlYW5QYXRoLCAidCIsICItLW91dCIsIG91dF0sIHsNCiAgICAgICAgc3RkaW86IFsiaWdub3JlIiwgInBpcGUiLCAicGlwZSJdLA0KICAgICAgICBlbnY6IHsgLi4ucHJvY2Vzcy5lbnYsIFNUQVRFQ0hBUlRfTEVBTl9FWFRSQUNUX0NNRDogZmFrZUV4dHJhY3RvciB9LA0KICAgICAgfSk7DQoNCiAgICAgIGNvbnN0IHN0ZGVyckNodW5rczogc3RyaW5nW10gPSBbXTsNCiAgICAgIGNoaWxkLnN0ZGVyci5zZXRFbmNvZGluZygidXRmOCIpOw0KICAgICAgY2hpbGQuc3RkZXJyLm9uKCJkYXRhIiwgKGNodW5rOiBzdHJpbmcpID0+IHN0ZGVyckNodW5rcy5wdXNoKGNodW5rKSk7DQoNCiAgICAgIGZvciAobGV0IGkgPSAwOyBpIDwgMTAwICYmICFmcy5leGlzdHNTeW5jKG1hcmtlcik7IGkrKykgYXdhaXQgc2xlZXAoNTApOw0KICAgICAgYXNzZXJ0Lm9rKGZzLmV4aXN0c1N5bmMobWFya2VyKSwgImV4dHJhY3RvciBkaWQgbm90IHN0YXJ0IGluIHRpbWUiKTsNCiAgICAgIGNvbnN0IGNoaWxkUGlkID0gTnVtYmVyKHJlYWQobWFya2VyKS50cmltKCkpOw0KDQogICAgICBjaGlsZC5raWxsKHNpZyk7DQogICAgICBjb25zdCBbY29kZV0gPSBhd2FpdCBvbmNlKGNoaWxkLCAiZXhpdCIpOw0KICAgICAgYXNzZXJ0LmVxdWFsKGNvZGUsIGV4cGVjdGVkQ29kZSk7DQogICAgICBhc3NlcnQubWF0Y2goc3RkZXJyQ2h1bmtzLmpvaW4oIiIpLCBuZXcgUmVnRXhwKGAke3NpZ30gc3RvcHBlZCB0aGUgY2hlY2tgKSk7DQogICAgICBhc3NlcnQuZXF1YWwoZnMuZXhpc3RzU3luYyhvdXQpLCBmYWxzZSk7DQogICAgICBjb25zdCBsZWZ0b3ZlcnMgPSBmcy5yZWFkZGlyU3luYyh0bXApLmZpbHRlcigoZikgPT4gZi5pbmNsdWRlcygiLnN0YXRlY2hhcnQtIikpOw0KICAgICAgYXNzZXJ0LmRlZXBFcXVhbChsZWZ0b3ZlcnMsIFtdKTsNCg0KICAgICAgbGV0IGFsaXZlID0gdHJ1ZTsNCiAgICAgIHRyeSB7DQogICAgICAgIHByb2Nlc3Mua2lsbChjaGlsZFBpZCwgMCk7DQogICAgICB9IGNhdGNoIHsNCiAgICAgICAgYWxpdmUgPSBmYWxzZTsNCiAgICAgIH0NCiAgICAgIGFzc2VydC5lcXVhbChhbGl2ZSwgZmFsc2UsICJleHRyYWN0b3IgcHJvY2VzcyBzdXJ2aXZlZCBzaWduYWwgY2xlYW51cCIpOw0KICAgIH0gZmluYWxseSB7DQogICAgICBmcy5ybVN5bmModG1wLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSk7DQogICAgfQ0KICB9KTsNCn0NCg0KdGVzdCgiTEVBTl9TWVNST09UIHJlamVjdHMgbWlzbWF0Y2hlZCBMZWFuIHZlcnNpb25zIGJlZm9yZSBydW5uaW5nIEV4dHJhY3QubGVhbiIsICgpID0+IHsNCiAgY29uc3QgdG1wID0gZnMubWtkdGVtcFN5bmMocGF0aC5qb2luKG9zLnRtcGRpcigpLCAic3RhdGVjaGFydC1sZWFuLXN5c3Jvb3QtIikpOw0KICB0cnkgew0KICAgIGNvbnN0IGJpbkRpciA9IHBhdGguam9pbih0bXAsICJmYWtlLXN5c3Jvb3QiLCAiYmluIik7DQogICAgZnMubWtkaXJTeW5jKGJpbkRpciwgeyByZWN1cnNpdmU6IHRydWUgfSk7DQogICAgZnMud3JpdGVGaWxlU3luYygNCiAgICAgIHBhdGguam9pbihiaW5EaXIsICJsZWFuIiksDQogICAgICAiIyEvYmluL3NoXG5lY2hvICdMZWFuICh2ZXJzaW9uIDQuMzIuMiwgeDg2XzY0LXVua25vd24tbGludXgtZ251LCBSZWxlYXNlKSdcbiIsDQogICAgICB7IG1vZGU6IDBvNzU1IH0sDQogICAgKTsNCiAgICBmcy53cml0ZUZpbGVTeW5jKHBhdGguam9pbihiaW5EaXIsICJsYWtlIiksICIjIS9iaW4vc2hcbmVjaG8gJ0xha2UgdmVyc2lvbiA1LjAuMCdcbiIsIHsNCiAgICAgIG1vZGU6IDBvNzU1LA0KICAgIH0pOw0KICAgIGNvbnN0IGxlYW5GaWxlID0gcGF0aC5qb2luKHRtcCwgIlQubGVhbiIpOw0KICAgIGZzLndyaXRlRmlsZVN5bmMobGVhbkZpbGUsICJ0aGVvcmVtIHQgOiBUcnVlIDo9IHRyaXZpYWxcbiIpOw0KICAgIGNvbnN0IHIgPSBydW5DbGkoew0KICAgICAgYXJnczogW2xlYW5GaWxlLCAidCIsICItLW91dCIsIHBhdGguam9pbih0bXAsICJvdXQiKV0sDQogICAgICBlbnY6IHsgTEVBTl9TWVNST09UOiBwYXRoLmpvaW4odG1wLCAiZmFrZS1zeXNyb290IikgfSwNCiAgICB9KTsNCiAgICBhc3NlcnQuZXF1YWwoci5zdGF0dXMsIDIpOw0KICAgIGFzc2VydC5tYXRjaChyLnN0ZGVyciwgL2lzIExlYW4gdjRcLjMyXC4yLCBidXQgc3RhdGVjaGFydCByZXF1aXJlcyB2NFwuMzRcLjEvKTsNCiAgICBhc3NlcnQuZXF1YWwoZnMuZXhpc3RzU3luYyhwYXRoLmpvaW4odG1wLCAib3V0IikpLCBmYWxzZSk7DQogIH0gZmluYWxseSB7DQogICAgZnMucm1TeW5jKHRtcCwgeyByZWN1cnNpdmU6IHRydWUsIGZvcmNlOiB0cnVlIH0pOw0KICB9DQp9KTsNCg0KdGVzdCgiZXh0cmFjdEZhY3RzIEFib3J0U2lnbmFsIGtpbGxzIHNwYXduZWQgY2hpbGQgcHJvY2VzcyIsIGFzeW5jICgpID0+IHsNCiAgY29uc3QgdG1wID0gZnMubWtkdGVtcFN5bmMocGF0aC5qb2luKG9zLnRtcGRpcigpLCAic3RhdGVjaGFydC1sZWFuLWFib3J0LSIpKTsNCiAgY29uc3QgcHJldkNtZCA9IHByb2Nlc3MuZW52LlNUQVRFQ0hBUlRfTEVBTl9FWFRSQUNUX0NNRDsNCiAgY29uc3QgcHJldlJlcGxheSA9IHByb2Nlc3MuZW52LlNUQVRFQ0hBUlRfTEVBTl9SRVBMQVk7DQogIHRyeSB7DQogICAgY29uc3QgbGVhblBhdGggPSBwYXRoLmpvaW4odG1wLCAiU2xvdy5sZWFuIik7DQogICAgZnMud3JpdGVGaWxlU3luYyhsZWFuUGF0aCwgInRoZW9yZW0gdCA6IFRydWUgOj0gdHJpdmlhbFxuIik7DQogICAgY29uc3QgbWFya2VyID0gcGF0aC5qb2luKHRtcCwgInBpZCIpOw0KICAgIGNvbnN0IGZha2VFeHRyYWN0b3IgPSBwYXRoLmpvaW4odG1wLCAic2xvdy5tanMiKTsNCiAgICBmcy53cml0ZUZpbGVTeW5jKA0KICAgICAgZmFrZUV4dHJhY3RvciwNCiAgICAgIGBpbXBvcnQgZnMgZnJvbSAibm9kZTpmcyI7XG5mcy53cml0ZUZpbGVTeW5jKCR7SlNPTi5zdHJpbmdpZnkobWFya2VyKX0sIFN0cmluZyhwcm9jZXNzLnBpZCkpO1xuc2V0SW50ZXJ2YWwoKCkgPT4ge30sIDEwMDApO1xuYCwNCiAgICApOw0KICAgIHByb2Nlc3MuZW52LlNUQVRFQ0hBUlRfTEVBTl9FWFRSQUNUX0NNRCA9IGZha2VFeHRyYWN0b3I7DQogICAgZGVsZXRlIHByb2Nlc3MuZW52LlNUQVRFQ0hBUlRfTEVBTl9SRVBMQVk7DQoNCiAgICBjb25zdCBhYyA9IG5ldyBBYm9ydENvbnRyb2xsZXIoKTsNCiAgICBjb25zdCBwZW5kaW5nID0gZXh0cmFjdEZhY3RzKHsgZmlsZTogbGVhblBhdGgsIHRoZW9yZW06ICJ0Iiwgc2lnbmFsOiBhYy5zaWduYWwgfSk7DQogICAgZm9yIChsZXQgaSA9IDA7IGkgPCAxMDAgJiYgIWZzLmV4aXN0c1N5bmMobWFya2VyKTsgaSsrKSBhd2FpdCBzbGVlcCg1MCk7DQogICAgYXNzZXJ0Lm9rKGZzLmV4aXN0c1N5bmMobWFya2VyKSwgImNoaWxkIGRpZCBub3Qgc3RhcnQiKTsNCiAgICBjb25zdCBwaWQgPSBOdW1iZXIocmVhZChtYXJrZXIpLnRyaW0oKSk7DQogICAgYWMuYWJvcnQoKTsNCiAgICBhd2FpdCBhc3NlcnQucmVqZWN0cyhwZW5kaW5nKTsNCg0KICAgIGxldCBhbGl2ZSA9IHRydWU7DQogICAgdHJ5IHsNCiAgICAgIHByb2Nlc3Mua2lsbChwaWQsIDApOw0KICAgIH0gY2F0Y2ggew0KICAgICAgYWxpdmUgPSBmYWxzZTsNCiAgICB9DQogICAgYXNzZXJ0LmVxdWFsKGFsaXZlLCBmYWxzZSwgImFib3J0ZWQgY2hpbGQgc3Vydml2ZWQiKTsNCiAgfSBmaW5hbGx5IHsNCiAgICBpZiAocHJldkNtZCA9PT0gdW5kZWZpbmVkKSBkZWxldGUgcHJvY2Vzcy5lbnYuU1RBVEVDSEFSVF9MRUFOX0VYVFJBQ1RfQ01EOw0KICAgIGVsc2UgcHJvY2Vzcy5lbnYuU1RBVEVDSEFSVF9MRUFOX0VYVFJBQ1RfQ01EID0gcHJldkNtZDsNCiAgICBpZiAocHJldlJlcGxheSA9PT0gdW5kZWZpbmVkKSBkZWxldGUgcHJvY2Vzcy5lbnYuU1RBVEVDSEFSVF9MRUFOX1JFUExBWTsNCiAgICBlbHNlIHByb2Nlc3MuZW52LlNUQVRFQ0hBUlRfTEVBTl9SRVBMQVkgPSBwcmV2UmVwbGF5Ow0KICAgIGZzLnJtU3luYyh0bXAsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsNCiAgfQ0KfSk7DQoNCnRlc3QoImxlYW4gQ0xJIHN1cHBvcnRzIC0tdGFjdGljcyBhbmQgLS12aWV3IGFuZCBleGl0cyAyIHdoZW4gYSB2aWV3IHRyaWVzIHRvIGhpZGUgc29ycnkiLCAoKSA9PiB7DQogIGNvbnN0IHRtcCA9IGZzLm1rZHRlbXBTeW5jKHBhdGguam9pbihvcy50bXBkaXIoKSwgInN0YXRlY2hhcnQtbGVhbi12aWV3LWNsaS0iKSk7DQogIHRyeSB7DQogICAgY29uc3QgY2xlYW5MZWFuID0gcGF0aC5qb2luKGNvcnB1cywgIkNsZWFuIiwgIkNsZWFuLmxlYW4iKTsNCiAgICBjb25zdCB0YWN0aWNzT3V0ID0gcGF0aC5qb2luKHRtcCwgInRhY3RpY3MiKTsNCiAgICBjb25zdCByVGFjdGljcyA9IHJ1bkNsaSh7DQogICAgICBhcmdzOiBbY2xlYW5MZWFuLCAibWFpbiIsICItLXRhY3RpY3MiLCAiLS1vdXQiLCB0YWN0aWNzT3V0XSwNCiAgICAgIGVudjogeyBTVEFURUNIQVJUX0xFQU5fUkVQTEFZOiBwYXRoLmpvaW4oY29ycHVzLCAiQ2xlYW4iKSB9LA0KICAgIH0pOw0KICAgIGFzc2VydC5lcXVhbChyVGFjdGljcy5zdGRlcnIsICIiKTsNCiAgICBhc3NlcnQuZXF1YWwoclRhY3RpY3Muc3RhdHVzLCAwKTsNCiAgICBhc3NlcnQubWF0Y2gocmVhZChwYXRoLmpvaW4odGFjdGljc091dCwgInByb29mLm1tZCIpKSwgL2luZHVjdGlvbiBuIHdpdGgvKTsNCg0KICAgIGNvbnN0IHZpZXdGaWxlID0gcGF0aC5qb2luKHRtcCwgInZpZXcubWpzIik7DQogICAgZnMud3JpdGVGaWxlU3luYygNCiAgICAgIHZpZXdGaWxlLA0KICAgICAgWw0KICAgICAgICAnZXhwb3J0IGNvbnN0IHRpdGxlID0geyBsZW1tYXM6ICJEb3VibGluZyBpcyBhbHdheXMgZXZlbiIsIHByb29mOiAiUHJvb2YgYnkgaW5kdWN0aW9uIiB9OycsDQogICAgICAgICdleHBvcnQgY29uc3QgbGVtbWEgPSAoaW5mbykgPT4gKGluZm8uc2hvcnROYW1lID09PSAiZG91YmxlX3plcm8iID8gbnVsbCA6IHsgbGFiZWw6IGBQbGFpbiAke2luZm8uc2hvcnROYW1lfWAsIGdyb3VwOiAiQ29yZSBmYWN0cyIgfSk7JywNCiAgICAgICAgJ2V4cG9ydCBjb25zdCBicmFuY2ggPSAoaW5mbykgPT4gKGluZm8uaXNSb290ID8gIkV2ZXJ5IGRvdWJsZSBpcyBldmVuIiA6IHsgbGFiZWw6IGBCcmFuY2ggJHtpbmZvLmNhc2VUYWcgPz8gaW5mby5pZH1gIH0pOycsDQogICAgICAgICdleHBvcnQgY29uc3QgY2FzZUxhYmVsID0gKHRhZykgPT4gKHRhZyA9PT0gInplcm8iID8gIlN0YXJ0IGF0IHplcm8iIDogdW5kZWZpbmVkKTsnLA0KICAgICAgXS5qb2luKCJcbiIpLA0KICAgICk7DQogICAgY29uc3Qgdmlld091dCA9IHBhdGguam9pbih0bXAsICJ2aWV3ZWQiKTsNCiAgICBjb25zdCByVmlldyA9IHJ1bkNsaSh7DQogICAgICBhcmdzOiBbY2xlYW5MZWFuLCAibWFpbiIsICItLXZpZXciLCB2aWV3RmlsZSwgIi0tb3V0Iiwgdmlld091dF0sDQogICAgICBlbnY6IHsgU1RBVEVDSEFSVF9MRUFOX1JFUExBWTogcGF0aC5qb2luKGNvcnB1cywgIkNsZWFuIikgfSwNCiAgICB9KTsNCiAgICBhc3NlcnQuZXF1YWwoclZpZXcuc3RkZXJyLCAiIik7DQogICAgYXNzZXJ0LmVxdWFsKHJWaWV3LnN0YXR1cywgMCk7DQogICAgY29uc3QgbGVtbWFzTW1kID0gcmVhZChwYXRoLmpvaW4odmlld091dCwgImxlbW1hcy5tbWQiKSk7DQogICAgY29uc3QgcHJvb2ZNbWQgPSByZWFkKHBhdGguam9pbih2aWV3T3V0LCAicHJvb2YubW1kIikpOw0KICAgIGFzc2VydC5tYXRjaChsZW1tYXNNbWQsIC90aXRsZTogIkRvdWJsaW5nIGlzIGFsd2F5cyBldmVuIi8pOw0KICAgIGFzc2VydC5tYXRjaChsZW1tYXNNbWQsIC9Db3JlIGZhY3RzLyk7DQogICAgYXNzZXJ0Lm1hdGNoKGxlbW1hc01tZCwgL1BsYWluIG1haW4vKTsNCiAgICBhc3NlcnQuZG9lc05vdE1hdGNoKGxlbW1hc01tZCwgL2RvdWJsZV96ZXJvLyk7DQogICAgYXNzZXJ0Lm1hdGNoKHByb29mTW1kLCAvdGl0bGU6ICJQcm9vZiBieSBpbmR1Y3Rpb24iLyk7DQogICAgYXNzZXJ0Lm1hdGNoKHByb29mTW1kLCAvRXZlcnkgZG91YmxlIGlzIGV2ZW4vKTsNCiAgICBhc3NlcnQubWF0Y2gocHJvb2ZNbWQsIC9TdGFydCBhdCB6ZXJvLyk7DQoNCiAgICBjb25zdCBiYWRWaWV3ID0gcGF0aC5qb2luKHRtcCwgImJhZC12aWV3Lm1qcyIpOw0KICAgIGZzLndyaXRlRmlsZVN5bmMoDQogICAgICBiYWRWaWV3LA0KICAgICAgJ2V4cG9ydCBjb25zdCBsZW1tYSA9IChpbmZvKSA9PiAoaW5mby5zaG9ydE5hbWUgPT09ICJiYWRfaGVscGVyIiA/IG51bGwgOiB1bmRlZmluZWQpO1xuJywNCiAgICApOw0KICAgIGNvbnN0IGJhZE91dCA9IHBhdGguam9pbih0bXAsICJiYWQtb3V0Iik7DQogICAgY29uc3QgckJhZCA9IHJ1bkNsaSh7DQogICAgICBhcmdzOiBbDQogICAgICAgIHBhdGguam9pbihjb3JwdXMsICJXaXRoU29ycnkiLCAiV2l0aFNvcnJ5LmxlYW4iKSwNCiAgICAgICAgIm1haW4iLA0KICAgICAgICAiLS12aWV3IiwNCiAgICAgICAgYmFkVmlldywNCiAgICAgICAgIi0tb3V0IiwNCiAgICAgICAgYmFkT3V0LA0KICAgICAgXSwNCiAgICAgIGVudjogeyBTVEFURUNIQVJUX0xFQU5fUkVQTEFZOiBwYXRoLmpvaW4oY29ycHVzLCAiV2l0aFNvcnJ5IikgfSwNCiAgICB9KTsNCiAgICBhc3NlcnQuZXF1YWwockJhZC5zdGF0dXMsIDIpOw0KICAgIGFzc2VydC5tYXRjaChyQmFkLnN0ZGVyciwgL3RyaWVkIHRvIGhpZGUgLipiYWRfaGVscGVyLip1bnByb3ZlbiBnYXAgXChzb3JyeVwpLyk7DQogICAgYXNzZXJ0LmVxdWFsKGZzLmV4aXN0c1N5bmMoYmFkT3V0KSwgZmFsc2UpOw0KICB9IGZpbmFsbHkgew0KICAgIGZzLnJtU3luYyh0bXAsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsNCiAgfQ0KfSk7DQo=
+import assert from "node:assert/strict";
+import { spawn, spawnSync } from "node:child_process";
+import { once } from "node:events";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { test } from "node:test";
+import { setTimeout as sleep } from "node:timers/promises";
+import { fileURLToPath } from "node:url";
+import { extractFacts } from "../lean/run.ts";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const corpus = path.join(here, "lean-corpus");
+const entryTs = path.join(here, "../statechart.ts");
+const launcher = path.join(here, "../statechart");
+const read = (file: string) => fs.readFileSync(file, "utf8");
+
+function runCli(input: {
+  args: string[];
+  env?: NodeJS.ProcessEnv;
+  command?: string[];
+  cwd?: string;
+}) {
+  const [file, ...prefix] = input.command ?? [process.execPath, entryTs];
+  return spawnSync(file, [...prefix, ...input.args], {
+    encoding: "utf8",
+    cwd: input.cwd,
+    env: { ...process.env, ...input.env },
+  });
+}
+
+for (const name of fs.readdirSync(corpus).sort()) {
+  const dir = path.join(corpus, name);
+  if (!fs.statSync(dir).isDirectory()) continue;
+
+  test(`lean corpus replay: ${name} matches golden report, charts, and exit code`, () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-cli-"));
+    try {
+      const out = path.join(tmp, "out");
+      const r = runCli({
+        args: [path.join(dir, `${name}.lean`), "main", "--out", out],
+        env: { STATECHART_LEAN_REPLAY: dir },
+      });
+      const expectedExit = Number(read(path.join(dir, "expected.exit")).trim());
+      assert.equal(r.stderr, "");
+      assert.equal(r.status, expectedExit);
+      assert.equal(read(path.join(out, "report.md")), read(path.join(dir, "report.md")));
+      assert.equal(read(path.join(out, "lemmas.mmd")), read(path.join(dir, "lemmas.mmd")));
+      assert.equal(read(path.join(out, "facts.json")), read(path.join(dir, "facts.json")));
+      const expectedProof = path.join(dir, "proof.mmd");
+      if (fs.existsSync(expectedProof)) {
+        const proofText = read(path.join(out, "proof.mmd"));
+        assert.equal(proofText, read(expectedProof));
+        if (expectedExit === 1) {
+          assert.match(
+            proofText,
+            /^ {2}class b\d+ (?:sorry|error|open|restsOn)$/m,
+            `${name}: exit 1 proof.mmd must carry at least one marked block`,
+          );
+        }
+      } else {
+        assert.equal(fs.existsSync(path.join(out, "proof.mmd")), false);
+      }
+      assert.ok(r.stdout.includes(`Wrote ${out}`));
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+}
+
+test("POSIX launcher dispatches .lean files and writes default <short-name>-proof folder", () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-launcher-"));
+  try {
+    const leanPath = path.join(tmp, "Clean.lean");
+    fs.writeFileSync(leanPath, "");
+    const r = runCli({
+      command: [launcher],
+      args: [leanPath, "Clean.main"],
+      env: { STATECHART_LEAN_REPLAY: path.join(corpus, "Clean") },
+    });
+    assert.equal(r.stderr, "");
+    assert.equal(r.status, 0);
+    const defaultOut = path.join(tmp, "main-proof");
+    assert.deepEqual(fs.readdirSync(defaultOut).sort(), [
+      "facts.json",
+      "lemmas.mmd",
+      "proof.mmd",
+      "report.md",
+    ]);
+
+    const mismatch = runCli({
+      args: [path.join(tmp, "Other.lean"), "wrong_thm", "--out", path.join(tmp, "bad-replay")],
+      env: { STATECHART_LEAN_REPLAY: path.join(corpus, "Clean") },
+    });
+    assert.equal(mismatch.status, 2);
+    assert.match(mismatch.stderr, /do not match requested/);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+test("lean CLI rejects bad arguments, TLA-only flags, and unsupported lean-toolchain pins with exit 2", () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-err-"));
+  try {
+    const leanPath = path.join(tmp, "Bad.lean");
+    fs.writeFileSync(leanPath, "theorem t : True := trivial\n");
+
+    const noThm = runCli({ args: [leanPath] });
+    assert.equal(noThm.status, 2);
+    assert.match(noThm.stderr, /Give FILE\.lean and THEOREM\.[\s\S]*Usage:/);
+
+    const extraArg = runCli({ args: [leanPath, "a", "b"] });
+    assert.equal(extraArg.status, 2);
+    assert.match(extraArg.stderr, /Give FILE\.lean and THEOREM\./);
+
+    const withConfig = runCli({ args: [leanPath, "t", "--config", "x.cfg"] });
+    assert.equal(withConfig.status, 2);
+    assert.match(withConfig.stderr, /--config applies only to TLA\+ specs\./);
+
+    const missingView = runCli({ args: [leanPath, "t", "--view", path.join(tmp, "missing.mjs")] });
+    assert.equal(missingView.status, 2);
+    assert.match(missingView.stderr, /Cannot find the view file/);
+
+    const tlaWithTactics = runCli({ args: [path.join(tmp, "Spec.tla"), "--tactics"] });
+    assert.equal(tlaWithTactics.status, 2);
+    assert.match(tlaWithTactics.stderr, /--tactics applies only to Lean files\./);
+
+    const missing = runCli({ args: [path.join(tmp, "Nope.lean"), "t"] });
+    assert.equal(missing.status, 2);
+    assert.match(missing.stderr, /Cannot find Lean file/);
+
+    fs.writeFileSync(path.join(tmp, "lean-toolchain"), "leanprover/lean4:v4.32.2\n");
+    const badPin = runCli({ args: [leanPath, "t", "--out", path.join(tmp, "out")] });
+    assert.equal(badPin.status, 2);
+    assert.match(badPin.stderr, /Unsupported Lean toolchain v4\.32\.2/);
+    assert.equal(fs.existsSync(path.join(tmp, "out")), false);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+test("lean CLI enforces --out safety for non-empty dir, existing file, broken link, and empty dir", () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-out-"));
+  try {
+    const leanPath = path.join(tmp, "Clean.lean");
+    fs.writeFileSync(leanPath, "");
+    const replay = { STATECHART_LEAN_REPLAY: path.join(corpus, "Clean") };
+
+    const nonEmpty = path.join(tmp, "nonempty");
+    fs.mkdirSync(nonEmpty);
+    fs.writeFileSync(path.join(nonEmpty, "keep.txt"), "safe");
+    const rNonEmpty = runCli({ args: [leanPath, "main", "--out", nonEmpty], env: replay });
+    assert.equal(rNonEmpty.status, 2);
+    assert.match(rNonEmpty.stderr, /is not empty\. It has keep\.txt\./);
+    assert.equal(read(path.join(nonEmpty, "keep.txt")), "safe");
+
+    const fileOut = path.join(tmp, "fileout");
+    fs.writeFileSync(fileOut, "keep");
+    const rFile = runCli({ args: [leanPath, "main", "--out", fileOut], env: replay });
+    assert.equal(rFile.status, 2);
+    assert.match(rFile.stderr, /cannot be the output folder/);
+
+    const brokenLink = path.join(tmp, "broken");
+    fs.symlinkSync(path.join(tmp, "missing-target"), brokenLink);
+    const rLink = runCli({ args: [leanPath, "main", "--out", brokenLink], env: replay });
+    assert.equal(rLink.status, 2);
+    assert.match(rLink.stderr, /broken link/);
+
+    const emptyDir = path.join(tmp, "empty");
+    fs.mkdirSync(emptyDir);
+    const rEmpty = runCli({ args: [leanPath, "main", "--out", emptyDir], env: replay });
+    assert.equal(rEmpty.status, 0);
+    assert.ok(fs.existsSync(path.join(emptyDir, "lemmas.mmd")));
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+for (const [sig, expectedCode] of [
+  ["SIGINT", 130],
+  ["SIGTERM", 143],
+] as const) {
+  test(`lean CLI cleans up child group and writes nothing on ${sig} (exit ${expectedCode})`, async () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-sig-"));
+    try {
+      const leanPath = path.join(tmp, "Slow.lean");
+      fs.writeFileSync(leanPath, "theorem t : True := trivial\n");
+      const marker = path.join(tmp, "started.pid");
+      const fakeExtractor = path.join(tmp, "slow-extract.mjs");
+      fs.writeFileSync(
+        fakeExtractor,
+        `import fs from "node:fs";\nfs.writeFileSync(${JSON.stringify(marker)}, String(process.pid));\nsetInterval(() => {}, 1000);\n`,
+      );
+      const out = path.join(tmp, "out");
+      const child = spawn(process.execPath, [entryTs, leanPath, "t", "--out", out], {
+        stdio: ["ignore", "pipe", "pipe"],
+        env: { ...process.env, STATECHART_LEAN_EXTRACT_CMD: fakeExtractor },
+      });
+
+      const stderrChunks: string[] = [];
+      child.stderr.setEncoding("utf8");
+      child.stderr.on("data", (chunk: string) => stderrChunks.push(chunk));
+
+      for (let i = 0; i < 100 && !fs.existsSync(marker); i++) await sleep(50);
+      assert.ok(fs.existsSync(marker), "extractor did not start in time");
+      const childPid = Number(read(marker).trim());
+
+      child.kill(sig);
+      const [code] = await once(child, "exit");
+      assert.equal(code, expectedCode);
+      assert.match(stderrChunks.join(""), new RegExp(`${sig} stopped the check`));
+      assert.equal(fs.existsSync(out), false);
+      const leftovers = fs.readdirSync(tmp).filter((f) => f.includes(".statechart-"));
+      assert.deepEqual(leftovers, []);
+
+      let alive = true;
+      try {
+        process.kill(childPid, 0);
+      } catch {
+        alive = false;
+      }
+      assert.equal(alive, false, "extractor process survived signal cleanup");
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+}
+
+test("LEAN_SYSROOT rejects mismatched Lean versions before running Extract.lean", () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-sysroot-"));
+  try {
+    const binDir = path.join(tmp, "fake-sysroot", "bin");
+    fs.mkdirSync(binDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(binDir, "lean"),
+      "#!/bin/sh\necho 'Lean (version 4.32.2, x86_64-unknown-linux-gnu, Release)'\n",
+      { mode: 0o755 },
+    );
+    fs.writeFileSync(path.join(binDir, "lake"), "#!/bin/sh\necho 'Lake version 5.0.0'\n", {
+      mode: 0o755,
+    });
+    const leanFile = path.join(tmp, "T.lean");
+    fs.writeFileSync(leanFile, "theorem t : True := trivial\n");
+    const r = runCli({
+      args: [leanFile, "t", "--out", path.join(tmp, "out")],
+      env: { LEAN_SYSROOT: path.join(tmp, "fake-sysroot") },
+    });
+    assert.equal(r.status, 2);
+    assert.match(r.stderr, /is Lean v4\.32\.2, but statechart requires v4\.34\.1/);
+    assert.equal(fs.existsSync(path.join(tmp, "out")), false);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+test("extractFacts AbortSignal kills spawned child process", async () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-abort-"));
+  const prevCmd = process.env.STATECHART_LEAN_EXTRACT_CMD;
+  const prevReplay = process.env.STATECHART_LEAN_REPLAY;
+  try {
+    const leanPath = path.join(tmp, "Slow.lean");
+    fs.writeFileSync(leanPath, "theorem t : True := trivial\n");
+    const marker = path.join(tmp, "pid");
+    const fakeExtractor = path.join(tmp, "slow.mjs");
+    fs.writeFileSync(
+      fakeExtractor,
+      `import fs from "node:fs";\nfs.writeFileSync(${JSON.stringify(marker)}, String(process.pid));\nsetInterval(() => {}, 1000);\n`,
+    );
+    process.env.STATECHART_LEAN_EXTRACT_CMD = fakeExtractor;
+    delete process.env.STATECHART_LEAN_REPLAY;
+
+    const ac = new AbortController();
+    const pending = extractFacts({ file: leanPath, theorem: "t", signal: ac.signal });
+    for (let i = 0; i < 100 && !fs.existsSync(marker); i++) await sleep(50);
+    assert.ok(fs.existsSync(marker), "child did not start");
+    const pid = Number(read(marker).trim());
+    ac.abort();
+    await assert.rejects(pending);
+
+    let alive = true;
+    try {
+      process.kill(pid, 0);
+    } catch {
+      alive = false;
+    }
+    assert.equal(alive, false, "aborted child survived");
+  } finally {
+    if (prevCmd === undefined) delete process.env.STATECHART_LEAN_EXTRACT_CMD;
+    else process.env.STATECHART_LEAN_EXTRACT_CMD = prevCmd;
+    if (prevReplay === undefined) delete process.env.STATECHART_LEAN_REPLAY;
+    else process.env.STATECHART_LEAN_REPLAY = prevReplay;
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+test("lean CLI supports --tactics and --view and exits 2 when a view tries to hide sorry", () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-view-cli-"));
+  try {
+    const cleanLean = path.join(corpus, "Clean", "Clean.lean");
+    const tacticsOut = path.join(tmp, "tactics");
+    const rTactics = runCli({
+      args: [cleanLean, "main", "--tactics", "--out", tacticsOut],
+      env: { STATECHART_LEAN_REPLAY: path.join(corpus, "Clean") },
+    });
+    assert.equal(rTactics.stderr, "");
+    assert.equal(rTactics.status, 0);
+    assert.match(read(path.join(tacticsOut, "proof.mmd")), /induction n with/);
+
+    const viewFile = path.join(tmp, "view.mjs");
+    fs.writeFileSync(
+      viewFile,
+      [
+        'export const title = { lemmas: "Doubling is always even", proof: "Proof by induction" };',
+        'export const lemma = (info) => (info.shortName === "double_zero" ? null : { label: `Plain ${info.shortName}`, group: "Core facts" });',
+        'export const branch = (info) => (info.isRoot ? "Every double is even" : { label: `Branch ${info.caseTag ?? info.id}` });',
+        'export const caseLabel = (tag) => (tag === "zero" ? "Start at zero" : undefined);',
+      ].join("\n"),
+    );
+    const viewOut = path.join(tmp, "viewed");
+    const rView = runCli({
+      args: [cleanLean, "main", "--view", viewFile, "--out", viewOut],
+      env: { STATECHART_LEAN_REPLAY: path.join(corpus, "Clean") },
+    });
+    assert.equal(rView.stderr, "");
+    assert.equal(rView.status, 0);
+    const lemmasMmd = read(path.join(viewOut, "lemmas.mmd"));
+    const proofMmd = read(path.join(viewOut, "proof.mmd"));
+    assert.match(lemmasMmd, /title: "Doubling is always even"/);
+    assert.match(lemmasMmd, /Core facts/);
+    assert.match(lemmasMmd, /Plain main/);
+    assert.doesNotMatch(lemmasMmd, /double_zero/);
+    assert.match(proofMmd, /title: "Proof by induction"/);
+    assert.match(proofMmd, /Every double is even/);
+    assert.match(proofMmd, /Start at zero/);
+
+    const badView = path.join(tmp, "bad-view.mjs");
+    fs.writeFileSync(
+      badView,
+      'export const lemma = (info) => (info.shortName === "bad_helper" ? null : undefined);\n',
+    );
+    const badOut = path.join(tmp, "bad-out");
+    const rBad = runCli({
+      args: [
+        path.join(corpus, "WithSorry", "WithSorry.lean"),
+        "main",
+        "--view",
+        badView,
+        "--out",
+        badOut,
+      ],
+      env: { STATECHART_LEAN_REPLAY: path.join(corpus, "WithSorry") },
+    });
+    assert.equal(rBad.status, 2);
+    assert.match(rBad.stderr, /tried to hide .*bad_helper.*unproven gap \(sorry\)/);
+    assert.equal(fs.existsSync(badOut), false);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});

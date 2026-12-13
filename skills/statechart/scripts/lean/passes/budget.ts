@@ -1,1 +1,179 @@
-aW1wb3J0IHsNCiAgdHlwZSBCdWRnZXRlZEJsb2NrcywNCiAgdHlwZSBCdWRnZXRlZExlbW1hcywNCiAgYnlUZXh0LA0KICB0eXBlIERyYXduLA0KICBoYXNTdWJ0cmVlTWFyaywNCiAgTEVNTUFfTk9ERVMsDQogIHR5cGUgTGVtbWFHcmFwaCwNCiAgUFJPT0ZfQkxPQ0tTLA0KICB0eXBlIFJvb3REcmF3biwNCiAgdHlwZSBUcnVzdCwNCn0gZnJvbSAiLi4vaXIudHMiOw0KDQpleHBvcnQgZnVuY3Rpb24gYnVkZ2V0TGVtbWFzKGlucHV0OiB7DQogIGdyYXBoOiBMZW1tYUdyYXBoOw0KICB0cnVzdDogVHJ1c3Q7DQogIGxpbWl0PzogbnVtYmVyOw0KfSk6IEJ1ZGdldGVkTGVtbWFzIHsNCiAgY29uc3QgeyBncmFwaCwgdHJ1c3QsIGxpbWl0ID0gTEVNTUFfTk9ERVMgfSA9IGlucHV0Ow0KICBjb25zdCBrZXB0ID0gbmV3IFNldDxzdHJpbmc+KFtncmFwaC50YXJnZXRdKTsNCiAgZm9yIChjb25zdCBlbnRyeSBvZiB0cnVzdC5wYXRocykgew0KICAgIGZvciAoY29uc3Qgbm9kZSBvZiBlbnRyeS5wYXRoKSBrZXB0LmFkZChub2RlKTsNCiAgfQ0KDQogIGNvbnN0IHBhcmVudCA9IG5ldyBNYXA8c3RyaW5nLCBzdHJpbmcgfCB1bmRlZmluZWQ+KFtbZ3JhcGgudGFyZ2V0LCB1bmRlZmluZWRdXSk7DQogIGNvbnN0IGJmc09yZGVyOiBzdHJpbmdbXSA9IFtncmFwaC50YXJnZXRdOw0KICBmb3IgKGxldCBpID0gMDsgaSA8IGJmc09yZGVyLmxlbmd0aDsgaSsrKSB7DQogICAgY29uc3QgY3VyID0gYmZzT3JkZXJbaV07DQogICAgY29uc3QgbGVtbWEgPSBncmFwaC5sZW1tYXMuZ2V0KGN1cik7DQogICAgaWYgKCFsZW1tYSkgY29udGludWU7DQogICAgZm9yIChjb25zdCBuZXh0IG9mIGxlbW1hLnRvLm1hcCgoZSkgPT4gZS5uYW1lKS5zb3J0KGJ5VGV4dCkpIHsNCiAgICAgIGlmIChwYXJlbnQuaGFzKG5leHQpKSBjb250aW51ZTsNCiAgICAgIHBhcmVudC5zZXQobmV4dCwgY3VyKTsNCiAgICAgIGJmc09yZGVyLnB1c2gobmV4dCk7DQogICAgfQ0KICB9DQoNCiAgZm9yIChjb25zdCBbbmFtZSwgb3duRG91YnRzXSBvZiB0cnVzdC5vd24pIHsNCiAgICBpZiAob3duRG91YnRzLmxlbmd0aCA9PT0gMCB8fCAhcGFyZW50LmhhcyhuYW1lKSkgY29udGludWU7DQogICAgbGV0IGN1cjogc3RyaW5nIHwgdW5kZWZpbmVkID0gbmFtZTsNCiAgICB3aGlsZSAoY3VyICE9PSB1bmRlZmluZWQpIHsNCiAgICAgIGtlcHQuYWRkKGN1cik7DQogICAgICBjdXIgPSBwYXJlbnQuZ2V0KGN1cik7DQogICAgfQ0KICB9DQoNCiAgbGV0IGZyb250aWVyID0gW2dyYXBoLnRhcmdldF07DQogIGNvbnN0IHZpc2l0ZWQgPSBuZXcgU2V0PHN0cmluZz4oW2dyYXBoLnRhcmdldF0pOw0KICB3aGlsZSAoZnJvbnRpZXIubGVuZ3RoID4gMCAmJiBrZXB0LnNpemUgPCBsaW1pdCkgew0KICAgIGNvbnN0IG5leHRMZXZlbCA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICAgIGZvciAoY29uc3Qgbm9kZSBvZiBmcm9udGllcikgew0KICAgICAgY29uc3QgbGVtbWEgPSBncmFwaC5sZW1tYXMuZ2V0KG5vZGUpOw0KICAgICAgaWYgKCFsZW1tYSkgY29udGludWU7DQogICAgICBmb3IgKGNvbnN0IGVkZ2Ugb2YgbGVtbWEudG8pIHsNCiAgICAgICAgaWYgKCF2aXNpdGVkLmhhcyhlZGdlLm5hbWUpKSBuZXh0TGV2ZWwuYWRkKGVkZ2UubmFtZSk7DQogICAgICB9DQogICAgfQ0KICAgIGNvbnN0IHNvcnRlZCA9IFsuLi5uZXh0TGV2ZWxdLnNvcnQoYnlUZXh0KTsNCiAgICBmb3IgKGNvbnN0IG5vZGUgb2Ygc29ydGVkKSB7DQogICAgICB2aXNpdGVkLmFkZChub2RlKTsNCiAgICAgIGlmIChrZXB0LnNpemUgPCBsaW1pdCkga2VwdC5hZGQobm9kZSk7DQogICAgfQ0KICAgIGZyb250aWVyID0gc29ydGVkOw0KICB9DQoNCiAgY29uc3QgaGlkZGVuID0gbmV3IE1hcDxzdHJpbmcsIG51bWJlcj4oKTsNCiAgZm9yIChjb25zdCBub2RlIG9mIGtlcHQpIHsNCiAgICBjb25zdCBsZW1tYSA9IGdyYXBoLmxlbW1hcy5nZXQobm9kZSk7DQogICAgaWYgKCFsZW1tYSkgY29udGludWU7DQogICAgbGV0IGN1dENoaWxkcmVuID0gMDsNCiAgICBmb3IgKGNvbnN0IGVkZ2Ugb2YgbGVtbWEudG8pIHsNCiAgICAgIGlmICgha2VwdC5oYXMoZWRnZS5uYW1lKSkgY3V0Q2hpbGRyZW4rKzsNCiAgICB9DQogICAgaWYgKGN1dENoaWxkcmVuID4gMCkgaGlkZGVuLnNldChub2RlLCBjdXRDaGlsZHJlbik7DQogIH0NCg0KICBjb25zdCB0b3RhbCA9IGdyYXBoLmxlbW1hcy5zaXplOw0KICByZXR1cm4gew0KICAgIGdyYXBoLA0KICAgIGtlcHQsDQogICAgaGlkZGVuLA0KICAgIHRvdGFsLA0KICAgIGN1dDogTWF0aC5tYXgoMCwgdG90YWwgLSBrZXB0LnNpemUpLA0KICB9Ow0KfQ0KDQpmdW5jdGlvbiBjb3VudEJsb2Nrcyhub2RlOiBEcmF3bik6IG51bWJlciB7DQogIGxldCB0b3RhbCA9IDE7DQogIGZvciAoY29uc3QgY2hpbGQgb2Ygbm9kZS5pbnRvKSB0b3RhbCArPSBjb3VudEJsb2NrcyhjaGlsZCk7DQogIHJldHVybiB0b3RhbDsNCn0NCg0KZnVuY3Rpb24gc3VtbWFyaXplU3VidHJlZShub2RlOiBEcmF3bik6IHsgc3RlcHM6IG51bWJlcjsgY2FzZXM6IG51bWJlciB9IHsNCiAgaWYgKG5vZGUuaGlkZGVuKSByZXR1cm4geyBzdGVwczogbm9kZS5oaWRkZW4uc3RlcHMsIGNhc2VzOiBub2RlLmhpZGRlbi5jYXNlcyB9Ow0KICBpZiAobm9kZS5pbnRvLmxlbmd0aCA9PT0gMCkgew0KICAgIHJldHVybiB7IHN0ZXBzOiBub2RlLnN0ZXBzLmxlbmd0aCAqIG5vZGUudGltZXMsIGNhc2VzOiBub2RlLnRpbWVzIH07DQogIH0NCiAgbGV0IHN0ZXBzID0gbm9kZS5zdGVwcy5sZW5ndGggKiBub2RlLnRpbWVzOw0KICBsZXQgY2FzZXMgPSAwOw0KICBmb3IgKGNvbnN0IGNoaWxkIG9mIG5vZGUuaW50bykgew0KICAgIGNvbnN0IHN1YiA9IHN1bW1hcml6ZVN1YnRyZWUoY2hpbGQpOw0KICAgIHN0ZXBzICs9IHN1Yi5zdGVwcyAqIG5vZGUudGltZXM7DQogICAgY2FzZXMgKz0gc3ViLmNhc2VzICogbm9kZS50aW1lczsNCiAgfQ0KICByZXR1cm4geyBzdGVwcywgY2FzZXMgfTsNCn0NCg0KZnVuY3Rpb24gY2xvbmVEcmF3bihub2RlOiBEcmF3bik6IERyYXduIHsNCiAgcmV0dXJuIHsNCiAgICAuLi5ub2RlLA0KICAgIHN0ZXBzOiBbLi4ubm9kZS5zdGVwc10sDQogICAgaW5saW5lZDogbmV3IE1hcChub2RlLmlubGluZWQpLA0KICAgIG1hcmtzOiBuZXcgU2V0KG5vZGUubWFya3MpLA0KICAgIHJlc3RzT25LaW5kczogbm9kZS5yZXN0c09uS2luZHMgPyBuZXcgU2V0KG5vZGUucmVzdHNPbktpbmRzKSA6IHVuZGVmaW5lZCwNCiAgICB0YWdzOiBbLi4ubm9kZS50YWdzXSwNCiAgICBkaWZmZXJlbnRHb2Fsczogbm9kZS5kaWZmZXJlbnRHb2FscywNCiAgICBmb2xkZWRFbnRyaWVzOiBub2RlLmZvbGRlZEVudHJpZXMubWFwKChlKSA9PiAoew0KICAgICAgLi4uZSwNCiAgICAgIHN0ZXBzOiBbLi4uZS5zdGVwc10sDQogICAgICBpbmxpbmVkOiBuZXcgTWFwKGUuaW5saW5lZCksDQogICAgfSkpLA0KICAgIGhpZGRlbjogbm9kZS5oaWRkZW4gPyB7IC4uLm5vZGUuaGlkZGVuIH0gOiB1bmRlZmluZWQsDQogICAgaW50bzogbm9kZS5pbnRvLm1hcChjbG9uZURyYXduKSwNCiAgfTsNCn0NCg0KdHlwZSBDYW5kaWRhdGUgPSB7DQogIHBhcmVudDogRHJhd247DQogIGluZGV4OiBudW1iZXI7DQogIHNpemU6IG51bWJlcjsNCiAgZGVwdGg6IG51bWJlcjsNCn07DQoNCmZ1bmN0aW9uIGNvbGxlY3RDYW5kaWRhdGVzKG5vZGU6IERyYXduLCBkZXB0aDogbnVtYmVyLCBvdXQ6IENhbmRpZGF0ZVtdKTogdm9pZCB7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgbm9kZS5pbnRvLmxlbmd0aDsgaSsrKSB7DQogICAgY29uc3QgY2hpbGQgPSBub2RlLmludG9baV07DQogICAgaWYgKGNoaWxkLmhpZGRlbiAhPT0gdW5kZWZpbmVkKSBjb250aW51ZTsNCiAgICBpZiAoIWhhc1N1YnRyZWVNYXJrKGNoaWxkKSAmJiBjaGlsZC5lcnJvckxhYmVsID09PSB1bmRlZmluZWQpIHsNCiAgICAgIGNvbnN0IHNpemUgPSBjb3VudEJsb2NrcyhjaGlsZCk7DQogICAgICBpZiAoc2l6ZSA+IDEpIHsNCiAgICAgICAgb3V0LnB1c2goeyBwYXJlbnQ6IG5vZGUsIGluZGV4OiBpLCBzaXplLCBkZXB0aDogZGVwdGggKyAxIH0pOw0KICAgICAgfQ0KICAgIH0NCiAgICBjb2xsZWN0Q2FuZGlkYXRlcyhjaGlsZCwgZGVwdGggKyAxLCBvdXQpOw0KICB9DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBidWRnZXRCbG9ja3MoaW5wdXQ6IHsgcm9vdHM6IFJvb3REcmF3bltdOyBsaW1pdD86IG51bWJlciB9KTogQnVkZ2V0ZWRCbG9ja3Mgew0KICBjb25zdCB7IGxpbWl0ID0gUFJPT0ZfQkxPQ0tTIH0gPSBpbnB1dDsNCiAgY29uc3Qgcm9vdHMgPSBpbnB1dC5yb290cy5tYXAoKHsgcm9vdCwgYmxvY2sgfSkgPT4gKHsgcm9vdCwgYmxvY2s6IGNsb25lRHJhd24oYmxvY2spIH0pKTsNCiAgY29uc3QgdG90YWxCbG9ja3MgPSByb290cy5yZWR1Y2UoKHN1bSwgcikgPT4gc3VtICsgY291bnRCbG9ja3Moci5ibG9jayksIDApOw0KDQogIGxldCBzaG93bkJsb2NrcyA9IHRvdGFsQmxvY2tzOw0KICB3aGlsZSAoc2hvd25CbG9ja3MgPiBsaW1pdCkgew0KICAgIGNvbnN0IGNhbmRpZGF0ZXM6IENhbmRpZGF0ZVtdID0gW107DQogICAgZm9yIChjb25zdCByIG9mIHJvb3RzKSBjb2xsZWN0Q2FuZGlkYXRlcyhyLmJsb2NrLCAwLCBjYW5kaWRhdGVzKTsNCiAgICBpZiAoY2FuZGlkYXRlcy5sZW5ndGggPT09IDApIGJyZWFrOw0KDQogICAgY2FuZGlkYXRlcy5zb3J0KChhLCBiKSA9PiBiLnNpemUgLSBhLnNpemUgfHwgYi5kZXB0aCAtIGEuZGVwdGggfHwgYi5pbmRleCAtIGEuaW5kZXgpOw0KICAgIGNvbnN0IHBpY2sgPSBjYW5kaWRhdGVzWzBdOw0KICAgIGNvbnN0IHRhcmdldCA9IHBpY2sucGFyZW50LmludG9bcGljay5pbmRleF07DQogICAgY29uc3Qgc3VtbWFyeSA9IHN1bW1hcml6ZVN1YnRyZWUodGFyZ2V0KTsNCiAgICBwaWNrLnBhcmVudC5pbnRvW3BpY2suaW5kZXhdID0gew0KICAgICAgLi4udGFyZ2V0LA0KICAgICAgc3RlcHM6IFtdLA0KICAgICAgaW5saW5lZDogbmV3IE1hcCgpLA0KICAgICAgaW50bzogW10sDQogICAgICBoaWRkZW46IHN1bW1hcnksDQogICAgfTsNCiAgICBzaG93bkJsb2NrcyAtPSBwaWNrLnNpemUgLSAxOw0KICB9DQoNCiAgcmV0dXJuIHsNCiAgICByb290cywNCiAgICB0b3RhbEJsb2NrcywNCiAgICBzaG93bkJsb2NrcywNCiAgICBoaWRkZW5CbG9ja3M6IE1hdGgubWF4KDAsIHRvdGFsQmxvY2tzIC0gc2hvd25CbG9ja3MpLA0KICB9Ow0KfQ0K
+import {
+  type BudgetedBlocks,
+  type BudgetedLemmas,
+  byText,
+  type Drawn,
+  hasSubtreeMark,
+  LEMMA_NODES,
+  type LemmaGraph,
+  PROOF_BLOCKS,
+  type RootDrawn,
+  type Trust,
+} from "../ir.ts";
+
+export function budgetLemmas(input: {
+  graph: LemmaGraph;
+  trust: Trust;
+  limit?: number;
+}): BudgetedLemmas {
+  const { graph, trust, limit = LEMMA_NODES } = input;
+  const kept = new Set<string>([graph.target]);
+  for (const entry of trust.paths) {
+    for (const node of entry.path) kept.add(node);
+  }
+
+  const parent = new Map<string, string | undefined>([[graph.target, undefined]]);
+  const bfsOrder: string[] = [graph.target];
+  for (let i = 0; i < bfsOrder.length; i++) {
+    const cur = bfsOrder[i];
+    const lemma = graph.lemmas.get(cur);
+    if (!lemma) continue;
+    for (const next of lemma.to.map((e) => e.name).sort(byText)) {
+      if (parent.has(next)) continue;
+      parent.set(next, cur);
+      bfsOrder.push(next);
+    }
+  }
+
+  for (const [name, ownDoubts] of trust.own) {
+    if (ownDoubts.length === 0 || !parent.has(name)) continue;
+    let cur: string | undefined = name;
+    while (cur !== undefined) {
+      kept.add(cur);
+      cur = parent.get(cur);
+    }
+  }
+
+  let frontier = [graph.target];
+  const visited = new Set<string>([graph.target]);
+  while (frontier.length > 0 && kept.size < limit) {
+    const nextLevel = new Set<string>();
+    for (const node of frontier) {
+      const lemma = graph.lemmas.get(node);
+      if (!lemma) continue;
+      for (const edge of lemma.to) {
+        if (!visited.has(edge.name)) nextLevel.add(edge.name);
+      }
+    }
+    const sorted = [...nextLevel].sort(byText);
+    for (const node of sorted) {
+      visited.add(node);
+      if (kept.size < limit) kept.add(node);
+    }
+    frontier = sorted;
+  }
+
+  const hidden = new Map<string, number>();
+  for (const node of kept) {
+    const lemma = graph.lemmas.get(node);
+    if (!lemma) continue;
+    let cutChildren = 0;
+    for (const edge of lemma.to) {
+      if (!kept.has(edge.name)) cutChildren++;
+    }
+    if (cutChildren > 0) hidden.set(node, cutChildren);
+  }
+
+  const total = graph.lemmas.size;
+  return {
+    graph,
+    kept,
+    hidden,
+    total,
+    cut: Math.max(0, total - kept.size),
+  };
+}
+
+function countBlocks(node: Drawn): number {
+  let total = 1;
+  for (const child of node.into) total += countBlocks(child);
+  return total;
+}
+
+function summarizeSubtree(node: Drawn): { steps: number; cases: number } {
+  if (node.hidden) return { steps: node.hidden.steps, cases: node.hidden.cases };
+  if (node.into.length === 0) {
+    return { steps: node.steps.length * node.times, cases: node.times };
+  }
+  let steps = node.steps.length * node.times;
+  let cases = 0;
+  for (const child of node.into) {
+    const sub = summarizeSubtree(child);
+    steps += sub.steps * node.times;
+    cases += sub.cases * node.times;
+  }
+  return { steps, cases };
+}
+
+function cloneDrawn(node: Drawn): Drawn {
+  return {
+    ...node,
+    steps: [...node.steps],
+    inlined: new Map(node.inlined),
+    marks: new Set(node.marks),
+    restsOnKinds: node.restsOnKinds ? new Set(node.restsOnKinds) : undefined,
+    tags: [...node.tags],
+    differentGoals: node.differentGoals,
+    foldedEntries: node.foldedEntries.map((e) => ({
+      ...e,
+      steps: [...e.steps],
+      inlined: new Map(e.inlined),
+    })),
+    hidden: node.hidden ? { ...node.hidden } : undefined,
+    into: node.into.map(cloneDrawn),
+  };
+}
+
+type Candidate = {
+  parent: Drawn;
+  index: number;
+  size: number;
+  depth: number;
+};
+
+function collectCandidates(node: Drawn, depth: number, out: Candidate[]): void {
+  for (let i = 0; i < node.into.length; i++) {
+    const child = node.into[i];
+    if (child.hidden !== undefined) continue;
+    if (!hasSubtreeMark(child) && child.errorLabel === undefined) {
+      const size = countBlocks(child);
+      if (size > 1) {
+        out.push({ parent: node, index: i, size, depth: depth + 1 });
+      }
+    }
+    collectCandidates(child, depth + 1, out);
+  }
+}
+
+export function budgetBlocks(input: { roots: RootDrawn[]; limit?: number }): BudgetedBlocks {
+  const { limit = PROOF_BLOCKS } = input;
+  const roots = input.roots.map(({ root, block }) => ({ root, block: cloneDrawn(block) }));
+  const totalBlocks = roots.reduce((sum, r) => sum + countBlocks(r.block), 0);
+
+  let shownBlocks = totalBlocks;
+  while (shownBlocks > limit) {
+    const candidates: Candidate[] = [];
+    for (const r of roots) collectCandidates(r.block, 0, candidates);
+    if (candidates.length === 0) break;
+
+    candidates.sort((a, b) => b.size - a.size || b.depth - a.depth || b.index - a.index);
+    const pick = candidates[0];
+    const target = pick.parent.into[pick.index];
+    const summary = summarizeSubtree(target);
+    pick.parent.into[pick.index] = {
+      ...target,
+      steps: [],
+      inlined: new Map(),
+      into: [],
+      hidden: summary,
+    };
+    shownBlocks -= pick.size - 1;
+  }
+
+  return {
+    roots,
+    totalBlocks,
+    shownBlocks,
+    hiddenBlocks: Math.max(0, totalBlocks - shownBlocks),
+  };
+}

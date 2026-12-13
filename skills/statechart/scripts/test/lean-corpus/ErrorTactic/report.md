@@ -1,1 +1,48 @@
-IyBFcnJvclRhY3RpYy5tYWluDQoNCkF1ZGl0IGZpbmRpbmdzOiAyIHVucHJvdmVuIHBhdGhzLCBmYWlsaW5nIHN0ZXBzLg0KDQpGaWxlOiBgRXJyb3JUYWN0aWMubGVhbmAgwrcgTW9kdWxlOiBgRXJyb3JUYWN0aWNgIMK3IExlYW46IGB2NC4zNC4xYA0KTGVtbWFzOiAxIGRyYXduIG9mIDEgwrcgUHJvb2YgYmxvY2tzOiAzIGRyYXduIG9mIDMuDQoNCiMjIERvdWJ0IHBhdGhzDQoxLiBmYWlsaW5nIHN0ZXAgaW4gRXJyb3JUYWN0aWMubWFpbiAoNTo5KTogRXJyb3JUYWN0aWMubWFpbg0KMi4gZmFpbGluZyBzdGVwIGluIEVycm9yVGFjdGljLm1haW4gKDY6MTApOiBFcnJvclRhY3RpYy5tYWluDQoNCiMjIEF4aW9tcw0KLSBgc29ycnlBeGAgKHVucHJvdmVuIGdhcCAoc29ycnkpKQ0KDQojIyBHb2Fscw0KLSAqKnJvb3QqKiAocmVzdHNPbiwgYXNzaWduZWQsIHByb29mKQ0KICBgYiA6IEJvb2xgDQogIGBuIDogTmF0YA0KICBg4oqiIG4gKyAxID0gMGANCiAgVGFjdGljczogYGNhc2VzIGIgd2l0aGANCi0gKipyb290LjAgKFdoZW4gdHJ1ZSkqKiAoZXJyb3IsIGFzc2lnbmVkLCBlcnJvcikNCiAgYG4gOiBOYXRgDQogIGDiiqIgbiArIDEgPSAwYA0KICBGYWlsaW5nIHN0ZXA6IGByZmxgDQotICoqcm9vdC4xIChXaGVuIGZhbHNlKSoqIChlcnJvciwgYXNzaWduZWQsIGVycm9yKQ0KICBgbiA6IE5hdGANCiAgYOKKoiBuICsgMSA9IDBgDQogIFRhY3RpY3M6IGBvbWVnYWANCiAgRmFpbGluZyBzdGVwOiBgb21lZ2FgDQoNCiMjIExlbW1hcw0KLSBgRXJyb3JUYWN0aWMubWFpbmAgKHRoZW9yZW0sIEVycm9yVGFjdGljOjMpDQogIGDiiIAgKGIgOiBCb29sKSAobiA6IE5hdCksIG4gKyAxID0gMGANCg0KIyMgTWVzc2FnZXMNCi0gZXJyb3IgYXQgNToxMjogVGFjdGljIGByZmxgIGZhaWxlZDogVGhlIGxlZnQtaGFuZCBzaWRlDQogIG4gKyAxDQppcyBub3QgZGVmaW5pdGlvbmFsbHkgZXF1YWwgdG8gdGhlIHJpZ2h0LWhhbmQgc2lkZQ0KICAwDQoNCmNhc2UgdHJ1ZQ0KbiA6IE5hdA0K4oqiIG4gKyAxID0gMA0KLSBlcnJvciBhdCA2OjEzOiBvbWVnYSBjb3VsZCBub3QgcHJvdmUgdGhlIGdvYWw6DQphIHBvc3NpYmxlIGNvdW50ZXJleGFtcGxlIG1heSBzYXRpc2Z5IHRoZSBjb25zdHJhaW50cw0KICBhIOKJpSAwDQp3aGVyZQ0KIGEgOj0g4oaRbg0K
+# ErrorTactic.main
+
+Audit findings: 2 unproven paths, failing steps.
+
+File: `ErrorTactic.lean` · Module: `ErrorTactic` · Lean: `v4.34.1`
+Lemmas: 1 drawn of 1 · Proof blocks: 3 drawn of 3.
+
+## Doubt paths
+1. failing step in ErrorTactic.main (5:9): ErrorTactic.main
+2. failing step in ErrorTactic.main (6:10): ErrorTactic.main
+
+## Axioms
+- `sorryAx` (unproven gap (sorry))
+
+## Goals
+- **root** (restsOn, assigned, proof)
+  `b : Bool`
+  `n : Nat`
+  `⊢ n + 1 = 0`
+  Tactics: `cases b with`
+- **root.0 (When true)** (error, assigned, error)
+  `n : Nat`
+  `⊢ n + 1 = 0`
+  Failing step: `rfl`
+- **root.1 (When false)** (error, assigned, error)
+  `n : Nat`
+  `⊢ n + 1 = 0`
+  Tactics: `omega`
+  Failing step: `omega`
+
+## Lemmas
+- `ErrorTactic.main` (theorem, ErrorTactic:3)
+  `∀ (b : Bool) (n : Nat), n + 1 = 0`
+
+## Messages
+- error at 5:12: Tactic `rfl` failed: The left-hand side
+  n + 1
+is not definitionally equal to the right-hand side
+  0
+
+case true
+n : Nat
+⊢ n + 1 = 0
+- error at 6:13: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 0
+where
+ a := ↑n

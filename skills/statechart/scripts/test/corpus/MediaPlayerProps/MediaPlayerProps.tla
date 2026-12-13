@@ -1,1 +1,6 @@
-LS0tLSBNT0RVTEUgTWVkaWFQbGF5ZXJQcm9wcyAtLS0tDQpFWFRFTkRTIE1lZGlhUGxheWVyDQpFdmVudHVhbGx5UGxheXMgPT0gPD4ocGxheWJhY2sgPSAiUGxheWluZyIpDQpRdWlldFdoZW5TdG9wcGVkID09IFtdTG91ZFdoZW5TdG9wcGVkDQpTdGF5c1R5cGVkID09IFtdVHlwZU9LDQo9PT09DQo=
+---- MODULE MediaPlayerProps ----
+EXTENDS MediaPlayer
+EventuallyPlays == <>(playback = "Playing")
+QuietWhenStopped == []LoudWhenStopped
+StaysTyped == []TypeOK
+====

@@ -1,1 +1,7 @@
-c3RhdGVEaWFncmFtLXYyDQogIHMwOiBwYz17I3F1b3Q7MSNxdW90OyM1ODsjcXVvdDtpZGxlI3F1b3Q7LCNxdW90OzIjcXVvdDsjNTg7I3F1b3Q7d2FpdCNxdW90O30gcT1bXSBwPWFcYiBlPXt9DQogIHMxOiBwYz17I3F1b3Q7MSNxdW90OyM1ODsjcXVvdDtidXN5I3F1b3Q7LCNxdW90OzIjcXVvdDsjNTg7I3F1b3Q7d2FpdCNxdW90O30gcT1bMSwyXSBwPXt4fSBlPXsjcXVvdDtrI3F1b3Q7IzU4O1sxXX0gKGJyZWFrcyBOb0J1c3kpDQogIFsqXSAtLT4gczANCiAgczAgLS0+IHMxOiBUYWtlDQogIHMxIC0tPiBzMDogR2l2ZQ0KICBjbGFzcyBzMSBicmVha3MNCg==
+stateDiagram-v2
+  s0: pc={#quot;1#quot;#58;#quot;idle#quot;,#quot;2#quot;#58;#quot;wait#quot;} q=[] p=a\b e={}
+  s1: pc={#quot;1#quot;#58;#quot;busy#quot;,#quot;2#quot;#58;#quot;wait#quot;} q=[1,2] p={x} e={#quot;k#quot;#58;[1]} (breaks NoBusy)
+  [*] --> s0
+  s0 --> s1: Take
+  s1 --> s0: Give
+  class s1 breaks

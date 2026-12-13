@@ -1,1 +1,14 @@
-bmFtZXNwYWNlIFdpdGhTb3JyeQ0KDQovLS0gVW5maW5pc2hlZCBoZWxwZXIgbGVtbWEuIC0vDQp0aGVvcmVtIGJhZF9oZWxwZXIgKG4gOiBOYXQpIDogbiArIDEgPiAwIDo9IGJ5DQogIHNvcnJ5DQoNCnRoZW9yZW0gbWFpbiAoYiA6IEJvb2wpIChuIDogTmF0KSA6IG4gKyAxID4gMCA6PSBieQ0KICBjYXNlcyBiIHdpdGgNCiAgfCB0cnVlID0+DQogICAgZXhhY3QgYmFkX2hlbHBlciBuDQogIHwgZmFsc2UgPT4NCiAgICBzb3JyeQ0KDQplbmQgV2l0aFNvcnJ5DQo=
+namespace WithSorry
+
+/-- Unfinished helper lemma. -/
+theorem bad_helper (n : Nat) : n + 1 > 0 := by
+  sorry
+
+theorem main (b : Bool) (n : Nat) : n + 1 > 0 := by
+  cases b with
+  | true =>
+    exact bad_helper n
+  | false =>
+    sorry
+
+end WithSorry

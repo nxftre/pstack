@@ -1,1 +1,3 @@
-IyBXcml0dGVuIGJ5IG1pcnJvci1hc3NldHMvY29kZXgtcG9saWN5LnB5IGZyb20gZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uIGluIFNLSUxMLm1kLiBEbyBub3QgZWRpdC4NCnBvbGljeToNCiAgYWxsb3dfaW1wbGljaXRfaW52b2NhdGlvbjogZmFsc2UNCg==
+# Written by mirror-assets/codex-policy.py from disable-model-invocation in SKILL.md. Do not edit.
+policy:
+  allow_implicit_invocation: false

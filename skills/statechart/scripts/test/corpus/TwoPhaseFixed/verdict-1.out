@@ -1,1 +1,47 @@
-QCFAIUBTVEFSVE1TRyAyMjYyOjAgQCFAIUANClRMQzIgVmVyc2lvbiAyLjE5IG9mIDA4IEF1Z3VzdCAyMDI0IChyZXY6IDVhNDc4MDIpDQpAIUAhQEVORE1TRyAyMjYyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDI0MDE6MyBAIUAhQA0KUGxlYXNlIHJ1biB0aGUgSmF2YSBWTSB3aGljaCBleGVjdXRlcyBUTEMgd2l0aCBhIHRocm91Z2hwdXQgb3B0aW1pemVkIGdhcmJhZ2UgY29sbGVjdG9yIGJ5IHBhc3NpbmcgdGhlICItWFg6K1VzZVBhcmFsbGVsR0MiIHByb3BlcnR5Lg0KQCFAIUBFTkRNU0cgMjQwMSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg3OjAgQCFAIUANClJ1bm5pbmcgYnJlYWR0aC1maXJzdCBzZWFyY2ggTW9kZWwtQ2hlY2tpbmcgd2l0aCBmcCAwIGFuZCBzZWVkIDM2MDA2MDYxNDY1NjcyNjk1OTUgd2l0aCAxIHdvcmtlciBvbiA4IGNvcmVzIHdpdGggMjM4ODhNQiBoZWFwIGFuZCA2NE1CIG9mZmhlYXAgbWVtb3J5IFtwaWQ6IDU4MDkzN10gKExpbnV4IDYuMTIuOTQrIGFtZDY0LCBFY2xpcHNlIEFkb3B0aXVtIDI1LjAuNSB4ODZfNjQsIE1TQkRpc2tGUFNldCwgRGlza1N0YXRlUXVldWUpLg0KQCFAIUBFTkRNU0cgMjE4NyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjIwOjAgQCFAIUANClN0YXJ0aW5nIFNBTlkuLi4NCkAhQCFARU5ETVNHIDIyMjAgQCFAIUANClBhcnNpbmcgZmlsZSAvYWdlbnQvcmVwb3MvcGx1Z2lucy9wc3RhY2svc2tpbGxzL3N0YXRlY2hhcnQvc2NyaXB0cy90ZXN0L2NvcnB1cy9Ud29QaGFzZUZpeGVkL1R3b1BoYXNlRml4ZWQudGxhDQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBUd29QaGFzZUZpeGVkDQpAIUAhQFNUQVJUTVNHIDIyMTk6MCBAIUAhQA0KU0FOWSBmaW5pc2hlZC4NCkAhQCFARU5ETVNHIDIyMTkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4NTowIEAhQCFADQpTdGFydGluZy4uLiAoMjAyNi0xMC0yNiAyMTo0NjozOCkNCkAhQCFARU5ETVNHIDIxODUgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE4OTowIEAhQCFADQpDb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXMuLi4NCkAhQCFARU5ETVNHIDIxODkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5MDowIEAhQCFADQpGaW5pc2hlZCBjb21wdXRpbmcgaW5pdGlhbCBzdGF0ZXM6IDEgZGlzdGluY3Qgc3RhdGUgZ2VuZXJhdGVkIGF0IDIwMjYtMTAtMjYgMjE6NDY6MzguDQpAIUAhQEVORE1TRyAyMTkwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxOTM6MCBAIUAhQA0KTW9kZWwgY2hlY2tpbmcgY29tcGxldGVkLiBObyBlcnJvciBoYXMgYmVlbiBmb3VuZC4NCiAgRXN0aW1hdGVzIG9mIHRoZSBwcm9iYWJpbGl0eSB0aGF0IFRMQyBkaWQgbm90IGNoZWNrIGFsbCByZWFjaGFibGUgc3RhdGVzDQogIGJlY2F1c2UgdHdvIGRpc3RpbmN0IHN0YXRlcyBoYWQgdGhlIHNhbWUgZmluZ2VycHJpbnQ6DQogIGNhbGN1bGF0ZWQgKG9wdGltaXN0aWMpOiAgdmFsID0gMy4wRS0xNg0KQCFAIUBFTkRNU0cgMjE5MyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjAwOjAgQCFAIUANClByb2dyZXNzKDgpIGF0IDIwMjYtMTAtMjYgMjE6NDY6Mzg6IDE1NCBzdGF0ZXMgZ2VuZXJhdGVkICgyNSw4MTAgcy9taW4pLCA1NiBkaXN0aW5jdCBzdGF0ZXMgZm91bmQgKDksMzg1IGRzL21pbiksIDAgc3RhdGVzIGxlZnQgb24gcXVldWUuDQpAIUAhQEVORE1TRyAyMjAwIEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxOTk6MCBAIUAhQA0KMTU0IHN0YXRlcyBnZW5lcmF0ZWQsIDU2IGRpc3RpbmN0IHN0YXRlcyBmb3VuZCwgMCBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4NCkAhQCFARU5ETVNHIDIxOTkgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5NDowIEAhQCFADQpUaGUgZGVwdGggb2YgdGhlIGNvbXBsZXRlIHN0YXRlIGdyYXBoIHNlYXJjaCBpcyA4Lg0KQCFAIUBFTkRNU0cgMjE5NCBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjY4OjAgQCFAIUANClRoZSBhdmVyYWdlIG91dGRlZ3JlZSBvZiB0aGUgY29tcGxldGUgc3RhdGUgZ3JhcGggaXMgMSAobWluaW11bSBpcyAwLCB0aGUgbWF4aW11bSA1IGFuZCB0aGUgOTV0aCBwZXJjZW50aWxlIGlzIDMpLg0KQCFAIUBFTkRNU0cgMjI2OCBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg2OjAgQCFAIUANCkZpbmlzaGVkIGluIDM2Mm1zIGF0ICgyMDI2LTEwLTI2IDIxOjQ2OjM4KQ0KQCFAIUBFTkRNU0cgMjE4NiBAIUAhQA0K
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2401:3 @!@!@
+Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+@!@!@ENDMSG 2401 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 0 and seed 3600606146567269595 with 1 worker on 8 cores with 23888MB heap and 64MB offheap memory [pid: 580937] (Linux 6.12.94+ amd64, Eclipse Adoptium 25.0.5 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/TwoPhaseFixed/TwoPhaseFixed.tla
+Semantic processing of module TwoPhaseFixed
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-10-26 21:46:38)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-10-26 21:46:38.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2193:0 @!@!@
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 3.0E-16
+@!@!@ENDMSG 2193 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(8) at 2026-10-26 21:46:38: 154 states generated (25,810 s/min), 56 distinct states found (9,385 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+154 states generated, 56 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 8.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2268:0 @!@!@
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 5 and the 95th percentile is 3).
+@!@!@ENDMSG 2268 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 362ms at (2026-10-26 21:46:38)
+@!@!@ENDMSG 2186 @!@!@

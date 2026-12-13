@@ -1,1 +1,29 @@
-IyBCcmFuY2hGb2xkLm1haW4NCg0KQ2xlYW4uIENsb3NlZCBwcm9vZiByZXN0aW5nIG9uIHN0YW5kYXJkIGF4aW9tcyBhdCBtb3N0IChwcm9wZXh0KS4NCg0KRmlsZTogYEJyYW5jaEZvbGQubGVhbmAgwrcgTW9kdWxlOiBgQnJhbmNoRm9sZGAgwrcgTGVhbjogYHY0LjM0LjFgDQpMZW1tYXM6IDEgZHJhd24gb2YgMSDCtyBQcm9vZiBibG9ja3M6IDIgZHJhd24gb2YgMi4NCg0KIyMgQXhpb21zDQotIGBwcm9wZXh0YCAoc3RhbmRhcmQpDQoNCiMjIEdvYWxzDQotICoqcm9vdCoqIChjbGVhbiwgYXNzaWduZWQsIHByb29mKQ0KICBgYyA6IENvbG9yYA0KICBg4oqiIHNjb3JlIGMgPSAxYA0KICBUYWN0aWNzOiBgY2FzZXMgY2ANCi0gKipyb290LjBbMV0gKHJlZCkqKiAoY2xlYW4sIGFzc2lnbmVkLCBwcm9vZikNCiAgYOKKoiBzY29yZSBDb2xvci5yZWQgPSAxYA0KICBUYWN0aWNzOiBgc2ltcCBbc2NvcmVdYA0KLSAqKnJvb3QuMFsyXSAoZ3JlZW4pKiogKGNsZWFuLCBhc3NpZ25lZCwgcHJvb2YpDQogIGDiiqIgc2NvcmUgQ29sb3IuZ3JlZW4gPSAxYA0KICBUYWN0aWNzOiBgc2ltcCBbc2NvcmVdYA0KLSAqKnJvb3QuMFszXSAoYmx1ZSkqKiAoY2xlYW4sIGFzc2lnbmVkLCBwcm9vZikNCiAgYOKKoiBzY29yZSBDb2xvci5ibHVlID0gMWANCiAgVGFjdGljczogYHNpbXAgW3Njb3JlXWANCg0KIyMgTGVtbWFzDQotIGBCcmFuY2hGb2xkLm1haW5gICh0aGVvcmVtLCBCcmFuY2hGb2xkOjEzKQ0KICBg4oiAIChjIDogQnJhbmNoRm9sZC5Db2xvciksIEJyYW5jaEZvbGQuc2NvcmUgYyA9IDFgDQogIExpYnJhcnk6IEVxLnN5bW0sIGVxX3NlbGYsIG9mX2VxX3RydWUNCg==
+# BranchFold.main
+
+Clean. Closed proof resting on standard axioms at most (propext).
+
+File: `BranchFold.lean` · Module: `BranchFold` · Lean: `v4.34.1`
+Lemmas: 1 drawn of 1 · Proof blocks: 2 drawn of 2.
+
+## Axioms
+- `propext` (standard)
+
+## Goals
+- **root** (clean, assigned, proof)
+  `c : Color`
+  `⊢ score c = 1`
+  Tactics: `cases c`
+- **root.0[1] (red)** (clean, assigned, proof)
+  `⊢ score Color.red = 1`
+  Tactics: `simp [score]`
+- **root.0[2] (green)** (clean, assigned, proof)
+  `⊢ score Color.green = 1`
+  Tactics: `simp [score]`
+- **root.0[3] (blue)** (clean, assigned, proof)
+  `⊢ score Color.blue = 1`
+  Tactics: `simp [score]`
+
+## Lemmas
+- `BranchFold.main` (theorem, BranchFold:13)
+  `∀ (c : BranchFold.Color), BranchFold.score c = 1`
+  Library: Eq.symm, eq_self, of_eq_true

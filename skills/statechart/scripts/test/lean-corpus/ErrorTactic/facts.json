@@ -1,1 +1,252 @@
-ew0KICAiZm9ybWF0IjogMSwNCiAgImxlYW4iOiAidjQuMzQuMSIsDQogICJmaWxlIjogIkVycm9yVGFjdGljLmxlYW4iLA0KICAibW9kdWxlIjogIkVycm9yVGFjdGljIiwNCiAgInRhcmdldCI6ICJFcnJvclRhY3RpYy5tYWluIiwNCiAgInRhcmdldFNwYW4iOiB7DQogICAgImxpbmUiOiAzLA0KICAgICJjb2x1bW4iOiAwLA0KICAgICJlbmRMaW5lIjogNiwNCiAgICAiZW5kQ29sdW1uIjogMTgNCiAgfSwNCiAgImF4aW9tcyI6IFsNCiAgICAic29ycnlBeCINCiAgXSwNCiAgImRlY2xzIjogWw0KICAgIHsNCiAgICAgICJuYW1lIjogIkVycm9yVGFjdGljLm1haW4iLA0KICAgICAgInVzZXJOYW1lIjogIkVycm9yVGFjdGljLm1haW4iLA0KICAgICAgImtpbmQiOiAidGhlb3JlbSIsDQogICAgICAidmlzaWJsZSI6IHRydWUsDQogICAgICAiaXNVc2VyRGVmIjogZmFsc2UsDQogICAgICAibW9kdWxlIjogIkVycm9yVGFjdGljIiwNCiAgICAgICJsaW5lIjogMywNCiAgICAgICJzdGF0ZW1lbnQiOiAi4oiAIChiIDogQm9vbCkgKG4gOiBOYXQpLCBuICsgMSA9IDAiLA0KICAgICAgImdyb3VwIjogWw0KICAgICAgICAiRXJyb3JUYWN0aWMubWFpbiINCiAgICAgIF0sDQogICAgICAidXNlcyI6IFsNCiAgICAgICAgIkJvb2wiLA0KICAgICAgICAiRXEiLA0KICAgICAgICAiTmF0IiwNCiAgICAgICAgImluc3RBZGROYXQiLA0KICAgICAgICAiaW5zdEhBZGQiLA0KICAgICAgICAiaW5zdE9mTmF0TmF0IiwNCiAgICAgICAgInNvcnJ5QXgiLA0KICAgICAgICAiQm9vbC5jYXNlc09uIiwNCiAgICAgICAgIkJvb2wuZmFsc2UiLA0KICAgICAgICAiQm9vbC50cnVlIiwNCiAgICAgICAgIkVxLnJlZmwiLA0KICAgICAgICAiSEFkZC5oQWRkIiwNCiAgICAgICAgIk9mTmF0Lm9mTmF0Ig0KICAgICAgXSwNCiAgICAgICJzb3JyaWVzIjogWw0KICAgICAgICB7DQogICAgICAgICAgInN5bnRoZXRpYyI6IHRydWUsDQogICAgICAgICAgImF0Ijogew0KICAgICAgICAgICAgImxpbmUiOiA2LA0KICAgICAgICAgICAgImNvbHVtbiI6IDEwDQogICAgICAgICAgfQ0KICAgICAgICB9LA0KICAgICAgICB7DQogICAgICAgICAgInN5bnRoZXRpYyI6IHRydWUsDQogICAgICAgICAgImF0Ijogew0KICAgICAgICAgICAgImxpbmUiOiA1LA0KICAgICAgICAgICAgImNvbHVtbiI6IDkNCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgIF0NCiAgICB9DQogIF0sDQogICJvdXRzaWRlIjogWw0KICAgIHsNCiAgICAgICJuYW1lIjogInNvcnJ5QXgiLA0KICAgICAgImtpbmQiOiAiYXhpb20iLA0KICAgICAgImhvbWUiOiAiSW5pdC5QcmVsdWRlIiwNCiAgICAgICJheGlvbXMiOiBbDQogICAgICAgICJzb3JyeUF4Ig0KICAgICAgXQ0KICAgIH0NCiAgXSwNCiAgInNjcmlwdCI6IHsNCiAgICAiYm9keVRleHQiOiAiOj0gYnlcbiAgY2FzZXMgYiB3aXRoXG4gIHwgdHJ1ZSA9PiByZmxcbiAgfCBmYWxzZSA9PiBvbWVnYSIsDQogICAgInJvb3RzIjogWw0KICAgICAgew0KICAgICAgICAiZ29hbCI6IDAsDQogICAgICAgICJ3aGVyZSI6ICJib2R5Ig0KICAgICAgfQ0KICAgIF0sDQogICAgImdvYWxzIjogWw0KICAgICAgew0KICAgICAgICAiaWQiOiAwLA0KICAgICAgICAiaHlwcyI6IFsNCiAgICAgICAgICAwLA0KICAgICAgICAgIDENCiAgICAgICAgXSwNCiAgICAgICAgInRhcmdldCI6ICJuICsgMSA9IDAiLA0KICAgICAgICAiZmluYWwiOiAiYXNzaWduZWQiLA0KICAgICAgICAiY2xvc2VkQnkiOiAicHJvb2YiDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAiaWQiOiAxLA0KICAgICAgICAidGFnIjogInRydWUiLA0KICAgICAgICAiaHlwcyI6IFsNCiAgICAgICAgICAxDQogICAgICAgIF0sDQogICAgICAgICJ0YXJnZXQiOiAibiArIDEgPSAwIiwNCiAgICAgICAgImZpbmFsIjogImFzc2lnbmVkIiwNCiAgICAgICAgImNsb3NlZEJ5IjogImVycm9yIg0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgImlkIjogMiwNCiAgICAgICAgInRhZyI6ICJmYWxzZSIsDQogICAgICAgICJoeXBzIjogWw0KICAgICAgICAgIDENCiAgICAgICAgXSwNCiAgICAgICAgInRhcmdldCI6ICJuICsgMSA9IDAiLA0KICAgICAgICAiZmluYWwiOiAiYXNzaWduZWQiLA0KICAgICAgICAiY2xvc2VkQnkiOiAiZXJyb3IiDQogICAgICB9DQogICAgXSwNCiAgICAiaHlwcyI6IFsNCiAgICAgIHsNCiAgICAgICAgIm5hbWUiOiAiYiIsDQogICAgICAgICJ0eXBlIjogIkJvb2wiDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAibmFtZSI6ICJuIiwNCiAgICAgICAgInR5cGUiOiAiTmF0Ig0KICAgICAgfQ0KICAgIF0sDQogICAgInN0ZXBzIjogWw0KICAgICAgew0KICAgICAgICAiaWQiOiAwLA0KICAgICAgICAia2luZCI6ICJMZWFuLlBhcnNlci5UYWN0aWMuY2FzZXMiLA0KICAgICAgICAidGV4dCI6ICJjYXNlcyBiIHdpdGgiLA0KICAgICAgICAic3BhbiI6IHsNCiAgICAgICAgICAibGluZSI6IDQsDQogICAgICAgICAgImNvbHVtbiI6IDIsDQogICAgICAgICAgImVuZExpbmUiOiA2LA0KICAgICAgICAgICJlbmRDb2x1bW4iOiAxOA0KICAgICAgICB9LA0KICAgICAgICAibmFtZXMiOiBbDQogICAgICAgICAgInNvcnJ5QXgiLA0KICAgICAgICAgICJCb29sLmZhbHNlIiwNCiAgICAgICAgICAiQm9vbC50cnVlIg0KICAgICAgICBdDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAiaWQiOiAxLA0KICAgICAgICAia2luZCI6ICJMZWFuLlBhcnNlci5UYWN0aWMudGFjdGljUmZsIiwNCiAgICAgICAgInRleHQiOiAicmZsIiwNCiAgICAgICAgInNwYW4iOiB7DQogICAgICAgICAgImxpbmUiOiA1LA0KICAgICAgICAgICJjb2x1bW4iOiAxMiwNCiAgICAgICAgICAiZW5kTGluZSI6IDUsDQogICAgICAgICAgImVuZENvbHVtbiI6IDE1DQogICAgICAgIH0sDQogICAgICAgICJuYW1lcyI6IFtdDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAiaWQiOiAyLA0KICAgICAgICAia2luZCI6ICJMZWFuLlBhcnNlci5UYWN0aWMub21lZ2EiLA0KICAgICAgICAidGV4dCI6ICJvbWVnYSIsDQogICAgICAgICJzcGFuIjogew0KICAgICAgICAgICJsaW5lIjogNiwNCiAgICAgICAgICAiY29sdW1uIjogMTMsDQogICAgICAgICAgImVuZExpbmUiOiA2LA0KICAgICAgICAgICJlbmRDb2x1bW4iOiAxOA0KICAgICAgICB9LA0KICAgICAgICAibmFtZXMiOiBbXQ0KICAgICAgfQ0KICAgIF0sDQogICAgImV2ZW50cyI6IFsNCiAgICAgIHsNCiAgICAgICAgInN0ZXAiOiAwLA0KICAgICAgICAiYmVmb3JlIjogWw0KICAgICAgICAgIDANCiAgICAgICAgXSwNCiAgICAgICAgImFmdGVyIjogW10sDQogICAgICAgICJhc3NpZ25lZCI6IFsNCiAgICAgICAgICAwLA0KICAgICAgICAgIDEsDQogICAgICAgICAgMg0KICAgICAgICBdLA0KICAgICAgICAiZGVjbGFyZWQiOiBbDQogICAgICAgICAgMSwNCiAgICAgICAgICAyDQogICAgICAgIF0sDQogICAgICAgICJyZWFjaCI6IFsNCiAgICAgICAgICBbDQogICAgICAgICAgICAwLA0KICAgICAgICAgICAgWw0KICAgICAgICAgICAgICAyLA0KICAgICAgICAgICAgICAxDQogICAgICAgICAgICBdDQogICAgICAgICAgXSwNCiAgICAgICAgICBbDQogICAgICAgICAgICAxLA0KICAgICAgICAgICAgW10NCiAgICAgICAgICBdLA0KICAgICAgICAgIFsNCiAgICAgICAgICAgIDIsDQogICAgICAgICAgICBbXQ0KICAgICAgICAgIF0NCiAgICAgICAgXSwNCiAgICAgICAgImNoaWxkcmVuIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJzdGVwIjogMSwNCiAgICAgICAgICAgICJiZWZvcmUiOiBbDQogICAgICAgICAgICAgIDENCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICAiYWZ0ZXIiOiBbDQogICAgICAgICAgICAgIDENCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICAiYXNzaWduZWQiOiBbXSwNCiAgICAgICAgICAgICJkZWNsYXJlZCI6IFtdLA0KICAgICAgICAgICAgInJlYWNoIjogW10sDQogICAgICAgICAgICAiY2hpbGRyZW4iOiBbXQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgInN0ZXAiOiAyLA0KICAgICAgICAgICAgImJlZm9yZSI6IFsNCiAgICAgICAgICAgICAgMg0KICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICJhZnRlciI6IFtdLA0KICAgICAgICAgICAgImFzc2lnbmVkIjogWw0KICAgICAgICAgICAgICAyDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgImRlY2xhcmVkIjogW10sDQogICAgICAgICAgICAicmVhY2giOiBbDQogICAgICAgICAgICAgIFsNCiAgICAgICAgICAgICAgICAyLA0KICAgICAgICAgICAgICAgIFtdDQogICAgICAgICAgICAgIF0NCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICAiY2hpbGRyZW4iOiBbXQ0KICAgICAgICAgIH0NCiAgICAgICAgXQ0KICAgICAgfQ0KICAgIF0sDQogICAgInBhcnRpYWwiOiBmYWxzZQ0KICB9LA0KICAibWVzc2FnZXMiOiBbDQogICAgew0KICAgICAgInNldmVyaXR5IjogImVycm9yIiwNCiAgICAgICJhdCI6IHsNCiAgICAgICAgImxpbmUiOiA1LA0KICAgICAgICAiY29sdW1uIjogMTINCiAgICAgIH0sDQogICAgICAidGV4dCI6ICJUYWN0aWMgYHJmbGAgZmFpbGVkOiBUaGUgbGVmdC1oYW5kIHNpZGVcbiAgbiArIDFcbmlzIG5vdCBkZWZpbml0aW9uYWxseSBlcXVhbCB0byB0aGUgcmlnaHQtaGFuZCBzaWRlXG4gIDBcblxuY2FzZSB0cnVlXG5uIDogTmF0XG7iiqIgbiArIDEgPSAwIg0KICAgIH0sDQogICAgew0KICAgICAgInNldmVyaXR5IjogImVycm9yIiwNCiAgICAgICJhdCI6IHsNCiAgICAgICAgImxpbmUiOiA2LA0KICAgICAgICAiY29sdW1uIjogMTMNCiAgICAgIH0sDQogICAgICAidGV4dCI6ICJvbWVnYSBjb3VsZCBub3QgcHJvdmUgdGhlIGdvYWw6XG5hIHBvc3NpYmxlIGNvdW50ZXJleGFtcGxlIG1heSBzYXRpc2Z5IHRoZSBjb25zdHJhaW50c1xuICBhIOKJpSAwXG53aGVyZVxuIGEgOj0g4oaRbiINCiAgICB9DQogIF0NCn0NCg==
+{
+  "format": 1,
+  "lean": "v4.34.1",
+  "file": "ErrorTactic.lean",
+  "module": "ErrorTactic",
+  "target": "ErrorTactic.main",
+  "targetSpan": {
+    "line": 3,
+    "column": 0,
+    "endLine": 6,
+    "endColumn": 18
+  },
+  "axioms": [
+    "sorryAx"
+  ],
+  "decls": [
+    {
+      "name": "ErrorTactic.main",
+      "userName": "ErrorTactic.main",
+      "kind": "theorem",
+      "visible": true,
+      "isUserDef": false,
+      "module": "ErrorTactic",
+      "line": 3,
+      "statement": "∀ (b : Bool) (n : Nat), n + 1 = 0",
+      "group": [
+        "ErrorTactic.main"
+      ],
+      "uses": [
+        "Bool",
+        "Eq",
+        "Nat",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat",
+        "sorryAx",
+        "Bool.casesOn",
+        "Bool.false",
+        "Bool.true",
+        "Eq.refl",
+        "HAdd.hAdd",
+        "OfNat.ofNat"
+      ],
+      "sorries": [
+        {
+          "synthetic": true,
+          "at": {
+            "line": 6,
+            "column": 10
+          }
+        },
+        {
+          "synthetic": true,
+          "at": {
+            "line": 5,
+            "column": 9
+          }
+        }
+      ]
+    }
+  ],
+  "outside": [
+    {
+      "name": "sorryAx",
+      "kind": "axiom",
+      "home": "Init.Prelude",
+      "axioms": [
+        "sorryAx"
+      ]
+    }
+  ],
+  "script": {
+    "bodyText": ":= by\n  cases b with\n  | true => rfl\n  | false => omega",
+    "roots": [
+      {
+        "goal": 0,
+        "where": "body"
+      }
+    ],
+    "goals": [
+      {
+        "id": 0,
+        "hyps": [
+          0,
+          1
+        ],
+        "target": "n + 1 = 0",
+        "final": "assigned",
+        "closedBy": "proof"
+      },
+      {
+        "id": 1,
+        "tag": "true",
+        "hyps": [
+          1
+        ],
+        "target": "n + 1 = 0",
+        "final": "assigned",
+        "closedBy": "error"
+      },
+      {
+        "id": 2,
+        "tag": "false",
+        "hyps": [
+          1
+        ],
+        "target": "n + 1 = 0",
+        "final": "assigned",
+        "closedBy": "error"
+      }
+    ],
+    "hyps": [
+      {
+        "name": "b",
+        "type": "Bool"
+      },
+      {
+        "name": "n",
+        "type": "Nat"
+      }
+    ],
+    "steps": [
+      {
+        "id": 0,
+        "kind": "Lean.Parser.Tactic.cases",
+        "text": "cases b with",
+        "span": {
+          "line": 4,
+          "column": 2,
+          "endLine": 6,
+          "endColumn": 18
+        },
+        "names": [
+          "sorryAx",
+          "Bool.false",
+          "Bool.true"
+        ]
+      },
+      {
+        "id": 1,
+        "kind": "Lean.Parser.Tactic.tacticRfl",
+        "text": "rfl",
+        "span": {
+          "line": 5,
+          "column": 12,
+          "endLine": 5,
+          "endColumn": 15
+        },
+        "names": []
+      },
+      {
+        "id": 2,
+        "kind": "Lean.Parser.Tactic.omega",
+        "text": "omega",
+        "span": {
+          "line": 6,
+          "column": 13,
+          "endLine": 6,
+          "endColumn": 18
+        },
+        "names": []
+      }
+    ],
+    "events": [
+      {
+        "step": 0,
+        "before": [
+          0
+        ],
+        "after": [],
+        "assigned": [
+          0,
+          1,
+          2
+        ],
+        "declared": [
+          1,
+          2
+        ],
+        "reach": [
+          [
+            0,
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            1,
+            []
+          ],
+          [
+            2,
+            []
+          ]
+        ],
+        "children": [
+          {
+            "step": 1,
+            "before": [
+              1
+            ],
+            "after": [
+              1
+            ],
+            "assigned": [],
+            "declared": [],
+            "reach": [],
+            "children": []
+          },
+          {
+            "step": 2,
+            "before": [
+              2
+            ],
+            "after": [],
+            "assigned": [
+              2
+            ],
+            "declared": [],
+            "reach": [
+              [
+                2,
+                []
+              ]
+            ],
+            "children": []
+          }
+        ]
+      }
+    ],
+    "partial": false
+  },
+  "messages": [
+    {
+      "severity": "error",
+      "at": {
+        "line": 5,
+        "column": 12
+      },
+      "text": "Tactic `rfl` failed: The left-hand side\n  n + 1\nis not definitionally equal to the right-hand side\n  0\n\ncase true\nn : Nat\n⊢ n + 1 = 0"
+    },
+    {
+      "severity": "error",
+      "at": {
+        "line": 6,
+        "column": 13
+      },
+      "text": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  a ≥ 0\nwhere\n a := ↑n"
+    }
+  ]
+}

@@ -1,1 +1,128 @@
-aW1wb3J0IHsNCiAgZmluZExvb3AsDQogIGZpbmRUcmFjZSwNCiAgdHlwZSBHcmFwaCwNCiAgaGFzUnVsZSwNCiAgdHlwZSBMYXNzbywNCiAgdHlwZSBNYXJrLA0KICBtdXN0LA0KICB0eXBlIFBhc3QsDQogIHBhc3RTdGF0ZSwNCiAgdHlwZSBQYXRoU3RlcCwNCiAgdHlwZSBSdWxlLA0KICBzdGF0ZUtleSwNCiAgdHlwZSBTdGVwLA0KICB0eXBlIFRyYWNlLA0KICB0eXBlIFRyYWNlU3RhdGUsDQogIHR5cGUgVmFsdWUsDQogIHZhbHVlc09mLA0KfSBmcm9tICIuLi9pci50cyI7DQoNCmV4cG9ydCBjb25zdCBmaW5kZXIgPSAoZ3JhcGg6IEdyYXBoLCBuYW1lczogc3RyaW5nW10pID0+IHsNCiAgbGV0IGlkczogTWFwPHN0cmluZywgc3RyaW5nPiB8IHVuZGVmaW5lZDsNCiAgY29uc3QgZmluZCA9ICh2YWx1ZXM6IFZhbHVlW10pID0+IHsNCiAgICBpZiAoIWlkcykgew0KICAgICAgaWRzID0gbmV3IE1hcCgpOw0KICAgICAgZm9yIChjb25zdCBbaWQsIHNdIG9mIGdyYXBoLnN0YXRlcykNCiAgICAgICAgaWYgKCFzLmV4Y2x1ZGVkKSBpZHMuc2V0KHN0YXRlS2V5KHZhbHVlc09mKHMudmFycywgbmFtZXMpKSwgaWQpOw0KICAgIH0NCiAgICByZXR1cm4gaWRzLmdldChzdGF0ZUtleSh2YWx1ZXMpKTsNCiAgfTsNCiAgZmluZC5hZGQgPSAoaWQ6IHN0cmluZywgdmFsdWVzOiBWYWx1ZVtdKSA9PiBpZHM/LnNldChzdGF0ZUtleSh2YWx1ZXMpLCBpZCk7DQogIHJldHVybiBmaW5kOw0KfTsNCg0KZXhwb3J0IGZ1bmN0aW9uIG1hcmsoDQogIGdyYXBoOiBHcmFwaCwNCiAgbWFya3M6IEl0ZXJhYmxlPE1hcms+LA0KICBuYW1lczogc3RyaW5nW10sDQogIHJ1bGVzOiBSdWxlW10sDQogIGZpbmQgPSBmaW5kZXIoZ3JhcGgsIG5hbWVzKSwNCikgew0KICBjb25zdCBieU5hbWUgPSBuZXcgTWFwPHN0cmluZywgUnVsZT4oKTsNCiAgZm9yIChjb25zdCBydWxlIG9mIHJ1bGVzKSBieU5hbWUuc2V0KHJ1bGUubmFtZSwgcnVsZSk7DQogIGNvbnN0IHBhc3Q6IFBhc3QgPSBuZXcgTWFwKCk7DQogIGZvciAoY29uc3QgeyB2YWx1ZXMsIGJyb2tlbiB9IG9mIG1hcmtzKSB7DQogICAgY29uc3QgaWQgPSBmaW5kKHZhbHVlcyk7DQogICAgY29uc3Qgc3RhdGUgPSBpZCA9PT0gdW5kZWZpbmVkID8gdW5kZWZpbmVkIDogZ3JhcGguc3RhdGVzLmdldChpZCk7DQogICAgZm9yIChjb25zdCBuYW1lIG9mIGJyb2tlbikgew0KICAgICAgY29uc3QgcnVsZSA9IG11c3QoYnlOYW1lLCBuYW1lKTsNCiAgICAgIGlmIChzdGF0ZSkgc3RhdGUuYnJlYWtzLnB1c2gocnVsZSk7DQogICAgICBlbHNlIHBhc3Quc2V0KHN0YXRlS2V5KHZhbHVlcyksIChwYXN0LmdldChzdGF0ZUtleSh2YWx1ZXMpKSA/PyBuZXcgU2V0KCkpLmFkZChydWxlKSk7DQogICAgfQ0KICB9DQogIHJldHVybiBwYXN0Ow0KfQ0KDQpleHBvcnQgZnVuY3Rpb24gZGVhZEVuZHMoZ3JhcGg6IEdyYXBoLCBydWxlOiBSdWxlKSB7DQogIGNvbnN0IGZyb20gPSBuZXcgU2V0PHN0cmluZz4oKTsNCiAgZm9yIChjb25zdCB0IG9mIGdyYXBoLnN0ZXBzKSBmcm9tLmFkZCh0LmZyb20pOw0KICBmb3IgKGNvbnN0IFtpZCwgc10gb2YgZ3JhcGguc3RhdGVzKSBpZiAoIXMucGFzdCAmJiAhZnJvbS5oYXMoaWQpKSBzLmJyZWFrcy5wdXNoKHJ1bGUpOw0KfQ0KDQpleHBvcnQgZnVuY3Rpb24gYWRkUGFzdCgNCiAgZ3JhcGg6IEdyYXBoLA0KICBjb3VudGVyZXhhbXBsZTogVHJhY2VTdGF0ZVtdLA0KICBuYW1lczogc3RyaW5nW10sDQogIHJ1bGU6IFJ1bGUsDQogIHBhc3Q6IFBhc3QsDQogIGV4Y2x1ZGVzOiBib29sZWFuLA0KICBmaW5kID0gZmluZGVyKGdyYXBoLCBuYW1lcyksDQopIHsNCiAgY29uc3QgdHJhY2UgPSBmaW5kVHJhY2UoY291bnRlcmV4YW1wbGUsIG5hbWVzLCBydWxlLCBmaW5kKTsNCiAgY29uc3QgZW5kID0gdHJhY2UubGVuZ3RoIC0gMTsNCiAgY29uc3QgZnJvbSA9IHRyYWNlW2VuZCAtIDFdPy5pZDsNCiAgY29uc3QgYWN0aW9uID0gdHJhY2VbZW5kXS5hY3Rpb247DQogIGNvbnN0IHRha2VuID0gKHRvOiBzdHJpbmcgfCB1bmRlZmluZWQpID0+IHsNCiAgICBmb3IgKGNvbnN0IHQgb2YgZ3JhcGguc3RlcHMpDQogICAgICBpZiAodC5mcm9tID09PSBmcm9tICYmIHQudG8gPT09IHRvICYmIHQuYWN0aW9uID09PSBhY3Rpb24pIHJldHVybiB0cnVlOw0KICAgIHJldHVybiBmYWxzZTsNCiAgfTsNCiAgbGV0IHRvID0gdHJhY2VbZW5kXS5pZDsNCiAgY29uc3QgcmVhY2hlZCA9IHRvID09PSB1bmRlZmluZWQgPyB1bmRlZmluZWQgOiBncmFwaC5zdGF0ZXMuZ2V0KHRvKTsNCiAgY29uc3QgZXhjbHVkZWQgPSBleGNsdWRlcyAmJiByZWFjaGVkICE9PSB1bmRlZmluZWQgJiYgZW5kID4gMCAmJiAhcmVhY2hlZC5wYXN0ICYmICF0YWtlbih0byk7DQogIGlmIChleGNsdWRlZCkgdG8gPSBgcGFzdCAke3RvfSAke2FjdGlvbn0gJHtmcm9tfWA7DQogIHRvID8/PSBgcGFzdCAke2dyYXBoLnN0YXRlcy5zaXplfWA7DQogIGxldCBsYXN0ID0gZ3JhcGguc3RhdGVzLmdldCh0byk7DQogIGlmICghbGFzdCkgew0KICAgIGNvbnN0IG1hcmtlZCA9IGV4Y2x1ZGVkID8gcmVhY2hlZC5icmVha3MgOiAocGFzdC5nZXQoc3RhdGVLZXkodHJhY2VbZW5kXS52YWx1ZXMpKSA/PyBbXSk7DQogICAgbGFzdCA9IHBhc3RTdGF0ZSh0cmFjZVtlbmRdLnZhcnMsIGVuZCA9PT0gMCwgbWFya2VkLCBleGNsdWRlZCk7DQogICAgZ3JhcGguc3RhdGVzLnNldCh0bywgbGFzdCk7DQogICAgaWYgKCFleGNsdWRlZCkgZmluZC5hZGQodG8sIHRyYWNlW2VuZF0udmFsdWVzKTsNCiAgfQ0KICBpZiAoIWhhc1J1bGUobGFzdC5icmVha3MsIHJ1bGUpKSBsYXN0LmJyZWFrcy5wdXNoKHJ1bGUpOw0KICAobGFzdC5lbmRzID8/PSBbXSkucHVzaChydWxlKTsNCiAgaWYgKGZyb20gIT09IHVuZGVmaW5lZCAmJiBsYXN0LnBhc3QgJiYgIXRha2VuKHRvKSkgZ3JhcGguc3RlcHMucHVzaCh7IGZyb20sIHRvLCBhY3Rpb24gfSk7DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBsYXNzbygNCiAgZ3JhcGg6IEdyYXBoLA0KICB0cmFjZTogVHJhY2UsDQogIG5hbWVzOiBzdHJpbmdbXSwNCiAgZmluZCA9IGZpbmRlcihncmFwaCwgbmFtZXMpLA0KKTogTGFzc28gfCB1bmRlZmluZWQgew0KICBjb25zdCB7IHNlcSwgbG9vcCB9ID0gZmluZExvb3AodHJhY2UsIG5hbWVzLCBmaW5kKTsNCiAgY29uc3Qgc3RhcnQgPSBzZXFbMF0/LmlkOw0KICBpZiAoc3RhcnQgPT09IHVuZGVmaW5lZCkgcmV0dXJuIHVuZGVmaW5lZDsNCiAgY29uc3Qgb3V0ID0gbmV3IE1hcDxzdHJpbmcgfCB1bmRlZmluZWQsIFN0ZXBbXT4oKTsNCiAgZm9yIChjb25zdCBzIG9mIHNlcSkgb3V0LnNldChzLmlkLCBbXSk7DQogIGZvciAoY29uc3QgdCBvZiBncmFwaC5zdGVwcykgb3V0LmdldCh0LmZyb20pPy5wdXNoKHQpOw0KICBjb25zdCByb3V0ZTogUGF0aFN0ZXBbXSA9IFtdOw0KICBmb3IgKGxldCBpID0gMTsgaSA8IHNlcS5sZW5ndGg7IGkrKykgew0KICAgIGxldCBzdGVwOiBTdGVwIHwgdW5kZWZpbmVkOw0KICAgIGZvciAoY29uc3QgdCBvZiBvdXQuZ2V0KHNlcVtpIC0gMV0uaWQpID8/IFtdKQ0KICAgICAgaWYgKHQudG8gPT09IHNlcVtpXS5pZCAmJiB0LmFjdGlvbiA9PT0gc2VxW2ldLmFjdGlvbikgew0KICAgICAgICBzdGVwID0gdDsNCiAgICAgICAgYnJlYWs7DQogICAgICB9DQogICAgaWYgKCFzdGVwKSByZXR1cm4gdW5kZWZpbmVkOw0KICAgIHJvdXRlLnB1c2goeyBhY3Rpb246IHN0ZXAuYWN0aW9uLCBzdGF0ZTogc3RlcC50bywgc3RlcCB9KTsNCiAgfQ0KICBjb25zdCBzdHV0dGVycyA9IGxvb3AgPT09IHNlcS5sZW5ndGggLSAxOw0KICByZXR1cm4gew0KICAgIHN0YXJ0LA0KICAgIHBhdGg6IHJvdXRlLA0KICAgIGxvb3AsDQogICAgc3R1dHRlcnMsDQogIH07DQp9DQo=
+import {
+  findLoop,
+  findTrace,
+  type Graph,
+  hasRule,
+  type Lasso,
+  type Mark,
+  must,
+  type Past,
+  pastState,
+  type PathStep,
+  type Rule,
+  stateKey,
+  type Step,
+  type Trace,
+  type TraceState,
+  type Value,
+  valuesOf,
+} from "../ir.ts";
+
+export const finder = (graph: Graph, names: string[]) => {
+  let ids: Map<string, string> | undefined;
+  const find = (values: Value[]) => {
+    if (!ids) {
+      ids = new Map();
+      for (const [id, s] of graph.states)
+        if (!s.excluded) ids.set(stateKey(valuesOf(s.vars, names)), id);
+    }
+    return ids.get(stateKey(values));
+  };
+  find.add = (id: string, values: Value[]) => ids?.set(stateKey(values), id);
+  return find;
+};
+
+export function mark(
+  graph: Graph,
+  marks: Iterable<Mark>,
+  names: string[],
+  rules: Rule[],
+  find = finder(graph, names),
+) {
+  const byName = new Map<string, Rule>();
+  for (const rule of rules) byName.set(rule.name, rule);
+  const past: Past = new Map();
+  for (const { values, broken } of marks) {
+    const id = find(values);
+    const state = id === undefined ? undefined : graph.states.get(id);
+    for (const name of broken) {
+      const rule = must(byName, name);
+      if (state) state.breaks.push(rule);
+      else past.set(stateKey(values), (past.get(stateKey(values)) ?? new Set()).add(rule));
+    }
+  }
+  return past;
+}
+
+export function deadEnds(graph: Graph, rule: Rule) {
+  const from = new Set<string>();
+  for (const t of graph.steps) from.add(t.from);
+  for (const [id, s] of graph.states) if (!s.past && !from.has(id)) s.breaks.push(rule);
+}
+
+export function addPast(
+  graph: Graph,
+  counterexample: TraceState[],
+  names: string[],
+  rule: Rule,
+  past: Past,
+  excludes: boolean,
+  find = finder(graph, names),
+) {
+  const trace = findTrace(counterexample, names, rule, find);
+  const end = trace.length - 1;
+  const from = trace[end - 1]?.id;
+  const action = trace[end].action;
+  const taken = (to: string | undefined) => {
+    for (const t of graph.steps)
+      if (t.from === from && t.to === to && t.action === action) return true;
+    return false;
+  };
+  let to = trace[end].id;
+  const reached = to === undefined ? undefined : graph.states.get(to);
+  const excluded = excludes && reached !== undefined && end > 0 && !reached.past && !taken(to);
+  if (excluded) to = `past ${to} ${action} ${from}`;
+  to ??= `past ${graph.states.size}`;
+  let last = graph.states.get(to);
+  if (!last) {
+    const marked = excluded ? reached.breaks : (past.get(stateKey(trace[end].values)) ?? []);
+    last = pastState(trace[end].vars, end === 0, marked, excluded);
+    graph.states.set(to, last);
+    if (!excluded) find.add(to, trace[end].values);
+  }
+  if (!hasRule(last.breaks, rule)) last.breaks.push(rule);
+  (last.ends ??= []).push(rule);
+  if (from !== undefined && last.past && !taken(to)) graph.steps.push({ from, to, action });
+}
+
+export function lasso(
+  graph: Graph,
+  trace: Trace,
+  names: string[],
+  find = finder(graph, names),
+): Lasso | undefined {
+  const { seq, loop } = findLoop(trace, names, find);
+  const start = seq[0]?.id;
+  if (start === undefined) return undefined;
+  const out = new Map<string | undefined, Step[]>();
+  for (const s of seq) out.set(s.id, []);
+  for (const t of graph.steps) out.get(t.from)?.push(t);
+  const route: PathStep[] = [];
+  for (let i = 1; i < seq.length; i++) {
+    let step: Step | undefined;
+    for (const t of out.get(seq[i - 1].id) ?? [])
+      if (t.to === seq[i].id && t.action === seq[i].action) {
+        step = t;
+        break;
+      }
+    if (!step) return undefined;
+    route.push({ action: step.action, state: step.to, step });
+  }
+  const stutters = loop === seq.length - 1;
+  return {
+    start,
+    path: route,
+    loop,
+    stutters,
+  };
+}

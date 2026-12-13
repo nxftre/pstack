@@ -1,1 +1,8 @@
-IyBMb2dpbkd1YXJkZWQNCg0KVExDIHJlYWNoZWQgOCBzdGF0ZXMgYW5kIDExIHN0ZXBzLiBUaGUgY2hhcnQgZHJhd3MgNyBzdGF0ZXMgYW5kIDEwIGFycm93cy4NClRoZSBzdGVwIFRoZVBhc3N3b3JkSXNSaWdodCBjaGFuZ2VzIFNlc3Npb24gYW5kIFRyaWVzIGF0IHRoZSBzYW1lIHRpbWUuDQpUaGUgc3RlcCBUaGVQYXNzd29yZElzV3JvbmcgY2hhbmdlcyBTZXNzaW9uIGFuZCBUcmllcyBhdCB0aGUgc2FtZSB0aW1lLg0KDQojIyBSdWxlcyB0aGF0IGhvbGQNClR5cGVPSywgU2lnbmVkSW5XaGlsZUxvY2tlZCwgTm9EZWFkbG9jaw0K
+# LoginGuarded
+
+TLC reached 8 states and 11 steps. The chart draws 7 states and 10 arrows.
+The step ThePasswordIsRight changes Session and Tries at the same time.
+The step ThePasswordIsWrong changes Session and Tries at the same time.
+
+## Rules that hold
+TypeOK, SignedInWhileLocked, NoDeadlock

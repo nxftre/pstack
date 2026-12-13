@@ -1,1 +1,29 @@
-IyBUeXBlR3VhcmQNCg0KVExDIHJlYWNoZWQgMyBzdGF0ZXMgYW5kIDIgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyAzIHN0YXRlcyBhbmQgMiBhcnJvd3MuDQpUTEMgc3RvcHBlZCB0aGUgZHJhd2luZyBydW4gd2l0aCBleGl0IDc2LCBzbyB0aGUgY2hhcnQgZHJhd3Mgb25seSB0aGUgc3RhdGVzIHRoYXQgaXQgcmVhY2hlZCBiZWZvcmUgaXQgc3RvcHBlZC4NCg0KIyMgVHlwZU9LIGJyZWFrcw0KVGhlIHNob3J0ZXN0IHBhdGggaGFzIDIgc3RlcHM6DQowLiAwDQoxLiBOZXh0OiAxDQoyLiBOZXh0OiAyDQoNCiMjIFJ1bGVzIG5vdCBjaGVja2VkDQpOZWVkc1R5cGVPSywgTm9EZWFkbG9jaw0KVExDIHN0b3BwZWQgd2l0aCBleGl0IDc2IGJlZm9yZSBpdCBjaGVja2VkIHRoZXNlIHJ1bGVzOg0KYGBgDQpFcnJvcjogRXZhbHVhdGluZyBpbnZhcmlhbnQgTmVlZHNUeXBlT0sgZmFpbGVkLg0KQXR0ZW1wdGVkIHRvIGFwcGx5IHR1cGxlDQo8PCJ6ZXJvIiwgIm9uZSI+Pg0KdG8gaW50ZWdlciAzIHdoaWNoIGlzIG91dCBvZiBkb21haW4uDQpFcnJvcjogVGhlIGJlaGF2aW9yIHVwIHRvIHRoaXMgcG9pbnQgaXM6DQpTdGF0ZSAxOiA8SW5pdGlhbCBwcmVkaWNhdGU+DQp4ID0gMA0KDQpTdGF0ZSAyOiA8TmV4dCBsaW5lIDYsIGNvbCA5IHRvIGxpbmUgNiwgY29sIDI3IG9mIG1vZHVsZSBUeXBlR3VhcmQ+DQp4ID0gMQ0KDQpTdGF0ZSAzOiA8TmV4dCBsaW5lIDYsIGNvbCA5IHRvIGxpbmUgNiwgY29sIDI3IG9mIG1vZHVsZSBUeXBlR3VhcmQ+DQp4ID0gMg0KYGBgDQo=
+# TypeGuard
+
+TLC reached 3 states and 2 steps. The chart draws 3 states and 2 arrows.
+TLC stopped the drawing run with exit 76, so the chart draws only the states that it reached before it stopped.
+
+## TypeOK breaks
+The shortest path has 2 steps:
+0. 0
+1. Next: 1
+2. Next: 2
+
+## Rules not checked
+NeedsTypeOK, NoDeadlock
+TLC stopped with exit 76 before it checked these rules:
+```
+Error: Evaluating invariant NeedsTypeOK failed.
+Attempted to apply tuple
+<<"zero", "one">>
+to integer 3 which is out of domain.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = 0
+
+State 2: <Next line 6, col 9 to line 6, col 27 of module TypeGuard>
+x = 1
+
+State 3: <Next line 6, col 9 to line 6, col 27 of module TypeGuard>
+x = 2
+```

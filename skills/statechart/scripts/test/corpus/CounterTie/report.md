@@ -1,1 +1,27 @@
-IyBDb3VudGVyVGllDQoNClRMQyByZWFjaGVkIDUgc3RhdGVzIGFuZCA0IHN0ZXBzLiBUaGUgY2hhcnQgZHJhd3MgNiBzdGF0ZXMgYW5kIDYgYXJyb3dzLg0KMSBzdGF0ZSBvdXRzaWRlIHRoZSBjb25zdHJhaW50cyBlbmRzIGEgcnVsZSdzIHBhdGgsIGFuZCB0aGUgY2hhcnQgaW5jbHVkZXMgaXQuIFRMQyBjaGVja3MgdGhlIHJ1bGVzIGluIGEgc3RhdGUgb3V0c2lkZSB0aGUgY29uc3RyYWludHMsIGJ1dCBpdCBkb2VzIG5vdCBleHBsb3JlIHBhc3QgaXQuDQoxIHN0ZXAgdGhhdCB0aGUgY29uc3RyYWludHMgZXhjbHVkZSBlbmRzIGEgcnVsZSdzIHBhdGgsIGFuZCB0aGUgY2hhcnQgaW5jbHVkZXMgaXQuIFRMQyBjaGVja3MgdGhlIHJ1bGVzIGFmdGVyIHN1Y2ggYSBzdGVwLCBidXQgaXQgZG9lcyBub3QgdGFrZSB0aGUgc3RlcC4NCg0KIyMgTm90VGhyZWUgYnJlYWtzDQpUaGUgc2hvcnRlc3QgcGF0aCBoYXMgMSBzdGVwOg0KMC4gMA0KMS4gQnVtcDogMw0KDQojIyBOb3RPZGQgYnJlYWtzDQpUaGUgc2hvcnRlc3QgcGF0aCBoYXMgMSBzdGVwOg0KMC4gMA0KMS4gSW5jOiAxDQoNCiMjIE5vdEZpdmUgYnJlYWtzDQpUaGUgc2hvcnRlc3QgcGF0aCBoYXMgNSBzdGVwczoNCjAuIDANCjEuIEluYzogMQ0KMi4gSW5jOiAyDQozLiBJbmM6IDMNCjQuIEluYzogNA0KNS4gSW5jOiA1DQoNCiMjIFJ1bGVzIHRoYXQgaG9sZA0KTm9EZWFkbG9jaw0K
+# CounterTie
+
+TLC reached 5 states and 4 steps. The chart draws 6 states and 6 arrows.
+1 state outside the constraints ends a rule's path, and the chart includes it. TLC checks the rules in a state outside the constraints, but it does not explore past it.
+1 step that the constraints exclude ends a rule's path, and the chart includes it. TLC checks the rules after such a step, but it does not take the step.
+
+## NotThree breaks
+The shortest path has 1 step:
+0. 0
+1. Bump: 3
+
+## NotOdd breaks
+The shortest path has 1 step:
+0. 0
+1. Inc: 1
+
+## NotFive breaks
+The shortest path has 5 steps:
+0. 0
+1. Inc: 1
+2. Inc: 2
+3. Inc: 3
+4. Inc: 4
+5. Inc: 5
+
+## Rules that hold
+NoDeadlock

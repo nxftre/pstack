@@ -1,1 +1,431 @@
-aW1wb3J0IHsgdHlwZSBDaGlsZFByb2Nlc3MsIHNwYXduIH0gZnJvbSAibm9kZTpjaGlsZF9wcm9jZXNzIjsNCmltcG9ydCBmcyBmcm9tICJub2RlOmZzIjsNCmltcG9ydCBvcyBmcm9tICJub2RlOm9zIjsNCmltcG9ydCBwYXRoIGZyb20gIm5vZGU6cGF0aCI7DQppbXBvcnQgeyBwYXJzZUZhY3RzIH0gZnJvbSAiLi9mcm9udGVuZHMvZmFjdHMudHMiOw0KaW1wb3J0IHsgdHlwZSBGYWN0cywgc2hvcnROYW1lLCBTVVBQT1JURURfTEVBTiB9IGZyb20gIi4vaXIudHMiOw0KaW1wb3J0IHsNCiAgYXNzZXJ0U3VwcG9ydGVkTGVhbiwNCiAgbWlzZUxlYW5Ub29sLA0KICBwYXJzZUxlYW5Ub29sY2hhaW4sDQogIHBsYXRmb3JtS2V5T2YsDQp9IGZyb20gIi4vdG9vbGNoYWluLnRzIjsNCg0KdHlwZSBTcGF3blJlc3VsdCA9IHsNCiAgc3RhdHVzOiBudW1iZXIgfCBudWxsOw0KICBzaWduYWw6IE5vZGVKUy5TaWduYWxzIHwgbnVsbDsNCiAgc3Rkb3V0OiBzdHJpbmc7DQogIHN0ZGVycjogc3RyaW5nOw0KICBlcnJvcjogRXJyb3IgfCB1bmRlZmluZWQ7DQp9Ow0KDQp0eXBlIFJ1bkNoaWxkSW5wdXQgPSB7DQogIGZpbGU6IHN0cmluZzsNCiAgYXJnczogc3RyaW5nW107DQogIGN3ZDogc3RyaW5nOw0KICBlbnY6IE5vZGVKUy5Qcm9jZXNzRW52Ow0KICBzaWduYWw6IEFib3J0U2lnbmFsIHwgdW5kZWZpbmVkOw0KfTsNCg0KZnVuY3Rpb24gcnVuQ2hpbGQoaW5wdXQ6IFJ1bkNoaWxkSW5wdXQpOiBQcm9taXNlPFNwYXduUmVzdWx0PiB7DQogIHJldHVybiBuZXcgUHJvbWlzZTxTcGF3blJlc3VsdD4oKHJlc29sdmUpID0+IHsNCiAgICBpZiAoaW5wdXQuc2lnbmFsPy5hYm9ydGVkKSB7DQogICAgICByZXNvbHZlKHsNCiAgICAgICAgc3RhdHVzOiBudWxsLA0KICAgICAgICBzaWduYWw6ICJTSUdURVJNIiwNCiAgICAgICAgc3Rkb3V0OiAiIiwNCiAgICAgICAgc3RkZXJyOiAiIiwNCiAgICAgICAgZXJyb3I6IG5ldyBFcnJvcigiYWJvcnRlZCIpLA0KICAgICAgfSk7DQogICAgICByZXR1cm47DQogICAgfQ0KICAgIGxldCBjaGlsZDogQ2hpbGRQcm9jZXNzOw0KICAgIHRyeSB7DQogICAgICBjaGlsZCA9IHNwYXduKGlucHV0LmZpbGUsIGlucHV0LmFyZ3MsIHsNCiAgICAgICAgY3dkOiBpbnB1dC5jd2QsDQogICAgICAgIGVudjogaW5wdXQuZW52LA0KICAgICAgICBzdGRpbzogWyJpZ25vcmUiLCAicGlwZSIsICJwaXBlIl0sDQogICAgICAgIHdpbmRvd3NIaWRlOiB0cnVlLA0KICAgICAgfSk7DQogICAgfSBjYXRjaCAoZXJyb3IpIHsNCiAgICAgIHJlc29sdmUoew0KICAgICAgICBzdGF0dXM6IG51bGwsDQogICAgICAgIHNpZ25hbDogbnVsbCwNCiAgICAgICAgc3Rkb3V0OiAiIiwNCiAgICAgICAgc3RkZXJyOiAiIiwNCiAgICAgICAgZXJyb3I6IGVycm9yIGluc3RhbmNlb2YgRXJyb3IgPyBlcnJvciA6IG5ldyBFcnJvcihTdHJpbmcoZXJyb3IpKSwNCiAgICAgIH0pOw0KICAgICAgcmV0dXJuOw0KICAgIH0NCg0KICAgIGNvbnN0IHN0ZG91dENodW5rczogc3RyaW5nW10gPSBbXTsNCiAgICBjb25zdCBzdGRlcnJDaHVua3M6IHN0cmluZ1tdID0gW107DQogICAgY2hpbGQuc3Rkb3V0Py5zZXRFbmNvZGluZygidXRmOCIpOw0KICAgIGNoaWxkLnN0ZGVycj8uc2V0RW5jb2RpbmcoInV0ZjgiKTsNCiAgICBjaGlsZC5zdGRvdXQ/Lm9uKCJkYXRhIiwgKGNodW5rOiBzdHJpbmcpID0+IHN0ZG91dENodW5rcy5wdXNoKGNodW5rKSk7DQogICAgY2hpbGQuc3RkZXJyPy5vbigiZGF0YSIsIChjaHVuazogc3RyaW5nKSA9PiBzdGRlcnJDaHVua3MucHVzaChjaHVuaykpOw0KDQogICAgbGV0IGVycm9yOiBFcnJvciB8IHVuZGVmaW5lZDsNCiAgICBsZXQgc2V0dGxlZCA9IGZhbHNlOw0KDQogICAgY29uc3Qgb25BYm9ydCA9ICgpID0+IHsNCiAgICAgIHRyeSB7DQogICAgICAgIGNoaWxkLmtpbGwoIlNJR0tJTEwiKTsNCiAgICAgIH0gY2F0Y2gge30NCiAgICB9Ow0KICAgIGlucHV0LnNpZ25hbD8uYWRkRXZlbnRMaXN0ZW5lcigiYWJvcnQiLCBvbkFib3J0LCB7IG9uY2U6IHRydWUgfSk7DQoNCiAgICBjb25zdCBmaW5pc2ggPSAoc3RhdHVzOiBudW1iZXIgfCBudWxsLCBzaWduYWw6IE5vZGVKUy5TaWduYWxzIHwgbnVsbCkgPT4gew0KICAgICAgaWYgKHNldHRsZWQpIHJldHVybjsNCiAgICAgIHNldHRsZWQgPSB0cnVlOw0KICAgICAgaW5wdXQuc2lnbmFsPy5yZW1vdmVFdmVudExpc3RlbmVyKCJhYm9ydCIsIG9uQWJvcnQpOw0KICAgICAgcmVzb2x2ZSh7DQogICAgICAgIHN0YXR1cywNCiAgICAgICAgc2lnbmFsLA0KICAgICAgICBzdGRvdXQ6IHN0ZG91dENodW5rcy5qb2luKCIiKSwNCiAgICAgICAgc3RkZXJyOiBzdGRlcnJDaHVua3Muam9pbigiIiksDQogICAgICAgIGVycm9yLA0KICAgICAgfSk7DQogICAgfTsNCg0KICAgIGNoaWxkLm9uKCJlcnJvciIsIChlcnIpID0+IHsNCiAgICAgIGVycm9yID0gZXJyOw0KICAgICAgaWYgKGNoaWxkLnBpZCA9PT0gdW5kZWZpbmVkKSBmaW5pc2gobnVsbCwgbnVsbCk7DQogICAgfSk7DQogICAgY2hpbGQub24oImNsb3NlIiwgKGNvZGUsIHNpZykgPT4gZmluaXNoKGNvZGUsIHNpZykpOw0KICB9KTsNCn0NCg0KdHlwZSBQYWNrYWdlUm9vdCA9IHsNCiAgZGlyOiBzdHJpbmc7DQogIGhhc0xha2VmaWxlOiBib29sZWFuOw0KICB0b29sY2hhaW5GaWxlOiBzdHJpbmcgfCB1bmRlZmluZWQ7DQp9Ow0KDQpleHBvcnQgZnVuY3Rpb24gZmluZFBhY2thZ2VSb290KGxlYW5GaWxlOiBzdHJpbmcpOiBQYWNrYWdlUm9vdCB7DQogIGNvbnN0IHN0YXJ0ID0gcGF0aC5kaXJuYW1lKHBhdGgucmVzb2x2ZShsZWFuRmlsZSkpOw0KICBsZXQgY3VyID0gc3RhcnQ7DQogIGxldCB0b29sY2hhaW5GaWxlOiBzdHJpbmcgfCB1bmRlZmluZWQ7DQogIGZvciAoOzspIHsNCiAgICBjb25zdCB0YyA9IHBhdGguam9pbihjdXIsICJsZWFuLXRvb2xjaGFpbiIpOw0KICAgIGlmICghdG9vbGNoYWluRmlsZSAmJiBmcy5leGlzdHNTeW5jKHRjKSkgdG9vbGNoYWluRmlsZSA9IHRjOw0KICAgIGlmICgNCiAgICAgIGZzLmV4aXN0c1N5bmMocGF0aC5qb2luKGN1ciwgImxha2VmaWxlLmxlYW4iKSkgfHwNCiAgICAgIGZzLmV4aXN0c1N5bmMocGF0aC5qb2luKGN1ciwgImxha2VmaWxlLnRvbWwiKSkNCiAgICApIHsNCiAgICAgIHJldHVybiB7IGRpcjogY3VyLCBoYXNMYWtlZmlsZTogdHJ1ZSwgdG9vbGNoYWluRmlsZSB9Ow0KICAgIH0NCiAgICBjb25zdCBwYXJlbnQgPSBwYXRoLmRpcm5hbWUoY3VyKTsNCiAgICBpZiAocGFyZW50ID09PSBjdXIpIHJldHVybiB7IGRpcjogc3RhcnQsIGhhc0xha2VmaWxlOiBmYWxzZSwgdG9vbGNoYWluRmlsZSB9Ow0KICAgIGN1ciA9IHBhcmVudDsNCiAgfQ0KfQ0KDQp0eXBlIFRvb2xjaGFpbiA9IHsNCiAgbGVhbjogc3RyaW5nOw0KICBsYWtlOiBzdHJpbmc7DQogIGVudjogTm9kZUpTLlByb2Nlc3NFbnY7DQp9Ow0KDQpmdW5jdGlvbiBiaW5OYW1lKG5hbWU6IHN0cmluZyk6IHN0cmluZyB7DQogIHJldHVybiBwcm9jZXNzLnBsYXRmb3JtID09PSAid2luMzIiID8gYCR7bmFtZX0uZXhlYCA6IG5hbWU7DQp9DQoNCmZ1bmN0aW9uIHdpdGhCaW5EaXIoYmluRGlyOiBzdHJpbmcsIGJhc2VFbnY6IE5vZGVKUy5Qcm9jZXNzRW52KTogTm9kZUpTLlByb2Nlc3NFbnYgew0KICBjb25zdCBzZXAgPSBwcm9jZXNzLnBsYXRmb3JtID09PSAid2luMzIiID8gIjsiIDogIjoiOw0KICBjb25zdCBwcmV2ID0gYmFzZUVudi5QQVRIID8/ICIiOw0KICByZXR1cm4geyAuLi5iYXNlRW52LCBQQVRIOiBwcmV2ID8gYCR7YmluRGlyfSR7c2VwfSR7cHJldn1gIDogYmluRGlyIH07DQp9DQoNCmZ1bmN0aW9uIHBhcnNlTGVhblZlcnNpb25PdXRwdXQodGV4dDogc3RyaW5nKTogc3RyaW5nIHwgdW5kZWZpbmVkIHsNCiAgY29uc3QgbSA9IHRleHQubWF0Y2goL3ZlcnNpb25ccysoXGQrXC5cZCtcLlxkKyg/Oi1bQS1aYS16MC05Ll8tXSspPykvKTsNCiAgcmV0dXJuIG0gPyBgdiR7bVsxXX1gIDogdW5kZWZpbmVkOw0KfQ0KDQphc3luYyBmdW5jdGlvbiB2ZXJpZnlMZWFuVmVyc2lvbihpbnB1dDogew0KICBsZWFuOiBzdHJpbmc7DQogIGVudjogTm9kZUpTLlByb2Nlc3NFbnY7DQogIGN3ZDogc3RyaW5nOw0KICB3YW50ZWQ6IHN0cmluZzsNCiAgc291cmNlOiBzdHJpbmc7DQogIHNpZ25hbDogQWJvcnRTaWduYWwgfCB1bmRlZmluZWQ7DQp9KTogUHJvbWlzZTx2b2lkPiB7DQogIGNvbnN0IHByb2JlID0gYXdhaXQgcnVuQ2hpbGQoew0KICAgIGZpbGU6IGlucHV0LmxlYW4sDQogICAgYXJnczogWyItLXZlcnNpb24iXSwNCiAgICBjd2Q6IGlucHV0LmN3ZCwNCiAgICBlbnY6IGlucHV0LmVudiwNCiAgICBzaWduYWw6IGlucHV0LnNpZ25hbCwNCiAgfSk7DQogIGlmIChwcm9iZS5zdGF0dXMgIT09IDAgfHwgcHJvYmUuZXJyb3IpIHsNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgJHtpbnB1dC5zb3VyY2V9IGZhaWxlZCBcYGxlYW4gLS12ZXJzaW9uXGA6ICR7cHJvYmUuc3RkZXJyLnRyaW0oKSB8fCBwcm9iZS5lcnJvcj8ubWVzc2FnZSB8fCBgZXhpdCAke3Byb2JlLnN0YXR1c31gfWAsDQogICAgKTsNCiAgfQ0KICBjb25zdCBmb3VuZCA9IHBhcnNlTGVhblZlcnNpb25PdXRwdXQocHJvYmUuc3Rkb3V0KTsNCiAgaWYgKGZvdW5kICE9PSBpbnB1dC53YW50ZWQpIHsNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgJHtpbnB1dC5zb3VyY2V9IGlzIExlYW4gJHtmb3VuZCA/PyAidW5rbm93biJ9LCBidXQgc3RhdGVjaGFydCByZXF1aXJlcyAke2lucHV0LndhbnRlZH0uYCwNCiAgICApOw0KICB9DQp9DQoNCmFzeW5jIGZ1bmN0aW9uIHJlc29sdmVUb29sY2hhaW4oaW5wdXQ6IHsNCiAgcGtnRGlyOiBzdHJpbmc7DQogIHBpbm5lZFZlcnNpb246IHN0cmluZyB8IHVuZGVmaW5lZDsNCiAgc2lnbmFsOiBBYm9ydFNpZ25hbCB8IHVuZGVmaW5lZDsNCn0pOiBQcm9taXNlPFRvb2xjaGFpbj4gew0KICBjb25zdCB3YW50ZWQgPSBpbnB1dC5waW5uZWRWZXJzaW9uID8gYXNzZXJ0U3VwcG9ydGVkTGVhbihpbnB1dC5waW5uZWRWZXJzaW9uKSA6IFNVUFBPUlRFRF9MRUFOOw0KICBjb25zdCBzeXNyb290ID0gcHJvY2Vzcy5lbnYuTEVBTl9TWVNST09UOw0KICBpZiAoc3lzcm9vdCkgew0KICAgIGNvbnN0IGJpbkRpciA9IHBhdGguam9pbihzeXNyb290LCAiYmluIik7DQogICAgY29uc3QgbGVhbiA9IHBhdGguam9pbihiaW5EaXIsIGJpbk5hbWUoImxlYW4iKSk7DQogICAgY29uc3QgbGFrZSA9IHBhdGguam9pbihiaW5EaXIsIGJpbk5hbWUoImxha2UiKSk7DQogICAgaWYgKCFmcy5leGlzdHNTeW5jKGxlYW4pIHx8ICFmcy5leGlzdHNTeW5jKGxha2UpKSB7DQogICAgICB0aHJvdyBuZXcgRXJyb3IoYExFQU5fU1lTUk9PVD0ke3N5c3Jvb3R9IGlzIG1pc3NpbmcgYmluL2xlYW4gb3IgYmluL2xha2UuYCk7DQogICAgfQ0KICAgIGNvbnN0IGVudiA9IHdpdGhCaW5EaXIoYmluRGlyLCBwcm9jZXNzLmVudik7DQogICAgYXdhaXQgdmVyaWZ5TGVhblZlcnNpb24oew0KICAgICAgbGVhbiwNCiAgICAgIGVudiwNCiAgICAgIGN3ZDogaW5wdXQucGtnRGlyLA0KICAgICAgd2FudGVkLA0KICAgICAgc291cmNlOiBgTEVBTl9TWVNST09UPSR7c3lzcm9vdH1gLA0KICAgICAgc2lnbmFsOiBpbnB1dC5zaWduYWwsDQogICAgfSk7DQogICAgcmV0dXJuIHsgbGVhbiwgbGFrZSwgZW52IH07DQogIH0NCg0KICBjb25zdCBwcm9iZSA9IGF3YWl0IHJ1bkNoaWxkKHsNCiAgICBmaWxlOiAibGVhbiIsDQogICAgYXJnczogWyItLXZlcnNpb24iXSwNCiAgICBjd2Q6IGlucHV0LnBrZ0RpciwNCiAgICBlbnY6IHByb2Nlc3MuZW52LA0KICAgIHNpZ25hbDogaW5wdXQuc2lnbmFsLA0KICB9KTsNCiAgaWYgKHByb2JlLnN0YXR1cyA9PT0gMCAmJiAhcHJvYmUuZXJyb3IpIHsNCiAgICBjb25zdCBmb3VuZCA9IHBhcnNlTGVhblZlcnNpb25PdXRwdXQocHJvYmUuc3Rkb3V0KTsNCiAgICBpZiAoZm91bmQgIT09IHdhbnRlZCkgew0KICAgICAgdGhyb3cgbmV3IEVycm9yKA0KICAgICAgICBgTGVhbiBvbiBQQVRIIGlzICR7Zm91bmQgPz8gInVua25vd24ifSwgYnV0IHN0YXRlY2hhcnQgcmVxdWlyZXMgJHt3YW50ZWR9LiBTZXQgTEVBTl9TWVNST09UIHRvIGEgJHt3YW50ZWR9IHRvb2xjaGFpbi5gLA0KICAgICAgKTsNCiAgICB9DQogICAgY29uc3QgbGFrZVByb2JlID0gYXdhaXQgcnVuQ2hpbGQoew0KICAgICAgZmlsZTogImxha2UiLA0KICAgICAgYXJnczogWyItLXZlcnNpb24iXSwNCiAgICAgIGN3ZDogaW5wdXQucGtnRGlyLA0KICAgICAgZW52OiBwcm9jZXNzLmVudiwNCiAgICAgIHNpZ25hbDogaW5wdXQuc2lnbmFsLA0KICAgIH0pOw0KICAgIGlmIChsYWtlUHJvYmUuc3RhdHVzID09PSAwICYmICFsYWtlUHJvYmUuZXJyb3IpIHsNCiAgICAgIHJldHVybiB7IGxlYW46ICJsZWFuIiwgbGFrZTogImxha2UiLCBlbnY6IHByb2Nlc3MuZW52IH07DQogICAgfQ0KICB9DQoNCiAgY29uc3QgcGxhdGZvcm0gPSBwbGF0Zm9ybUtleU9mKHsgcGxhdGZvcm06IHByb2Nlc3MucGxhdGZvcm0sIGFyY2g6IHByb2Nlc3MuYXJjaCB9KTsNCiAgY29uc3QgdG9vbFNwZWMgPSBwbGF0Zm9ybSA/IG1pc2VMZWFuVG9vbCh7IHZlcnNpb246IHdhbnRlZCwgcGxhdGZvcm0gfSkgOiB1bmRlZmluZWQ7DQogIGlmICh0b29sU3BlYykgew0KICAgIGNvbnN0IG1pc2VFbnYgPSB7IC4uLnByb2Nlc3MuZW52LCBNSVNFX0NFSUxJTkdfUEFUSFM6IGlucHV0LnBrZ0RpciB9Ow0KICAgIGxldCB3aGVyZSA9IGF3YWl0IHJ1bkNoaWxkKHsNCiAgICAgIGZpbGU6ICJtaXNlIiwNCiAgICAgIGFyZ3M6IFsid2hlcmUiLCB0b29sU3BlY10sDQogICAgICBjd2Q6IGlucHV0LnBrZ0RpciwNCiAgICAgIGVudjogbWlzZUVudiwNCiAgICAgIHNpZ25hbDogaW5wdXQuc2lnbmFsLA0KICAgIH0pOw0KICAgIGlmICh3aGVyZS5zdGF0dXMgIT09IDAgJiYgIXdoZXJlLmVycm9yKSB7DQogICAgICBjb25zdCBpbnN0YWxsZWQgPSBhd2FpdCBydW5DaGlsZCh7DQogICAgICAgIGZpbGU6ICJtaXNlIiwNCiAgICAgICAgYXJnczogWyJpbnN0YWxsIiwgdG9vbFNwZWNdLA0KICAgICAgICBjd2Q6IGlucHV0LnBrZ0RpciwNCiAgICAgICAgZW52OiBtaXNlRW52LA0KICAgICAgICBzaWduYWw6IGlucHV0LnNpZ25hbCwNCiAgICAgIH0pOw0KICAgICAgaWYgKGluc3RhbGxlZC5zdGF0dXMgPT09IDApIHsNCiAgICAgICAgd2hlcmUgPSBhd2FpdCBydW5DaGlsZCh7DQogICAgICAgICAgZmlsZTogIm1pc2UiLA0KICAgICAgICAgIGFyZ3M6IFsid2hlcmUiLCB0b29sU3BlY10sDQogICAgICAgICAgY3dkOiBpbnB1dC5wa2dEaXIsDQogICAgICAgICAgZW52OiBtaXNlRW52LA0KICAgICAgICAgIHNpZ25hbDogaW5wdXQuc2lnbmFsLA0KICAgICAgICB9KTsNCiAgICAgIH0NCiAgICB9DQogICAgaWYgKHdoZXJlLnN0YXR1cyA9PT0gMCAmJiAhd2hlcmUuZXJyb3IpIHsNCiAgICAgIGNvbnN0IHJvb3QgPSB3aGVyZS5zdGRvdXQudHJpbSgpOw0KICAgICAgY29uc3QgY2FuZGlkYXRlcyA9IFsNCiAgICAgICAgcGF0aC5qb2luKHJvb3QsICJiaW4iKSwNCiAgICAgICAgLi4uZnMNCiAgICAgICAgICAucmVhZGRpclN5bmMocm9vdCwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pDQogICAgICAgICAgLmZpbHRlcigoZSkgPT4gZS5pc0RpcmVjdG9yeSgpKQ0KICAgICAgICAgIC5tYXAoKGUpID0+IHBhdGguam9pbihyb290LCBlLm5hbWUsICJiaW4iKSksDQogICAgICBdOw0KICAgICAgZm9yIChjb25zdCBiaW5EaXIgb2YgY2FuZGlkYXRlcykgew0KICAgICAgICBjb25zdCBsZWFuID0gcGF0aC5qb2luKGJpbkRpciwgYmluTmFtZSgibGVhbiIpKTsNCiAgICAgICAgY29uc3QgbGFrZSA9IHBhdGguam9pbihiaW5EaXIsIGJpbk5hbWUoImxha2UiKSk7DQogICAgICAgIGlmIChmcy5leGlzdHNTeW5jKGxlYW4pICYmIGZzLmV4aXN0c1N5bmMobGFrZSkpIHsNCiAgICAgICAgICBjb25zdCBlbnYgPSB3aXRoQmluRGlyKGJpbkRpciwgcHJvY2Vzcy5lbnYpOw0KICAgICAgICAgIGF3YWl0IHZlcmlmeUxlYW5WZXJzaW9uKHsNCiAgICAgICAgICAgIGxlYW4sDQogICAgICAgICAgICBlbnYsDQogICAgICAgICAgICBjd2Q6IGlucHV0LnBrZ0RpciwNCiAgICAgICAgICAgIHdhbnRlZCwNCiAgICAgICAgICAgIHNvdXJjZTogYG1pc2UgdG9vbGNoYWluICR7dG9vbFNwZWN9YCwNCiAgICAgICAgICAgIHNpZ25hbDogaW5wdXQuc2lnbmFsLA0KICAgICAgICAgIH0pOw0KICAgICAgICAgIHJldHVybiB7IGxlYW4sIGxha2UsIGVudiB9Ow0KICAgICAgICB9DQogICAgICB9DQogICAgfQ0KICB9DQoNCiAgdGhyb3cgbmV3IEVycm9yKA0KICAgIFsNCiAgICAgIGBDYW5ub3QgZmluZCBMZWFuICR7d2FudGVkfS5gLA0KICAgICAgIkluc3RhbGwgZWxhbiAoaHR0cHM6Ly9naXRodWIuY29tL2xlYW5wcm92ZXIvZWxhbikgb3Igc2V0IExFQU5fU1lTUk9PVC4iLA0KICAgIF0uam9pbigiXG4iKSwNCiAgKTsNCn0NCg0KZnVuY3Rpb24gYmFyZVNldHVwKGZpbGVQYXRoOiBzdHJpbmcpOiBzdHJpbmcgew0KICBjb25zdCBzdGVtID0gcGF0aC5iYXNlbmFtZShmaWxlUGF0aCwgcGF0aC5leHRuYW1lKGZpbGVQYXRoKSk7DQogIHJldHVybiBKU09OLnN0cmluZ2lmeSh7DQogICAgbmFtZTogc3RlbSwNCiAgICBpc01vZHVsZTogZmFsc2UsDQogICAgaW1wb3J0QXJ0czoge30sDQogICAgZHlubGliczogW10sDQogICAgcGx1Z2luczogW10sDQogICAgb3B0aW9uczoge30sDQogIH0pOw0KfQ0KDQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZXh0cmFjdEZhY3RzQmF0Y2goaW5wdXQ6IHsNCiAgZmlsZTogc3RyaW5nOw0KICB0aGVvcmVtczogcmVhZG9ubHkgc3RyaW5nW107DQogIHNpZ25hbD86IEFib3J0U2lnbmFsOw0KfSk6IFByb21pc2U8RmFjdHNbXT4gew0KICBpZiAoaW5wdXQudGhlb3JlbXMubGVuZ3RoID09PSAwKSByZXR1cm4gW107DQogIGNvbnN0IGFic0ZpbGUgPSBwYXRoLnJlc29sdmUoaW5wdXQuZmlsZSk7DQogIGlmICghZnMuZXhpc3RzU3luYyhhYnNGaWxlKSkgdGhyb3cgbmV3IEVycm9yKGBDYW5ub3QgZmluZCBMZWFuIGZpbGUgJHtpbnB1dC5maWxlfS5gKTsNCg0KICBjb25zdCBwa2cgPSBmaW5kUGFja2FnZVJvb3QoYWJzRmlsZSk7DQogIGNvbnN0IHBpbm5lZFZlcnNpb24gPSBwa2cudG9vbGNoYWluRmlsZQ0KICAgID8gcGFyc2VMZWFuVG9vbGNoYWluKGZzLnJlYWRGaWxlU3luYyhwa2cudG9vbGNoYWluRmlsZSwgInV0ZjgiKSkNCiAgICA6IHVuZGVmaW5lZDsNCiAgaWYgKHBpbm5lZFZlcnNpb24pIGFzc2VydFN1cHBvcnRlZExlYW4ocGlubmVkVmVyc2lvbik7DQoNCiAgY29uc3QgdG9vbGNoYWluID0gYXdhaXQgcmVzb2x2ZVRvb2xjaGFpbih7DQogICAgcGtnRGlyOiBwa2cuZGlyLA0KICAgIHBpbm5lZFZlcnNpb24sDQogICAgc2lnbmFsOiBpbnB1dC5zaWduYWwsDQogIH0pOw0KDQogIGxldCBzZXR1cEpzb246IHN0cmluZzsNCiAgaWYgKHBrZy5oYXNMYWtlZmlsZSkgew0KICAgIGNvbnN0IHJlbCA9IHBhdGgucmVsYXRpdmUocGtnLmRpciwgYWJzRmlsZSk7DQogICAgY29uc3Qgc2V0dXBSZXMgPSBhd2FpdCBydW5DaGlsZCh7DQogICAgICBmaWxlOiB0b29sY2hhaW4ubGFrZSwNCiAgICAgIGFyZ3M6IFsic2V0dXAtZmlsZSIsIHJlbF0sDQogICAgICBjd2Q6IHBrZy5kaXIsDQogICAgICBlbnY6IHRvb2xjaGFpbi5lbnYsDQogICAgICBzaWduYWw6IGlucHV0LnNpZ25hbCwNCiAgICB9KTsNCiAgICBpZiAoc2V0dXBSZXMuc3RhdHVzICE9PSAwKSB7DQogICAgICBjb25zdCBkZXRhaWwgPSBzZXR1cFJlcy5zdGRlcnIudHJpbSgpIHx8IHNldHVwUmVzLnN0ZG91dC50cmltKCkgfHwgc2V0dXBSZXMuZXJyb3I/Lm1lc3NhZ2U7DQogICAgICB0aHJvdyBuZXcgRXJyb3IoYGxha2Ugc2V0dXAtZmlsZSBmYWlsZWQgZm9yICR7cmVsfSAoZXhpdCAke3NldHVwUmVzLnN0YXR1c30pOlxuJHtkZXRhaWx9YCk7DQogICAgfQ0KICAgIHNldHVwSnNvbiA9IHNldHVwUmVzLnN0ZG91dC50cmltKCk7DQogIH0gZWxzZSB7DQogICAgc2V0dXBKc29uID0gYmFyZVNldHVwKGFic0ZpbGUpOw0KICB9DQoNCiAgY29uc3QgdG1wRGlyID0gZnMubWtkdGVtcFN5bmMocGF0aC5qb2luKG9zLnRtcGRpcigpLCAic3RhdGVjaGFydC1sZWFuLSIpKTsNCiAgdHJ5IHsNCiAgICBjb25zdCBzZXR1cFBhdGggPSBwYXRoLmpvaW4odG1wRGlyLCAic2V0dXAuanNvbiIpOw0KICAgIGNvbnN0IG91dFBhdGggPSBwYXRoLmpvaW4odG1wRGlyLCAiZmFjdHMubmRqc29uIik7DQogICAgZnMud3JpdGVGaWxlU3luYyhzZXR1cFBhdGgsIHNldHVwSnNvbiwgInV0ZjgiKTsNCiAgICBjb25zdCBleHRyYWN0b3IgPSBwYXRoLmpvaW4oaW1wb3J0Lm1ldGEuZGlybmFtZSwgIkV4dHJhY3QubGVhbiIpOw0KICAgIGNvbnN0IHJlbEZpbGUgPSBwYXRoLnJlbGF0aXZlKHBrZy5kaXIsIGFic0ZpbGUpIHx8IHBhdGguYmFzZW5hbWUoYWJzRmlsZSk7DQogICAgY29uc3QgcmVzID0gYXdhaXQgcnVuQ2hpbGQoew0KICAgICAgZmlsZTogdG9vbGNoYWluLmxlYW4sDQogICAgICBhcmdzOiBbIi0tcnVuIiwgZXh0cmFjdG9yLCBzZXR1cFBhdGgsIG91dFBhdGgsIHJlbEZpbGUsIC4uLmlucHV0LnRoZW9yZW1zXSwNCiAgICAgIGN3ZDogcGtnLmRpciwNCiAgICAgIGVudjogdG9vbGNoYWluLmVudiwNCiAgICAgIHNpZ25hbDogaW5wdXQuc2lnbmFsLA0KICAgIH0pOw0KICAgIGlmIChyZXMuc3RhdHVzICE9PSAwKSB7DQogICAgICBjb25zdCBkZXRhaWwgPSByZXMuc3RkZXJyLnRyaW0oKSB8fCByZXMuc3Rkb3V0LnRyaW0oKSB8fCByZXMuZXJyb3I/Lm1lc3NhZ2U7DQogICAgICB0aHJvdyBuZXcgRXJyb3IoZGV0YWlsIHx8IGBFeHRyYWN0LmxlYW4gZmFpbGVkIHdpdGggZXhpdCAke3Jlcy5zdGF0dXN9LmApOw0KICAgIH0NCiAgICBjb25zdCByYXdPdXQgPSBmcy5leGlzdHNTeW5jKG91dFBhdGgpID8gZnMucmVhZEZpbGVTeW5jKG91dFBhdGgsICJ1dGY4IikgOiAiIjsNCiAgICBjb25zdCBsaW5lcyA9IHJhd091dA0KICAgICAgLnNwbGl0KC9ccj9cbi8pDQogICAgICAubWFwKChsaW5lKSA9PiBsaW5lLnRyaW0oKSkNCiAgICAgIC5maWx0ZXIoKGxpbmUpID0+IGxpbmUubGVuZ3RoID4gMCk7DQogICAgaWYgKGxpbmVzLmxlbmd0aCAhPT0gaW5wdXQudGhlb3JlbXMubGVuZ3RoKSB7DQogICAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICAgIGBFeHRyYWN0LmxlYW4gcmV0dXJuZWQgJHtsaW5lcy5sZW5ndGh9IHJlc3VsdHMgZm9yICR7aW5wdXQudGhlb3JlbXMubGVuZ3RofSB0aGVvcmVtcyBpbiAke3JlbEZpbGV9LmAsDQogICAgICApOw0KICAgIH0NCiAgICByZXR1cm4gbGluZXMubWFwKHBhcnNlRmFjdHMpOw0KICB9IGZpbmFsbHkgew0KICAgIGZzLnJtU3luYyh0bXBEaXIsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsNCiAgfQ0KfQ0KDQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZXh0cmFjdEZhY3RzKGlucHV0OiB7DQogIGZpbGU6IHN0cmluZzsNCiAgdGhlb3JlbTogc3RyaW5nOw0KICBzaWduYWw/OiBBYm9ydFNpZ25hbDsNCn0pOiBQcm9taXNlPEZhY3RzPiB7DQogIGNvbnN0IHJlcGxheSA9IHByb2Nlc3MuZW52LlNUQVRFQ0hBUlRfTEVBTl9SRVBMQVk7DQogIGlmIChyZXBsYXkpIHsNCiAgICBjb25zdCByZXBsYXlGaWxlID0NCiAgICAgIGZzLmV4aXN0c1N5bmMocmVwbGF5KSAmJiBmcy5zdGF0U3luYyhyZXBsYXkpLmlzRGlyZWN0b3J5KCkNCiAgICAgICAgPyBwYXRoLmpvaW4ocmVwbGF5LCAiZmFjdHMuanNvbiIpDQogICAgICAgIDogcmVwbGF5Ow0KICAgIGNvbnN0IGZhY3RzID0gcGFyc2VGYWN0cyhmcy5yZWFkRmlsZVN5bmMocmVwbGF5RmlsZSwgInV0ZjgiKSk7DQogICAgY29uc3QgdGFyZ2V0TWF0Y2hlcyA9DQogICAgICBmYWN0cy50YXJnZXQgPT09IGlucHV0LnRoZW9yZW0gfHwNCiAgICAgIGZhY3RzLnRhcmdldC5lbmRzV2l0aChgLiR7aW5wdXQudGhlb3JlbX1gKSB8fA0KICAgICAgc2hvcnROYW1lKGZhY3RzLnRhcmdldCkgPT09IHNob3J0TmFtZShpbnB1dC50aGVvcmVtKTsNCiAgICBjb25zdCBmaWxlTWF0Y2hlcyA9IHBhdGguYmFzZW5hbWUoZmFjdHMuZmlsZSkgPT09IHBhdGguYmFzZW5hbWUoaW5wdXQuZmlsZSk7DQogICAgaWYgKCF0YXJnZXRNYXRjaGVzIHx8ICFmaWxlTWF0Y2hlcykgew0KICAgICAgdGhyb3cgbmV3IEVycm9yKA0KICAgICAgICBgU1RBVEVDSEFSVF9MRUFOX1JFUExBWSBmYWN0cyAoJHtmYWN0cy5maWxlfSAke2ZhY3RzLnRhcmdldH0pIGRvIG5vdCBtYXRjaCByZXF1ZXN0ZWQgJHtwYXRoLmJhc2VuYW1lKGlucHV0LmZpbGUpfSAke2lucHV0LnRoZW9yZW19LmAsDQogICAgICApOw0KICAgIH0NCiAgICByZXR1cm4gZmFjdHM7DQogIH0NCg0KICBjb25zdCBhYnNGaWxlID0gcGF0aC5yZXNvbHZlKGlucHV0LmZpbGUpOw0KICBpZiAoIWZzLmV4aXN0c1N5bmMoYWJzRmlsZSkpIHRocm93IG5ldyBFcnJvcihgQ2Fubm90IGZpbmQgTGVhbiBmaWxlICR7aW5wdXQuZmlsZX0uYCk7DQoNCiAgY29uc3QgcGtnID0gZmluZFBhY2thZ2VSb290KGFic0ZpbGUpOw0KICBjb25zdCBwaW5uZWRWZXJzaW9uID0gcGtnLnRvb2xjaGFpbkZpbGUNCiAgICA/IHBhcnNlTGVhblRvb2xjaGFpbihmcy5yZWFkRmlsZVN5bmMocGtnLnRvb2xjaGFpbkZpbGUsICJ1dGY4IikpDQogICAgOiB1bmRlZmluZWQ7DQogIGlmIChwaW5uZWRWZXJzaW9uKSBhc3NlcnRTdXBwb3J0ZWRMZWFuKHBpbm5lZFZlcnNpb24pOw0KDQogIGNvbnN0IGN1c3RvbUNtZCA9IHByb2Nlc3MuZW52LlNUQVRFQ0hBUlRfTEVBTl9FWFRSQUNUX0NNRDsNCiAgaWYgKGN1c3RvbUNtZCkgew0KICAgIGNvbnN0IHJlcyA9IGF3YWl0IHJ1bkNoaWxkKHsNCiAgICAgIGZpbGU6IHByb2Nlc3MuZXhlY1BhdGgsDQogICAgICBhcmdzOiBbY3VzdG9tQ21kLCBhYnNGaWxlLCBpbnB1dC50aGVvcmVtXSwNCiAgICAgIGN3ZDogcGtnLmRpciwNCiAgICAgIGVudjogcHJvY2Vzcy5lbnYsDQogICAgICBzaWduYWw6IGlucHV0LnNpZ25hbCwNCiAgICB9KTsNCiAgICBpZiAocmVzLnN0YXR1cyAhPT0gMCkgew0KICAgICAgdGhyb3cgbmV3IEVycm9yKHJlcy5zdGRlcnIudHJpbSgpIHx8IGBFeHRyYWN0b3IgZXhpdGVkICR7cmVzLnN0YXR1c30uYCk7DQogICAgfQ0KICAgIHJldHVybiBwYXJzZUZhY3RzKHJlcy5zdGRvdXQpOw0KICB9DQoNCiAgY29uc3QgW2ZhY3RzXSA9IGF3YWl0IGV4dHJhY3RGYWN0c0JhdGNoKHsNCiAgICBmaWxlOiBhYnNGaWxlLA0KICAgIHRoZW9yZW1zOiBbaW5wdXQudGhlb3JlbV0sDQogICAgc2lnbmFsOiBpbnB1dC5zaWduYWwsDQogIH0pOw0KICByZXR1cm4gZmFjdHM7DQp9DQo=
+import { type ChildProcess, spawn } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { parseFacts } from "./frontends/facts.ts";
+import { type Facts, shortName, SUPPORTED_LEAN } from "./ir.ts";
+import {
+  assertSupportedLean,
+  miseLeanTool,
+  parseLeanToolchain,
+  platformKeyOf,
+} from "./toolchain.ts";
+
+type SpawnResult = {
+  status: number | null;
+  signal: NodeJS.Signals | null;
+  stdout: string;
+  stderr: string;
+  error: Error | undefined;
+};
+
+type RunChildInput = {
+  file: string;
+  args: string[];
+  cwd: string;
+  env: NodeJS.ProcessEnv;
+  signal: AbortSignal | undefined;
+};
+
+function runChild(input: RunChildInput): Promise<SpawnResult> {
+  return new Promise<SpawnResult>((resolve) => {
+    if (input.signal?.aborted) {
+      resolve({
+        status: null,
+        signal: "SIGTERM",
+        stdout: "",
+        stderr: "",
+        error: new Error("aborted"),
+      });
+      return;
+    }
+    let child: ChildProcess;
+    try {
+      child = spawn(input.file, input.args, {
+        cwd: input.cwd,
+        env: input.env,
+        stdio: ["ignore", "pipe", "pipe"],
+        windowsHide: true,
+      });
+    } catch (error) {
+      resolve({
+        status: null,
+        signal: null,
+        stdout: "",
+        stderr: "",
+        error: error instanceof Error ? error : new Error(String(error)),
+      });
+      return;
+    }
+
+    const stdoutChunks: string[] = [];
+    const stderrChunks: string[] = [];
+    child.stdout?.setEncoding("utf8");
+    child.stderr?.setEncoding("utf8");
+    child.stdout?.on("data", (chunk: string) => stdoutChunks.push(chunk));
+    child.stderr?.on("data", (chunk: string) => stderrChunks.push(chunk));
+
+    let error: Error | undefined;
+    let settled = false;
+
+    const onAbort = () => {
+      try {
+        child.kill("SIGKILL");
+      } catch {}
+    };
+    input.signal?.addEventListener("abort", onAbort, { once: true });
+
+    const finish = (status: number | null, signal: NodeJS.Signals | null) => {
+      if (settled) return;
+      settled = true;
+      input.signal?.removeEventListener("abort", onAbort);
+      resolve({
+        status,
+        signal,
+        stdout: stdoutChunks.join(""),
+        stderr: stderrChunks.join(""),
+        error,
+      });
+    };
+
+    child.on("error", (err) => {
+      error = err;
+      if (child.pid === undefined) finish(null, null);
+    });
+    child.on("close", (code, sig) => finish(code, sig));
+  });
+}
+
+type PackageRoot = {
+  dir: string;
+  hasLakefile: boolean;
+  toolchainFile: string | undefined;
+};
+
+export function findPackageRoot(leanFile: string): PackageRoot {
+  const start = path.dirname(path.resolve(leanFile));
+  let cur = start;
+  let toolchainFile: string | undefined;
+  for (;;) {
+    const tc = path.join(cur, "lean-toolchain");
+    if (!toolchainFile && fs.existsSync(tc)) toolchainFile = tc;
+    if (
+      fs.existsSync(path.join(cur, "lakefile.lean")) ||
+      fs.existsSync(path.join(cur, "lakefile.toml"))
+    ) {
+      return { dir: cur, hasLakefile: true, toolchainFile };
+    }
+    const parent = path.dirname(cur);
+    if (parent === cur) return { dir: start, hasLakefile: false, toolchainFile };
+    cur = parent;
+  }
+}
+
+type Toolchain = {
+  lean: string;
+  lake: string;
+  env: NodeJS.ProcessEnv;
+};
+
+function binName(name: string): string {
+  return process.platform === "win32" ? `${name}.exe` : name;
+}
+
+function withBinDir(binDir: string, baseEnv: NodeJS.ProcessEnv): NodeJS.ProcessEnv {
+  const sep = process.platform === "win32" ? ";" : ":";
+  const prev = baseEnv.PATH ?? "";
+  return { ...baseEnv, PATH: prev ? `${binDir}${sep}${prev}` : binDir };
+}
+
+function parseLeanVersionOutput(text: string): string | undefined {
+  const m = text.match(/version\s+(\d+\.\d+\.\d+(?:-[A-Za-z0-9._-]+)?)/);
+  return m ? `v${m[1]}` : undefined;
+}
+
+async function verifyLeanVersion(input: {
+  lean: string;
+  env: NodeJS.ProcessEnv;
+  cwd: string;
+  wanted: string;
+  source: string;
+  signal: AbortSignal | undefined;
+}): Promise<void> {
+  const probe = await runChild({
+    file: input.lean,
+    args: ["--version"],
+    cwd: input.cwd,
+    env: input.env,
+    signal: input.signal,
+  });
+  if (probe.status !== 0 || probe.error) {
+    throw new Error(
+      `${input.source} failed \`lean --version\`: ${probe.stderr.trim() || probe.error?.message || `exit ${probe.status}`}`,
+    );
+  }
+  const found = parseLeanVersionOutput(probe.stdout);
+  if (found !== input.wanted) {
+    throw new Error(
+      `${input.source} is Lean ${found ?? "unknown"}, but statechart requires ${input.wanted}.`,
+    );
+  }
+}
+
+async function resolveToolchain(input: {
+  pkgDir: string;
+  pinnedVersion: string | undefined;
+  signal: AbortSignal | undefined;
+}): Promise<Toolchain> {
+  const wanted = input.pinnedVersion ? assertSupportedLean(input.pinnedVersion) : SUPPORTED_LEAN;
+  const sysroot = process.env.LEAN_SYSROOT;
+  if (sysroot) {
+    const binDir = path.join(sysroot, "bin");
+    const lean = path.join(binDir, binName("lean"));
+    const lake = path.join(binDir, binName("lake"));
+    if (!fs.existsSync(lean) || !fs.existsSync(lake)) {
+      throw new Error(`LEAN_SYSROOT=${sysroot} is missing bin/lean or bin/lake.`);
+    }
+    const env = withBinDir(binDir, process.env);
+    await verifyLeanVersion({
+      lean,
+      env,
+      cwd: input.pkgDir,
+      wanted,
+      source: `LEAN_SYSROOT=${sysroot}`,
+      signal: input.signal,
+    });
+    return { lean, lake, env };
+  }
+
+  const probe = await runChild({
+    file: "lean",
+    args: ["--version"],
+    cwd: input.pkgDir,
+    env: process.env,
+    signal: input.signal,
+  });
+  if (probe.status === 0 && !probe.error) {
+    const found = parseLeanVersionOutput(probe.stdout);
+    if (found !== wanted) {
+      throw new Error(
+        `Lean on PATH is ${found ?? "unknown"}, but statechart requires ${wanted}. Set LEAN_SYSROOT to a ${wanted} toolchain.`,
+      );
+    }
+    const lakeProbe = await runChild({
+      file: "lake",
+      args: ["--version"],
+      cwd: input.pkgDir,
+      env: process.env,
+      signal: input.signal,
+    });
+    if (lakeProbe.status === 0 && !lakeProbe.error) {
+      return { lean: "lean", lake: "lake", env: process.env };
+    }
+  }
+
+  const platform = platformKeyOf({ platform: process.platform, arch: process.arch });
+  const toolSpec = platform ? miseLeanTool({ version: wanted, platform }) : undefined;
+  if (toolSpec) {
+    const miseEnv = { ...process.env, MISE_CEILING_PATHS: input.pkgDir };
+    let where = await runChild({
+      file: "mise",
+      args: ["where", toolSpec],
+      cwd: input.pkgDir,
+      env: miseEnv,
+      signal: input.signal,
+    });
+    if (where.status !== 0 && !where.error) {
+      const installed = await runChild({
+        file: "mise",
+        args: ["install", toolSpec],
+        cwd: input.pkgDir,
+        env: miseEnv,
+        signal: input.signal,
+      });
+      if (installed.status === 0) {
+        where = await runChild({
+          file: "mise",
+          args: ["where", toolSpec],
+          cwd: input.pkgDir,
+          env: miseEnv,
+          signal: input.signal,
+        });
+      }
+    }
+    if (where.status === 0 && !where.error) {
+      const root = where.stdout.trim();
+      const candidates = [
+        path.join(root, "bin"),
+        ...fs
+          .readdirSync(root, { withFileTypes: true })
+          .filter((e) => e.isDirectory())
+          .map((e) => path.join(root, e.name, "bin")),
+      ];
+      for (const binDir of candidates) {
+        const lean = path.join(binDir, binName("lean"));
+        const lake = path.join(binDir, binName("lake"));
+        if (fs.existsSync(lean) && fs.existsSync(lake)) {
+          const env = withBinDir(binDir, process.env);
+          await verifyLeanVersion({
+            lean,
+            env,
+            cwd: input.pkgDir,
+            wanted,
+            source: `mise toolchain ${toolSpec}`,
+            signal: input.signal,
+          });
+          return { lean, lake, env };
+        }
+      }
+    }
+  }
+
+  throw new Error(
+    [
+      `Cannot find Lean ${wanted}.`,
+      "Install elan (https://github.com/leanprover/elan) or set LEAN_SYSROOT.",
+    ].join("\n"),
+  );
+}
+
+function bareSetup(filePath: string): string {
+  const stem = path.basename(filePath, path.extname(filePath));
+  return JSON.stringify({
+    name: stem,
+    isModule: false,
+    importArts: {},
+    dynlibs: [],
+    plugins: [],
+    options: {},
+  });
+}
+
+export async function extractFactsBatch(input: {
+  file: string;
+  theorems: readonly string[];
+  signal?: AbortSignal;
+}): Promise<Facts[]> {
+  if (input.theorems.length === 0) return [];
+  const absFile = path.resolve(input.file);
+  if (!fs.existsSync(absFile)) throw new Error(`Cannot find Lean file ${input.file}.`);
+
+  const pkg = findPackageRoot(absFile);
+  const pinnedVersion = pkg.toolchainFile
+    ? parseLeanToolchain(fs.readFileSync(pkg.toolchainFile, "utf8"))
+    : undefined;
+  if (pinnedVersion) assertSupportedLean(pinnedVersion);
+
+  const toolchain = await resolveToolchain({
+    pkgDir: pkg.dir,
+    pinnedVersion,
+    signal: input.signal,
+  });
+
+  let setupJson: string;
+  if (pkg.hasLakefile) {
+    const rel = path.relative(pkg.dir, absFile);
+    const setupRes = await runChild({
+      file: toolchain.lake,
+      args: ["setup-file", rel],
+      cwd: pkg.dir,
+      env: toolchain.env,
+      signal: input.signal,
+    });
+    if (setupRes.status !== 0) {
+      const detail = setupRes.stderr.trim() || setupRes.stdout.trim() || setupRes.error?.message;
+      throw new Error(`lake setup-file failed for ${rel} (exit ${setupRes.status}):\n${detail}`);
+    }
+    setupJson = setupRes.stdout.trim();
+  } else {
+    setupJson = bareSetup(absFile);
+  }
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-"));
+  try {
+    const setupPath = path.join(tmpDir, "setup.json");
+    const outPath = path.join(tmpDir, "facts.ndjson");
+    fs.writeFileSync(setupPath, setupJson, "utf8");
+    const extractor = path.join(import.meta.dirname, "Extract.lean");
+    const relFile = path.relative(pkg.dir, absFile) || path.basename(absFile);
+    const res = await runChild({
+      file: toolchain.lean,
+      args: ["--run", extractor, setupPath, outPath, relFile, ...input.theorems],
+      cwd: pkg.dir,
+      env: toolchain.env,
+      signal: input.signal,
+    });
+    if (res.status !== 0) {
+      const detail = res.stderr.trim() || res.stdout.trim() || res.error?.message;
+      throw new Error(detail || `Extract.lean failed with exit ${res.status}.`);
+    }
+    const rawOut = fs.existsSync(outPath) ? fs.readFileSync(outPath, "utf8") : "";
+    const lines = rawOut
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter((line) => line.length > 0);
+    if (lines.length !== input.theorems.length) {
+      throw new Error(
+        `Extract.lean returned ${lines.length} results for ${input.theorems.length} theorems in ${relFile}.`,
+      );
+    }
+    return lines.map(parseFacts);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+}
+
+export async function extractFacts(input: {
+  file: string;
+  theorem: string;
+  signal?: AbortSignal;
+}): Promise<Facts> {
+  const replay = process.env.STATECHART_LEAN_REPLAY;
+  if (replay) {
+    const replayFile =
+      fs.existsSync(replay) && fs.statSync(replay).isDirectory()
+        ? path.join(replay, "facts.json")
+        : replay;
+    const facts = parseFacts(fs.readFileSync(replayFile, "utf8"));
+    const targetMatches =
+      facts.target === input.theorem ||
+      facts.target.endsWith(`.${input.theorem}`) ||
+      shortName(facts.target) === shortName(input.theorem);
+    const fileMatches = path.basename(facts.file) === path.basename(input.file);
+    if (!targetMatches || !fileMatches) {
+      throw new Error(
+        `STATECHART_LEAN_REPLAY facts (${facts.file} ${facts.target}) do not match requested ${path.basename(input.file)} ${input.theorem}.`,
+      );
+    }
+    return facts;
+  }
+
+  const absFile = path.resolve(input.file);
+  if (!fs.existsSync(absFile)) throw new Error(`Cannot find Lean file ${input.file}.`);
+
+  const pkg = findPackageRoot(absFile);
+  const pinnedVersion = pkg.toolchainFile
+    ? parseLeanToolchain(fs.readFileSync(pkg.toolchainFile, "utf8"))
+    : undefined;
+  if (pinnedVersion) assertSupportedLean(pinnedVersion);
+
+  const customCmd = process.env.STATECHART_LEAN_EXTRACT_CMD;
+  if (customCmd) {
+    const res = await runChild({
+      file: process.execPath,
+      args: [customCmd, absFile, input.theorem],
+      cwd: pkg.dir,
+      env: process.env,
+      signal: input.signal,
+    });
+    if (res.status !== 0) {
+      throw new Error(res.stderr.trim() || `Extractor exited ${res.status}.`);
+    }
+    return parseFacts(res.stdout);
+  }
+
+  const [facts] = await extractFactsBatch({
+    file: absFile,
+    theorems: [input.theorem],
+    signal: input.signal,
+  });
+  return facts;
+}

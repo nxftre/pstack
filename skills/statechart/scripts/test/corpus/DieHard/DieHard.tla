@@ -1,1 +1,38 @@
-LS0tLSBNT0RVTEUgRGllSGFyZCAtLS0tDQpcKiBUaGUgY2xhc3NpYyBqdWcgcHV6emxlIGZyb20gRGllIEhhcmQgMzogYSAzLWdhbGxvbiBqdWcsIGEgNS1nYWxsb24ganVnLA0KXCogYW5kIGEgZm91bnRhaW4uIEdldCBleGFjdGx5IDQgZ2FsbG9ucyBpbiB0aGUgYmlnIGp1Zy4NCkVYVEVORFMgTmF0dXJhbHMNCg0KVkFSSUFCTEVTIGJpZywgc21hbGwNCnZhcnMgPT0gPDxiaWcsIHNtYWxsPj4NCg0KTWluKG0sIG4pID09IElGIG0gPCBuIFRIRU4gbSBFTFNFIG4NCg0KVHlwZU9LID09IHNtYWxsIFxpbiAwLi4zIC9cIGJpZyBcaW4gMC4uNQ0KDQpJbml0ID09IGJpZyA9IDAgL1wgc21hbGwgPSAwDQoNCkZpbGxTbWFsbCA9PSBzbWFsbCcgPSAzIC9cIGJpZycgPSBiaWcNCkZpbGxCaWcgPT0gYmlnJyA9IDUgL1wgc21hbGwnID0gc21hbGwNCkVtcHR5U21hbGwgPT0gc21hbGwnID0gMCAvXCBiaWcnID0gYmlnDQpFbXB0eUJpZyA9PSBiaWcnID0gMCAvXCBzbWFsbCcgPSBzbWFsbA0KDQpTbWFsbFRvQmlnID09DQogIC9cIGJpZycgPSBNaW4oYmlnICsgc21hbGwsIDUpDQogIC9cIHNtYWxsJyA9IHNtYWxsIC0gKGJpZycgLSBiaWcpDQoNCkJpZ1RvU21hbGwgPT0NCiAgL1wgc21hbGwnID0gTWluKGJpZyArIHNtYWxsLCAzKQ0KICAvXCBiaWcnID0gYmlnIC0gKHNtYWxsJyAtIHNtYWxsKQ0KDQpOZXh0ID09DQogIFwvIEZpbGxTbWFsbCBcLyBGaWxsQmlnDQogIFwvIEVtcHR5U21hbGwgXC8gRW1wdHlCaWcNCiAgXC8gU21hbGxUb0JpZyBcLyBCaWdUb1NtYWxsDQoNClNwZWMgPT0gSW5pdCAvXCBbXVtOZXh0XV92YXJzDQoNClwqIFRoZSBwdXp6bGUncyBnb2FsLCB3cml0dGVuIGFzIGEgcnVsZSB0aGF0IHNob3VsZCBicmVhazogVExDJ3MNClwqIGNvdW50ZXJleGFtcGxlIGlzIHRoZSBzb2x1dGlvbi4NCk5vdFNvbHZlZCA9PSBiaWcgIyA0DQo9PT09DQo=
+---- MODULE DieHard ----
+\* The classic jug puzzle from Die Hard 3: a 3-gallon jug, a 5-gallon jug,
+\* and a fountain. Get exactly 4 gallons in the big jug.
+EXTENDS Naturals
+
+VARIABLES big, small
+vars == <<big, small>>
+
+Min(m, n) == IF m < n THEN m ELSE n
+
+TypeOK == small \in 0..3 /\ big \in 0..5
+
+Init == big = 0 /\ small = 0
+
+FillSmall == small' = 3 /\ big' = big
+FillBig == big' = 5 /\ small' = small
+EmptySmall == small' = 0 /\ big' = big
+EmptyBig == big' = 0 /\ small' = small
+
+SmallToBig ==
+  /\ big' = Min(big + small, 5)
+  /\ small' = small - (big' - big)
+
+BigToSmall ==
+  /\ small' = Min(big + small, 3)
+  /\ big' = big - (small' - small)
+
+Next ==
+  \/ FillSmall \/ FillBig
+  \/ EmptySmall \/ EmptyBig
+  \/ SmallToBig \/ BigToSmall
+
+Spec == Init /\ [][Next]_vars
+
+\* The puzzle's goal, written as a rule that should break: TLC's
+\* counterexample is the solution.
+NotSolved == big # 4
+====

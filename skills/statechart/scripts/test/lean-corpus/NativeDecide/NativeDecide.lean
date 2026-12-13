@@ -1,1 +1,6 @@
-bmFtZXNwYWNlIE5hdGl2ZURlY2lkZQ0KDQp0aGVvcmVtIG1haW4gOiAyICsgMiA9IDQgOj0gYnkNCiAgbmF0aXZlX2RlY2lkZQ0KDQplbmQgTmF0aXZlRGVjaWRlDQo=
+namespace NativeDecide
+
+theorem main : 2 + 2 = 4 := by
+  native_decide
+
+end NativeDecide

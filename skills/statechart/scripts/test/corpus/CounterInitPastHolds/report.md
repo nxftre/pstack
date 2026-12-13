@@ -1,1 +1,7 @@
-IyBDb3VudGVySW5pdFBhc3RIb2xkcw0KDQpUTEMgcmVhY2hlZCAwIHN0YXRlcyBhbmQgMCBzdGVwcy4gVGhlIGNoYXJ0IGRyYXdzIDAgc3RhdGVzIGFuZCAwIGFycm93cy4NCkV2ZXJ5IGluaXRpYWwgc3RhdGUgaXMgb3V0c2lkZSB0aGUgY29uc3RyYWludHMsIHNvIFRMQyBleHBsb3JlcyBub25lIG9mIHRoZW0uDQoNCiMjIFJ1bGVzIHRoYXQgaG9sZA0KUG9zLCBOb0RlYWRsb2NrDQo=
+# CounterInitPastHolds
+
+TLC reached 0 states and 0 steps. The chart draws 0 states and 0 arrows.
+Every initial state is outside the constraints, so TLC explores none of them.
+
+## Rules that hold
+Pos, NoDeadlock

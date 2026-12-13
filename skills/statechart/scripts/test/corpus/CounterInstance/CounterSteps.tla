@@ -1,1 +1,6 @@
-LS0tLSBNT0RVTEUgQ291bnRlclN0ZXBzIC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNClZBUklBQkxFIHgNClVwID09IHggPCAyIC9cIHgnID0geCArIDENCkJhY2sgPT0geCA9IDIgL1wgeCcgPSAxDQo9PT09DQo=
+---- MODULE CounterSteps ----
+EXTENDS Naturals
+VARIABLE x
+Up == x < 2 /\ x' = x + 1
+Back == x = 2 /\ x' = 1
+====

@@ -1,1 +1,19 @@
-IyBNZWRpYVBsYXllclByb3BzDQoNClRMQyByZWFjaGVkIDEyIHN0YXRlcyBhbmQgNjQgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyA3IHN0YXRlcyBhbmQgMTMgYXJyb3dzLg0KVGhlIHN0ZXAgYSBjYWxsIGNvbWVzIGluIGNoYW5nZXMgUGxheWJhY2sgYW5kIFZvbHVtZSBhdCB0aGUgc2FtZSB0aW1lLg0KVGhlIHN0ZXAgdGhlIHRyYWNrIGVuZHMgY2hhbmdlcyBQbGF5YmFjayBhbmQgVm9sdW1lIGF0IHRoZSBzYW1lIHRpbWUuDQpUaGUgc3RlcCB5b3UgcHJlc3Mgc3RvcCBjaGFuZ2VzIFBsYXliYWNrIGFuZCBWb2x1bWUgYXQgdGhlIHNhbWUgdGltZS4NCg0KIyMgRXZlbnR1YWxseVBsYXlzIGJyZWFrcw0KVExDJ3MgY291bnRlcmV4YW1wbGUgaXMgaW4gdGxjLUV2ZW50dWFsbHlQbGF5cy5vdXQuIEl0IGhhcyAwIHN0ZXBzOg0KMC4gUGxheWJhY2sgU3RvcHBlZCwgVm9sdW1lIE5vcm1hbCB2b2x1bWUNClRoZSBydW4gc3RvcHMgaW4gIlBsYXliYWNrIFN0b3BwZWQsIFZvbHVtZSBOb3JtYWwgdm9sdW1lIiBmb3JldmVyLg0KDQojIyBRdWlldFdoZW5TdG9wcGVkIGJyZWFrcw0KVExDJ3MgY291bnRlcmV4YW1wbGUgaXMgaW4gdGxjLVF1aWV0V2hlblN0b3BwZWQub3V0LiBJdCBoYXMgMSBzdGVwOg0KMC4gUGxheWJhY2sgU3RvcHBlZCwgVm9sdW1lIE5vcm1hbCB2b2x1bWUNCjEuIHlvdSB0dXJuIGl0IHVwOiBQbGF5YmFjayBTdG9wcGVkLCBWb2x1bWUgTG91ZA0KDQojIyBSdWxlcyB0aGF0IGhvbGQNClR5cGVPSywgTm9EZWFkbG9jaywgRXZlbnR1YWxseVN0b3BzLCBTdGF5c1R5cGVkDQo=
+# MediaPlayerProps
+
+TLC reached 12 states and 64 steps. The chart draws 7 states and 13 arrows.
+The step a call comes in changes Playback and Volume at the same time.
+The step the track ends changes Playback and Volume at the same time.
+The step you press stop changes Playback and Volume at the same time.
+
+## EventuallyPlays breaks
+TLC's counterexample is in tlc-EventuallyPlays.out. It has 0 steps:
+0. Playback Stopped, Volume Normal volume
+The run stops in "Playback Stopped, Volume Normal volume" forever.
+
+## QuietWhenStopped breaks
+TLC's counterexample is in tlc-QuietWhenStopped.out. It has 1 step:
+0. Playback Stopped, Volume Normal volume
+1. you turn it up: Playback Stopped, Volume Loud
+
+## Rules that hold
+TypeOK, NoDeadlock, EventuallyStops, StaysTyped

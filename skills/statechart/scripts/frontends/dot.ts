@@ -1,1 +1,77 @@
-aW1wb3J0IHsgdHlwZSBHcmFwaCwgdHlwZSBTdGF0ZSwgdHlwZSBTdGVwLCB0eXBlIFZhbHVlLCB0eXBlIFZhcnMgfSBmcm9tICIuLi9pci50cyI7DQppbXBvcnQgeyBwYXJzZVZhbHVlIH0gZnJvbSAiLi92YWx1ZS50cyI7DQoNCmNvbnN0IHVuZXNjYXBlRG90ID0gKHM6IHN0cmluZykgPT4gew0KICBsZXQgaSA9IHMuaW5kZXhPZigiXFwiKTsNCiAgaWYgKGkgPT09IC0xKSByZXR1cm4gczsNCiAgbGV0IG91dCA9ICIiOw0KICBsZXQgZnJvbSA9IDA7DQogIGZvciAoOyBpICE9PSAtMSAmJiBpICsgMSA8IHMubGVuZ3RoOyBpID0gcy5pbmRleE9mKCJcXCIsIGkpKSB7DQogICAgY29uc3QgYyA9IHNbaSArIDFdOw0KICAgIGlmIChjID09PSAiXG4iIHx8IGMgPT09ICJcciIgfHwgYyA9PT0gIlx1MjAyOCIgfHwgYyA9PT0gIlx1MjAyOSIpIHsNCiAgICAgIGkrKzsNCiAgICAgIGNvbnRpbnVlOw0KICAgIH0NCiAgICBvdXQgKz0gcy5zbGljZShmcm9tLCBpKSArIChjID09PSAibiIgPyAiXG4iIDogYyk7DQogICAgaSArPSAyOw0KICAgIGZyb20gPSBpOw0KICB9DQogIHJldHVybiBvdXQgKyBzLnNsaWNlKGZyb20pOw0KfTsNCg0KZXhwb3J0IGNvbnN0IHBhcnNlU3RhdGUgPSAobGFiZWw6IHN0cmluZywgcGFyc2VkID0gbmV3IE1hcDxzdHJpbmcsIFtzdHJpbmcsIFZhbHVlXT4oKSk6IFZhcnMgPT4gew0KICBjb25zdCBwYWlyczogW3N0cmluZywgVmFsdWVdW10gPSBbXTsNCiAgZm9yIChjb25zdCBwYXJ0IG9mIChsYWJlbC5zdGFydHNXaXRoKCIvXFwgIikgPyBsYWJlbC5zbGljZSgzKSA6IGxhYmVsKS5zcGxpdCgiXG4vXFwgIikpIHsNCiAgICBsZXQgcGFpciA9IHBhcnNlZC5nZXQocGFydCk7DQogICAgaWYgKCFwYWlyKSB7DQogICAgICBjb25zdCBbLCBuYW1lLCB2YWx1ZV0gPSAvXihcdyspXHMqPVxzKihbXHNcU10qKSQvLmV4ZWMocGFydCkgPz8gW107DQogICAgICBpZiAoIW5hbWUpIHRocm93IG5ldyBFcnJvcihgY2Fubm90IHJlYWQgdGhlIFRMQyBzdGF0ZSBsaW5lICIke3BhcnR9ImApOw0KICAgICAgcGFyc2VkLnNldChwYXJ0LCAocGFpciA9IFtuYW1lLCBwYXJzZVZhbHVlKHZhbHVlKV0pKTsNCiAgICB9DQogICAgcGFpcnMucHVzaChwYWlyKTsNCiAgfQ0KICByZXR1cm4gT2JqZWN0LmZyb21FbnRyaWVzKHBhaXJzKTsNCn07DQoNCmV4cG9ydCB0eXBlIExpbmVzID0gc3RyaW5nIHwgSXRlcmFibGU8c3RyaW5nPjsNCg0KZXhwb3J0IGNvbnN0IHNwbGl0TGluZXMgPSAodGV4dDogc3RyaW5nKSA9Pg0KICAodGV4dC5lbmRzV2l0aCgiXHIiKSA/IHRleHQuc2xpY2UoMCwgLTEpIDogdGV4dCkuc3BsaXQoL1xyP1xuLyk7DQoNCmV4cG9ydCBjb25zdCBsaW5lc09mID0gKGlucHV0OiBMaW5lcykgPT4gKHR5cGVvZiBpbnB1dCA9PT0gInN0cmluZyIgPyBzcGxpdExpbmVzKGlucHV0KSA6IGlucHV0KTsNCg0KZXhwb3J0IGZ1bmN0aW9uIHBhcnNlRG90KGlucHV0OiBMaW5lcyk6IEdyYXBoIHsNCiAgY29uc3Qgc3RhdGVzID0gbmV3IE1hcDxzdHJpbmcsIFN0YXRlPigpOw0KICBjb25zdCBzdGVwcyA9IG5ldyBNYXA8c3RyaW5nLCBTdGVwPigpOw0KICBjb25zdCBwYXJzZWQgPSBuZXcgTWFwPHN0cmluZywgW3N0cmluZywgVmFsdWVdPigpOw0KICBjb25zdCBvd25lZCA9IG5ldyBNYXA8c3RyaW5nLCBzdHJpbmc+KCk7DQogIGNvbnN0IG93biA9IChzOiBzdHJpbmcpID0+IHsNCiAgICBsZXQgY29weSA9IG93bmVkLmdldChzKTsNCiAgICBpZiAoY29weSA9PT0gdW5kZWZpbmVkKSBvd25lZC5zZXQoKGNvcHkgPSBTdHJpbmcoSlNPTi5wYXJzZShKU09OLnN0cmluZ2lmeShzKSkpKSwgY29weSk7DQogICAgcmV0dXJuIGNvcHk7DQogIH07DQogIGZvciAoY29uc3QgbGluZSBvZiBsaW5lc09mKGlucHV0KSkgew0KICAgIGNvbnN0IGVkZ2UgPSAvXigtP1xkKykgLT4gKC0/XGQrKSBcW2xhYmVsPSIoW14iXSopIi8uZXhlYyhsaW5lKTsNCiAgICBpZiAoZWRnZSkgew0KICAgICAgc3RlcHMuc2V0KGVkZ2Uuc2xpY2UoMSkuam9pbigiICIpLCB7DQogICAgICAgIGZyb206IG93bihlZGdlWzFdKSwNCiAgICAgICAgdG86IG93bihlZGdlWzJdKSwNCiAgICAgICAgYWN0aW9uOiBvd24oZWRnZVszXSksDQogICAgICB9KTsNCiAgICAgIGNvbnRpbnVlOw0KICAgIH0NCiAgICBjb25zdCBub2RlID0gL14oLT9cZCspIFxbbGFiZWw9IigoPzpbXiJcXF18XFwuKSopIigsc3R5bGUgPSBmaWxsZWQpPy8uZXhlYyhsaW5lKTsNCiAgICBpZiAobm9kZSkNCiAgICAgIHN0YXRlcy5zZXQob3duKG5vZGVbMV0pLCB7DQogICAgICAgIHZhcnM6IHBhcnNlU3RhdGUodW5lc2NhcGVEb3Qobm9kZVsyXSksIHBhcnNlZCksDQogICAgICAgIHN0YXJ0OiAhIW5vZGVbM10sDQogICAgICAgIGJyZWFrczogW10sDQogICAgICB9KTsNCiAgfQ0KICBmb3IgKGNvbnN0IGxvb3NlIG9mIHN0ZXBzLnZhbHVlcygpKQ0KICAgIGlmICghc3RhdGVzLmhhcyhsb29zZS5mcm9tKSB8fCAhc3RhdGVzLmhhcyhsb29zZS50bykpDQogICAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICAgIGBUaGUgVExDIGdyYXBoIGR1bXAgaGFzIGEgc3RlcCAke2xvb3NlLmFjdGlvbn0gdG8gb3IgZnJvbSBhIHN0YXRlIHRoYXQgaXQgZG9lcyBub3QgbGlzdC5gLA0KICAgICAgKTsNCiAgcmV0dXJuIHsgc3RhdGVzLCBzdGVwczogWy4uLnN0ZXBzLnZhbHVlcygpXSB9Ow0KfQ0K
+import { type Graph, type State, type Step, type Value, type Vars } from "../ir.ts";
+import { parseValue } from "./value.ts";
+
+const unescapeDot = (s: string) => {
+  let i = s.indexOf("\\");
+  if (i === -1) return s;
+  let out = "";
+  let from = 0;
+  for (; i !== -1 && i + 1 < s.length; i = s.indexOf("\\", i)) {
+    const c = s[i + 1];
+    if (c === "\n" || c === "\r" || c === "\u2028" || c === "\u2029") {
+      i++;
+      continue;
+    }
+    out += s.slice(from, i) + (c === "n" ? "\n" : c);
+    i += 2;
+    from = i;
+  }
+  return out + s.slice(from);
+};
+
+export const parseState = (label: string, parsed = new Map<string, [string, Value]>()): Vars => {
+  const pairs: [string, Value][] = [];
+  for (const part of (label.startsWith("/\\ ") ? label.slice(3) : label).split("\n/\\ ")) {
+    let pair = parsed.get(part);
+    if (!pair) {
+      const [, name, value] = /^(\w+)\s*=\s*([\s\S]*)$/.exec(part) ?? [];
+      if (!name) throw new Error(`cannot read the TLC state line "${part}"`);
+      parsed.set(part, (pair = [name, parseValue(value)]));
+    }
+    pairs.push(pair);
+  }
+  return Object.fromEntries(pairs);
+};
+
+export type Lines = string | Iterable<string>;
+
+export const splitLines = (text: string) =>
+  (text.endsWith("\r") ? text.slice(0, -1) : text).split(/\r?\n/);
+
+export const linesOf = (input: Lines) => (typeof input === "string" ? splitLines(input) : input);
+
+export function parseDot(input: Lines): Graph {
+  const states = new Map<string, State>();
+  const steps = new Map<string, Step>();
+  const parsed = new Map<string, [string, Value]>();
+  const owned = new Map<string, string>();
+  const own = (s: string) => {
+    let copy = owned.get(s);
+    if (copy === undefined) owned.set((copy = String(JSON.parse(JSON.stringify(s)))), copy);
+    return copy;
+  };
+  for (const line of linesOf(input)) {
+    const edge = /^(-?\d+) -> (-?\d+) \[label="([^"]*)"/.exec(line);
+    if (edge) {
+      steps.set(edge.slice(1).join(" "), {
+        from: own(edge[1]),
+        to: own(edge[2]),
+        action: own(edge[3]),
+      });
+      continue;
+    }
+    const node = /^(-?\d+) \[label="((?:[^"\\]|\\.)*)"(,style = filled)?/.exec(line);
+    if (node)
+      states.set(own(node[1]), {
+        vars: parseState(unescapeDot(node[2]), parsed),
+        start: !!node[3],
+        breaks: [],
+      });
+  }
+  for (const loose of steps.values())
+    if (!states.has(loose.from) || !states.has(loose.to))
+      throw new Error(
+        `The TLC graph dump has a step ${loose.action} to or from a state that it does not list.`,
+      );
+  return { states, steps: [...steps.values()] };
+}

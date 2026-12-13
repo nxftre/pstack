@@ -1,1 +1,24 @@
-aW1wb3J0IHsgRUMsIHR5cGUgUGFydCwgdHlwZSBUcmFjZSB9IGZyb20gIi4uL2lyLnRzIjsNCmltcG9ydCB7IGFjdGlvbk9mLCBtZXNzYWdlU3RhdGUsIHRleHRPZiB9IGZyb20gIi4vbWVzc2FnZXMudHMiOw0KDQpleHBvcnQgZnVuY3Rpb24gcmVhZFRyYWNlKG1lc3NhZ2VzOiBJdGVyYWJsZTxQYXJ0Pik6IFRyYWNlIHsNCiAgY29uc3Qgc2VxOiBUcmFjZVsic2VxIl0gPSBbXTsNCiAgZm9yIChjb25zdCBtIG9mIG1lc3NhZ2VzKSB7DQogICAgaWYgKHR5cGVvZiBtID09PSAic3RyaW5nIikgY29udGludWU7DQogICAgaWYgKG0uY29kZSA9PT0gRUMuVExDX1NUQVRFX1BSSU5UMykgcmV0dXJuIHsgc2VxLCBsb29wOiBzZXEubGVuZ3RoIC0gMSB9Ow0KICAgIGNvbnN0IGJhY2sgPSBtLmNvZGUgPT09IEVDLlRMQ19CQUNLX1RPX1NUQVRFICYmIC9eKFxkKyk6IEJhY2sgdG8gc3RhdGU6IC8uZXhlYyh0ZXh0T2YobSkpOw0KICAgIGlmIChiYWNrKSB7DQogICAgICBjb25zdCBsb29wID0gTnVtYmVyKGJhY2tbMV0pIC0gMTsNCiAgICAgIHNlcS5wdXNoKHsgYWN0aW9uOiBhY3Rpb25PZihtKSA/PyAiIiwgdmFyczogc2VxW2xvb3BdPy52YXJzIH0pOw0KICAgICAgcmV0dXJuIHsgc2VxLCBsb29wIH07DQogICAgfQ0KICAgIGNvbnN0IGFjdGlvbiA9IG0uY29kZSA9PT0gRUMuVExDX1NUQVRFX1BSSU5UMiA/IGFjdGlvbk9mKG0pIDogdW5kZWZpbmVkOw0KICAgIGlmIChhY3Rpb24gIT09IHVuZGVmaW5lZCkgc2VxLnB1c2goeyBhY3Rpb24sIHZhcnM6IG1lc3NhZ2VTdGF0ZShtKSB9KTsNCiAgICBlbHNlIGlmICgNCiAgICAgIG0uY29kZSA9PT0gRUMuVExDX0lOVkFSSUFOVF9WSU9MQVRFRF9JTklUSUFMIHx8DQogICAgICBtLmNvZGUgPT09IEVDLlRMQ19QUk9QRVJUWV9WSU9MQVRFRF9JTklUSUFMDQogICAgKQ0KICAgICAgc2VxLnB1c2goeyBhY3Rpb246ICIiLCB2YXJzOiBtZXNzYWdlU3RhdGUobSkgfSk7DQogIH0NCiAgcmV0dXJuIHsgc2VxLCBsb29wOiB1bmRlZmluZWQgfTsNCn0NCg==
+import { EC, type Part, type Trace } from "../ir.ts";
+import { actionOf, messageState, textOf } from "./messages.ts";
+
+export function readTrace(messages: Iterable<Part>): Trace {
+  const seq: Trace["seq"] = [];
+  for (const m of messages) {
+    if (typeof m === "string") continue;
+    if (m.code === EC.TLC_STATE_PRINT3) return { seq, loop: seq.length - 1 };
+    const back = m.code === EC.TLC_BACK_TO_STATE && /^(\d+): Back to state: /.exec(textOf(m));
+    if (back) {
+      const loop = Number(back[1]) - 1;
+      seq.push({ action: actionOf(m) ?? "", vars: seq[loop]?.vars });
+      return { seq, loop };
+    }
+    const action = m.code === EC.TLC_STATE_PRINT2 ? actionOf(m) : undefined;
+    if (action !== undefined) seq.push({ action, vars: messageState(m) });
+    else if (
+      m.code === EC.TLC_INVARIANT_VIOLATED_INITIAL ||
+      m.code === EC.TLC_PROPERTY_VIOLATED_INITIAL
+    )
+      seq.push({ action: "", vars: messageState(m) });
+  }
+  return { seq, loop: undefined };
+}

@@ -1,1 +1,14 @@
-LS0tLSBNT0RVTEUgQ291bnRlclZpZXcgLS0tLQ0KRVhURU5EUyBOYXR1cmFscw0KVkFSSUFCTEUgeA0KSW5pdCA9PSB4ID0gMA0KSW5jID09IHgnID0geCArIDENCkp1bXAgPT0geCA9IDAgL1wgeCcgPSAzDQpOZXh0ID09IEluYyBcLyBKdW1wDQpTcGVjID09IEluaXQgL1wgW11bTmV4dF1feA0KU21hbGwgPT0geCA8IDUNCk5vSnVtcCA9PSB+KHggPSAwIC9cIHgnID0gMykNCk5vdFRocmVlID09IHggIyAzDQpOb3RGaXZlID09IHggIyA1DQpOb3RPZGQgPT0geCAlIDIgPSAwDQo9PT09DQo=
+---- MODULE CounterView ----
+EXTENDS Naturals
+VARIABLE x
+Init == x = 0
+Inc == x' = x + 1
+Jump == x = 0 /\ x' = 3
+Next == Inc \/ Jump
+Spec == Init /\ [][Next]_x
+Small == x < 5
+NoJump == ~(x = 0 /\ x' = 3)
+NotThree == x # 3
+NotFive == x # 5
+NotOdd == x % 2 = 0
+====

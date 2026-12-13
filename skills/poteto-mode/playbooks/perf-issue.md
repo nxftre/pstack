@@ -1,1 +1,25 @@
-IyMjIFBlcmYgaXNzdWUNCg0KKipZb3Ugb3duIHRoZSBtZWFzdXJlbWVudCBzdG9yeS4gUGxhbiwgcmV2aWV3LCB2ZXJpZnkgdGhlIG51bWJlcnMuKiogVGllIGV2ZXJ5IGZpeCB0byBhIG1lYXN1cmVtZW50LCBkb24ndCByZWFkIHNvdXJjZSBpbnN0ZWFkIG9mIG1lYXN1cmluZy4NCg0KMS4gQ2FwdHVyZSBhIGJhc2VsaW5lIHRyYWNlIHZpYSB0aGUgbWF0Y2hpbmcgY29udHJvbCBza2lsbC4gVmV0IHRoZSBiYXNlbGluZSwgYW5kIGVhY2ggbGF0ZXIgbnVtYmVyLCB3aXRoIHRoZSAqKmJlbmNobWFyay1jaGVja2xpc3QqKiBza2lsbC4NCjIuIFRyYWNlIHRoZSBjb2RlIHRvIGdyb3VuZCBoeXBvdGhlc2VzLiBEb24ndCBjbGFpbSBhIHBlcmYgY2VpbGluZyB3aXRob3V0IHJ1bm5pbmcgaXQgZmlyc3QuDQogICBUcnkgdGhlIHBlcmZvcm1hbmNlIG1hbnRyYXMgaW4gb3JkZXIsIGNoZWFwZXN0IGZpcnN0Og0KICAgMS4gRG9uJ3QgZG8gaXQuIFN0b3Agd29yayB3aG9zZSByZXN1bHQgbm90aGluZyB1c2VzIHJhdGhlciB0aGFuIGNoZWFwZW5pbmcgaXQuDQogICAyLiBEbyBpdCwgYnV0IGRvbid0IGRvIGl0IGFnYWluLg0KICAgMy4gRG8gaXQgbGVzcy4NCiAgIDQuIERvIGl0IGxhdGVyLg0KICAgNS4gRG8gaXQgd2hlbiB0aGV5J3JlIG5vdCBsb29raW5nLg0KICAgNi4gRG8gaXQgY29uY3VycmVudGx5Lg0KICAgNy4gRG8gaXQgY2hlYXBlci4NCg0KICAgV2hlbiBhbiBlYXJsaWVyIG1hbnRyYSBtZWV0cyB0aGUgdGFyZ2V0LCBzdG9wLg0KMy4gUGxhbiB0aGUgZml4IGZyb20gdGhlIHRyYWNlLiBJZiBpdCBjcm9zc2VzIGEgZnVuY3Rpb24gYm91bmRhcnksIGBhcmNoaXRlY3RgIGZpcnN0LiBEZWxlZ2F0ZSBpbXBsZW1lbnRhdGlvbiB0byBhIHN1YmFnZW50IHVzaW5nIHlvdXIgY29uZmlndXJlZCBwZXJmLWlzc3VlIG1vZGVsIChkZWZhdWx0IGBjbGF1ZGUtb3B1cy01LTUteGhpZ2gtZmFzdGApLiBQaWNrIGVhY2ggc3ViYWdlbnQncyByZWFzb25pbmcgbGV2ZWwgZm9yIHRoZSBqb2IsIHBlciB0aGUgU3ViYWdlbnRzIHNlY3Rpb24uIFJldmlldyB0aGUgZGlmZi4gQ2FwdHVyZSBhIHBvc3QtZml4IHRyYWNlLg0KICAgQXBwbHkgdGhlICoqc2VxdWVuY2UtdmVyaWZpYWJsZS11bml0cyoqIHByaW5jaXBsZSBza2lsbCwgdmVyaWZ5aW5nIGVhY2ggYXR0ZW1wdCBiZWZvcmUgdHJ5aW5nIHRoZSBuZXh0Lg0KNC4gUGFyc2UgYW5kIGNvbXBhcmUgdGhlIGFydGlmYWN0cyAoSlNPTiB0byBzcWxpdGUsIGRpZmYpLiAiSW5jb25jbHVzaXZlIiBvciB3cm9uZy1zdXJmYWNlIGlzIG5vdCBhIHBhc3MuIEZsYWcgaXQuDQo1LiBDaXRlIHRoZSBtZWFzdXJlbWVudCBpbiB0aGUgUFIuDQo2LiBSdW4gKipPcGVuaW5nIGEgUFIqKi4NCg0KRm9yIHN1c3RhaW5lZCBpbXByb3ZlbWVudCBhZ2FpbnN0IGEgbWV0cmljIHJhdGhlciB0aGFuIGEgb25lLW9mZiBmaXgsIHVzZSB0aGUgSGlsbGNsaW1iIHBsYXlib29rIChgcGxheWJvb2tzL2hpbGxjbGltYi5tZGApLg0KDQoqKlJlcGx5OioqIGJhc2VsaW5lIG51bWJlciwgcG9zdC1maXggbnVtYmVyLCBkZWx0YSwgYXJ0aWZhY3QgcGF0aC4NCg==
+### Perf issue
+
+**You own the measurement story. Plan, review, verify the numbers.** Tie every fix to a measurement, don't read source instead of measuring.
+
+1. Capture a baseline trace via the matching control skill. Vet the baseline, and each later number, with the **benchmark-checklist** skill.
+2. Trace the code to ground hypotheses. Don't claim a perf ceiling without running it first.
+   Try the performance mantras in order, cheapest first:
+   1. Don't do it. Stop work whose result nothing uses rather than cheapening it.
+   2. Do it, but don't do it again.
+   3. Do it less.
+   4. Do it later.
+   5. Do it when they're not looking.
+   6. Do it concurrently.
+   7. Do it cheaper.
+
+   When an earlier mantra meets the target, stop.
+3. Plan the fix from the trace. If it crosses a function boundary, `architect` first. Delegate implementation to a subagent using your configured perf-issue model (default `claude-opus-5-5-xhigh-fast`). Pick each subagent's reasoning level for the job, per the Subagents section. Review the diff. Capture a post-fix trace.
+   Apply the **sequence-verifiable-units** principle skill, verifying each attempt before trying the next.
+4. Parse and compare the artifacts (JSON to sqlite, diff). "Inconclusive" or wrong-surface is not a pass. Flag it.
+5. Cite the measurement in the PR.
+6. Run **Opening a PR**.
+
+For sustained improvement against a metric rather than a one-off fix, use the Hillclimb playbook (`playbooks/hillclimb.md`).
+
+**Reply:** baseline number, post-fix number, delta, artifact path.

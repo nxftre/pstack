@@ -1,1 +1,23 @@
-IyBDb3VudGVyUnVsZXMNCg0KVExDIHJlYWNoZWQgMiBzdGF0ZXMgYW5kIDEgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyA0IHN0YXRlcyBhbmQgMyBhcnJvd3MuDQoyIHN0YXRlcyBvdXRzaWRlIHRoZSBjb25zdHJhaW50cyBlYWNoIGVuZCBhIHJ1bGUncyBwYXRoLCBhbmQgdGhlIGNoYXJ0IGluY2x1ZGVzIHRoZW0uIFRMQyBjaGVja3MgdGhlIHJ1bGVzIGluIGEgc3RhdGUgb3V0c2lkZSB0aGUgY29uc3RyYWludHMsIGJ1dCBpdCBkb2VzIG5vdCBleHBsb3JlIHBhc3QgaXQuDQoNCiMjIE5vdFRocmVlIGJyZWFrcw0KVGhlIHNob3J0ZXN0IHBhdGggaGFzIDEgc3RlcDoNCjAuIDANCjEuIE0hSnVtcDogMw0KDQojIyBBdE1vc3RUd28gYnJlYWtzDQpUaGUgc2hvcnRlc3QgcGF0aCBoYXMgMSBzdGVwOg0KMC4gMA0KMS4gTSFKdW1wOiAzDQoNCiMjIE5vdFR3byBicmVha3MNClRoZSBzaG9ydGVzdCBwYXRoIGhhcyAyIHN0ZXBzOg0KMC4gMA0KMS4gU3RlcDogMQ0KMi4gU3RlcDogMg0KDQojIyBSdWxlcyB0aGF0IGhvbGQNCk5vRGVhZGxvY2sNCg==
+# CounterRules
+
+TLC reached 2 states and 1 steps. The chart draws 4 states and 3 arrows.
+2 states outside the constraints each end a rule's path, and the chart includes them. TLC checks the rules in a state outside the constraints, but it does not explore past it.
+
+## NotThree breaks
+The shortest path has 1 step:
+0. 0
+1. M!Jump: 3
+
+## AtMostTwo breaks
+The shortest path has 1 step:
+0. 0
+1. M!Jump: 3
+
+## NotTwo breaks
+The shortest path has 2 steps:
+0. 0
+1. Step: 1
+2. Step: 2
+
+## Rules that hold
+NoDeadlock

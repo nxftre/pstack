@@ -1,1 +1,44 @@
-c3RhdGVEaWFncmFtLXYyDQogIGRpcmVjdGlvbiBMUg0KICBzdGF0ZSAiTGVnZW5kIiBhcyBsZWdlbmQgew0KICAgIGxnMDogQnJlYWtzIFNpZ25lZEluV2hpbGVMb2NrZWQgaW4gc29tZSBjYXNlcw0KICAgIGxnMTogUGF0aCB0byB0aGUgU2lnbmVkSW5XaGlsZUxvY2tlZCBidWcNCiAgfQ0KICBjbGFzcyBsZzAgbWF5QnJlYWsNCiAgY2xhc3MgbGcxIGJ1Z1BhdGgNCiAgc3RhdGUgIkF0IHRoZSBzYW1lIHRpbWUiIGFzIGFsbCB7DQogICAgc3RhdGUgIlNlc3Npb24iIGFzIHIwIHsNCiAgICAgIHMwOiBTaWduZWQgb3V0DQogICAgICBzMTogQ2hlY2tpbmcgdGhlIHBhc3N3b3JkDQogICAgICBzMjogU2lnbmVkIGluDQogICAgICBbKl0gLS0+IHMwDQogICAgICBzMCAtLT4gczE6IFlvdVN1Ym1pdEFQYXNzd29yZA0KICAgICAgczEgLS0+IHMwOiBUaGVQYXNzd29yZElzV3JvbmcNCiAgICAgIHMxIC0tPiBzMjogVGhlUGFzc3dvcmRJc1JpZ2h0DQogICAgICBzMiAtLT4gczA6IFlvdVNpZ25PdXQNCiAgICB9DQogICAgLS0NCiAgICBzdGF0ZSAiVHJpZXMiIGFzIHIxIHsNCiAgICAgIHMzOiBObyB3cm9uZyB0cmllcw0KICAgICAgczQ6IDEgd3JvbmcgdHJ5DQogICAgICBzNTogMiB3cm9uZyB0cmllcw0KICAgICAgczY6IExvY2tlZCBvdXQNCiAgICAgIFsqXSAtLT4gczMNCiAgICAgIHMzIC0tPiBzNDogVGhlUGFzc3dvcmRJc1dyb25nDQogICAgICBzNCAtLT4gczM6IFRoZVBhc3N3b3JkSXNSaWdodA0KICAgICAgczQgLS0+IHM1OiBUaGVQYXNzd29yZElzV3JvbmcNCiAgICAgIHM1IC0tPiBzMzogVGhlUGFzc3dvcmRJc1JpZ2h0DQogICAgICBzNSAtLT4gczY6IFRoZVBhc3N3b3JkSXNXcm9uZw0KICAgICAgczYgLS0+IHMzOiBTMTVNaW51dGVzUGFzcw0KICAgIH0NCiAgfQ0KICBjbGFzc0RlZiBtYXlCcmVhayBmaWxsOiNmZmYzZTYsc3Ryb2tlOiNlODczMGMsc3Ryb2tlLXdpZHRoOjIuNXB4LGNvbG9yOiNiODVhMDYNCiAgY2xhc3MgczAgYnVnUGF0aA0KICBjbGFzcyBzMSBidWdQYXRoDQogIGNsYXNzIHMyIG1heUJyZWFrDQogIGNsYXNzIHMyIGJ1Z1BhdGgNCiAgY2xhc3MgczMgYnVnUGF0aA0KICBjbGFzcyBzNCBidWdQYXRoDQogIGNsYXNzIHM1IGJ1Z1BhdGgNCiAgY2xhc3MgczYgbWF5QnJlYWsNCiAgY2xhc3MgczYgYnVnUGF0aA0K
+stateDiagram-v2
+  direction LR
+  state "Legend" as legend {
+    lg0: Breaks SignedInWhileLocked in some cases
+    lg1: Path to the SignedInWhileLocked bug
+  }
+  class lg0 mayBreak
+  class lg1 bugPath
+  state "At the same time" as all {
+    state "Session" as r0 {
+      s0: Signed out
+      s1: Checking the password
+      s2: Signed in
+      [*] --> s0
+      s0 --> s1: YouSubmitAPassword
+      s1 --> s0: ThePasswordIsWrong
+      s1 --> s2: ThePasswordIsRight
+      s2 --> s0: YouSignOut
+    }
+    --
+    state "Tries" as r1 {
+      s3: No wrong tries
+      s4: 1 wrong try
+      s5: 2 wrong tries
+      s6: Locked out
+      [*] --> s3
+      s3 --> s4: ThePasswordIsWrong
+      s4 --> s3: ThePasswordIsRight
+      s4 --> s5: ThePasswordIsWrong
+      s5 --> s3: ThePasswordIsRight
+      s5 --> s6: ThePasswordIsWrong
+      s6 --> s3: S15MinutesPass
+    }
+  }
+  classDef mayBreak fill:#fff3e6,stroke:#e8730c,stroke-width:2.5px,color:#b85a06
+  class s0 bugPath
+  class s1 bugPath
+  class s2 mayBreak
+  class s2 bugPath
+  class s3 bugPath
+  class s4 bugPath
+  class s5 bugPath
+  class s6 mayBreak
+  class s6 bugPath

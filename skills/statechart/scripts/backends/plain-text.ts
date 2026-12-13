@@ -1,1 +1,72 @@
-aW1wb3J0IHsgRUMsIExFVkVMLCB0eXBlIE1lc3NhZ2UsIFBBUlQsIHR5cGUgUGFydCB9IGZyb20gIi4uL2lyLnRzIjsNCg0KY29uc3QgUFJFRklYOiB7IFtsZXZlbDogbnVtYmVyXTogc3RyaW5nIH0gPSB7DQogIFtMRVZFTC5FUlJPUl06ICJFcnJvcjogIiwNCiAgW0xFVkVMLlRMQ0JVR106ICJUTEMgQnVnOiAiLA0KICBbTEVWRUwuV0FSTklOR106ICJXYXJuaW5nOiAiLA0KICBbTEVWRUwuU1RBVEVdOiAiU3RhdGUgIiwNCn07DQpjb25zdCBNSU5VVEUgPSA2MF8wMDA7DQpjb25zdCBIT1VSID0gM182MDBfMDAwOw0KY29uc3QgREFZID0gODZfNDAwXzAwMDsNCg0KY29uc3QgcGFkID0gKG46IG51bWJlcikgPT4gU3RyaW5nKG4pLnBhZFN0YXJ0KDIsICIwIik7DQoNCmV4cG9ydCBmdW5jdGlvbiBydW50aW1lKG1zOiBudW1iZXIpIHsNCiAgY29uc3QgdCA9IG5ldyBEYXRlKG1zID4gREFZID8gbXMgLSBEQVkgOiBtcyk7DQogIGNvbnN0IFtoaCwgbW0sIHNzXSA9IFt0LmdldFVUQ0hvdXJzKCksIHQuZ2V0VVRDTWludXRlcygpLCB0LmdldFVUQ1NlY29uZHMoKV0ubWFwKHBhZCk7DQogIGlmIChtcyA+IERBWSkNCiAgICByZXR1cm4gYCR7TWF0aC5mbG9vcigodC5nZXRUaW1lKCkgLSBEYXRlLlVUQyh0LmdldFVUQ0Z1bGxZZWFyKCksIDAsIDEpKSAvIERBWSkgKyAxfWQgJHtoaH1oYDsNCiAgaWYgKG1zID4gSE9VUikgcmV0dXJuIGAke2hofWggJHttbX1taW5gOw0KICBpZiAobXMgPiBNSU5VVEUpIHJldHVybiBgJHttbX1taW4gJHtzc31zYDsNCiAgcmV0dXJuIGAke3NzfXNgOw0KfQ0KDQpjb25zdCBmaXJzdExpbmUgPSAoeyBjb2RlLCBsZXZlbCB9OiBNZXNzYWdlLCBsaW5lOiBzdHJpbmcpID0+IHsNCiAgaWYgKGNvZGUgPT09IEVDLlRMQ19CQUNLX1RPX1NUQVRFKQ0KICAgIHJldHVybiBsaW5lLnJlcGxhY2UoL14oXGQrKTogQmFjayB0byBzdGF0ZTogLywgIkJhY2sgdG8gc3RhdGUgJDE6ICIpOw0KICBpZiAoY29kZSA9PT0gRUMuVExDX0ZJTklTSEVEKQ0KICAgIHJldHVybiBsaW5lLnJlcGxhY2UoDQogICAgICAvXkZpbmlzaGVkIGluIChcZCspbXMvLA0KICAgICAgKF8sIG1zOiBzdHJpbmcpID0+IGBGaW5pc2hlZCBpbiAke3J1bnRpbWUoTnVtYmVyKG1zKSl9YCwNCiAgICApOw0KICByZXR1cm4gKFBSRUZJWFtsZXZlbF0gPz8gIiIpICsgbGluZTsNCn07DQoNCmNvbnN0IHJlbmRlciA9IChtOiBNZXNzYWdlKTogc3RyaW5nID0+DQogIChtLmJlZm9yZU1hcmtlciA/PyAiIikgKw0KICBmaXJzdExpbmUobSwgbS5ib2R5Lm1hcCgocGFydCkgPT4gKHR5cGVvZiBwYXJ0ID09PSAic3RyaW5nIiA/IHBhcnQgOiByZW5kZXIocGFydCkpKS5qb2luKCJcbiIpKTsNCg0KZnVuY3Rpb24qIHByaW50ZWQocGFydHM6IEl0ZXJhYmxlPFBhcnQ+KTogR2VuZXJhdG9yPHN0cmluZz4gew0KICBsZXQgd2FybmVkID0gZmFsc2U7DQogIGxldCBwcm9ncmVzczogTWVzc2FnZSB8IHVuZGVmaW5lZDsNCiAgZm9yIChjb25zdCBwYXJ0IG9mIHBhcnRzKSB7DQogICAgaWYgKHByb2dyZXNzPy5ib2R5Lmxlbmd0aCAmJiAodHlwZW9mIHBhcnQgPT09ICJzdHJpbmciIHx8IHBhcnQuY29kZSAhPT0gRUMuVExDX1NUQVRTKSkNCiAgICAgIHlpZWxkIHJlbmRlcihwcm9ncmVzcyk7DQogICAgcHJvZ3Jlc3MgPSB1bmRlZmluZWQ7DQogICAgaWYgKHR5cGVvZiBwYXJ0ID09PSAic3RyaW5nIikgew0KICAgICAgeWllbGQgcGFydDsNCiAgICAgIGNvbnRpbnVlOw0KICAgIH0NCiAgICBpZiAocGFydC5jb2RlID09PSBFQy5UTENfU0FOWV9TVEFSVCB8fCBwYXJ0LmNvZGUgPT09IEVDLlRMQ19TQU5ZX0VORCkgY29udGludWU7DQogICAgaWYgKHBhcnQuY29kZSA9PT0gRUMuVExDX1BST0dSRVNTX1NUQVRTKSBwcm9ncmVzcyA9IHBhcnQ7DQogICAgZWxzZSBpZiAocGFydC5ib2R5Lmxlbmd0aCkgeWllbGQgcmVuZGVyKHBhcnQpOw0KICAgIGlmIChwYXJ0LmxldmVsID09PSBMRVZFTC5XQVJOSU5HICYmICF3YXJuZWQpIHsNCiAgICAgIHlpZWxkICIoVXNlIHRoZSAtbm93YXJuaW5nIG9wdGlvbiB0byBkaXNhYmxlIHRoaXMgd2FybmluZy4pIjsNCiAgICAgIHdhcm5lZCA9IHRydWU7DQogICAgfQ0KICB9DQogIGlmIChwcm9ncmVzcz8uYm9keS5sZW5ndGgpIHlpZWxkIHJlbmRlcihwcm9ncmVzcyk7DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiogcGxhaW5UZXh0KHBhcnRzOiBJdGVyYWJsZTxQYXJ0Pik6IEdlbmVyYXRvcjxzdHJpbmc+IHsNCiAgbGV0IGNodW5rID0gIiI7DQogIGZvciAoY29uc3QgbGluZSBvZiBwcmludGVkKHBhcnRzKSkgew0KICAgIGNodW5rICs9IGAke2xpbmV9XG5gOw0KICAgIGlmIChjaHVuay5sZW5ndGggPj0gUEFSVCkgew0KICAgICAgeWllbGQgY2h1bms7DQogICAgICBjaHVuayA9ICIiOw0KICAgIH0NCiAgfQ0KICBpZiAoY2h1bmspIHlpZWxkIGNodW5rOw0KfQ0K
+import { EC, LEVEL, type Message, PART, type Part } from "../ir.ts";
+
+const PREFIX: { [level: number]: string } = {
+  [LEVEL.ERROR]: "Error: ",
+  [LEVEL.TLCBUG]: "TLC Bug: ",
+  [LEVEL.WARNING]: "Warning: ",
+  [LEVEL.STATE]: "State ",
+};
+const MINUTE = 60_000;
+const HOUR = 3_600_000;
+const DAY = 86_400_000;
+
+const pad = (n: number) => String(n).padStart(2, "0");
+
+export function runtime(ms: number) {
+  const t = new Date(ms > DAY ? ms - DAY : ms);
+  const [hh, mm, ss] = [t.getUTCHours(), t.getUTCMinutes(), t.getUTCSeconds()].map(pad);
+  if (ms > DAY)
+    return `${Math.floor((t.getTime() - Date.UTC(t.getUTCFullYear(), 0, 1)) / DAY) + 1}d ${hh}h`;
+  if (ms > HOUR) return `${hh}h ${mm}min`;
+  if (ms > MINUTE) return `${mm}min ${ss}s`;
+  return `${ss}s`;
+}
+
+const firstLine = ({ code, level }: Message, line: string) => {
+  if (code === EC.TLC_BACK_TO_STATE)
+    return line.replace(/^(\d+): Back to state: /, "Back to state $1: ");
+  if (code === EC.TLC_FINISHED)
+    return line.replace(
+      /^Finished in (\d+)ms/,
+      (_, ms: string) => `Finished in ${runtime(Number(ms))}`,
+    );
+  return (PREFIX[level] ?? "") + line;
+};
+
+const render = (m: Message): string =>
+  (m.beforeMarker ?? "") +
+  firstLine(m, m.body.map((part) => (typeof part === "string" ? part : render(part))).join("\n"));
+
+function* printed(parts: Iterable<Part>): Generator<string> {
+  let warned = false;
+  let progress: Message | undefined;
+  for (const part of parts) {
+    if (progress?.body.length && (typeof part === "string" || part.code !== EC.TLC_STATS))
+      yield render(progress);
+    progress = undefined;
+    if (typeof part === "string") {
+      yield part;
+      continue;
+    }
+    if (part.code === EC.TLC_SANY_START || part.code === EC.TLC_SANY_END) continue;
+    if (part.code === EC.TLC_PROGRESS_STATS) progress = part;
+    else if (part.body.length) yield render(part);
+    if (part.level === LEVEL.WARNING && !warned) {
+      yield "(Use the -nowarning option to disable this warning.)";
+      warned = true;
+    }
+  }
+  if (progress?.body.length) yield render(progress);
+}
+
+export function* plainText(parts: Iterable<Part>): Generator<string> {
+  let chunk = "";
+  for (const line of printed(parts)) {
+    chunk += `${line}\n`;
+    if (chunk.length >= PART) {
+      yield chunk;
+      chunk = "";
+    }
+  }
+  if (chunk) yield chunk;
+}

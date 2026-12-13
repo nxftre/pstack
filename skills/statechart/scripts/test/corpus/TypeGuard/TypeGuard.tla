@@ -1,1 +1,11 @@
-LS0tLSBNT0RVTEUgVHlwZUd1YXJkIC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNClZBUklBQkxFIHgNCg0KSW5pdCA9PSB4ID0gMA0KTmV4dCA9PSB4IDwgMiAvXCB4JyA9IHggKyAxDQoNClR5cGVPSyA9PSB4IFxpbiAwLi4xDQpOYW1lID09IDw8Inplcm8iLCAib25lIj4+DQpOZWVkc1R5cGVPSyA9PSBOYW1lW3ggKyAxXSAjICJub25lIg0KPT09PQ0K
+---- MODULE TypeGuard ----
+EXTENDS Naturals
+VARIABLE x
+
+Init == x = 0
+Next == x < 2 /\ x' = x + 1
+
+TypeOK == x \in 0..1
+Name == <<"zero", "one">>
+NeedsTypeOK == Name[x + 1] # "none"
+====

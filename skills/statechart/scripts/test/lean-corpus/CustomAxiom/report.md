@@ -1,1 +1,26 @@
-IyBDdXN0b21BeGlvbS5tYWluDQoNCkF1ZGl0IGZpbmRpbmdzOiAxIHVucHJvdmVuIHBhdGguDQoNCkZpbGU6IGBDdXN0b21BeGlvbS5sZWFuYCDCtyBNb2R1bGU6IGBDdXN0b21BeGlvbWAgwrcgTGVhbjogYHY0LjM0LjFgDQpMZW1tYXM6IDMgZHJhd24gb2YgMyDCtyBQcm9vZiBibG9ja3M6IDEgZHJhd24gb2YgMS4NCg0KIyMgRG91YnQgcGF0aHMNCjEuIGN1c3RvbSBheGlvbSBDdXN0b21BeGlvbS5vcmFjbGU6IEN1c3RvbUF4aW9tLm1haW4gLT4gQ3VzdG9tQXhpb20uaGVscGVyIC0+IEN1c3RvbUF4aW9tLm9yYWNsZQ0KDQojIyBBeGlvbXMNCi0gYEN1c3RvbUF4aW9tLm9yYWNsZWAgKGN1c3RvbSBheGlvbSkNCg0KIyMgR29hbHMNCi0gKipyb290KiogKHJlc3RzT24sIGFzc2lnbmVkLCBwcm9vZikNCiAgYG4gOiBOYXRgDQogIGDiiqIgbiA9IG5gDQogIFRhY3RpY3M6IGBleGFjdCBoZWxwZXIgbmANCg0KIyMgTGVtbWFzDQotIGBDdXN0b21BeGlvbS5tYWluYCAodGhlb3JlbSwgQ3VzdG9tQXhpb206NykNCiAgYOKIgCAobiA6IE5hdCksIG4gPSBuYA0KLSBgQ3VzdG9tQXhpb20uaGVscGVyYCAodGhlb3JlbSwgQ3VzdG9tQXhpb206NSkNCiAgYOKIgCAobiA6IE5hdCksIG4gPSBuYA0KLSBgQ3VzdG9tQXhpb20ub3JhY2xlYCAoYXhpb20sIEN1c3RvbUF4aW9tOjMpDQogIGDiiIAgKG4gOiBOYXQpLCBuID0gbmANCg==
+# CustomAxiom.main
+
+Audit findings: 1 unproven path.
+
+File: `CustomAxiom.lean` · Module: `CustomAxiom` · Lean: `v4.34.1`
+Lemmas: 3 drawn of 3 · Proof blocks: 1 drawn of 1.
+
+## Doubt paths
+1. custom axiom CustomAxiom.oracle: CustomAxiom.main -> CustomAxiom.helper -> CustomAxiom.oracle
+
+## Axioms
+- `CustomAxiom.oracle` (custom axiom)
+
+## Goals
+- **root** (restsOn, assigned, proof)
+  `n : Nat`
+  `⊢ n = n`
+  Tactics: `exact helper n`
+
+## Lemmas
+- `CustomAxiom.main` (theorem, CustomAxiom:7)
+  `∀ (n : Nat), n = n`
+- `CustomAxiom.helper` (theorem, CustomAxiom:5)
+  `∀ (n : Nat), n = n`
+- `CustomAxiom.oracle` (axiom, CustomAxiom:3)
+  `∀ (n : Nat), n = n`

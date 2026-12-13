@@ -1,1 +1,9 @@
-LS0tLSBNT0RVTEUgU3BhY2VkTmFtZXMgLS0tLQ0KVkFSSUFCTEVTIHMsIHQNCkluaXQgPT0gcyA9ICIiIC9cIHQgPSAieiINCkdvID09IHMgPSAiIiAvXCBzJyBcaW4geyJhIiwgImEgYiJ9IC9cIHQnID0gSUYgcycgPSAiYSIgVEhFTiAieiIgRUxTRSAiYyINClN0b3AgPT0gcyBcaW4geyJhIiwgImEgYiJ9IC9cIHMnID0gIiEiIC9cIHQnID0gdA0KTmV4dCA9PSBHbyBcLyBTdG9wDQpTcGVjID09IEluaXQgL1wgW11bTmV4dF1fPDxzLCB0Pj4NCkdvaW5nID09IHMgIyAiISINCj09PT0NCg==
+---- MODULE SpacedNames ----
+VARIABLES s, t
+Init == s = "" /\ t = "z"
+Go == s = "" /\ s' \in {"a", "a b"} /\ t' = IF s' = "a" THEN "z" ELSE "c"
+Stop == s \in {"a", "a b"} /\ s' = "!" /\ t' = t
+Next == Go \/ Stop
+Spec == Init /\ [][Next]_<<s, t>>
+Going == s # "!"
+====

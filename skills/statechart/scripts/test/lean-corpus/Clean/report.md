@@ -1,1 +1,34 @@
-IyBDbGVhbi5tYWluDQoNCkNsZWFuLiBDbG9zZWQgcHJvb2YgcmVzdGluZyBvbiBzdGFuZGFyZCBheGlvbXMgYXQgbW9zdCAoUXVvdC5zb3VuZCwgcHJvcGV4dCkuDQoNCkZpbGU6IGBDbGVhbi5sZWFuYCDCtyBNb2R1bGU6IGBDbGVhbmAgwrcgTGVhbjogYHY0LjM0LjFgDQpMZW1tYXM6IDMgZHJhd24gb2YgMyDCtyBQcm9vZiBibG9ja3M6IDMgZHJhd24gb2YgMy4NCg0KIyMgQXhpb21zDQotIGBRdW90LnNvdW5kYCAoc3RhbmRhcmQpDQotIGBwcm9wZXh0YCAoc3RhbmRhcmQpDQoNCiMjIEdvYWxzDQotICoqcm9vdCoqIChjbGVhbiwgYXNzaWduZWQsIHByb29mKQ0KICBgbiA6IE5hdGANCiAgYOKKoiDiiIMgaywgZG91YmxlIG4gPSAyICoga2ANCiAgVGFjdGljczogYGluZHVjdGlvbiBuIHdpdGhgDQotICoqcm9vdC4wIChCYXNlIGNhc2UpKiogKGNsZWFuLCBhc3NpZ25lZCwgcHJvb2YpDQogIGDiiqIg4oiDIGssIGRvdWJsZSAwID0gMiAqIGtgDQogIFRhY3RpY3M6IGByZWZpbmUg4p+oMCwgP1/in6lgOyBgZXhhY3QgZG91YmxlX3plcm9gDQotICoqcm9vdC4xIChJbmR1Y3RpdmUgc3RlcCkqKiAoY2xlYW4sIGFzc2lnbmVkLCBwcm9vZikNCiAgYG0gOiBOYXRgDQogIGBpaCA6IOKIgyBrLCBkb3VibGUgbSA9IDIgKiBrYA0KICBg4oqiIOKIgyBrLCBkb3VibGUgKG0gKyAxKSA9IDIgKiBrYA0KICBUYWN0aWNzOiBgb2J0YWluIOKfqGssIGhr4p+pIDo9IGloYDsgYHJlZmluZSDin6hrICsgMSwgP1/in6lgOyBgcncgW2RvdWJsZV9zdWNjLCBoa11gOyBgb21lZ2FgDQoNCiMjIExlbW1hcw0KLSBgQ2xlYW4ubWFpbmAgKHRoZW9yZW0sIENsZWFuOjE0KSDigJQgRXZlcnkgbmF0dXJhbCBudW1iZXIgaGFzIGFuIGV2ZW4gZG91YmxlLg0KICBg4oiAIChuIDogTmF0KSwg4oiDIGssIENsZWFuLmRvdWJsZSBuID0gMiAqIGtgDQogIExpYnJhcnk6IERlY2lkYWJsZS5ieUNvbnRyYWRpY3Rpb24sIEVxLnN5bW0sIEVxLnRyYW5zLCBJbnQuYWRkX29uZV9sZV9vZl9sdCwgSW50Lm5hdENhc3RfYWRkLCBJbnQubmF0Q2FzdF9tdWwsIEludC5zdWJfbm9ubmVnX29mX2xlLCBMZWFuLk9tZWdhLkNvbnN0cmFpbnQuYWRkSW5lcXVhbGl0eV9zYXQsIExlYW4uT21lZ2EuQ29uc3RyYWludC5ub3Rfc2F0J19vZl9pc0ltcG9zc2libGUsIExlYW4uT21lZ2EuSW50LmFkZF9jb25nciwgTGVhbi5PbWVnYS5JbnQubXVsX2NvbmdyLCBMZWFuLk9tZWdhLkludC5vZk5hdF9sdF9vZl9sdCwgTGVhbi5PbWVnYS5JbnQuc3ViX2NvbmdyLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLmFkZF9ldmFsLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLmNvb3JkaW5hdGVfZXZhbF8xLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLm11bF9ldmFsLCBMZWFuLk9tZWdhLkxpbmVhckNvbWJvLnN1Yl9ldmFsLCBMZWFuLk9tZWdhLnRpZHlfc2F0LCBOYXQubHRfb3JfZ3Rfb2ZfbmUsIE9yLmVsaW0sIGNvbmdyQXJnLCBsZV9vZl9sZV9vZl9lcSwgb2ZfZGVjaWRlX2VxX3RydWUNCi0gYENsZWFuLmRvdWJsZV9zdWNjYCAodGhlb3JlbSwgQ2xlYW46OSkg4oCUIEhlbHBlciBmb3Igc3VjY2Vzc29yIGRvdWJsaW5nLg0KICBg4oiAIChuIDogTmF0KSwgQ2xlYW4uZG91YmxlIChuICsgMSkgPSBDbGVhbi5kb3VibGUgbiArIDJgDQogIExpYnJhcnk6IERlY2lkYWJsZS5ieUNvbnRyYWRpY3Rpb24sIEVxLnN5bW0sIEVxLnRyYW5zLCBJbnQuYWRkX29uZV9sZV9vZl9sdCwgSW50Lm5hdENhc3RfYWRkLCBJbnQuc3ViX25vbm5lZ19vZl9sZSwgTGVhbi5PbWVnYS5Db25zdHJhaW50LmFkZEluZXF1YWxpdHlfc2F0LCBMZWFuLk9tZWdhLkNvbnN0cmFpbnQubm90X3NhdCdfb2ZfaXNJbXBvc3NpYmxlLCBMZWFuLk9tZWdhLkludC5hZGRfY29uZ3IsIExlYW4uT21lZ2EuSW50Lm9mTmF0X2x0X29mX2x0LCBMZWFuLk9tZWdhLkludC5zdWJfY29uZ3IsIExlYW4uT21lZ2EuTGluZWFyQ29tYm8uYWRkX2V2YWwsIExlYW4uT21lZ2EuTGluZWFyQ29tYm8uY29vcmRpbmF0ZV9ldmFsXzAsIExlYW4uT21lZ2EuTGluZWFyQ29tYm8uc3ViX2V2YWwsIExlYW4uT21lZ2EudGlkeV9zYXQsIE5hdC5sdF9vcl9ndF9vZl9uZSwgT3IuZWxpbSwgbGVfb2ZfbGVfb2ZfZXEsIG9mX2RlY2lkZV9lcV90cnVlDQotIGBDbGVhbi5kb3VibGVfemVyb2AgKHRoZW9yZW0sIENsZWFuOjQpIOKAlCBEb3VibGluZyBhIG5hdHVyYWwgbnVtYmVyIHByZXNlcnZlcyB6ZXJvLg0KICBgMCArIDAgPSAwYA0K
+# Clean.main
+
+Clean. Closed proof resting on standard axioms at most (Quot.sound, propext).
+
+File: `Clean.lean` · Module: `Clean` · Lean: `v4.34.1`
+Lemmas: 3 drawn of 3 · Proof blocks: 3 drawn of 3.
+
+## Axioms
+- `Quot.sound` (standard)
+- `propext` (standard)
+
+## Goals
+- **root** (clean, assigned, proof)
+  `n : Nat`
+  `⊢ ∃ k, double n = 2 * k`
+  Tactics: `induction n with`
+- **root.0 (Base case)** (clean, assigned, proof)
+  `⊢ ∃ k, double 0 = 2 * k`
+  Tactics: `refine ⟨0, ?_⟩`; `exact double_zero`
+- **root.1 (Inductive step)** (clean, assigned, proof)
+  `m : Nat`
+  `ih : ∃ k, double m = 2 * k`
+  `⊢ ∃ k, double (m + 1) = 2 * k`
+  Tactics: `obtain ⟨k, hk⟩ := ih`; `refine ⟨k + 1, ?_⟩`; `rw [double_succ, hk]`; `omega`
+
+## Lemmas
+- `Clean.main` (theorem, Clean:14) — Every natural number has an even double.
+  `∀ (n : Nat), ∃ k, Clean.double n = 2 * k`
+  Library: Decidable.byContradiction, Eq.symm, Eq.trans, Int.add_one_le_of_lt, Int.natCast_add, Int.natCast_mul, Int.sub_nonneg_of_le, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.not_sat'_of_isImpossible, Lean.Omega.Int.add_congr, Lean.Omega.Int.mul_congr, Lean.Omega.Int.ofNat_lt_of_lt, Lean.Omega.Int.sub_congr, Lean.Omega.LinearCombo.add_eval, Lean.Omega.LinearCombo.coordinate_eval_1, Lean.Omega.LinearCombo.mul_eval, Lean.Omega.LinearCombo.sub_eval, Lean.Omega.tidy_sat, Nat.lt_or_gt_of_ne, Or.elim, congrArg, le_of_le_of_eq, of_decide_eq_true
+- `Clean.double_succ` (theorem, Clean:9) — Helper for successor doubling.
+  `∀ (n : Nat), Clean.double (n + 1) = Clean.double n + 2`
+  Library: Decidable.byContradiction, Eq.symm, Eq.trans, Int.add_one_le_of_lt, Int.natCast_add, Int.sub_nonneg_of_le, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.not_sat'_of_isImpossible, Lean.Omega.Int.add_congr, Lean.Omega.Int.ofNat_lt_of_lt, Lean.Omega.Int.sub_congr, Lean.Omega.LinearCombo.add_eval, Lean.Omega.LinearCombo.coordinate_eval_0, Lean.Omega.LinearCombo.sub_eval, Lean.Omega.tidy_sat, Nat.lt_or_gt_of_ne, Or.elim, le_of_le_of_eq, of_decide_eq_true
+- `Clean.double_zero` (theorem, Clean:4) — Doubling a natural number preserves zero.
+  `0 + 0 = 0`

@@ -1,1 +1,11 @@
-IyBIaWRkZW5DbG9jaw0KDQpUTEMgcmVhY2hlZCAyIHN0YXRlcyBhbmQgMiBzdGVwcy4gVGhlIGNoYXJ0IGRyYXdzIDIgc3RhdGVzIGFuZCAxIGFycm93cy4NClRoZSBjaGFydCBkb2VzIG5vdCBkcmF3IDEgc3RlcHMgdGhhdCBzdGF5IGluIG9uZSBjaGFydCBzdGF0ZS4NCldpdGggVklFVywgVExDIGtlZXBzIG9uZSByZXByZXNlbnRhdGl2ZSBmb3IgZWFjaCBncm91cCBvZiBzdGF0ZXMgdGhhdCBpdCBjb3VudHMgYXMgdGhlIHNhbWUuIEFuIGFycm93IGNhbiBsZWFkIHRvIHRoZSByZXByZXNlbnRhdGl2ZSByYXRoZXIgdGhhbiB0byB0aGUgc3RhdGUgdGhhdCB0aGUgc3RlcCByZWFjaGVzLg0KDQojIyBFbmRzQXRaZXJvIGJyZWFrcw0KVExDJ3MgY291bnRlcmV4YW1wbGUgaXMgaW4gdGxjLUVuZHNBdFplcm8ub3V0LiBJdCBoYXMgMSBzdGVwOg0KMC4geD0wIGNsb2NrPTANCjEuIFRpY2s6IHg9MSBjbG9jaz0xDQpUaGUgcnVuIHN0b3BzIGluICJ4PTEgY2xvY2s9MSIgZm9yZXZlci4NCg==
+# HiddenClock
+
+TLC reached 2 states and 2 steps. The chart draws 2 states and 1 arrows.
+The chart does not draw 1 steps that stay in one chart state.
+With VIEW, TLC keeps one representative for each group of states that it counts as the same. An arrow can lead to the representative rather than to the state that the step reaches.
+
+## EndsAtZero breaks
+TLC's counterexample is in tlc-EndsAtZero.out. It has 1 step:
+0. x=0 clock=0
+1. Tick: x=1 clock=1
+The run stops in "x=1 clock=1" forever.

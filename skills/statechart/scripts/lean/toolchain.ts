@@ -1,1 +1,72 @@
-aW1wb3J0IHsgU1VQUE9SVEVEX0xFQU4gfSBmcm9tICIuL2lyLnRzIjsNCg0KZXhwb3J0IHR5cGUgUGxhdGZvcm1LZXkgPSAiZGFyd2luX2FhcmNoNjQiIHwgImRhcndpbl94ODZfNjQiIHwgImxpbnV4X3g4Nl82NCIgfCAibGludXhfYWFyY2g2NCI7DQoNCmV4cG9ydCB0eXBlIExlYW5SZWxlYXNlID0gew0KICB2ZXJzaW9uOiBzdHJpbmc7DQogIGFzc2V0czogUmVjb3JkPFBsYXRmb3JtS2V5LCB7IGZpbGVuYW1lOiBzdHJpbmc7IHNoYTI1Njogc3RyaW5nIH0+Ow0KfTsNCg0KZXhwb3J0IGNvbnN0IFNVUFBPUlRFRF9SRUxFQVNFUzogUmVhZG9ubHk8UmVjb3JkPHN0cmluZywgTGVhblJlbGVhc2U+PiA9IHsNCiAgW1NVUFBPUlRFRF9MRUFOXTogew0KICAgIHZlcnNpb246IFNVUFBPUlRFRF9MRUFOLA0KICAgIGFzc2V0czogew0KICAgICAgZGFyd2luX2FhcmNoNjQ6IHsNCiAgICAgICAgZmlsZW5hbWU6ICJsZWFuLTQuMzQuMS1kYXJ3aW5fYWFyY2g2NC56aXAiLA0KICAgICAgICBzaGEyNTY6ICI5MDE5ZmNkMzRlOTNmZGRmMGVjZjlkNDBkMjhmMDVhODZiYTU2M2FjM2I3MDFhOWM1MTE2Y2UxYzk2Mzc5MzYwIiwNCiAgICAgIH0sDQogICAgICBkYXJ3aW5feDg2XzY0OiB7DQogICAgICAgIGZpbGVuYW1lOiAibGVhbi00LjM0LjEtZGFyd2luLnppcCIsDQogICAgICAgIHNoYTI1NjogIjYwYjQ1Yzc2MDAzYTQ1NjFmYjY2ZDdlYzIwMDM1NjkwMDZkMjU1ZDI4NjAxNzk0NDVlNTZkM2UyYTAyOTA5MGUiLA0KICAgICAgfSwNCiAgICAgIGxpbnV4X3g4Nl82NDogew0KICAgICAgICBmaWxlbmFtZTogImxlYW4tNC4zNC4xLWxpbnV4LnppcCIsDQogICAgICAgIHNoYTI1NjogIjMwMTNhYmEwMmJiOGJmMzFiMWNmOGM5ZDk1NmQ2MGZiOTViYjFjMTA5MjBkZmU5MWFiY2FhNTljYjQ2MWRkYWMiLA0KICAgICAgfSwNCiAgICAgIGxpbnV4X2FhcmNoNjQ6IHsNCiAgICAgICAgZmlsZW5hbWU6ICJsZWFuLTQuMzQuMS1saW51eF9hYXJjaDY0LnppcCIsDQogICAgICAgIHNoYTI1NjogImI0YmNmMWQ3OWYxYjU4NTljMDQ2MjUwNThkMzcwNzcwMWQ4N2E2NTgxNWY3ZjA2ODZhMWYxNGRmODIxOTU0YzUiLA0KICAgICAgfSwNCiAgICB9LA0KICB9LA0KfTsNCg0KZXhwb3J0IGZ1bmN0aW9uIHBhcnNlTGVhblRvb2xjaGFpbihyYXc6IHN0cmluZyk6IHN0cmluZyB7DQogIGNvbnN0IGxpbmUgPSByYXcNCiAgICAuc3BsaXQoL1xyP1xuLykNCiAgICAubWFwKChlbnRyeSkgPT4gZW50cnkudHJpbSgpKQ0KICAgIC5maW5kKChlbnRyeSkgPT4gZW50cnkubGVuZ3RoID4gMCAmJiAhZW50cnkuc3RhcnRzV2l0aCgiIyIpKTsNCiAgaWYgKCFsaW5lKSB0aHJvdyBuZXcgRXJyb3IoImxlYW4tdG9vbGNoYWluIGlzIGVtcHR5LiIpOw0KICBjb25zdCBjb2xvbiA9IGxpbmUubGFzdEluZGV4T2YoIjoiKTsNCiAgY29uc3QgdGFnID0gY29sb24gPT09IC0xID8gbGluZSA6IGxpbmUuc2xpY2UoY29sb24gKyAxKTsNCiAgaWYgKCF0YWcpIHRocm93IG5ldyBFcnJvcihgQ2Fubm90IHJlYWQgTGVhbiB2ZXJzaW9uIGZyb20gbGVhbi10b29sY2hhaW4gZW50cnkgJHtsaW5lfS5gKTsNCiAgcmV0dXJuIHRhZy5zdGFydHNXaXRoKCJ2IikgPyB0YWcgOiBgdiR7dGFnfWA7DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBhc3NlcnRTdXBwb3J0ZWRMZWFuKHZlcnNpb246IHN0cmluZyk6IHN0cmluZyB7DQogIGlmICghKHZlcnNpb24gaW4gU1VQUE9SVEVEX1JFTEVBU0VTKSkNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgVW5zdXBwb3J0ZWQgTGVhbiB0b29sY2hhaW4gJHt2ZXJzaW9ufS4gc3RhdGVjaGFydCBzdXBwb3J0cyBvbmx5ICR7U1VQUE9SVEVEX0xFQU59LmAsDQogICAgKTsNCiAgcmV0dXJuIHZlcnNpb247DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBwbGF0Zm9ybUtleU9mKGlucHV0OiB7IHBsYXRmb3JtOiBzdHJpbmc7IGFyY2g6IHN0cmluZyB9KTogUGxhdGZvcm1LZXkgfCB1bmRlZmluZWQgew0KICBpZiAoaW5wdXQucGxhdGZvcm0gPT09ICJkYXJ3aW4iICYmIGlucHV0LmFyY2ggPT09ICJhcm02NCIpIHJldHVybiAiZGFyd2luX2FhcmNoNjQiOw0KICBpZiAoaW5wdXQucGxhdGZvcm0gPT09ICJkYXJ3aW4iICYmIGlucHV0LmFyY2ggPT09ICJ4NjQiKSByZXR1cm4gImRhcndpbl94ODZfNjQiOw0KICBpZiAoaW5wdXQucGxhdGZvcm0gPT09ICJsaW51eCIgJiYgaW5wdXQuYXJjaCA9PT0gIng2NCIpIHJldHVybiAibGludXhfeDg2XzY0IjsNCiAgaWYgKGlucHV0LnBsYXRmb3JtID09PSAibGludXgiICYmIGlucHV0LmFyY2ggPT09ICJhcm02NCIpIHJldHVybiAibGludXhfYWFyY2g2NCI7DQogIHJldHVybiB1bmRlZmluZWQ7DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBtaXNlTGVhblRvb2woaW5wdXQ6IHsNCiAgdmVyc2lvbjogc3RyaW5nOw0KICBwbGF0Zm9ybTogUGxhdGZvcm1LZXk7DQp9KTogc3RyaW5nIHwgdW5kZWZpbmVkIHsNCiAgY29uc3QgcmVsZWFzZSA9IFNVUFBPUlRFRF9SRUxFQVNFU1tpbnB1dC52ZXJzaW9uXTsNCiAgaWYgKCFyZWxlYXNlKSByZXR1cm4gdW5kZWZpbmVkOw0KICBjb25zdCBhc3NldCA9IHJlbGVhc2UuYXNzZXRzW2lucHV0LnBsYXRmb3JtXTsNCiAgY29uc3QgYmFyZSA9IGlucHV0LnZlcnNpb24ucmVwbGFjZSgvXnYvLCAiIik7DQogIGNvbnN0IHVybCA9IGBodHRwczovL2dpdGh1Yi5jb20vbGVhbnByb3Zlci9sZWFuNC9yZWxlYXNlcy9kb3dubG9hZC8ke2lucHV0LnZlcnNpb259LyR7YXNzZXQuZmlsZW5hbWV9YDsNCiAgcmV0dXJuIGBodHRwOmxlYW5bdXJsPSR7dXJsfSxjaGVja3N1bT1zaGEyNTY6JHthc3NldC5zaGEyNTZ9XUAke2JhcmV9YDsNCn0NCg==
+import { SUPPORTED_LEAN } from "./ir.ts";
+
+export type PlatformKey = "darwin_aarch64" | "darwin_x86_64" | "linux_x86_64" | "linux_aarch64";
+
+export type LeanRelease = {
+  version: string;
+  assets: Record<PlatformKey, { filename: string; sha256: string }>;
+};
+
+export const SUPPORTED_RELEASES: Readonly<Record<string, LeanRelease>> = {
+  [SUPPORTED_LEAN]: {
+    version: SUPPORTED_LEAN,
+    assets: {
+      darwin_aarch64: {
+        filename: "lean-4.34.1-darwin_aarch64.zip",
+        sha256: "9019fcd34e93fddf0ecf9d40d28f05a86ba563ac3b701a9c5116ce1c96379360",
+      },
+      darwin_x86_64: {
+        filename: "lean-4.34.1-darwin.zip",
+        sha256: "60b45c76003a4561fb66d7ec2003569006d255d2860179445e56d3e2a029090e",
+      },
+      linux_x86_64: {
+        filename: "lean-4.34.1-linux.zip",
+        sha256: "3013aba02bb8bf31b1cf8c9d956d60fb95bb1c10920dfe91abcaa59cb461ddac",
+      },
+      linux_aarch64: {
+        filename: "lean-4.34.1-linux_aarch64.zip",
+        sha256: "b4bcf1d79f1b5859c04625058d3707701d87a65815f7f0686a1f14df821954c5",
+      },
+    },
+  },
+};
+
+export function parseLeanToolchain(raw: string): string {
+  const line = raw
+    .split(/\r?\n/)
+    .map((entry) => entry.trim())
+    .find((entry) => entry.length > 0 && !entry.startsWith("#"));
+  if (!line) throw new Error("lean-toolchain is empty.");
+  const colon = line.lastIndexOf(":");
+  const tag = colon === -1 ? line : line.slice(colon + 1);
+  if (!tag) throw new Error(`Cannot read Lean version from lean-toolchain entry ${line}.`);
+  return tag.startsWith("v") ? tag : `v${tag}`;
+}
+
+export function assertSupportedLean(version: string): string {
+  if (!(version in SUPPORTED_RELEASES))
+    throw new Error(
+      `Unsupported Lean toolchain ${version}. statechart supports only ${SUPPORTED_LEAN}.`,
+    );
+  return version;
+}
+
+export function platformKeyOf(input: { platform: string; arch: string }): PlatformKey | undefined {
+  if (input.platform === "darwin" && input.arch === "arm64") return "darwin_aarch64";
+  if (input.platform === "darwin" && input.arch === "x64") return "darwin_x86_64";
+  if (input.platform === "linux" && input.arch === "x64") return "linux_x86_64";
+  if (input.platform === "linux" && input.arch === "arm64") return "linux_aarch64";
+  return undefined;
+}
+
+export function miseLeanTool(input: {
+  version: string;
+  platform: PlatformKey;
+}): string | undefined {
+  const release = SUPPORTED_RELEASES[input.version];
+  if (!release) return undefined;
+  const asset = release.assets[input.platform];
+  const bare = input.version.replace(/^v/, "");
+  const url = `https://github.com/leanprover/lean4/releases/download/${input.version}/${asset.filename}`;
+  return `http:lean[url=${url},checksum=sha256:${asset.sha256}]@${bare}`;
+}

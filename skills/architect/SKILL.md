@@ -1,1 +1,11 @@
-LS0tDQpuYW1lOiBhcmNoaXRlY3QNCmRlc2NyaXB0aW9uOiAiU2tldGNoIHR5cGVzLCBzaWduYXR1cmVzLCBhbmQgbW9kdWxlIHN0cnVjdHVyZSBiZWZvcmUgY29kZSwgdGhlbiBzdGF5IGluIHRoZSBsb29wIHdoaWxlIGltcGxlbWVudGF0aW9uIGZpbGxzIGluLiBVc2UgZm9yIC9hcmNoaXRlY3QsICdhcmNoaXRlY3QgdGhpcycsICdkZXNpZ24gdGhpcycsIG9yIG5vbi10cml2aWFsIHdvcmsgd2hlcmUganVtcGluZyB0byBjb2RlIHdvdWxkIGxvY2sgaW4gdGhlIHdyb25nIHNoYXBlLiINCmRpc2FibGUtbW9kZWwtaW52b2NhdGlvbjogdHJ1ZQ0KLS0tDQoNCiMgQXJjaGl0ZWN0DQoNCkJlZm9yZSB3cml0aW5nIGNvZGUsIHRyYWNlIGV2ZXJ5IHN5c3RlbSB0aGUgY2hhbmdlIHRvdWNoZXMsIHRoZW4gc2tldGNoIHR3byBkaWZmZXJlbnQgc2hhcGVzIGZvciBpdCAodHlwZXMsIHNpZ25hdHVyZXMsIG1vZHVsZSBib3VuZGFyaWVzKSBhbmQgcGljayB0aGUgb25lIHdoZXJlIGVhY2ggcGllY2Ugb2Ygc3RhdGUgaGFzIG9uZSBvd25lciwgZWFjaCB0YXNrIGhhcyBvbmUgd2F5IHRvIGRvIGl0LCBhbmQgY2FsbGVycyBuZWVkIHRvIGtub3cgbGVhc3QuIFJlZGVzaWduIGluc3RlYWQgb2YgcGF0Y2hpbmcgaWYgd29ya2Fyb3VuZHMgcmVwZWF0Lg0KDQpGb3IgYSBsYXJnZSBvciBjb250ZXN0ZWQgZGVzaWduLCBydW4gdGhlICoqYXJlbmEqKiBza2lsbCBpbnN0ZWFkIG9mIHNrZXRjaGluZyBhbG9uZS4NCg==
+---
+name: architect
+description: "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape."
+disable-model-invocation: true
+---
+
+# Architect
+
+Before writing code, trace every system the change touches, then sketch two different shapes for it (types, signatures, module boundaries) and pick the one where each piece of state has one owner, each task has one way to do it, and callers need to know least. Redesign instead of patching if workarounds repeat.
+
+For a large or contested design, run the **arena** skill instead of sketching alone.

@@ -1,1 +1,24 @@
-LS0tLSBNT0RVTEUgQ291bnRlclJ1bGVzIC0tLS0NCkVYVEVORFMgTmF0dXJhbHMNCg0KVkFSSUFCTEUgeA0KDQpNID09IElOU1RBTkNFIE1vdmVzDQoNCkluaXQgPT0geCA9IDANCg0KU3RlcCA9PSB4JyA9IHggKyAxDQpKdW1wID09IE0hSnVtcCh4LCB4JykNCg0KTmV4dCA9PSBTdGVwIFwvIEp1bXANCg0KU3BlYyA9PSBJbml0IC9cIFtdW05leHRdX3gNCg0KU21hbGwgPT0geCA8IDINCg0KTm90VHdvID09IHggIyAyDQoNCk5vdFRocmVlID09IHggIyAzDQoNCkF0TW9zdFR3byA9PSB4IDw9IDINCj09PT0NCg==
+---- MODULE CounterRules ----
+EXTENDS Naturals
+
+VARIABLE x
+
+M == INSTANCE Moves
+
+Init == x = 0
+
+Step == x' = x + 1
+Jump == M!Jump(x, x')
+
+Next == Step \/ Jump
+
+Spec == Init /\ [][Next]_x
+
+Small == x < 2
+
+NotTwo == x # 2
+
+NotThree == x # 3
+
+AtMostTwo == x <= 2
+====

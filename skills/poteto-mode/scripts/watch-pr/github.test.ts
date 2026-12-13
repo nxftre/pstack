@@ -1,1 +1,506 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJidW46dGVzdCI7DQppbXBvcnQgeyBzcGF3blN5bmMgfSBmcm9tICJub2RlOmNoaWxkX3Byb2Nlc3MiOw0KaW1wb3J0IHsgbWtkdGVtcFN5bmMsIHJtU3luYywgd3JpdGVGaWxlU3luYyB9IGZyb20gIm5vZGU6ZnMiOw0KaW1wb3J0IHsgdG1wZGlyIH0gZnJvbSAibm9kZTpvcyI7DQppbXBvcnQgeyBqb2luIH0gZnJvbSAibm9kZTpwYXRoIjsNCmltcG9ydCB7DQogIENoZWNrc1VuYXZhaWxhYmxlLA0KICBXYXRjaGVyUXVlcnlFcnJvciwNCiAgYnVpbGRSZXZpZXdUaHJlYWRzLA0KICBtYXBSb2xsdXBOb2RlLA0KICBvcmRlclN0YWNrLA0KICBwYXJzZUZhc3RDaGVjaywNCiAgcGFyc2VQdWxsUmVxdWVzdCwNCiAgcGFyc2VSZXZpZXdUaHJlYWRQYWdlLA0KICByZXNvbHZlQ2hlY2tzLA0KICByZXNvbHZlQ29udGV4dCwNCiAgcmVzb2x2ZVJldmlld1RocmVhZHMsDQp9IGZyb20gIi4vZ2l0aHViLnRzIjsNCmltcG9ydCB7DQogIGZha2VSZWFkZXIsDQogIGZhaWxlZENoZWNrLA0KICBwYXNzaW5nQ2hlY2ssDQogIHBlbmRpbmdDaGVjaywNCn0gZnJvbSAiLi9mYWtlcy50ZXN0LWhlbHBlci50cyI7DQppbXBvcnQgeyBwYXJzZVByTnVtYmVyIH0gZnJvbSAiLi90eXBlcy50cyI7DQoNCmNvbnN0IGNvbnRleHQgPSB7DQogIG93bmVyOiAib3duZXIiLA0KICByZXBvOiAicmVwbyIsDQogIG51bWJlcjogcGFyc2VQck51bWJlcig0MiksDQp9Ow0KDQpkZXNjcmliZSgiY2hlY2tzIGZhbGxiYWNrIGNoYWluIiwgKCkgPT4gew0KICBpdCgidXNlcyBhIG5vbi1lbXB0eSBmYXN0LXBhdGggcmVzdWx0IHdpdGhvdXQgYSByb2xsdXAgcXVlcnkiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcmVhZGVyID0gZmFrZVJlYWRlcih7DQogICAgICBmYXN0UGF0aDogeyBraW5kOiAiY2hlY2tzIiwgY2hlY2tzOiBbcGFzc2luZ0NoZWNrKCJmYXN0IildIH0sDQogICAgfSk7DQogICAgY29uc3QgcmVhZCA9IGF3YWl0IHJlc29sdmVDaGVja3MocmVhZGVyLCBjb250ZXh0KTsNCiAgICBleHBlY3QocmVhZC5zb3VyY2UpLnRvQmUoImdoLXByLWNoZWNrcyIpOw0KICAgIGV4cGVjdChyZWFkLmNoZWNrcy5tYXAoKGNoZWNrKSA9PiBjaGVjay5uYW1lKSkudG9FcXVhbChbImZhc3QiXSk7DQogICAgZXhwZWN0KHJlYWRlci5jYWxscykudG9FcXVhbChbImNoZWNrc0Zhc3RQYXRoIl0pOw0KICB9KTsNCg0KICBpdCgicGFnaW5hdGVzIEdyYXBoUUwgd2hlbiB0aGUgZmFzdCBwYXRoIGlzIHVudXNhYmxlIiwgYXN5bmMgKCkgPT4gew0KICAgIGNvbnN0IHJlYWRlciA9IGZha2VSZWFkZXIoew0KICAgICAgZmFzdFBhdGg6IHsga2luZDogInVudXNhYmxlIiwgZXhpdENvZGU6IDgsIHN0ZGVycjogIiIgfSwNCiAgICAgIHJvbGx1cFBhZ2VzOiBbDQogICAgICAgIHsgY2hlY2tzOiBbcGFzc2luZ0NoZWNrKCJmaXJzdCIpXSwgZW5kQ3Vyc29yOiAibmV4dCIgfSwNCiAgICAgICAgeyBjaGVja3M6IFtmYWlsZWRDaGVjaygic2Vjb25kIildLCBlbmRDdXJzb3I6IG51bGwgfSwNCiAgICAgIF0sDQogICAgfSk7DQogICAgY29uc3QgcmVhZCA9IGF3YWl0IHJlc29sdmVDaGVja3MocmVhZGVyLCBjb250ZXh0KTsNCiAgICBleHBlY3QocmVhZC5zb3VyY2UpLnRvQmUoImdyYXBocWwtcm9sbHVwIik7DQogICAgZXhwZWN0KHJlYWQuY2hlY2tzLm1hcCgoY2hlY2spID0+IGNoZWNrLm5hbWUpKS50b0VxdWFsKFsiZmlyc3QiLCAic2Vjb25kIl0pOw0KICAgIGV4cGVjdChyZWFkZXIuY2FsbHMpLnRvRXF1YWwoWw0KICAgICAgImNoZWNrc0Zhc3RQYXRoIiwNCiAgICAgICJjaGVja1JvbGx1cFBhZ2U6bnVsbCIsDQogICAgICAiY2hlY2tSb2xsdXBQYWdlOm5leHQiLA0KICAgIF0pOw0KICB9KTsNCg0KICBpdCgiZmFsbHMgYmFjayB3aGVuIHZhbGlkIGZhc3QtcGF0aCBKU09OIHJlcHJlc2VudGVkIGFuIGVtcHR5IGxpc3QiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcmVhZGVyID0gZmFrZVJlYWRlcih7DQogICAgICBmYXN0UGF0aDogeyBraW5kOiAiY2hlY2tzIiwgY2hlY2tzOiBbXSB9LA0KICAgICAgcm9sbHVwUGFnZXM6IFt7IGNoZWNrczogW3BlbmRpbmdDaGVjaygiZmFsbGJhY2siKV0sIGVuZEN1cnNvcjogbnVsbCB9XSwNCiAgICB9KTsNCiAgICBleHBlY3QoKGF3YWl0IHJlc29sdmVDaGVja3MocmVhZGVyLCBjb250ZXh0KSkuY2hlY2tzWzBdLm5hbWUpLnRvQmUoDQogICAgICAiZmFsbGJhY2siDQogICAgKTsNCiAgICBleHBlY3QocmVhZGVyLmNhbGxzKS50b0VxdWFsKFsiY2hlY2tzRmFzdFBhdGgiLCAiY2hlY2tSb2xsdXBQYWdlOm51bGwiXSk7DQogIH0pOw0KDQogIGl0KCJmYWlscyBjbG9zZWQgd2hlbiBib3RoIHBhdGhzIGFyZSBlbXB0eSIsIGFzeW5jICgpID0+IHsNCiAgICBjb25zdCByZWFkZXIgPSBmYWtlUmVhZGVyKHsNCiAgICAgIGZhc3RQYXRoOiB7DQogICAgICAgIGtpbmQ6ICJ1bnVzYWJsZSIsDQogICAgICAgIGV4aXRDb2RlOiA4LA0KICAgICAgICBzdGRlcnI6ICJjcmVkZW50aWFsIGNhbm5vdCByZWFkIGNoZWNrcyIsDQogICAgICB9LA0KICAgIH0pOw0KICAgIGF3YWl0IGV4cGVjdChyZXNvbHZlQ2hlY2tzKHJlYWRlciwgY29udGV4dCkpLnJlamVjdHMudG9CZUluc3RhbmNlT2YoDQogICAgICBDaGVja3NVbmF2YWlsYWJsZQ0KICAgICk7DQogICAgZXhwZWN0KHJlYWRlci5jYWxscykudG9FcXVhbChbImNoZWNrc0Zhc3RQYXRoIiwgImNoZWNrUm9sbHVwUGFnZTpudWxsIl0pOw0KICB9KTsNCn0pOw0KDQpkZXNjcmliZSgicm9sbHVwIG5vZGUgbWFwcGluZyIsICgpID0+IHsNCiAgaXQoIm1hcHMgdGVybWluYWwgYW5kIG5vbi10ZXJtaW5hbCBDaGVja1J1biBzdGF0ZXMgZmFpbCBjbG9zZWQiLCAoKSA9PiB7DQogICAgY29uc3QgY2FzZXMgPSBbDQogICAgICBbIklOX1BST0dSRVNTIiwgbnVsbCwgInBlbmRpbmciLCAiUEVORElORyJdLA0KICAgICAgWyJDT01QTEVURUQiLCAiU1VDQ0VTUyIsICJwYXNzZWQiLCAiU1VDQ0VTUyJdLA0KICAgICAgWyJDT01QTEVURUQiLCAiTkVVVFJBTCIsICJza2lwcGVkIiwgIk5FVVRSQUwiXSwNCiAgICAgIFsiQ09NUExFVEVEIiwgIlNLSVBQRUQiLCAic2tpcHBlZCIsICJTS0lQUEVEIl0sDQogICAgICBbIkNPTVBMRVRFRCIsICJBQ1RJT05fUkVRVUlSRUQiLCAiZmFpbGVkIiwgIkFDVElPTl9SRVFVSVJFRCJdLA0KICAgICAgWyJDT01QTEVURUQiLCAiVElNRURfT1VUIiwgImZhaWxlZCIsICJGQUlMVVJFIl0sDQogICAgICBbIkNPTVBMRVRFRCIsICJGVVRVUkVfVkFMVUUiLCAiZmFpbGVkIiwgIkZBSUxVUkUiXSwNCiAgICBdIGFzIGNvbnN0Ow0KICAgIGZvciAoY29uc3QgW3N0YXR1cywgY29uY2x1c2lvbiwga2luZCwgcmVwb3J0ZWRTdGF0ZV0gb2YgY2FzZXMpIHsNCiAgICAgIGV4cGVjdCgNCiAgICAgICAgbWFwUm9sbHVwTm9kZSh7DQogICAgICAgICAgX190eXBlbmFtZTogIkNoZWNrUnVuIiwNCiAgICAgICAgICBuYW1lOiAiY2kiLA0KICAgICAgICAgIHN0YXR1cywNCiAgICAgICAgICBjb25jbHVzaW9uLA0KICAgICAgICB9KQ0KICAgICAgKS50b01hdGNoT2JqZWN0KHsga2luZCwgcmVwb3J0ZWRTdGF0ZSB9KTsNCiAgICB9DQogIH0pOw0KDQogIGl0KCJjbGFzc2lmaWVzIGFuIGluLXByb2dyZXNzIENvZGUgUmV2aWV3IEdhdGUgZnJvbSB0aGUgcm9sbHVwIGFzIHRoZSBnYXRlIiwgKCkgPT4gew0KICAgIGV4cGVjdCgNCiAgICAgIG1hcFJvbGx1cE5vZGUoew0KICAgICAgICBfX3R5cGVuYW1lOiAiQ2hlY2tSdW4iLA0KICAgICAgICBuYW1lOiAiQ29kZSBSZXZpZXcgR2F0ZSIsDQogICAgICAgIHN0YXR1czogIklOX1BST0dSRVNTIiwNCiAgICAgICAgY29uY2x1c2lvbjogbnVsbCwNCiAgICAgIH0pDQogICAgKS50b01hdGNoT2JqZWN0KHsga2luZDogImNvZGUtcmV2aWV3LWdhdGUiIH0pOw0KICAgIGV4cGVjdCgNCiAgICAgIG1hcFJvbGx1cE5vZGUoew0KICAgICAgICBfX3R5cGVuYW1lOiAiU3RhdHVzQ29udGV4dCIsDQogICAgICAgIGNvbnRleHQ6ICJDb2RlIFJldmlldyBHYXRlIiwNCiAgICAgICAgc3RhdGU6ICJQRU5ESU5HIiwNCiAgICAgIH0pDQogICAgKS50b01hdGNoT2JqZWN0KHsga2luZDogImNvZGUtcmV2aWV3LWdhdGUiIH0pOw0KICB9KTsNCg0KICBpdCgiY2xhc3NpZmllcyBhIENvZGUgUmV2aWV3IEdhdGUgd2FpdGluZyBvbiBhbiBvd25lciBhcHByb3ZhbCBhcyB0aGUgZ2F0ZSIsICgpID0+IHsNCiAgICBleHBlY3QoDQogICAgICBtYXBSb2xsdXBOb2RlKHsNCiAgICAgICAgX190eXBlbmFtZTogIkNoZWNrUnVuIiwNCiAgICAgICAgbmFtZTogIkNvZGUgUmV2aWV3IEdhdGUiLA0KICAgICAgICBzdGF0dXM6ICJDT01QTEVURUQiLA0KICAgICAgICBjb25jbHVzaW9uOiAiQUNUSU9OX1JFUVVJUkVEIiwNCiAgICAgICAgZGVzY3JpcHRpb246ICIxIG9mIDIgcG9saWNpZXMiLA0KICAgICAgfSkNCiAgICApLnRvTWF0Y2hPYmplY3Qoew0KICAgICAga2luZDogImNvZGUtcmV2aWV3LWdhdGUiLA0KICAgICAgcmVwb3J0ZWRTdGF0ZTogIkFDVElPTl9SRVFVSVJFRCIsDQogICAgfSk7DQogIH0pOw0KDQogIGl0KCJjbGFzc2lmaWVzIGEgZmFzdC1wYXRoIENvZGUgUmV2aWV3IEdhdGUgd2FpdGluZyBvbiBhbiBvd25lciBhcHByb3ZhbCBhcyB0aGUgZ2F0ZSIsICgpID0+IHsNCiAgICBleHBlY3QoDQogICAgICBwYXJzZUZhc3RDaGVjayh7DQogICAgICAgIG5hbWU6ICJDb2RlIFJldmlldyBHYXRlIiwNCiAgICAgICAgc3RhdGU6ICJBQ1RJT05fUkVRVUlSRUQiLA0KICAgICAgICBidWNrZXQ6ICJmYWlsIiwNCiAgICAgIH0pDQogICAgKS50b01hdGNoT2JqZWN0KHsNCiAgICAgIGtpbmQ6ICJjb2RlLXJldmlldy1nYXRlIiwNCiAgICAgIHJlcG9ydGVkU3RhdGU6ICJBQ1RJT05fUkVRVUlSRUQiLA0KICAgIH0pOw0KICAgIGV4cGVjdCgNCiAgICAgIHBhcnNlRmFzdENoZWNrKHsgbmFtZTogImNpIiwgc3RhdGU6ICJBQ1RJT05fUkVRVUlSRUQiLCBidWNrZXQ6ICJmYWlsIiB9KQ0KICAgICkudG9NYXRjaE9iamVjdCh7IGtpbmQ6ICJmYWlsZWQiLCByZXBvcnRlZFN0YXRlOiAiQUNUSU9OX1JFUVVJUkVEIiB9KTsNCiAgfSk7DQoNCiAgaXQoIm1hcHMgU3RhdHVzQ29udGV4dCBzdGF0ZXMgYW5kIGRyb3BzIHVua25vd24gdHlwZW5hbWVzIiwgKCkgPT4gew0KICAgIGV4cGVjdCgNCiAgICAgIG1hcFJvbGx1cE5vZGUoew0KICAgICAgICBfX3R5cGVuYW1lOiAiU3RhdHVzQ29udGV4dCIsDQogICAgICAgIGNvbnRleHQ6ICJjaSIsDQogICAgICAgIHN0YXRlOiAiRVhQRUNURUQiLA0KICAgICAgfSkNCiAgICApLnRvTWF0Y2hPYmplY3QoeyBraW5kOiAicGVuZGluZyIsIHJlcG9ydGVkU3RhdGU6ICJQRU5ESU5HIiB9KTsNCiAgICBleHBlY3QoDQogICAgICBtYXBSb2xsdXBOb2RlKHsNCiAgICAgICAgX190eXBlbmFtZTogIlN0YXR1c0NvbnRleHQiLA0KICAgICAgICBjb250ZXh0OiAiY2kiLA0KICAgICAgICBzdGF0ZTogIkZVVFVSRV9WQUxVRSIsDQogICAgICB9KQ0KICAgICkudG9NYXRjaE9iamVjdCh7IGtpbmQ6ICJmYWlsZWQiLCByZXBvcnRlZFN0YXRlOiAiRlVUVVJFX1ZBTFVFIiB9KTsNCiAgICBleHBlY3QobWFwUm9sbHVwTm9kZSh7IF9fdHlwZW5hbWU6ICJGdXR1cmVOb2RlIiB9KSkudG9CZU51bGwoKTsNCiAgfSk7DQp9KTsNCg0KZGVzY3JpYmUoImNsb3NlZCBlbnVtIHBhcnNpbmciLCAoKSA9PiB7DQogIGNvbnN0IHJhd1B1bGxSZXF1ZXN0ID0gew0KICAgIG1lcmdlYWJsZTogIk1FUkdFQUJMRSIsDQogICAgbWVyZ2VTdGF0ZVN0YXR1czogIkNMRUFOIiwNCiAgICByZXZpZXdEZWNpc2lvbjogIkFQUFJPVkVEIiwNCiAgICBoZWFkUmVmT2lkOiAiaGVhZCIsDQogICAgaGVhZFJlZk5hbWU6ICJmZWF0dXJlIiwNCiAgICBiYXNlUmVmTmFtZTogIm1haW4iLA0KICAgIHN0YXRlOiAiT1BFTiIsDQogICAgbWVyZ2VkQXQ6IG51bGwsDQogICAgaXNEcmFmdDogZmFsc2UsDQogIH07DQoNCiAgaXQoImFjY2VwdHMgbWVyZ2VTdGF0ZVN0YXR1cyBDT05GTElDVElORyIsICgpID0+IHsNCiAgICBleHBlY3QoDQogICAgICBwYXJzZVB1bGxSZXF1ZXN0KA0KICAgICAgICB7IC4uLnJhd1B1bGxSZXF1ZXN0LCBtZXJnZVN0YXRlU3RhdHVzOiAiQ09ORkxJQ1RJTkciIH0sDQogICAgICAgIGNvbnRleHQNCiAgICAgICkubWVyZ2VTdGF0ZVN0YXR1cw0KICAgICkudG9CZSgiQ09ORkxJQ1RJTkciKTsNCiAgfSk7DQoNCiAgaXQoInJlYWRzIGdoJ3MgZW1wdHkgcmV2aWV3RGVjaXNpb24gYXMgbm8gZGVjaXNpb24gcmF0aGVyIHRoYW4gYSBwYXJzZSBmYWlsdXJlIiwgKCkgPT4gew0KICAgIGV4cGVjdCgNCiAgICAgIHBhcnNlUHVsbFJlcXVlc3QoeyAuLi5yYXdQdWxsUmVxdWVzdCwgcmV2aWV3RGVjaXNpb246ICIiIH0sIGNvbnRleHQpDQogICAgICAgIC5yZXZpZXdEZWNpc2lvbg0KICAgICkudG9CZU51bGwoKTsNCiAgfSk7DQoNCiAgaXQoInN0aWxsIHJlamVjdHMgYW4gdW5rbm93biByZXZpZXdEZWNpc2lvbiIsICgpID0+IHsNCiAgICBleHBlY3QoKCkgPT4NCiAgICAgIHBhcnNlUHVsbFJlcXVlc3QoeyAuLi5yYXdQdWxsUmVxdWVzdCwgcmV2aWV3RGVjaXNpb246ICJNQVlCRSIgfSwgY29udGV4dCkNCiAgICApLnRvVGhyb3coV2F0Y2hlclF1ZXJ5RXJyb3IpOw0KICB9KTsNCg0KICBpdCgicmVqZWN0cyB1bmtub3duIGVudW0gdmFsdWVzIGFzIHJldHJ5YWJsZSBlcnJvcnMgY2FycnlpbmcgdGhlIHJhdyB2YWx1ZSIsICgpID0+IHsNCiAgICB0cnkgew0KICAgICAgcGFyc2VQdWxsUmVxdWVzdCgNCiAgICAgICAgeyAuLi5yYXdQdWxsUmVxdWVzdCwgbWVyZ2VTdGF0ZVN0YXR1czogIkZVVFVSRV9TVEFURSIgfSwNCiAgICAgICAgY29udGV4dA0KICAgICAgKTsNCiAgICAgIHRocm93IG5ldyBFcnJvcigiZXhwZWN0ZWQgcGFyc2VyIHRvIHRocm93Iik7DQogICAgfSBjYXRjaCAoZXJyb3IpIHsNCiAgICAgIGV4cGVjdChlcnJvcikudG9CZUluc3RhbmNlT2YoV2F0Y2hlclF1ZXJ5RXJyb3IpOw0KICAgICAgaWYgKCEoZXJyb3IgaW5zdGFuY2VvZiBXYXRjaGVyUXVlcnlFcnJvcikpIHRocm93IGVycm9yOw0KICAgICAgZXhwZWN0KGVycm9yLmZhaWx1cmUpLnRvTWF0Y2hPYmplY3Qoew0KICAgICAgICBraW5kOiAibWlzc2luZy1rZXkiLA0KICAgICAgICByZXRyeWFibGU6IHRydWUsDQogICAgICAgIHJhd1ZhbHVlOiAnIkZVVFVSRV9TVEFURSInLA0KICAgICAgfSk7DQogICAgfQ0KICB9KTsNCn0pOw0KDQppdCgiYW5ub3RhdGVzIEJ1Z2JvdCB0aHJlYWRzIHdpdGggZGlzdGluY3QgcmV2aWV3LXBhc3MgY291bnRzIiwgKCkgPT4gew0KICBjb25zdCByZXNwb25zZSA9IHsNCiAgICBkYXRhOiB7DQogICAgICByZXBvc2l0b3J5OiB7DQogICAgICAgIHB1bGxSZXF1ZXN0OiB7DQogICAgICAgICAgcmV2aWV3VGhyZWFkczogew0KICAgICAgICAgICAgcGFnZUluZm86IHsgaGFzTmV4dFBhZ2U6IGZhbHNlLCBlbmRDdXJzb3I6IG51bGwgfSwNCiAgICAgICAgICAgIG5vZGVzOiBbDQogICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICBpZDogIm9uZSIsDQogICAgICAgICAgICAgICAgaXNSZXNvbHZlZDogZmFsc2UsDQogICAgICAgICAgICAgICAgY29tbWVudHM6IHsNCiAgICAgICAgICAgICAgICAgIG5vZGVzOiBbDQogICAgICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgICBib2R5OiAiUlVOX0lEOiBydW4tMSIsDQogICAgICAgICAgICAgICAgICAgICAgY3JlYXRlZEF0OiAibm93IiwNCiAgICAgICAgICAgICAgICAgICAgICBwYXRoOiAiYS50cyIsDQogICAgICAgICAgICAgICAgICAgICAgbGluZTogMSwNCiAgICAgICAgICAgICAgICAgICAgICBhdXRob3I6IHsgbG9naW46ICJidWdib3QiIH0sDQogICAgICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgICBdLA0KICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICBpZDogInR3byIsDQogICAgICAgICAgICAgICAgaXNSZXNvbHZlZDogZmFsc2UsDQogICAgICAgICAgICAgICAgY29tbWVudHM6IHsNCiAgICAgICAgICAgICAgICAgIG5vZGVzOiBbDQogICAgICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgICBib2R5OiAiQ1VSU09SX0FVVE9NQVRJT05fSUQ6IHJ1bi0yIHNldmVyaXR5IGhpZ2giLA0KICAgICAgICAgICAgICAgICAgICAgIGNyZWF0ZWRBdDogIm5vdyIsDQogICAgICAgICAgICAgICAgICAgICAgcGF0aDogbnVsbCwNCiAgICAgICAgICAgICAgICAgICAgICBsaW5lOiBudWxsLA0KICAgICAgICAgICAgICAgICAgICAgIGF1dGhvcjogeyBsb2dpbjogImN1cnNvciIgfSwNCiAgICAgICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICAgIF0sDQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgIGlkOiAicmVzb2x2ZWQiLA0KICAgICAgICAgICAgICAgIGlzUmVzb2x2ZWQ6IHRydWUsDQogICAgICAgICAgICAgICAgY29tbWVudHM6IHsNCiAgICAgICAgICAgICAgICAgIG5vZGVzOiBbDQogICAgICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgICBib2R5OiAiUlVOX0lEOiBydW4tMyIsDQogICAgICAgICAgICAgICAgICAgICAgY3JlYXRlZEF0OiAibm93IiwNCiAgICAgICAgICAgICAgICAgICAgICBwYXRoOiBudWxsLA0KICAgICAgICAgICAgICAgICAgICAgIGxpbmU6IG51bGwsDQogICAgICAgICAgICAgICAgICAgICAgYXV0aG9yOiB7IGxvZ2luOiAiYnVnYm90IiB9LA0KICAgICAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgXSwNCiAgICAgICAgICB9LA0KICAgICAgICB9LA0KICAgICAgfSwNCiAgICB9LA0KICB9Ow0KICBjb25zdCB0aHJlYWRzID0gYnVpbGRSZXZpZXdUaHJlYWRzKHBhcnNlUmV2aWV3VGhyZWFkUGFnZShyZXNwb25zZSkudGhyZWFkcyk7DQogIGV4cGVjdCh0aHJlYWRzKS50b0hhdmVMZW5ndGgoMik7DQogIGV4cGVjdCh0aHJlYWRzLm1hcCgodGhyZWFkKSA9PiB0aHJlYWQuaXNCdWdib3QpKS50b0VxdWFsKFt0cnVlLCB0cnVlXSk7DQogIGV4cGVjdCh0aHJlYWRzLm1hcCgodGhyZWFkKSA9PiB0aHJlYWQuYnVnYm90UmV2aWV3UGFzc2VzKSkudG9FcXVhbChbMywgM10pOw0KfSk7DQoNCmRlc2NyaWJlKCJyZXZpZXcgdGhyZWFkIHBhZ2luYXRpb24iLCAoKSA9PiB7DQogIGNvbnN0IHRocmVhZCA9IChpZDogc3RyaW5nLCByZXNvbHZlZCA9IGZhbHNlKSA9PiAoew0KICAgIGlkLA0KICAgIGZpcnN0Q29tbWVudDogew0KICAgICAgYXV0aG9yTG9naW46ICJzb21lb25lIiwNCiAgICAgIGJvZHk6ICJwbGVhc2UgZml4IiwNCiAgICAgIHBhdGg6ICJhLnRzIiwNCiAgICAgIGxpbmU6IDEsDQogICAgICBjcmVhdGVkQXQ6ICJub3ciLA0KICAgIH0sDQogICAgcmVzb2x2ZWQsDQogIH0pOw0KDQogIGl0KCJrZWVwcyB3YWxraW5nIHBhZ2VzIHVudGlsIHRoZSBjdXJzb3IgaXMgZXhoYXVzdGVkIiwgYXN5bmMgKCkgPT4gew0KICAgIGNvbnN0IHJlYWRlciA9IGZha2VSZWFkZXIoew0KICAgICAgdGhyZWFkUGFnZXM6IFsNCiAgICAgICAgeyB0aHJlYWRzOiBbdGhyZWFkKCJvbmUiKV0sIGVuZEN1cnNvcjogIm5leHQiIH0sDQogICAgICAgIHsgdGhyZWFkczogW3RocmVhZCgidHdvIildLCBlbmRDdXJzb3I6ICJsYXN0IiB9LA0KICAgICAgICB7IHRocmVhZHM6IFt0aHJlYWQoInRocmVlIildLCBlbmRDdXJzb3I6IG51bGwgfSwNCiAgICAgIF0sDQogICAgfSk7DQogICAgY29uc3QgdGhyZWFkcyA9IGF3YWl0IHJlc29sdmVSZXZpZXdUaHJlYWRzKHJlYWRlciwgY29udGV4dCk7DQogICAgZXhwZWN0KHRocmVhZHMubWFwKChpdGVtKSA9PiBpdGVtLmlkKSkudG9FcXVhbChbIm9uZSIsICJ0d28iLCAidGhyZWUiXSk7DQogICAgZXhwZWN0KHJlYWRlci5jYWxscykudG9FcXVhbChbDQogICAgICAicmV2aWV3VGhyZWFkUGFnZTpudWxsIiwNCiAgICAgICJyZXZpZXdUaHJlYWRQYWdlOm5leHQiLA0KICAgICAgInJldmlld1RocmVhZFBhZ2U6bGFzdCIsDQogICAgXSk7DQogIH0pOw0KDQogIGl0KCJzZWVzIGFuIHVucmVzb2x2ZWQgdGhyZWFkIHRoYXQgc2l0cyBwYXN0IHRoZSBmaXJzdCBwYWdlIiwgYXN5bmMgKCkgPT4gew0KICAgIGNvbnN0IHJlYWRlciA9IGZha2VSZWFkZXIoew0KICAgICAgdGhyZWFkUGFnZXM6IFsNCiAgICAgICAgeyB0aHJlYWRzOiBbdGhyZWFkKCJlYXJseSIsIHRydWUpXSwgZW5kQ3Vyc29yOiAibmV4dCIgfSwNCiAgICAgICAgeyB0aHJlYWRzOiBbdGhyZWFkKCJsYXRlIildLCBlbmRDdXJzb3I6IG51bGwgfSwNCiAgICAgIF0sDQogICAgfSk7DQogICAgY29uc3QgdGhyZWFkcyA9IGF3YWl0IHJlc29sdmVSZXZpZXdUaHJlYWRzKHJlYWRlciwgY29udGV4dCk7DQogICAgZXhwZWN0KHRocmVhZHMubWFwKChpdGVtKSA9PiBpdGVtLmlkKSkudG9FcXVhbChbImxhdGUiXSk7DQogIH0pOw0KDQogIGl0KCJzdG9wcyBhZnRlciBhIHNpbmdsZSBwYWdlIHdoZW4gdGhlIGN1cnNvciBpcyBleGhhdXN0ZWQiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcmVhZGVyID0gZmFrZVJlYWRlcih7DQogICAgICB0aHJlYWRQYWdlczogW3sgdGhyZWFkczogW3RocmVhZCgib25seSIpXSwgZW5kQ3Vyc29yOiBudWxsIH1dLA0KICAgIH0pOw0KICAgIGV4cGVjdCgoYXdhaXQgcmVzb2x2ZVJldmlld1RocmVhZHMocmVhZGVyLCBjb250ZXh0KSkubGVuZ3RoKS50b0JlKDEpOw0KICAgIGV4cGVjdChyZWFkZXIuY2FsbHMpLnRvRXF1YWwoWyJyZXZpZXdUaHJlYWRQYWdlOm51bGwiXSk7DQogIH0pOw0KDQogIGl0KCJjb3VudHMgQnVnYm90IHJldmlldyBwYXNzZXMgYWNyb3NzIGV2ZXJ5IHBhZ2UiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgYnVnYm90ID0gKGlkOiBzdHJpbmcsIHJ1bklkOiBzdHJpbmcpID0+ICh7DQogICAgICBpZCwNCiAgICAgIGZpcnN0Q29tbWVudDogew0KICAgICAgICBhdXRob3JMb2dpbjogImJ1Z2JvdCIsDQogICAgICAgIGJvZHk6IGBSVU5fSUQ6ICR7cnVuSWR9YCwNCiAgICAgICAgcGF0aDogImEudHMiLA0KICAgICAgICBsaW5lOiAxLA0KICAgICAgICBjcmVhdGVkQXQ6ICJub3ciLA0KICAgICAgfSwNCiAgICAgIHJlc29sdmVkOiBmYWxzZSwNCiAgICB9KTsNCiAgICBjb25zdCByZWFkZXIgPSBmYWtlUmVhZGVyKHsNCiAgICAgIHRocmVhZFBhZ2VzOiBbDQogICAgICAgIHsgdGhyZWFkczogW2J1Z2JvdCgib25lIiwgInJ1bi0xIildLCBlbmRDdXJzb3I6ICJuZXh0IiB9LA0KICAgICAgICB7IHRocmVhZHM6IFtidWdib3QoInR3byIsICJydW4tMiIpXSwgZW5kQ3Vyc29yOiBudWxsIH0sDQogICAgICBdLA0KICAgIH0pOw0KICAgIGNvbnN0IHRocmVhZHMgPSBhd2FpdCByZXNvbHZlUmV2aWV3VGhyZWFkcyhyZWFkZXIsIGNvbnRleHQpOw0KICAgIGV4cGVjdCh0aHJlYWRzLm1hcCgoaXRlbSkgPT4gaXRlbS5idWdib3RSZXZpZXdQYXNzZXMpKS50b0VxdWFsKFsyLCAyXSk7DQogIH0pOw0KDQogIGl0KCJkcm9wcyByZXNvbHZlZCB0aHJlYWRzIGZyb20gbGF0ZXIgcGFnZXMgdG9vIiwgYXN5bmMgKCkgPT4gew0KICAgIGNvbnN0IHJlYWRlciA9IGZha2VSZWFkZXIoew0KICAgICAgdGhyZWFkUGFnZXM6IFsNCiAgICAgICAgeyB0aHJlYWRzOiBbdGhyZWFkKCJvbmUiKV0sIGVuZEN1cnNvcjogIm5leHQiIH0sDQogICAgICAgIHsgdGhyZWFkczogW3RocmVhZCgidHdvIiwgdHJ1ZSldLCBlbmRDdXJzb3I6IG51bGwgfSwNCiAgICAgIF0sDQogICAgfSk7DQogICAgZXhwZWN0KA0KICAgICAgKGF3YWl0IHJlc29sdmVSZXZpZXdUaHJlYWRzKHJlYWRlciwgY29udGV4dCkpLm1hcCgoaXRlbSkgPT4gaXRlbS5pZCkNCiAgICApLnRvRXF1YWwoWyJvbmUiXSk7DQogIH0pOw0KDQogIGl0KCJyZWplY3RzIGEgcGFnZSB0aGF0IG9taXRzIHBhZ2VJbmZvIGluc3RlYWQgb2YgYXNzdW1pbmcgb25lIHBhZ2UiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcmVzcG9uc2UgPSB7DQogICAgICBkYXRhOiB7DQogICAgICAgIHJlcG9zaXRvcnk6IHsNCiAgICAgICAgICBwdWxsUmVxdWVzdDogeyByZXZpZXdUaHJlYWRzOiB7IG5vZGVzOiBbXSB9IH0sDQogICAgICAgIH0sDQogICAgICB9LA0KICAgIH07DQogICAgZXhwZWN0KCgpID0+IHBhcnNlUmV2aWV3VGhyZWFkUGFnZShyZXNwb25zZSkpLnRvVGhyb3coV2F0Y2hlclF1ZXJ5RXJyb3IpOw0KICB9KTsNCn0pOw0KDQpkZXNjcmliZSgiY29udGV4dCBhbmQgc3RhY2sgZGlzY292ZXJ5IiwgKCkgPT4gew0KICBpdCgicmV0dXJucyBhIGZ1bGx5IGV4cGxpY2l0IGNvbnRleHQgd2l0aG91dCBhbnkgcmVhZGVyIGNhbGwiLCBhc3luYyAoKSA9PiB7DQogICAgY29uc3QgcmVhZGVyID0gZmFrZVJlYWRlcigpOw0KICAgIGV4cGVjdCgNCiAgICAgIGF3YWl0IHJlc29sdmVDb250ZXh0KHsNCiAgICAgICAgcmVhZGVyLA0KICAgICAgICBvd25lcjogImV4cGxpY2l0IiwNCiAgICAgICAgcmVwbzogInJlcG8iLA0KICAgICAgICBwcjogY29udGV4dC5udW1iZXIsDQogICAgICB9KQ0KICAgICkudG9FcXVhbCh7IG93bmVyOiAiZXhwbGljaXQiLCByZXBvOiAicmVwbyIsIG51bWJlcjogY29udGV4dC5udW1iZXIgfSk7DQogICAgZXhwZWN0KHJlYWRlci5jYWxscykudG9FcXVhbChbXSk7DQogIH0pOw0KDQogIGl0KCJ1c2VzIHRoZSBsb2NhbCBvcmlnaW4gYmVmb3JlIGN1cnJlbnRQciBmb3IgYW4gZXhwbGljaXQgbnVtYmVyIiwgYXN5bmMgKCkgPT4gew0KICAgIGNvbnN0IHJlYWRlciA9IGZha2VSZWFkZXIoeyBvcmlnaW46IHsgb3duZXI6ICJsb2NhbCIsIHJlcG86ICJjaGVja291dCIgfSB9KTsNCiAgICBleHBlY3QoDQogICAgICBhd2FpdCByZXNvbHZlQ29udGV4dCh7DQogICAgICAgIHJlYWRlciwNCiAgICAgICAgb3duZXI6IG51bGwsDQogICAgICAgIHJlcG86IG51bGwsDQogICAgICAgIHByOiBjb250ZXh0Lm51bWJlciwNCiAgICAgIH0pDQogICAgKS50b0VxdWFsKHsgb3duZXI6ICJsb2NhbCIsIHJlcG86ICJjaGVja291dCIsIG51bWJlcjogY29udGV4dC5udW1iZXIgfSk7DQogICAgZXhwZWN0KHJlYWRlci5jYWxscykudG9FcXVhbChbIm9yaWdpblJlcG8iXSk7DQogIH0pOw0KDQogIGl0KCJvcmRlcnMgdGhlIGNvbm5lY3RlZCBzdGFjayBib3R0b20tdG8tdG9wIiwgKCkgPT4gew0KICAgIGNvbnN0IG9yZGVyZWQgPSBvcmRlclN0YWNrKGNvbnRleHQsIFsNCiAgICAgIHsNCiAgICAgICAgbnVtYmVyOiBwYXJzZVByTnVtYmVyKDQxKSwNCiAgICAgICAgaGVhZFJlZk5hbWU6ICJiYXNlLWZlYXR1cmUiLA0KICAgICAgICBpc0Nyb3NzUmVwb3NpdG9yeTogZmFsc2UsDQogICAgICAgIGJhc2VSZWZOYW1lOiAibWFpbiIsDQogICAgICB9LA0KICAgICAgew0KICAgICAgICBudW1iZXI6IGNvbnRleHQubnVtYmVyLA0KICAgICAgICBoZWFkUmVmTmFtZTogImZlYXR1cmUiLA0KICAgICAgICBpc0Nyb3NzUmVwb3NpdG9yeTogZmFsc2UsDQogICAgICAgIGJhc2VSZWZOYW1lOiAiYmFzZS1mZWF0dXJlIiwNCiAgICAgIH0sDQogICAgICB7DQogICAgICAgIG51bWJlcjogcGFyc2VQck51bWJlcig0MyksDQogICAgICAgIGhlYWRSZWZOYW1lOiAidXBzdGFjayIsDQogICAgICAgIGlzQ3Jvc3NSZXBvc2l0b3J5OiBmYWxzZSwNCiAgICAgICAgYmFzZVJlZk5hbWU6ICJmZWF0dXJlIiwNCiAgICAgIH0sDQogICAgXSk7DQogICAgZXhwZWN0KG9yZGVyZWQubWFwKChpdGVtKSA9PiBOdW1iZXIoaXRlbS5udW1iZXIpKSkudG9FcXVhbChbNDEsIDQyLCA0M10pOw0KICB9KTsNCiAgaXQoImRvZXMgbm90IHVzZSBhIGZvcmsncyBzYW1lLW5hbWVkIGhlYWQgYXMgYSBzdGFjayBwYXJlbnQiLCAoKSA9PiB7DQogICAgY29uc3Qgb3JkZXJlZCA9IG9yZGVyU3RhY2soY29udGV4dCwgWw0KICAgICAgeyBudW1iZXI6IHBhcnNlUHJOdW1iZXIoNDEpLCBoZWFkUmVmTmFtZTogImJhc2UtZmVhdHVyZSIsIGJhc2VSZWZOYW1lOiAibWFpbiIsIGlzQ3Jvc3NSZXBvc2l0b3J5OiB0cnVlIH0sDQogICAgICB7IG51bWJlcjogY29udGV4dC5udW1iZXIsIGhlYWRSZWZOYW1lOiAiZmVhdHVyZSIsIGJhc2VSZWZOYW1lOiAiYmFzZS1mZWF0dXJlIiwgaXNDcm9zc1JlcG9zaXRvcnk6IGZhbHNlIH0sDQogICAgXSk7DQogICAgZXhwZWN0KG9yZGVyZWQubWFwKChpdGVtKSA9PiBOdW1iZXIoaXRlbS5udW1iZXIpKSkudG9FcXVhbChbNDJdKTsNCiAgfSk7DQoNCiAgaXQoImRvZXMgbm90IGF0dGFjaCB1cHN0cmVhbSBicmFuY2ggY2hpbGRyZW4gdG8gYSBmb3JrIGhlYWQiLCAoKSA9PiB7DQogICAgY29uc3Qgb3JkZXJlZCA9IG9yZGVyU3RhY2soY29udGV4dCwgWw0KICAgICAgeyBudW1iZXI6IGNvbnRleHQubnVtYmVyLCBoZWFkUmVmTmFtZTogImZlYXR1cmUiLCBiYXNlUmVmTmFtZTogIm1haW4iLCBpc0Nyb3NzUmVwb3NpdG9yeTogdHJ1ZSB9LA0KICAgICAgeyBudW1iZXI6IHBhcnNlUHJOdW1iZXIoNDMpLCBoZWFkUmVmTmFtZTogInVwc3RhY2siLCBiYXNlUmVmTmFtZTogImZlYXR1cmUiLCBpc0Nyb3NzUmVwb3NpdG9yeTogZmFsc2UgfSwNCiAgICBdKTsNCiAgICBleHBlY3Qob3JkZXJlZC5tYXAoKGl0ZW0pID0+IE51bWJlcihpdGVtLm51bWJlcikpKS50b0VxdWFsKFs0Ml0pOw0KICB9KTsNCg0KICBpdCgiZG9lcyBub3QgYXR0YWNoIGEgZm9yayBQUiBhcyBhIGNoaWxkIG9mIGEgc3RhY2sgYnJhbmNoIiwgKCkgPT4gew0KICAgIGNvbnN0IG9yZGVyZWQgPSBvcmRlclN0YWNrKGNvbnRleHQsIFsNCiAgICAgIHsgbnVtYmVyOiBjb250ZXh0Lm51bWJlciwgaGVhZFJlZk5hbWU6ICJmZWF0dXJlIiwgYmFzZVJlZk5hbWU6ICJtYWluIiwgaXNDcm9zc1JlcG9zaXRvcnk6IGZhbHNlIH0sDQogICAgICB7IG51bWJlcjogcGFyc2VQck51bWJlcig0MyksIGhlYWRSZWZOYW1lOiAicGF0Y2giLCBiYXNlUmVmTmFtZTogImZlYXR1cmUiLCBpc0Nyb3NzUmVwb3NpdG9yeTogdHJ1ZSB9LA0KICAgIF0pOw0KICAgIGV4cGVjdChvcmRlcmVkLm1hcCgoaXRlbSkgPT4gTnVtYmVyKGl0ZW0ubnVtYmVyKSkpLnRvRXF1YWwoWzQyXSk7DQogIH0pOw0KDQogIGl0KCJ0ZXJtaW5hdGVzIHdoZW4gYW4gdW5yZWxhdGVkIGZvcmsgb3BlbnMgbWFpbiBhZ2FpbnN0IG1haW4iLCAoKSA9PiB7DQogICAgLy8gQm91bmQgdGhlIHN1YnByb2Nlc3Mgc28gdGhpcyByZWdyZXNzaW9uIHJlcG9ydHMgYSBmYWlsdXJlIGluc3RlYWQgb2YgaGFuZ2luZyB0aGUgc3VpdGUuDQogICAgY29uc3QgcHJvZ3JhbSA9IGBpbXBvcnQgeyBvcmRlclN0YWNrIH0gZnJvbSAke0pTT04uc3RyaW5naWZ5KGltcG9ydC5tZXRhLmRpciArICIvZ2l0aHViLnRzIil9Ow0KICAgICAgY29uc29sZS5sb2coSlNPTi5zdHJpbmdpZnkob3JkZXJTdGFjaygke0pTT04uc3RyaW5naWZ5KGNvbnRleHQpfSwgWw0KICAgICAgICB7IG51bWJlcjogNDEsIGhlYWRSZWZOYW1lOiAibWFpbiIsIGJhc2VSZWZOYW1lOiAibWFpbiIsIGlzQ3Jvc3NSZXBvc2l0b3J5OiB0cnVlIH0sDQogICAgICAgIHsgbnVtYmVyOiA0MiwgaGVhZFJlZk5hbWU6ICJmZWF0dXJlIiwgYmFzZVJlZk5hbWU6ICJtYWluIiwgaXNDcm9zc1JlcG9zaXRvcnk6IGZhbHNlIH0NCiAgICAgIF0pKSk7YDsNCiAgICBjb25zdCBjaGlsZCA9IHNwYXduU3luYyhwcm9jZXNzLmV4ZWNQYXRoLCBbIi1lIiwgcHJvZ3JhbV0sIHsgZW5jb2Rpbmc6ICJ1dGY4IiwgdGltZW91dDogMjAwMCB9KTsNCiAgICBleHBlY3QoY2hpbGQuZXJyb3IpLnRvQmVVbmRlZmluZWQoKTsNCiAgICBleHBlY3QoY2hpbGQuc3RhdHVzKS50b0JlKDApOw0KICAgIGV4cGVjdChKU09OLnBhcnNlKGNoaWxkLnN0ZG91dCkubWFwKChpdGVtOiB7IG51bWJlcjogbnVtYmVyIH0pID0+IGl0ZW0ubnVtYmVyKSkudG9FcXVhbChbNDJdKTsNCiAgfSk7DQoNCiAgaXQoInJlcXVlc3RzIGFuZCBwYXJzZXMgZm9yayBpZGVudGl0eSBmcm9tIGdoIGJlZm9yZSBzdGFjayBkaXNjb3ZlcnkiLCAoKSA9PiB7DQogICAgY29uc3QgZGlyZWN0b3J5ID0gbWtkdGVtcFN5bmMoam9pbih0bXBkaXIoKSwgIndhdGNoLXByLWZvcmstIikpOw0KICAgIHRyeSB7DQogICAgICB3cml0ZUZpbGVTeW5jKGpvaW4oZGlyZWN0b3J5LCAiZ2giKSwgYCMhL2Jpbi9zaA0KY2FzZSAiJCoiIGluDQogICpudW1iZXIsaGVhZFJlZk5hbWUsYmFzZVJlZk5hbWUsaXNDcm9zc1JlcG9zaXRvcnkqKSA7Ow0KICAqKSBleGl0IDIgOzsNCmVzYWMNCnByaW50ZiAnJXNcXG4nICdbeyJudW1iZXIiOjQyLCJoZWFkUmVmTmFtZSI6ImZlYXR1cmUiLCJiYXNlUmVmTmFtZSI6Im1haW4iLCJpc0Nyb3NzUmVwb3NpdG9yeSI6dHJ1ZX1dJw0KYCwgeyBtb2RlOiAwbzc1NSB9KTsNCiAgICAgIGNvbnN0IHByb2dyYW0gPSBgaW1wb3J0IHsgR2hHaXRIdWJSZWFkZXIgfSBmcm9tICR7SlNPTi5zdHJpbmdpZnkoaW1wb3J0Lm1ldGEuZGlyICsgIi9naXRodWIudHMiKX07DQogICAgICAgIGNvbnNvbGUubG9nKEpTT04uc3RyaW5naWZ5KGF3YWl0IG5ldyBHaEdpdEh1YlJlYWRlcigpLm9wZW5QdWxsUmVxdWVzdHMoeyBvd25lcjogIm93bmVyIiwgcmVwbzogInJlcG8iIH0pKSk7YDsNCiAgICAgIGNvbnN0IGNoaWxkID0gc3Bhd25TeW5jKHByb2Nlc3MuZXhlY1BhdGgsIFsiLWUiLCBwcm9ncmFtXSwgew0KICAgICAgICBlbmNvZGluZzogInV0ZjgiLCB0aW1lb3V0OiAyMDAwLA0KICAgICAgICBlbnY6IHsgLi4ucHJvY2Vzcy5lbnYsIFBBVEg6IGRpcmVjdG9yeSArICI6IiArIHByb2Nlc3MuZW52LlBBVEggfSwNCiAgICAgIH0pOw0KICAgICAgZXhwZWN0KGNoaWxkLmVycm9yKS50b0JlVW5kZWZpbmVkKCk7DQogICAgICBleHBlY3QoY2hpbGQuc3RhdHVzKS50b0JlKDApOw0KICAgICAgZXhwZWN0KEpTT04ucGFyc2UoY2hpbGQuc3Rkb3V0KSkudG9FcXVhbChbDQogICAgICAgIHsgbnVtYmVyOiA0MiwgaGVhZFJlZk5hbWU6ICJmZWF0dXJlIiwgYmFzZVJlZk5hbWU6ICJtYWluIiwgaXNDcm9zc1JlcG9zaXRvcnk6IHRydWUgfSwNCiAgICAgIF0pOw0KICAgIH0gZmluYWxseSB7DQogICAgICBybVN5bmMoZGlyZWN0b3J5LCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSk7DQogICAgfQ0KICB9KTsNCg0KfSk7DQo=
+import { describe, expect, it } from "bun:test";
+import { spawnSync } from "node:child_process";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import {
+  ChecksUnavailable,
+  WatcherQueryError,
+  buildReviewThreads,
+  mapRollupNode,
+  orderStack,
+  parseFastCheck,
+  parsePullRequest,
+  parseReviewThreadPage,
+  resolveChecks,
+  resolveContext,
+  resolveReviewThreads,
+} from "./github.ts";
+import {
+  fakeReader,
+  failedCheck,
+  passingCheck,
+  pendingCheck,
+} from "./fakes.test-helper.ts";
+import { parsePrNumber } from "./types.ts";
+
+const context = {
+  owner: "owner",
+  repo: "repo",
+  number: parsePrNumber(42),
+};
+
+describe("checks fallback chain", () => {
+  it("uses a non-empty fast-path result without a rollup query", async () => {
+    const reader = fakeReader({
+      fastPath: { kind: "checks", checks: [passingCheck("fast")] },
+    });
+    const read = await resolveChecks(reader, context);
+    expect(read.source).toBe("gh-pr-checks");
+    expect(read.checks.map((check) => check.name)).toEqual(["fast"]);
+    expect(reader.calls).toEqual(["checksFastPath"]);
+  });
+
+  it("paginates GraphQL when the fast path is unusable", async () => {
+    const reader = fakeReader({
+      fastPath: { kind: "unusable", exitCode: 8, stderr: "" },
+      rollupPages: [
+        { checks: [passingCheck("first")], endCursor: "next" },
+        { checks: [failedCheck("second")], endCursor: null },
+      ],
+    });
+    const read = await resolveChecks(reader, context);
+    expect(read.source).toBe("graphql-rollup");
+    expect(read.checks.map((check) => check.name)).toEqual(["first", "second"]);
+    expect(reader.calls).toEqual([
+      "checksFastPath",
+      "checkRollupPage:null",
+      "checkRollupPage:next",
+    ]);
+  });
+
+  it("falls back when valid fast-path JSON represented an empty list", async () => {
+    const reader = fakeReader({
+      fastPath: { kind: "checks", checks: [] },
+      rollupPages: [{ checks: [pendingCheck("fallback")], endCursor: null }],
+    });
+    expect((await resolveChecks(reader, context)).checks[0].name).toBe(
+      "fallback"
+    );
+    expect(reader.calls).toEqual(["checksFastPath", "checkRollupPage:null"]);
+  });
+
+  it("fails closed when both paths are empty", async () => {
+    const reader = fakeReader({
+      fastPath: {
+        kind: "unusable",
+        exitCode: 8,
+        stderr: "credential cannot read checks",
+      },
+    });
+    await expect(resolveChecks(reader, context)).rejects.toBeInstanceOf(
+      ChecksUnavailable
+    );
+    expect(reader.calls).toEqual(["checksFastPath", "checkRollupPage:null"]);
+  });
+});
+
+describe("rollup node mapping", () => {
+  it("maps terminal and non-terminal CheckRun states fail closed", () => {
+    const cases = [
+      ["IN_PROGRESS", null, "pending", "PENDING"],
+      ["COMPLETED", "SUCCESS", "passed", "SUCCESS"],
+      ["COMPLETED", "NEUTRAL", "skipped", "NEUTRAL"],
+      ["COMPLETED", "SKIPPED", "skipped", "SKIPPED"],
+      ["COMPLETED", "ACTION_REQUIRED", "failed", "ACTION_REQUIRED"],
+      ["COMPLETED", "TIMED_OUT", "failed", "FAILURE"],
+      ["COMPLETED", "FUTURE_VALUE", "failed", "FAILURE"],
+    ] as const;
+    for (const [status, conclusion, kind, reportedState] of cases) {
+      expect(
+        mapRollupNode({
+          __typename: "CheckRun",
+          name: "ci",
+          status,
+          conclusion,
+        })
+      ).toMatchObject({ kind, reportedState });
+    }
+  });
+
+  it("classifies an in-progress Code Review Gate from the rollup as the gate", () => {
+    expect(
+      mapRollupNode({
+        __typename: "CheckRun",
+        name: "Code Review Gate",
+        status: "IN_PROGRESS",
+        conclusion: null,
+      })
+    ).toMatchObject({ kind: "code-review-gate" });
+    expect(
+      mapRollupNode({
+        __typename: "StatusContext",
+        context: "Code Review Gate",
+        state: "PENDING",
+      })
+    ).toMatchObject({ kind: "code-review-gate" });
+  });
+
+  it("classifies a Code Review Gate waiting on an owner approval as the gate", () => {
+    expect(
+      mapRollupNode({
+        __typename: "CheckRun",
+        name: "Code Review Gate",
+        status: "COMPLETED",
+        conclusion: "ACTION_REQUIRED",
+        description: "1 of 2 policies",
+      })
+    ).toMatchObject({
+      kind: "code-review-gate",
+      reportedState: "ACTION_REQUIRED",
+    });
+  });
+
+  it("classifies a fast-path Code Review Gate waiting on an owner approval as the gate", () => {
+    expect(
+      parseFastCheck({
+        name: "Code Review Gate",
+        state: "ACTION_REQUIRED",
+        bucket: "fail",
+      })
+    ).toMatchObject({
+      kind: "code-review-gate",
+      reportedState: "ACTION_REQUIRED",
+    });
+    expect(
+      parseFastCheck({ name: "ci", state: "ACTION_REQUIRED", bucket: "fail" })
+    ).toMatchObject({ kind: "failed", reportedState: "ACTION_REQUIRED" });
+  });
+
+  it("maps StatusContext states and drops unknown typenames", () => {
+    expect(
+      mapRollupNode({
+        __typename: "StatusContext",
+        context: "ci",
+        state: "EXPECTED",
+      })
+    ).toMatchObject({ kind: "pending", reportedState: "PENDING" });
+    expect(
+      mapRollupNode({
+        __typename: "StatusContext",
+        context: "ci",
+        state: "FUTURE_VALUE",
+      })
+    ).toMatchObject({ kind: "failed", reportedState: "FUTURE_VALUE" });
+    expect(mapRollupNode({ __typename: "FutureNode" })).toBeNull();
+  });
+});
+
+describe("closed enum parsing", () => {
+  const rawPullRequest = {
+    mergeable: "MERGEABLE",
+    mergeStateStatus: "CLEAN",
+    reviewDecision: "APPROVED",
+    headRefOid: "head",
+    headRefName: "feature",
+    baseRefName: "main",
+    state: "OPEN",
+    mergedAt: null,
+    isDraft: false,
+  };
+
+  it("accepts mergeStateStatus CONFLICTING", () => {
+    expect(
+      parsePullRequest(
+        { ...rawPullRequest, mergeStateStatus: "CONFLICTING" },
+        context
+      ).mergeStateStatus
+    ).toBe("CONFLICTING");
+  });
+
+  it("reads gh's empty reviewDecision as no decision rather than a parse failure", () => {
+    expect(
+      parsePullRequest({ ...rawPullRequest, reviewDecision: "" }, context)
+        .reviewDecision
+    ).toBeNull();
+  });
+
+  it("still rejects an unknown reviewDecision", () => {
+    expect(() =>
+      parsePullRequest({ ...rawPullRequest, reviewDecision: "MAYBE" }, context)
+    ).toThrow(WatcherQueryError);
+  });
+
+  it("rejects unknown enum values as retryable errors carrying the raw value", () => {
+    try {
+      parsePullRequest(
+        { ...rawPullRequest, mergeStateStatus: "FUTURE_STATE" },
+        context
+      );
+      throw new Error("expected parser to throw");
+    } catch (error) {
+      expect(error).toBeInstanceOf(WatcherQueryError);
+      if (!(error instanceof WatcherQueryError)) throw error;
+      expect(error.failure).toMatchObject({
+        kind: "missing-key",
+        retryable: true,
+        rawValue: '"FUTURE_STATE"',
+      });
+    }
+  });
+});
+
+it("annotates Bugbot threads with distinct review-pass counts", () => {
+  const response = {
+    data: {
+      repository: {
+        pullRequest: {
+          reviewThreads: {
+            pageInfo: { hasNextPage: false, endCursor: null },
+            nodes: [
+              {
+                id: "one",
+                isResolved: false,
+                comments: {
+                  nodes: [
+                    {
+                      body: "RUN_ID: run-1",
+                      createdAt: "now",
+                      path: "a.ts",
+                      line: 1,
+                      author: { login: "bugbot" },
+                    },
+                  ],
+                },
+              },
+              {
+                id: "two",
+                isResolved: false,
+                comments: {
+                  nodes: [
+                    {
+                      body: "CURSOR_AUTOMATION_ID: run-2 severity high",
+                      createdAt: "now",
+                      path: null,
+                      line: null,
+                      author: { login: "cursor" },
+                    },
+                  ],
+                },
+              },
+              {
+                id: "resolved",
+                isResolved: true,
+                comments: {
+                  nodes: [
+                    {
+                      body: "RUN_ID: run-3",
+                      createdAt: "now",
+                      path: null,
+                      line: null,
+                      author: { login: "bugbot" },
+                    },
+                  ],
+                },
+              },
+            ],
+          },
+        },
+      },
+    },
+  };
+  const threads = buildReviewThreads(parseReviewThreadPage(response).threads);
+  expect(threads).toHaveLength(2);
+  expect(threads.map((thread) => thread.isBugbot)).toEqual([true, true]);
+  expect(threads.map((thread) => thread.bugbotReviewPasses)).toEqual([3, 3]);
+});
+
+describe("review thread pagination", () => {
+  const thread = (id: string, resolved = false) => ({
+    id,
+    firstComment: {
+      authorLogin: "someone",
+      body: "please fix",
+      path: "a.ts",
+      line: 1,
+      createdAt: "now",
+    },
+    resolved,
+  });
+
+  it("keeps walking pages until the cursor is exhausted", async () => {
+    const reader = fakeReader({
+      threadPages: [
+        { threads: [thread("one")], endCursor: "next" },
+        { threads: [thread("two")], endCursor: "last" },
+        { threads: [thread("three")], endCursor: null },
+      ],
+    });
+    const threads = await resolveReviewThreads(reader, context);
+    expect(threads.map((item) => item.id)).toEqual(["one", "two", "three"]);
+    expect(reader.calls).toEqual([
+      "reviewThreadPage:null",
+      "reviewThreadPage:next",
+      "reviewThreadPage:last",
+    ]);
+  });
+
+  it("sees an unresolved thread that sits past the first page", async () => {
+    const reader = fakeReader({
+      threadPages: [
+        { threads: [thread("early", true)], endCursor: "next" },
+        { threads: [thread("late")], endCursor: null },
+      ],
+    });
+    const threads = await resolveReviewThreads(reader, context);
+    expect(threads.map((item) => item.id)).toEqual(["late"]);
+  });
+
+  it("stops after a single page when the cursor is exhausted", async () => {
+    const reader = fakeReader({
+      threadPages: [{ threads: [thread("only")], endCursor: null }],
+    });
+    expect((await resolveReviewThreads(reader, context)).length).toBe(1);
+    expect(reader.calls).toEqual(["reviewThreadPage:null"]);
+  });
+
+  it("counts Bugbot review passes across every page", async () => {
+    const bugbot = (id: string, runId: string) => ({
+      id,
+      firstComment: {
+        authorLogin: "bugbot",
+        body: `RUN_ID: ${runId}`,
+        path: "a.ts",
+        line: 1,
+        createdAt: "now",
+      },
+      resolved: false,
+    });
+    const reader = fakeReader({
+      threadPages: [
+        { threads: [bugbot("one", "run-1")], endCursor: "next" },
+        { threads: [bugbot("two", "run-2")], endCursor: null },
+      ],
+    });
+    const threads = await resolveReviewThreads(reader, context);
+    expect(threads.map((item) => item.bugbotReviewPasses)).toEqual([2, 2]);
+  });
+
+  it("drops resolved threads from later pages too", async () => {
+    const reader = fakeReader({
+      threadPages: [
+        { threads: [thread("one")], endCursor: "next" },
+        { threads: [thread("two", true)], endCursor: null },
+      ],
+    });
+    expect(
+      (await resolveReviewThreads(reader, context)).map((item) => item.id)
+    ).toEqual(["one"]);
+  });
+
+  it("rejects a page that omits pageInfo instead of assuming one page", async () => {
+    const response = {
+      data: {
+        repository: {
+          pullRequest: { reviewThreads: { nodes: [] } },
+        },
+      },
+    };
+    expect(() => parseReviewThreadPage(response)).toThrow(WatcherQueryError);
+  });
+});
+
+describe("context and stack discovery", () => {
+  it("returns a fully explicit context without any reader call", async () => {
+    const reader = fakeReader();
+    expect(
+      await resolveContext({
+        reader,
+        owner: "explicit",
+        repo: "repo",
+        pr: context.number,
+      })
+    ).toEqual({ owner: "explicit", repo: "repo", number: context.number });
+    expect(reader.calls).toEqual([]);
+  });
+
+  it("uses the local origin before currentPr for an explicit number", async () => {
+    const reader = fakeReader({ origin: { owner: "local", repo: "checkout" } });
+    expect(
+      await resolveContext({
+        reader,
+        owner: null,
+        repo: null,
+        pr: context.number,
+      })
+    ).toEqual({ owner: "local", repo: "checkout", number: context.number });
+    expect(reader.calls).toEqual(["originRepo"]);
+  });
+
+  it("orders the connected stack bottom-to-top", () => {
+    const ordered = orderStack(context, [
+      {
+        number: parsePrNumber(41),
+        headRefName: "base-feature",
+        isCrossRepository: false,
+        baseRefName: "main",
+      },
+      {
+        number: context.number,
+        headRefName: "feature",
+        isCrossRepository: false,
+        baseRefName: "base-feature",
+      },
+      {
+        number: parsePrNumber(43),
+        headRefName: "upstack",
+        isCrossRepository: false,
+        baseRefName: "feature",
+      },
+    ]);
+    expect(ordered.map((item) => Number(item.number))).toEqual([41, 42, 43]);
+  });
+  it("does not use a fork's same-named head as a stack parent", () => {
+    const ordered = orderStack(context, [
+      { number: parsePrNumber(41), headRefName: "base-feature", baseRefName: "main", isCrossRepository: true },
+      { number: context.number, headRefName: "feature", baseRefName: "base-feature", isCrossRepository: false },
+    ]);
+    expect(ordered.map((item) => Number(item.number))).toEqual([42]);
+  });
+
+  it("does not attach upstream branch children to a fork head", () => {
+    const ordered = orderStack(context, [
+      { number: context.number, headRefName: "feature", baseRefName: "main", isCrossRepository: true },
+      { number: parsePrNumber(43), headRefName: "upstack", baseRefName: "feature", isCrossRepository: false },
+    ]);
+    expect(ordered.map((item) => Number(item.number))).toEqual([42]);
+  });
+
+  it("does not attach a fork PR as a child of a stack branch", () => {
+    const ordered = orderStack(context, [
+      { number: context.number, headRefName: "feature", baseRefName: "main", isCrossRepository: false },
+      { number: parsePrNumber(43), headRefName: "patch", baseRefName: "feature", isCrossRepository: true },
+    ]);
+    expect(ordered.map((item) => Number(item.number))).toEqual([42]);
+  });
+
+  it("terminates when an unrelated fork opens main against main", () => {
+    // Bound the subprocess so this regression reports a failure instead of hanging the suite.
+    const program = `import { orderStack } from ${JSON.stringify(import.meta.dir + "/github.ts")};
+      console.log(JSON.stringify(orderStack(${JSON.stringify(context)}, [
+        { number: 41, headRefName: "main", baseRefName: "main", isCrossRepository: true },
+        { number: 42, headRefName: "feature", baseRefName: "main", isCrossRepository: false }
+      ])));`;
+    const child = spawnSync(process.execPath, ["-e", program], { encoding: "utf8", timeout: 2000 });
+    expect(child.error).toBeUndefined();
+    expect(child.status).toBe(0);
+    expect(JSON.parse(child.stdout).map((item: { number: number }) => item.number)).toEqual([42]);
+  });
+
+  it("requests and parses fork identity from gh before stack discovery", () => {
+    const directory = mkdtempSync(join(tmpdir(), "watch-pr-fork-"));
+    try {
+      writeFileSync(join(directory, "gh"), `#!/bin/sh
+case "$*" in
+  *number,headRefName,baseRefName,isCrossRepository*) ;;
+  *) exit 2 ;;
+esac
+printf '%s\\n' '[{"number":42,"headRefName":"feature","baseRefName":"main","isCrossRepository":true}]'
+`, { mode: 0o755 });
+      const program = `import { GhGitHubReader } from ${JSON.stringify(import.meta.dir + "/github.ts")};
+        console.log(JSON.stringify(await new GhGitHubReader().openPullRequests({ owner: "owner", repo: "repo" })));`;
+      const child = spawnSync(process.execPath, ["-e", program], {
+        encoding: "utf8", timeout: 2000,
+        env: { ...process.env, PATH: directory + ":" + process.env.PATH },
+      });
+      expect(child.error).toBeUndefined();
+      expect(child.status).toBe(0);
+      expect(JSON.parse(child.stdout)).toEqual([
+        { number: 42, headRefName: "feature", baseRefName: "main", isCrossRepository: true },
+      ]);
+    } finally {
+      rmSync(directory, { recursive: true, force: true });
+    }
+  });
+
+});

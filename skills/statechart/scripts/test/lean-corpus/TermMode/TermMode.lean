@@ -1,1 +1,10 @@
-bmFtZXNwYWNlIFRlcm1Nb2RlDQoNCm9wZW4gQ2xhc3NpY2FsIGluDQp0aGVvcmVtIGRlY2lkYWJsZV9wcm9wIChQIDogUHJvcCkgOiBQIOKIqCDCrFAgOj0NCiAgZW0gUA0KDQp0aGVvcmVtIG1haW4gKFAgOiBQcm9wKSA6IFAg4oioIMKsUCA6PQ0KICBkZWNpZGFibGVfcHJvcCBQDQoNCmVuZCBUZXJtTW9kZQ0K
+namespace TermMode
+
+open Classical in
+theorem decidable_prop (P : Prop) : P ∨ ¬P :=
+  em P
+
+theorem main (P : Prop) : P ∨ ¬P :=
+  decidable_prop P
+
+end TermMode

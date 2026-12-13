@@ -1,1 +1,6 @@
-c3RyaWN0IGRpZ3JhcGggRGlza0dyYXBoIHsNCm5vZGVzZXA9MC4zNTsNCnN1YmdyYXBoIGNsdXN0ZXJfZ3JhcGggew0KY29sb3I9IndoaXRlIjsNCn0NCn0=
+strict digraph DiskGraph {
+nodesep=0.35;
+subgraph cluster_graph {
+color="white";
+}
+}

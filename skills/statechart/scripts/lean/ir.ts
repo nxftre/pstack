@@ -1,1 +1,533 @@
-ZXhwb3J0IGNvbnN0IEZPUk1BVF9WRVJTSU9OID0gMSBhcyBjb25zdDsNCmV4cG9ydCBjb25zdCBTVVBQT1JURURfTEVBTiA9ICJ2NC4zNC4xIiBhcyBjb25zdDsNCmV4cG9ydCBjb25zdCBTVEFOREFSRF9BWElPTVMgPSBbInByb3BleHQiLCAiQ2xhc3NpY2FsLmNob2ljZSIsICJRdW90LnNvdW5kIl0gYXMgY29uc3Q7DQpleHBvcnQgY29uc3QgQ09NUElMRVJfQVhJT01TID0gWw0KICAiTGVhbi5vZlJlZHVjZUJvb2wiLA0KICAiTGVhbi5vZlJlZHVjZU5hdCIsDQogICJMZWFuLnRydXN0Q29tcGlsZXIiLA0KXSBhcyBjb25zdDsNCg0KZXhwb3J0IGNvbnN0IExFTU1BX05PREVTID0gNjA7DQpleHBvcnQgY29uc3QgUFJPT0ZfQkxPQ0tTID0gNDA7DQpleHBvcnQgY29uc3QgQkxPQ0tfTElORVMgPSA4Ow0KZXhwb3J0IGNvbnN0IEJMT0NLX0hZUFMgPSAzOw0KZXhwb3J0IGNvbnN0IExJTkVfV0lEVEggPSA2NDsNCg0KZXhwb3J0IHR5cGUgR29hbElkID0gbnVtYmVyOw0KZXhwb3J0IHR5cGUgU3RlcElkID0gbnVtYmVyOw0KZXhwb3J0IHR5cGUgUGxhY2UgPSB7IGxpbmU6IG51bWJlcjsgY29sdW1uOiBudW1iZXIgfTsNCmV4cG9ydCB0eXBlIFNwYW4gPSB7IGxpbmU6IG51bWJlcjsgY29sdW1uOiBudW1iZXI7IGVuZExpbmU6IG51bWJlcjsgZW5kQ29sdW1uOiBudW1iZXIgfTsNCg0KZXhwb3J0IHR5cGUgRGVjbEtpbmQgPQ0KICB8ICJ0aGVvcmVtIg0KICB8ICJheGlvbSINCiAgfCAiZGVmIg0KICB8ICJvcGFxdWUiDQogIHwgImluZHVjdGl2ZSINCiAgfCAiY29uc3RydWN0b3IiDQogIHwgInJlY3Vyc29yIg0KICB8ICJxdW90IjsNCg0KZXhwb3J0IGNvbnN0IERFQ0xfS0lORFM6IHJlYWRvbmx5IERlY2xLaW5kW10gPSBbDQogICJ0aGVvcmVtIiwNCiAgImF4aW9tIiwNCiAgImRlZiIsDQogICJvcGFxdWUiLA0KICAiaW5kdWN0aXZlIiwNCiAgImNvbnN0cnVjdG9yIiwNCiAgInJlY3Vyc29yIiwNCiAgInF1b3QiLA0KXTsNCg0KZXhwb3J0IHR5cGUgU29ycnlVc2UgPSB7IHN5bnRoZXRpYzogYm9vbGVhbjsgYXQ6IFBsYWNlIHwgdW5kZWZpbmVkOyBpbj86IHN0cmluZyB9Ow0KDQpleHBvcnQgdHlwZSBEZWNsID0gew0KICBuYW1lOiBzdHJpbmc7DQogIHVzZXJOYW1lOiBzdHJpbmc7DQogIGtpbmQ6IERlY2xLaW5kOw0KICB2aXNpYmxlOiBib29sZWFuOw0KICBpc1VzZXJEZWY6IGJvb2xlYW47DQogIG1vZHVsZTogc3RyaW5nOw0KICBsaW5lOiBudW1iZXIgfCB1bmRlZmluZWQ7DQogIGRvYzogc3RyaW5nIHwgdW5kZWZpbmVkOw0KICBzdGF0ZW1lbnQ6IHN0cmluZzsNCiAgZ3JvdXA6IHN0cmluZ1tdOw0KICB1c2VzOiBzdHJpbmdbXTsNCiAgc29ycmllczogU29ycnlVc2VbXTsNCn07DQoNCmV4cG9ydCB0eXBlIE91dHNpZGUgPSB7DQogIG5hbWU6IHN0cmluZzsNCiAga2luZDogRGVjbEtpbmQ7DQogIGhvbWU6IHN0cmluZzsNCiAgYXhpb21zOiBzdHJpbmdbXTsNCn07DQoNCmV4cG9ydCB0eXBlIEh5cCA9IHsgbmFtZTogc3RyaW5nOyB0eXBlOiBzdHJpbmc7IHZhbHVlOiBzdHJpbmcgfCB1bmRlZmluZWQgfTsNCg0KZXhwb3J0IHR5cGUgR29hbEZpbmFsID0gImFzc2lnbmVkIiB8ICJvcGVuIiB8ICJnb25lIjsNCmV4cG9ydCB0eXBlIEdvYWxDbG9zZWRCeSA9ICJwcm9vZiIgfCAic29ycnkiIHwgImVycm9yIiB8IHVuZGVmaW5lZDsNCg0KZXhwb3J0IHR5cGUgR29hbCA9IHsNCiAgaWQ6IEdvYWxJZDsNCiAgdGFnOiBzdHJpbmcgfCB1bmRlZmluZWQ7DQogIGh5cHM6IG51bWJlcltdOw0KICB0YXJnZXQ6IHN0cmluZzsNCiAgZmluYWw6IEdvYWxGaW5hbDsNCiAgY2xvc2VkQnk6IEdvYWxDbG9zZWRCeTsNCn07DQoNCmV4cG9ydCB0eXBlIFN0ZXAgPSB7DQogIGlkOiBTdGVwSWQ7DQogIGtpbmQ6IHN0cmluZzsNCiAgdGV4dDogc3RyaW5nOw0KICBzcGFuOiBTcGFuOw0KICBuYW1lczogc3RyaW5nW107DQp9Ow0KDQpleHBvcnQgdHlwZSBFdmVudCA9IHsNCiAgc3RlcDogU3RlcElkOw0KICBiZWZvcmU6IEdvYWxJZFtdOw0KICBhZnRlcjogR29hbElkW107DQogIGFzc2lnbmVkOiBHb2FsSWRbXTsNCiAgZGVjbGFyZWQ6IEdvYWxJZFtdOw0KICByZWFjaDogW0dvYWxJZCwgR29hbElkW11dW107DQogIGNoaWxkcmVuOiBFdmVudFtdOw0KfTsNCg0KZXhwb3J0IHR5cGUgUm9vdCA9IHsgZ29hbDogR29hbElkOyB3aGVyZTogImJvZHkiIHwgInRlcm0iIHwgInRlcm1pbmF0aW9uIiB9Ow0KDQpleHBvcnQgdHlwZSBTY3JpcHQgPSB7DQogIGJvZHlUZXh0OiBzdHJpbmc7DQogIHJvb3RzOiBSb290W107DQogIGdvYWxzOiBHb2FsW107DQogIGh5cHM6IEh5cFtdOw0KICBzdGVwczogU3RlcFtdOw0KICBldmVudHM6IEV2ZW50W107DQogIHBhcnRpYWw/OiBib29sZWFuOw0KfTsNCg0KZXhwb3J0IHR5cGUgTWVzc2FnZSA9IHsgc2V2ZXJpdHk6ICJlcnJvciIgfCAid2FybmluZyI7IGF0OiBQbGFjZTsgdGV4dDogc3RyaW5nIH07DQoNCmV4cG9ydCB0eXBlIEZhY3RzID0gew0KICBmb3JtYXQ6IDE7DQogIGxlYW46IHN0cmluZzsNCiAgZmlsZTogc3RyaW5nOw0KICBtb2R1bGU6IHN0cmluZzsNCiAgcGFja2FnZTogc3RyaW5nIHwgdW5kZWZpbmVkOw0KICB0YXJnZXQ6IHN0cmluZzsNCiAgdGFyZ2V0U3BhbjogU3BhbjsNCiAgYXhpb21zOiBzdHJpbmdbXTsNCiAgZGVjbHM6IERlY2xbXTsNCiAgb3V0c2lkZTogT3V0c2lkZVtdOw0KICBzY3JpcHQ6IFNjcmlwdCB8IHVuZGVmaW5lZDsNCiAgbWVzc2FnZXM6IE1lc3NhZ2VbXTsNCn07DQoNCmV4cG9ydCB0eXBlIFRocm91Z2ggPSAicHJvb2YiIHwgImRlZmluaXRpb24iOw0KDQpleHBvcnQgdHlwZSBMZW1tYVNvcnJ5ID0gew0KICBpbjogc3RyaW5nOw0KICBzeW50aGV0aWM6IGJvb2xlYW47DQogIGF0OiBQbGFjZSB8IHVuZGVmaW5lZDsNCn07DQoNCmV4cG9ydCB0eXBlIExlbW1hID0gew0KICBkZWNsOiBEZWNsOw0KICB0bzogeyBuYW1lOiBzdHJpbmc7IHRocm91Z2g6IFRocm91Z2ggfVtdOw0KICBsaWJyYXJ5OiBzdHJpbmdbXTsNCiAgYXhpb21zOiBzdHJpbmdbXTsNCiAgc29ycmllczogTGVtbWFTb3JyeVtdOw0KfTsNCg0KZXhwb3J0IHR5cGUgTGVtbWFHcmFwaCA9IHsNCiAgdGFyZ2V0OiBzdHJpbmc7DQogIGxlbW1hczogTWFwPHN0cmluZywgTGVtbWE+Ow0KICByZWR1Y2VkRWRnZXM6IG51bWJlcjsNCn07DQoNCmV4cG9ydCB0eXBlIERvdWJ0S2luZCA9ICJzb3JyeSIgfCAiZXJyb3IiIHwgImF4aW9tIiB8ICJuYXRpdmUiOw0KDQpleHBvcnQgdHlwZSBEb3VidCA9DQogIHwgeyBraW5kOiAic29ycnkiIHwgImVycm9yIjsgaW46IHN0cmluZzsgYXQ6IFBsYWNlIHwgdW5kZWZpbmVkIH0NCiAgfCB7IGtpbmQ6ICJheGlvbSIgfCAibmF0aXZlIjsgbmFtZTogc3RyaW5nIH07DQoNCmV4cG9ydCB0eXBlIFRydXN0ID0gew0KICBvd246IE1hcDxzdHJpbmcsIERvdWJ0W10+Ow0KICBiZWxvdzogTWFwPHN0cmluZywgRG91YnRbXT47DQogIHBhdGhzOiB7IGRvdWJ0OiBEb3VidDsgcGF0aDogc3RyaW5nW10gfVtdOw0KfTsNCg0KZXhwb3J0IHR5cGUgVHJ1c3RTdGF0dXMgPSAiY2xlYW4iIHwgInNvcnJ5IiB8ICJlcnJvciIgfCAiYXhpb20iIHwgIm5hdGl2ZSIgfCAicmVzdHNPbiI7DQpleHBvcnQgdHlwZSBCcmFuY2hTdGF0dXMgPSAiY2xlYW4iIHwgInNvcnJ5IiB8ICJlcnJvciIgfCAib3BlbiIgfCAicmVzdHNPbiI7DQoNCmV4cG9ydCB0eXBlIEJ1ZGdldGVkTGVtbWFzID0gew0KICBncmFwaDogTGVtbWFHcmFwaDsNCiAga2VwdDogU2V0PHN0cmluZz47DQogIGhpZGRlbjogTWFwPHN0cmluZywgbnVtYmVyPjsNCiAgdG90YWw6IG51bWJlcjsNCiAgY3V0OiBudW1iZXI7DQp9Ow0KDQpleHBvcnQgdHlwZSBDbG9zZSA9IHsgc3RlcDogU3RlcElkOyBvcGVuczogR29hbElkW10gfTsNCmV4cG9ydCB0eXBlIFByb29mVHJlZSA9IHsgcm9vdHM6IFJvb3RbXTsgY2xvc2VzOiBNYXA8R29hbElkLCBDbG9zZT47IG5vdGVzOiBzdHJpbmdbXSB9Ow0KDQpleHBvcnQgdHlwZSBNYXJrID0gInNvcnJ5IiB8ICJlcnJvciIgfCAib3BlbiIgfCAicmVzdHNPbiI7DQpleHBvcnQgdHlwZSBCbG9jayA9IHsNCiAgZW50cnk6IEdvYWxJZDsNCiAgc3RlcHM6IFN0ZXBJZFtdOw0KICBpbmxpbmVkOiBNYXA8U3RlcElkLCBzdHJpbmdbXT47DQogIGVycm9yTGFiZWw6IHN0cmluZyB8IHVuZGVmaW5lZDsNCiAgbGFzdDogR29hbElkOw0KICBpbnRvOiBCbG9ja1tdOw0KICBtYXJrczogU2V0PE1hcms+Ow0KICByZXN0c09uS2luZHM/OiBTZXQ8RG91YnRLaW5kPjsNCn07DQoNCmV4cG9ydCB0eXBlIFJvb3RCbG9jayA9IHsgcm9vdDogUm9vdDsgYmxvY2s6IEJsb2NrIH07DQoNCmV4cG9ydCB0eXBlIEZvbGRlZEVudHJ5ID0gew0KICBlbnRyeTogR29hbElkOw0KICBsYXN0OiBHb2FsSWQ7DQogIHRhZzogc3RyaW5nIHwgdW5kZWZpbmVkOw0KICBzdGVwczogU3RlcElkW107DQogIGlubGluZWQ6IE1hcDxTdGVwSWQsIHN0cmluZ1tdPjsNCiAgZXJyb3JMYWJlbDogc3RyaW5nIHwgdW5kZWZpbmVkOw0KfTsNCg0KZXhwb3J0IHR5cGUgRHJhd24gPSBPbWl0PEJsb2NrLCAiaW50byI+ICYgew0KICBpbnRvOiBEcmF3bltdOw0KICB0aW1lczogbnVtYmVyOw0KICB0YWdzOiBzdHJpbmdbXTsNCiAgZGlmZmVyZW50R29hbHM6IGJvb2xlYW47DQogIGZvbGRlZEVudHJpZXM6IEZvbGRlZEVudHJ5W107DQogIGhpZGRlbjogeyBzdGVwczogbnVtYmVyOyBjYXNlczogbnVtYmVyIH0gfCB1bmRlZmluZWQ7DQp9Ow0KDQpleHBvcnQgdHlwZSBSb290RHJhd24gPSB7IHJvb3Q6IFJvb3Q7IGJsb2NrOiBEcmF3biB9Ow0KDQpleHBvcnQgdHlwZSBCdWRnZXRlZEJsb2NrcyA9IHsNCiAgcm9vdHM6IFJvb3REcmF3bltdOw0KICB0b3RhbEJsb2NrczogbnVtYmVyOw0KICBzaG93bkJsb2NrczogbnVtYmVyOw0KICBoaWRkZW5CbG9ja3M6IG51bWJlcjsNCn07DQoNCmV4cG9ydCB0eXBlIFZlcmRpY3QgPSB7DQogIGNsZWFuOiBib29sZWFuOw0KICByZWFzb25zOiBzdHJpbmdbXTsNCn07DQoNCmV4cG9ydCB0eXBlIExlbW1hVmlld0luZm8gPSB7DQogIG5hbWU6IHN0cmluZzsNCiAgdXNlck5hbWU6IHN0cmluZzsNCiAgc2hvcnROYW1lOiBzdHJpbmc7DQogIGtpbmQ6IERlY2xLaW5kOw0KICBtb2R1bGU6IHN0cmluZzsNCiAgbGluZTogbnVtYmVyIHwgdW5kZWZpbmVkOw0KICBkb2M6IHN0cmluZyB8IHVuZGVmaW5lZDsNCiAgc3RhdGVtZW50OiBzdHJpbmc7DQogIGlzVGFyZ2V0OiBib29sZWFuOw0KICBzdGF0dXM6IFRydXN0U3RhdHVzOw0KICBheGlvbXM6IHN0cmluZ1tdOw0KICBsaWJyYXJ5OiBzdHJpbmdbXTsNCn07DQoNCmV4cG9ydCB0eXBlIExlbW1hVmlld0Fuc3dlciA9DQogIHwgeyBoaWRlOiB0cnVlIH0NCiAgfCB7IGhpZGU6IGZhbHNlOyBsYWJlbDogc3RyaW5nOyBncm91cDogc3RyaW5nIHwgdW5kZWZpbmVkIH07DQoNCmV4cG9ydCB0eXBlIEJyYW5jaFZpZXdJbmZvID0gew0KICBpZDogc3RyaW5nOw0KICBnb2FsOiBzdHJpbmc7DQogIG5ld0h5cHM6IEh5cFtdOw0KICB0YWN0aWNzOiBzdHJpbmdbXTsNCiAgbGVtbWFzOiBzdHJpbmdbXTsNCiAgc3RhdHVzOiBCcmFuY2hTdGF0dXM7DQogIGNhc2VUYWc6IHN0cmluZyB8IHVuZGVmaW5lZDsNCiAgcmF3Q2FzZVRhZzogc3RyaW5nIHwgdW5kZWZpbmVkOw0KICBkZXB0aDogbnVtYmVyOw0KICBpc1Jvb3Q6IGJvb2xlYW47DQogIGlzTGVhZjogYm9vbGVhbjsNCiAgdGltZXM6IG51bWJlcjsNCn07DQoNCmV4cG9ydCB0eXBlIEJyYW5jaFZpZXdBbnN3ZXIgPSB7DQogIGxhYmVsOiBzdHJpbmc7DQogIGRldGFpbDogc3RyaW5nIHwgdW5kZWZpbmVkOw0KfTsNCg0KZXhwb3J0IHR5cGUgQ2FzZUxhYmVsSW5mbyA9IHsNCiAgaWQ6IHN0cmluZzsNCiAgcmF3VGFnOiBzdHJpbmc7DQogIHBhcmVudFRhZzogc3RyaW5nIHwgdW5kZWZpbmVkOw0KICBnb2FsOiBzdHJpbmc7DQogIHN0YXR1czogQnJhbmNoU3RhdHVzOw0KICBpc0xlYWY6IGJvb2xlYW47DQp9Ow0KDQpleHBvcnQgdHlwZSBMZWFuVmlld1RpdGxlID0gew0KICBsZW1tYXM6IHN0cmluZyB8IHVuZGVmaW5lZDsNCiAgcHJvb2Y6IHN0cmluZyB8IHVuZGVmaW5lZDsNCn07DQoNCmV4cG9ydCBjb25zdCBsZWFuVmlld0NoZWNrZWQ6IHVuaXF1ZSBzeW1ib2wgPSBTeW1ib2woImxlYW5WaWV3Q2hlY2tlZCIpOw0KDQpleHBvcnQgdHlwZSBDaGVja2VkTGVhblZpZXcgPSB7DQogIHJlYWRvbmx5IFtsZWFuVmlld0NoZWNrZWRdOiB0cnVlOw0KICByZWFkb25seSB0aXRsZTogTGVhblZpZXdUaXRsZSB8IHVuZGVmaW5lZDsNCiAgcmVhZG9ubHkgbGVtbWE6ICgoaW5mbzogTGVtbWFWaWV3SW5mbykgPT4gTGVtbWFWaWV3QW5zd2VyIHwgdW5kZWZpbmVkKSB8IHVuZGVmaW5lZDsNCiAgcmVhZG9ubHkgZ3JvdXA6ICgoaW5mbzogTGVtbWFWaWV3SW5mbykgPT4gc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZCkgfCB1bmRlZmluZWQ7DQogIHJlYWRvbmx5IGJyYW5jaDogKChpbmZvOiBCcmFuY2hWaWV3SW5mbykgPT4gQnJhbmNoVmlld0Fuc3dlciB8IHVuZGVmaW5lZCkgfCB1bmRlZmluZWQ7DQogIHJlYWRvbmx5IGNhc2VMYWJlbDogKCh0YWc6IHN0cmluZywgaW5mbzogQ2FzZUxhYmVsSW5mbykgPT4gc3RyaW5nIHwgdW5kZWZpbmVkKSB8IHVuZGVmaW5lZDsNCn07DQoNCmV4cG9ydCB0eXBlIExlbW1hVmlld0FwcGxpZWQgPSB7DQogIGdyYXBoOiBMZW1tYUdyYXBoOw0KICBsYWJlbHM6IE1hcDxzdHJpbmcsIHN0cmluZz47DQogIGdyb3VwczogTWFwPHN0cmluZywgc3RyaW5nIHwgbnVsbD47DQogIGhpZGRlbkNvdW50OiBudW1iZXI7DQp9Ow0KDQpleHBvcnQgdHlwZSBMZWFuQ29tcGlsZU9wdGlvbnMgPSB7DQogIHZpZXc/OiBDaGVja2VkTGVhblZpZXc7DQogIHRhY3RpY3M/OiBib29sZWFuOw0KfTsNCg0KZXhwb3J0IHR5cGUgRmxvd1NoYXBlID0gImJveCIgfCAicm91bmQiIHwgImhleGFnb24iIHwgImNpcmNsZSIgfCAic3R1YiI7DQpleHBvcnQgdHlwZSBGbG93Tm9kZSA9IHsgaWQ6IHN0cmluZzsgbGluZXM6IHN0cmluZ1tdOyBzaGFwZTogRmxvd1NoYXBlOyBjbGFzc2VzOiBzdHJpbmdbXSB9Ow0KZXhwb3J0IHR5cGUgRmxvd0VkZ2UgPSB7DQogIGZyb206IHN0cmluZzsNCiAgdG86IHN0cmluZzsNCiAgbGFiZWw6IHN0cmluZyB8IHVuZGVmaW5lZDsNCiAgZG90dGVkOiBib29sZWFuOw0KICB0aGljazogYm9vbGVhbjsNCn07DQpleHBvcnQgdHlwZSBGbG93ID0gew0KICB0aXRsZTogc3RyaW5nIHwgdW5kZWZpbmVkOw0KICBub2RlczogRmxvd05vZGVbXTsNCiAgZWRnZXM6IEZsb3dFZGdlW107DQogIGdyb3VwczogeyB0aXRsZTogc3RyaW5nOyBub2Rlczogc3RyaW5nW10gfVtdOw0KICBsZWdlbmQ6IHsgdGV4dDogc3RyaW5nOyBjbHM6IHN0cmluZyB9W107DQp9Ow0KDQpleHBvcnQgdHlwZSBDb21waWxlT3V0cHV0ID0gew0KICByZXBvcnQ6IHN0cmluZzsNCiAgZmlsZXM6IE1hcDxzdHJpbmcsIHN0cmluZz47DQogIGV4aXQ6IDAgfCAxOw0KfTsNCg0KY29uc3QgU1RBTkRBUkRfU0VUOiBSZWFkb25seVNldDxzdHJpbmc+ID0gbmV3IFNldChTVEFOREFSRF9BWElPTVMpOw0KY29uc3QgQ09NUElMRVJfU0VUOiBSZWFkb25seVNldDxzdHJpbmc+ID0gbmV3IFNldChDT01QSUxFUl9BWElPTVMpOw0KY29uc3QgTkFUSVZFX0FYSU9NX1JFID0gLyg/Ol58XC4pX25hdGl2ZVwuW14uXStcLmF4KD86X1xkKyk/JC87DQoNCmNvbnN0IFNUQU5EQVJEX0NBU0VfVEFHUzogUmVhZG9ubHk8UmVjb3JkPHN0cmluZywgc3RyaW5nPj4gPSB7DQogIG1wOiAiRm9yd2FyZCIsDQogIG1wcjogIlJldmVyc2UiLA0KICBpbmw6ICJMZWZ0IGNhc2UiLA0KICBpbnI6ICJSaWdodCBjYXNlIiwNCiAgemVybzogIkJhc2UgY2FzZSIsDQogIHN1Y2M6ICJJbmR1Y3RpdmUgc3RlcCIsDQogIG5pbDogIkVtcHR5IGxpc3QiLA0KICBjb25zOiAiTm9uLWVtcHR5IGxpc3QiLA0KICB0cnVlOiAiV2hlbiB0cnVlIiwNCiAgZmFsc2U6ICJXaGVuIGZhbHNlIiwNCn07DQoNCmV4cG9ydCBjb25zdCBieVRleHQgPSAoYTogc3RyaW5nLCBiOiBzdHJpbmcpOiBudW1iZXIgPT4gKGEgPCBiID8gLTEgOiBhID4gYiA/IDEgOiAwKTsNCg0KZXhwb3J0IGNvbnN0IGxpc3QgPSAoaXRlbXM6IHJlYWRvbmx5IHN0cmluZ1tdLCBqb2luID0gImFuZCIpOiBzdHJpbmcgPT4NCiAgaXRlbXMubGVuZ3RoIDw9IDINCiAgICA/IGl0ZW1zLmpvaW4oYCAke2pvaW59IGApDQogICAgOiBgJHtpdGVtcy5zbGljZSgwLCAtMSkuam9pbigiLCAiKX0sICR7am9pbn0gJHtpdGVtc1tpdGVtcy5sZW5ndGggLSAxXX1gOw0KDQpleHBvcnQgY29uc3QgaXNTdGFuZGFyZEF4aW9tID0gKG5hbWU6IHN0cmluZyk6IGJvb2xlYW4gPT4gU1RBTkRBUkRfU0VULmhhcyhuYW1lKTsNCg0KZXhwb3J0IGNvbnN0IGlzQ29tcGlsZXJBeGlvbSA9IChuYW1lOiBzdHJpbmcpOiBib29sZWFuID0+IENPTVBJTEVSX1NFVC5oYXMobmFtZSk7DQoNCmV4cG9ydCBjb25zdCBpc05hdGl2ZUF4aW9tID0gKG5hbWU6IHN0cmluZyk6IGJvb2xlYW4gPT4NCiAgQ09NUElMRVJfU0VULmhhcyhuYW1lKSB8fCBOQVRJVkVfQVhJT01fUkUudGVzdChuYW1lKTsNCg0KZXhwb3J0IGNvbnN0IGlzU3ludGhldGljTmF0aXZlQXggPSAobmFtZTogc3RyaW5nKTogYm9vbGVhbiA9PiBOQVRJVkVfQVhJT01fUkUudGVzdChuYW1lKTsNCg0KZXhwb3J0IGNvbnN0IHNvcnRVbmlxdWUgPSAoaXRlbXM6IEl0ZXJhYmxlPHN0cmluZz4pOiBzdHJpbmdbXSA9PiBbLi4ubmV3IFNldChpdGVtcyldLnNvcnQoYnlUZXh0KTsNCg0KZXhwb3J0IGNvbnN0IG11c3QgPSA8SywgVj4obWFwOiBSZWFkb25seU1hcDxLLCBWPiwga2V5OiBLKTogViA9PiB7DQogIGNvbnN0IHZhbHVlID0gbWFwLmdldChrZXkpOw0KICBpZiAodmFsdWUgPT09IHVuZGVmaW5lZCkgdGhyb3cgbmV3IEVycm9yKGBNaXNzaW5nIGtleSAke1N0cmluZyhrZXkpfS5gKTsNCiAgcmV0dXJuIHZhbHVlOw0KfTsNCg0KZXhwb3J0IGNvbnN0IGFwcGVuZCA9IDxLLCBWPihtYXA6IE1hcDxLLCBWW10+LCBrZXk6IEssIHZhbHVlOiBWKTogdm9pZCA9PiB7DQogIGNvbnN0IGxpc3RWYWx1ZSA9IG1hcC5nZXQoa2V5KTsNCiAgaWYgKGxpc3RWYWx1ZSkgbGlzdFZhbHVlLnB1c2godmFsdWUpOw0KICBlbHNlIG1hcC5zZXQoa2V5LCBbdmFsdWVdKTsNCn07DQoNCmV4cG9ydCBjb25zdCBlZGdlS2V5ID0gKGVkZ2U6IHsgZnJvbTogc3RyaW5nOyB0bzogc3RyaW5nIH0pOiBzdHJpbmcgPT4gYCR7ZWRnZS5mcm9tfVwwJHtlZGdlLnRvfWA7DQoNCmV4cG9ydCBjb25zdCBzaG9ydE5hbWUgPSAobmFtZTogc3RyaW5nKTogc3RyaW5nID0+IHsNCiAgY29uc3QgcGFydHMgPSBuYW1lLnNwbGl0KCIuIik7DQogIHJldHVybiBwYXJ0c1twYXJ0cy5sZW5ndGggLSAxXSA/PyBuYW1lOw0KfTsNCg0KZXhwb3J0IGNvbnN0IGZpcnN0U2VudGVuY2UgPSAoZG9jOiBzdHJpbmcpOiBzdHJpbmcgPT4gew0KICBjb25zdCBjbGVhbiA9IGRvYy5yZXBsYWNlKC9ccysvZywgIiAiKS50cmltKCk7DQogIGNvbnN0IG1hdGNoID0gY2xlYW4ubWF0Y2goL14oLis/Wy4hP10pKD86XHN8JCkvKTsNCiAgcmV0dXJuIG1hdGNoID8gbWF0Y2hbMV0gOiBjbGVhbjsNCn07DQoNCmV4cG9ydCBjb25zdCBjbGlwTGluZSA9ICh0ZXh0OiBzdHJpbmcsIHdpZHRoOiBudW1iZXIgPSBMSU5FX1dJRFRIKTogc3RyaW5nID0+IHsNCiAgY29uc3QgY2xlYW4gPSB0ZXh0LnJlcGxhY2UoL1xzKy9nLCAiICIpLnRyaW0oKTsNCiAgY29uc3QgcG9pbnRzID0gQXJyYXkuZnJvbShjbGVhbik7DQogIGlmIChwb2ludHMubGVuZ3RoIDw9IHdpZHRoKSByZXR1cm4gY2xlYW47DQogIGNvbnN0IG1heENvbnRlbnQgPSBNYXRoLm1heCgxLCB3aWR0aCAtIDEpOw0KICBpZiAocG9pbnRzW21heENvbnRlbnRdID09PSAiICIpIHsNCiAgICByZXR1cm4gYCR7cG9pbnRzDQogICAgICAuc2xpY2UoMCwgbWF4Q29udGVudCkNCiAgICAgIC5qb2luKCIiKQ0KICAgICAgLnJlcGxhY2UoL1ssOjsoWy1dKyQvLCAiIikNCiAgICAgIC50cmltRW5kKCl94oCmYDsNCiAgfQ0KICBjb25zdCBzbGljZSA9IHBvaW50cy5zbGljZSgwLCBtYXhDb250ZW50KTsNCiAgY29uc3QgbGFzdFNwYWNlID0gc2xpY2UubGFzdEluZGV4T2YoIiAiKTsNCiAgaWYgKGxhc3RTcGFjZSA+IDApIHsNCiAgICByZXR1cm4gYCR7c2xpY2UNCiAgICAgIC5zbGljZSgwLCBsYXN0U3BhY2UpDQogICAgICAuam9pbigiIikNCiAgICAgIC5yZXBsYWNlKC9bLDo7KFstXSskLywgIiIpDQogICAgICAudHJpbUVuZCgpfeKApmA7DQogIH0NCiAgcmV0dXJuIGAke3NsaWNlLmpvaW4oIiIpfeKApmA7DQp9Ow0KDQpleHBvcnQgY29uc3Qgc3VtbWFyaXplRG9jID0gKGRvYzogc3RyaW5nLCB3aWR0aDogbnVtYmVyID0gTElORV9XSURUSCk6IHN0cmluZyA9PiB7DQogIGNvbnN0IGNsZWFuID0gZmlyc3RTZW50ZW5jZShkb2MpLnJlcGxhY2VBbGwoImAiLCAiIikucmVwbGFjZSgvXHMrL2csICIgIikudHJpbSgpOw0KICBjb25zdCBwb2ludHMgPSBBcnJheS5mcm9tKGNsZWFuKTsNCiAgaWYgKHBvaW50cy5sZW5ndGggPD0gd2lkdGgpIHJldHVybiBjbGVhbjsNCiAgY29uc3QgY29sb25BdCA9IGNsZWFuLmluZGV4T2YoIjogIik7DQogIGlmIChjb2xvbkF0ID49IDApIHsNCiAgICBjb25zdCBwcmVmaXggPSBjbGVhbi5zbGljZSgwLCBjb2xvbkF0KS50cmltRW5kKCk7DQogICAgY29uc3QgcHJlZml4TGVuID0gQXJyYXkuZnJvbShwcmVmaXgpLmxlbmd0aDsNCiAgICBpZiAocHJlZml4TGVuID49IDEyICYmIHByZWZpeExlbiA8PSB3aWR0aCkgcmV0dXJuIHByZWZpeDsNCiAgfQ0KICByZXR1cm4gY2xpcExpbmUoY2xlYW4sIHdpZHRoKTsNCn07DQoNCmV4cG9ydCBjb25zdCBzdHJpcENhc2VQcmVmaXggPSAoaW5wdXQ6IHsNCiAgcmF3VGFnOiBzdHJpbmc7DQogIGFuY2VzdG9yVGFnczogcmVhZG9ubHkgc3RyaW5nW107DQp9KTogc3RyaW5nID0+IHsNCiAgbGV0IGJlc3QgPSBpbnB1dC5yYXdUYWc7DQogIGxldCBsb25nZXN0ID0gLTE7DQogIGZvciAoY29uc3QgYW5jIG9mIGlucHV0LmFuY2VzdG9yVGFncykgew0KICAgIGlmICghYW5jKSBjb250aW51ZTsNCiAgICBjb25zdCBwcmVmaXggPSBgJHthbmN9LmA7DQogICAgaWYgKGlucHV0LnJhd1RhZy5zdGFydHNXaXRoKHByZWZpeCkgJiYgcHJlZml4Lmxlbmd0aCA+IGxvbmdlc3QpIHsNCiAgICAgIGxvbmdlc3QgPSBwcmVmaXgubGVuZ3RoOw0KICAgICAgYmVzdCA9IGlucHV0LnJhd1RhZy5zbGljZShwcmVmaXgubGVuZ3RoKTsNCiAgICB9DQogIH0NCiAgcmV0dXJuIGJlc3Q7DQp9Ow0KDQpleHBvcnQgY29uc3QgaHVtYW5DYXNlVGFnID0gKHRhZzogc3RyaW5nKTogc3RyaW5nID0+DQogIHRhZw0KICAgIC5zcGxpdCgiLiIpDQogICAgLm1hcCgoc2VnbWVudCkgPT4gU1RBTkRBUkRfQ0FTRV9UQUdTW3NlZ21lbnRdID8/IHNlZ21lbnQpDQogICAgLmpvaW4oIiAvICIpOw0KDQpleHBvcnQgY29uc3QgZm9ybWF0UGxhY2UgPSAoYXQ6IFBsYWNlIHwgdW5kZWZpbmVkKTogc3RyaW5nID0+IChhdCA/IGAke2F0LmxpbmV9OiR7YXQuY29sdW1ufWAgOiAiIik7DQoNCmV4cG9ydCBjb25zdCBwbGFjZUxlcSA9IChhOiBQbGFjZSwgYjogUGxhY2UpOiBib29sZWFuID0+DQogIGEubGluZSA8IGIubGluZSB8fCAoYS5saW5lID09PSBiLmxpbmUgJiYgYS5jb2x1bW4gPD0gYi5jb2x1bW4pOw0KDQpleHBvcnQgY29uc3Qgc3BhbkNvbnRhaW5zUGxhY2UgPSAoc3BhbjogU3BhbiwgYXQ6IFBsYWNlKTogYm9vbGVhbiA9Pg0KICBwbGFjZUxlcSh7IGxpbmU6IHNwYW4ubGluZSwgY29sdW1uOiBzcGFuLmNvbHVtbiB9LCBhdCkgJiYNCiAgcGxhY2VMZXEoYXQsIHsgbGluZTogc3Bhbi5lbmRMaW5lLCBjb2x1bW46IHNwYW4uZW5kQ29sdW1uIH0pOw0KDQpleHBvcnQgY29uc3Qgc3BhbkNvbnRhaW5zU3BhbiA9IChvdXRlcjogU3BhbiwgaW5uZXI6IFNwYW4pOiBib29sZWFuID0+DQogIHBsYWNlTGVxKA0KICAgIHsgbGluZTogb3V0ZXIubGluZSwgY29sdW1uOiBvdXRlci5jb2x1bW4gfSwNCiAgICB7IGxpbmU6IGlubmVyLmxpbmUsIGNvbHVtbjogaW5uZXIuY29sdW1uIH0sDQogICkgJiYNCiAgcGxhY2VMZXEoDQogICAgeyBsaW5lOiBpbm5lci5lbmRMaW5lLCBjb2x1bW46IGlubmVyLmVuZENvbHVtbiB9LA0KICAgIHsgbGluZTogb3V0ZXIuZW5kTGluZSwgY29sdW1uOiBvdXRlci5lbmRDb2x1bW4gfSwNCiAgKTsNCg0KZXhwb3J0IGNvbnN0IHNwYW5TdHJpY3RseUluc2lkZSA9IChvdXRlcjogU3BhbiwgaW5uZXI6IFNwYW4pOiBib29sZWFuID0+DQogIHNwYW5Db250YWluc1NwYW4ob3V0ZXIsIGlubmVyKSAmJg0KICAob3V0ZXIubGluZSAhPT0gaW5uZXIubGluZSB8fA0KICAgIG91dGVyLmNvbHVtbiAhPT0gaW5uZXIuY29sdW1uIHx8DQogICAgb3V0ZXIuZW5kTGluZSAhPT0gaW5uZXIuZW5kTGluZSB8fA0KICAgIG91dGVyLmVuZENvbHVtbiAhPT0gaW5uZXIuZW5kQ29sdW1uKTsNCg0KZXhwb3J0IGNvbnN0IHNwYW5TaXplID0gKHNwYW46IFNwYW4pOiBudW1iZXIgPT4NCiAgKHNwYW4uZW5kTGluZSAtIHNwYW4ubGluZSkgKiAxMDAwMCArIChzcGFuLmVuZENvbHVtbiAtIHNwYW4uY29sdW1uKTsNCg0KZXhwb3J0IGNvbnN0IGhhc1N1YnRyZWVNYXJrID0gPFQgZXh0ZW5kcyB7IG1hcmtzOiBSZWFkb25seVNldDxNYXJrPjsgaW50bzogcmVhZG9ubHkgVFtdIH0+KA0KICBibG9jazogVCwNCik6IGJvb2xlYW4gPT4gew0KICBpZiAoYmxvY2subWFya3Muc2l6ZSA+IDApIHJldHVybiB0cnVlOw0KICBmb3IgKGNvbnN0IGNoaWxkIG9mIGJsb2NrLmludG8pIHsNCiAgICBpZiAoaGFzU3VidHJlZU1hcmsoY2hpbGQpKSByZXR1cm4gdHJ1ZTsNCiAgfQ0KICByZXR1cm4gZmFsc2U7DQp9Ow0KDQpleHBvcnQgY29uc3QgdHJ1c3RTdGF0dXNPZiA9IChpbnB1dDogew0KICBvd246IHJlYWRvbmx5IERvdWJ0W107DQogIGJlbG93OiByZWFkb25seSBEb3VidFtdOw0KfSk6IFRydXN0U3RhdHVzID0+IHsNCiAgaWYgKGlucHV0Lm93bi5zb21lKChkKSA9PiBkLmtpbmQgPT09ICJlcnJvciIpKSByZXR1cm4gImVycm9yIjsNCiAgaWYgKGlucHV0Lm93bi5zb21lKChkKSA9PiBkLmtpbmQgPT09ICJzb3JyeSIpKSByZXR1cm4gInNvcnJ5IjsNCiAgaWYgKGlucHV0Lm93bi5zb21lKChkKSA9PiBkLmtpbmQgPT09ICJuYXRpdmUiKSkgcmV0dXJuICJuYXRpdmUiOw0KICBpZiAoaW5wdXQub3duLnNvbWUoKGQpID0+IGQua2luZCA9PT0gImF4aW9tIikpIHJldHVybiAiYXhpb20iOw0KICBpZiAoaW5wdXQuYmVsb3cubGVuZ3RoID4gMCkgcmV0dXJuICJyZXN0c09uIjsNCiAgcmV0dXJuICJjbGVhbiI7DQp9Ow0KDQpleHBvcnQgY29uc3QgYnJhbmNoU3RhdHVzT2YgPSAobWFya3M6IFJlYWRvbmx5U2V0PE1hcms+KTogQnJhbmNoU3RhdHVzID0+IHsNCiAgaWYgKG1hcmtzLmhhcygiZXJyb3IiKSkgcmV0dXJuICJlcnJvciI7DQogIGlmIChtYXJrcy5oYXMoInNvcnJ5IikpIHJldHVybiAic29ycnkiOw0KICBpZiAobWFya3MuaGFzKCJvcGVuIikpIHJldHVybiAib3BlbiI7DQogIGlmIChtYXJrcy5oYXMoInJlc3RzT24iKSkgcmV0dXJuICJyZXN0c09uIjsNCiAgcmV0dXJuICJjbGVhbiI7DQp9Ow0KDQpleHBvcnQgY29uc3QgZG91YnRLZXkgPSAoZDogRG91YnQpOiBzdHJpbmcgPT4gew0KICBzd2l0Y2ggKGQua2luZCkgew0KICAgIGNhc2UgInNvcnJ5IjoNCiAgICBjYXNlICJlcnJvciI6DQogICAgICByZXR1cm4gYCR7ZC5raW5kfVwwJHtkLmlufVwwJHtkLmF0ID8gYCR7ZC5hdC5saW5lfToke2QuYXQuY29sdW1ufWAgOiAiIn1gOw0KICAgIGNhc2UgImF4aW9tIjoNCiAgICBjYXNlICJuYXRpdmUiOg0KICAgICAgcmV0dXJuIGAke2Qua2luZH1cMCR7ZC5uYW1lfWA7DQogICAgZGVmYXVsdDogew0KICAgICAgY29uc3QgX2V4aGF1c3RpdmU6IG5ldmVyID0gZDsNCiAgICAgIHJldHVybiBfZXhoYXVzdGl2ZTsNCiAgICB9DQogIH0NCn07DQoNCmV4cG9ydCBjb25zdCBmb3JtYXREb3VidCA9IChkOiBEb3VidCk6IHN0cmluZyA9PiB7DQogIHN3aXRjaCAoZC5raW5kKSB7DQogICAgY2FzZSAic29ycnkiOg0KICAgICAgcmV0dXJuIGQuYXQNCiAgICAgICAgPyBgdW5wcm92ZW4gZ2FwIChzb3JyeSkgaW4gJHtkLmlufSAoJHtkLmF0LmxpbmV9OiR7ZC5hdC5jb2x1bW59KWANCiAgICAgICAgOiBgdW5wcm92ZW4gZ2FwIChzb3JyeSkgaW4gJHtkLmlufWA7DQogICAgY2FzZSAiZXJyb3IiOg0KICAgICAgcmV0dXJuIGQuYXQNCiAgICAgICAgPyBgZmFpbGluZyBzdGVwIGluICR7ZC5pbn0gKCR7ZC5hdC5saW5lfToke2QuYXQuY29sdW1ufSlgDQogICAgICAgIDogYGZhaWxpbmcgc3RlcCBpbiAke2QuaW59YDsNCiAgICBjYXNlICJuYXRpdmUiOg0KICAgICAgcmV0dXJuIGB1bmNoZWNrZWQgbmF0aXZlIGNvZGUgKCR7ZC5uYW1lfSlgOw0KICAgIGNhc2UgImF4aW9tIjoNCiAgICAgIHJldHVybiBgY3VzdG9tIGF4aW9tICR7ZC5uYW1lfWA7DQogICAgZGVmYXVsdDogew0KICAgICAgY29uc3QgX2V4aGF1c3RpdmU6IG5ldmVyID0gZDsNCiAgICAgIHJldHVybiBfZXhoYXVzdGl2ZTsNCiAgICB9DQogIH0NCn07DQo=
+export const FORMAT_VERSION = 1 as const;
+export const SUPPORTED_LEAN = "v4.34.1" as const;
+export const STANDARD_AXIOMS = ["propext", "Classical.choice", "Quot.sound"] as const;
+export const COMPILER_AXIOMS = [
+  "Lean.ofReduceBool",
+  "Lean.ofReduceNat",
+  "Lean.trustCompiler",
+] as const;
+
+export const LEMMA_NODES = 60;
+export const PROOF_BLOCKS = 40;
+export const BLOCK_LINES = 8;
+export const BLOCK_HYPS = 3;
+export const LINE_WIDTH = 64;
+
+export type GoalId = number;
+export type StepId = number;
+export type Place = { line: number; column: number };
+export type Span = { line: number; column: number; endLine: number; endColumn: number };
+
+export type DeclKind =
+  | "theorem"
+  | "axiom"
+  | "def"
+  | "opaque"
+  | "inductive"
+  | "constructor"
+  | "recursor"
+  | "quot";
+
+export const DECL_KINDS: readonly DeclKind[] = [
+  "theorem",
+  "axiom",
+  "def",
+  "opaque",
+  "inductive",
+  "constructor",
+  "recursor",
+  "quot",
+];
+
+export type SorryUse = { synthetic: boolean; at: Place | undefined; in?: string };
+
+export type Decl = {
+  name: string;
+  userName: string;
+  kind: DeclKind;
+  visible: boolean;
+  isUserDef: boolean;
+  module: string;
+  line: number | undefined;
+  doc: string | undefined;
+  statement: string;
+  group: string[];
+  uses: string[];
+  sorries: SorryUse[];
+};
+
+export type Outside = {
+  name: string;
+  kind: DeclKind;
+  home: string;
+  axioms: string[];
+};
+
+export type Hyp = { name: string; type: string; value: string | undefined };
+
+export type GoalFinal = "assigned" | "open" | "gone";
+export type GoalClosedBy = "proof" | "sorry" | "error" | undefined;
+
+export type Goal = {
+  id: GoalId;
+  tag: string | undefined;
+  hyps: number[];
+  target: string;
+  final: GoalFinal;
+  closedBy: GoalClosedBy;
+};
+
+export type Step = {
+  id: StepId;
+  kind: string;
+  text: string;
+  span: Span;
+  names: string[];
+};
+
+export type Event = {
+  step: StepId;
+  before: GoalId[];
+  after: GoalId[];
+  assigned: GoalId[];
+  declared: GoalId[];
+  reach: [GoalId, GoalId[]][];
+  children: Event[];
+};
+
+export type Root = { goal: GoalId; where: "body" | "term" | "termination" };
+
+export type Script = {
+  bodyText: string;
+  roots: Root[];
+  goals: Goal[];
+  hyps: Hyp[];
+  steps: Step[];
+  events: Event[];
+  partial?: boolean;
+};
+
+export type Message = { severity: "error" | "warning"; at: Place; text: string };
+
+export type Facts = {
+  format: 1;
+  lean: string;
+  file: string;
+  module: string;
+  package: string | undefined;
+  target: string;
+  targetSpan: Span;
+  axioms: string[];
+  decls: Decl[];
+  outside: Outside[];
+  script: Script | undefined;
+  messages: Message[];
+};
+
+export type Through = "proof" | "definition";
+
+export type LemmaSorry = {
+  in: string;
+  synthetic: boolean;
+  at: Place | undefined;
+};
+
+export type Lemma = {
+  decl: Decl;
+  to: { name: string; through: Through }[];
+  library: string[];
+  axioms: string[];
+  sorries: LemmaSorry[];
+};
+
+export type LemmaGraph = {
+  target: string;
+  lemmas: Map<string, Lemma>;
+  reducedEdges: number;
+};
+
+export type DoubtKind = "sorry" | "error" | "axiom" | "native";
+
+export type Doubt =
+  | { kind: "sorry" | "error"; in: string; at: Place | undefined }
+  | { kind: "axiom" | "native"; name: string };
+
+export type Trust = {
+  own: Map<string, Doubt[]>;
+  below: Map<string, Doubt[]>;
+  paths: { doubt: Doubt; path: string[] }[];
+};
+
+export type TrustStatus = "clean" | "sorry" | "error" | "axiom" | "native" | "restsOn";
+export type BranchStatus = "clean" | "sorry" | "error" | "open" | "restsOn";
+
+export type BudgetedLemmas = {
+  graph: LemmaGraph;
+  kept: Set<string>;
+  hidden: Map<string, number>;
+  total: number;
+  cut: number;
+};
+
+export type Close = { step: StepId; opens: GoalId[] };
+export type ProofTree = { roots: Root[]; closes: Map<GoalId, Close>; notes: string[] };
+
+export type Mark = "sorry" | "error" | "open" | "restsOn";
+export type Block = {
+  entry: GoalId;
+  steps: StepId[];
+  inlined: Map<StepId, string[]>;
+  errorLabel: string | undefined;
+  last: GoalId;
+  into: Block[];
+  marks: Set<Mark>;
+  restsOnKinds?: Set<DoubtKind>;
+};
+
+export type RootBlock = { root: Root; block: Block };
+
+export type FoldedEntry = {
+  entry: GoalId;
+  last: GoalId;
+  tag: string | undefined;
+  steps: StepId[];
+  inlined: Map<StepId, string[]>;
+  errorLabel: string | undefined;
+};
+
+export type Drawn = Omit<Block, "into"> & {
+  into: Drawn[];
+  times: number;
+  tags: string[];
+  differentGoals: boolean;
+  foldedEntries: FoldedEntry[];
+  hidden: { steps: number; cases: number } | undefined;
+};
+
+export type RootDrawn = { root: Root; block: Drawn };
+
+export type BudgetedBlocks = {
+  roots: RootDrawn[];
+  totalBlocks: number;
+  shownBlocks: number;
+  hiddenBlocks: number;
+};
+
+export type Verdict = {
+  clean: boolean;
+  reasons: string[];
+};
+
+export type LemmaViewInfo = {
+  name: string;
+  userName: string;
+  shortName: string;
+  kind: DeclKind;
+  module: string;
+  line: number | undefined;
+  doc: string | undefined;
+  statement: string;
+  isTarget: boolean;
+  status: TrustStatus;
+  axioms: string[];
+  library: string[];
+};
+
+export type LemmaViewAnswer =
+  | { hide: true }
+  | { hide: false; label: string; group: string | undefined };
+
+export type BranchViewInfo = {
+  id: string;
+  goal: string;
+  newHyps: Hyp[];
+  tactics: string[];
+  lemmas: string[];
+  status: BranchStatus;
+  caseTag: string | undefined;
+  rawCaseTag: string | undefined;
+  depth: number;
+  isRoot: boolean;
+  isLeaf: boolean;
+  times: number;
+};
+
+export type BranchViewAnswer = {
+  label: string;
+  detail: string | undefined;
+};
+
+export type CaseLabelInfo = {
+  id: string;
+  rawTag: string;
+  parentTag: string | undefined;
+  goal: string;
+  status: BranchStatus;
+  isLeaf: boolean;
+};
+
+export type LeanViewTitle = {
+  lemmas: string | undefined;
+  proof: string | undefined;
+};
+
+export const leanViewChecked: unique symbol = Symbol("leanViewChecked");
+
+export type CheckedLeanView = {
+  readonly [leanViewChecked]: true;
+  readonly title: LeanViewTitle | undefined;
+  readonly lemma: ((info: LemmaViewInfo) => LemmaViewAnswer | undefined) | undefined;
+  readonly group: ((info: LemmaViewInfo) => string | null | undefined) | undefined;
+  readonly branch: ((info: BranchViewInfo) => BranchViewAnswer | undefined) | undefined;
+  readonly caseLabel: ((tag: string, info: CaseLabelInfo) => string | undefined) | undefined;
+};
+
+export type LemmaViewApplied = {
+  graph: LemmaGraph;
+  labels: Map<string, string>;
+  groups: Map<string, string | null>;
+  hiddenCount: number;
+};
+
+export type LeanCompileOptions = {
+  view?: CheckedLeanView;
+  tactics?: boolean;
+};
+
+export type FlowShape = "box" | "round" | "hexagon" | "circle" | "stub";
+export type FlowNode = { id: string; lines: string[]; shape: FlowShape; classes: string[] };
+export type FlowEdge = {
+  from: string;
+  to: string;
+  label: string | undefined;
+  dotted: boolean;
+  thick: boolean;
+};
+export type Flow = {
+  title: string | undefined;
+  nodes: FlowNode[];
+  edges: FlowEdge[];
+  groups: { title: string; nodes: string[] }[];
+  legend: { text: string; cls: string }[];
+};
+
+export type CompileOutput = {
+  report: string;
+  files: Map<string, string>;
+  exit: 0 | 1;
+};
+
+const STANDARD_SET: ReadonlySet<string> = new Set(STANDARD_AXIOMS);
+const COMPILER_SET: ReadonlySet<string> = new Set(COMPILER_AXIOMS);
+const NATIVE_AXIOM_RE = /(?:^|\.)_native\.[^.]+\.ax(?:_\d+)?$/;
+
+const STANDARD_CASE_TAGS: Readonly<Record<string, string>> = {
+  mp: "Forward",
+  mpr: "Reverse",
+  inl: "Left case",
+  inr: "Right case",
+  zero: "Base case",
+  succ: "Inductive step",
+  nil: "Empty list",
+  cons: "Non-empty list",
+  true: "When true",
+  false: "When false",
+};
+
+export const byText = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0);
+
+export const list = (items: readonly string[], join = "and"): string =>
+  items.length <= 2
+    ? items.join(` ${join} `)
+    : `${items.slice(0, -1).join(", ")}, ${join} ${items[items.length - 1]}`;
+
+export const isStandardAxiom = (name: string): boolean => STANDARD_SET.has(name);
+
+export const isCompilerAxiom = (name: string): boolean => COMPILER_SET.has(name);
+
+export const isNativeAxiom = (name: string): boolean =>
+  COMPILER_SET.has(name) || NATIVE_AXIOM_RE.test(name);
+
+export const isSyntheticNativeAx = (name: string): boolean => NATIVE_AXIOM_RE.test(name);
+
+export const sortUnique = (items: Iterable<string>): string[] => [...new Set(items)].sort(byText);
+
+export const must = <K, V>(map: ReadonlyMap<K, V>, key: K): V => {
+  const value = map.get(key);
+  if (value === undefined) throw new Error(`Missing key ${String(key)}.`);
+  return value;
+};
+
+export const append = <K, V>(map: Map<K, V[]>, key: K, value: V): void => {
+  const listValue = map.get(key);
+  if (listValue) listValue.push(value);
+  else map.set(key, [value]);
+};
+
+export const edgeKey = (edge: { from: string; to: string }): string => `${edge.from}\0${edge.to}`;
+
+export const shortName = (name: string): string => {
+  const parts = name.split(".");
+  return parts[parts.length - 1] ?? name;
+};
+
+export const firstSentence = (doc: string): string => {
+  const clean = doc.replace(/\s+/g, " ").trim();
+  const match = clean.match(/^(.+?[.!?])(?:\s|$)/);
+  return match ? match[1] : clean;
+};
+
+export const clipLine = (text: string, width: number = LINE_WIDTH): string => {
+  const clean = text.replace(/\s+/g, " ").trim();
+  const points = Array.from(clean);
+  if (points.length <= width) return clean;
+  const maxContent = Math.max(1, width - 1);
+  if (points[maxContent] === " ") {
+    return `${points
+      .slice(0, maxContent)
+      .join("")
+      .replace(/[,:;([-]+$/, "")
+      .trimEnd()}…`;
+  }
+  const slice = points.slice(0, maxContent);
+  const lastSpace = slice.lastIndexOf(" ");
+  if (lastSpace > 0) {
+    return `${slice
+      .slice(0, lastSpace)
+      .join("")
+      .replace(/[,:;([-]+$/, "")
+      .trimEnd()}…`;
+  }
+  return `${slice.join("")}…`;
+};
+
+export const summarizeDoc = (doc: string, width: number = LINE_WIDTH): string => {
+  const clean = firstSentence(doc).replaceAll("`", "").replace(/\s+/g, " ").trim();
+  const points = Array.from(clean);
+  if (points.length <= width) return clean;
+  const colonAt = clean.indexOf(": ");
+  if (colonAt >= 0) {
+    const prefix = clean.slice(0, colonAt).trimEnd();
+    const prefixLen = Array.from(prefix).length;
+    if (prefixLen >= 12 && prefixLen <= width) return prefix;
+  }
+  return clipLine(clean, width);
+};
+
+export const stripCasePrefix = (input: {
+  rawTag: string;
+  ancestorTags: readonly string[];
+}): string => {
+  let best = input.rawTag;
+  let longest = -1;
+  for (const anc of input.ancestorTags) {
+    if (!anc) continue;
+    const prefix = `${anc}.`;
+    if (input.rawTag.startsWith(prefix) && prefix.length > longest) {
+      longest = prefix.length;
+      best = input.rawTag.slice(prefix.length);
+    }
+  }
+  return best;
+};
+
+export const humanCaseTag = (tag: string): string =>
+  tag
+    .split(".")
+    .map((segment) => STANDARD_CASE_TAGS[segment] ?? segment)
+    .join(" / ");
+
+export const formatPlace = (at: Place | undefined): string => (at ? `${at.line}:${at.column}` : "");
+
+export const placeLeq = (a: Place, b: Place): boolean =>
+  a.line < b.line || (a.line === b.line && a.column <= b.column);
+
+export const spanContainsPlace = (span: Span, at: Place): boolean =>
+  placeLeq({ line: span.line, column: span.column }, at) &&
+  placeLeq(at, { line: span.endLine, column: span.endColumn });
+
+export const spanContainsSpan = (outer: Span, inner: Span): boolean =>
+  placeLeq(
+    { line: outer.line, column: outer.column },
+    { line: inner.line, column: inner.column },
+  ) &&
+  placeLeq(
+    { line: inner.endLine, column: inner.endColumn },
+    { line: outer.endLine, column: outer.endColumn },
+  );
+
+export const spanStrictlyInside = (outer: Span, inner: Span): boolean =>
+  spanContainsSpan(outer, inner) &&
+  (outer.line !== inner.line ||
+    outer.column !== inner.column ||
+    outer.endLine !== inner.endLine ||
+    outer.endColumn !== inner.endColumn);
+
+export const spanSize = (span: Span): number =>
+  (span.endLine - span.line) * 10000 + (span.endColumn - span.column);
+
+export const hasSubtreeMark = <T extends { marks: ReadonlySet<Mark>; into: readonly T[] }>(
+  block: T,
+): boolean => {
+  if (block.marks.size > 0) return true;
+  for (const child of block.into) {
+    if (hasSubtreeMark(child)) return true;
+  }
+  return false;
+};
+
+export const trustStatusOf = (input: {
+  own: readonly Doubt[];
+  below: readonly Doubt[];
+}): TrustStatus => {
+  if (input.own.some((d) => d.kind === "error")) return "error";
+  if (input.own.some((d) => d.kind === "sorry")) return "sorry";
+  if (input.own.some((d) => d.kind === "native")) return "native";
+  if (input.own.some((d) => d.kind === "axiom")) return "axiom";
+  if (input.below.length > 0) return "restsOn";
+  return "clean";
+};
+
+export const branchStatusOf = (marks: ReadonlySet<Mark>): BranchStatus => {
+  if (marks.has("error")) return "error";
+  if (marks.has("sorry")) return "sorry";
+  if (marks.has("open")) return "open";
+  if (marks.has("restsOn")) return "restsOn";
+  return "clean";
+};
+
+export const doubtKey = (d: Doubt): string => {
+  switch (d.kind) {
+    case "sorry":
+    case "error":
+      return `${d.kind}\0${d.in}\0${d.at ? `${d.at.line}:${d.at.column}` : ""}`;
+    case "axiom":
+    case "native":
+      return `${d.kind}\0${d.name}`;
+    default: {
+      const _exhaustive: never = d;
+      return _exhaustive;
+    }
+  }
+};
+
+export const formatDoubt = (d: Doubt): string => {
+  switch (d.kind) {
+    case "sorry":
+      return d.at
+        ? `unproven gap (sorry) in ${d.in} (${d.at.line}:${d.at.column})`
+        : `unproven gap (sorry) in ${d.in}`;
+    case "error":
+      return d.at
+        ? `failing step in ${d.in} (${d.at.line}:${d.at.column})`
+        : `failing step in ${d.in}`;
+    case "native":
+      return `unchecked native code (${d.name})`;
+    case "axiom":
+      return `custom axiom ${d.name}`;
+    default: {
+      const _exhaustive: never = d;
+      return _exhaustive;
+    }
+  }
+};

@@ -1,1 +1,119 @@
-aW1wb3J0IHsgdHlwZSBDaGVja2VkVmlldywgY2hlY2tlZCwgbGlzdCwgdHlwZSBWYWx1ZSwgdHlwZSBWYXJzIH0gZnJvbSAiLi4vaXIudHMiOw0KDQp0eXBlIEpzb24gPSBib29sZWFuIHwgbnVtYmVyIHwgc3RyaW5nIHwgSnNvbltdIHwgeyBba2V5OiBzdHJpbmddOiBKc29uIH07DQoNCmNvbnN0IHByb2plY3RlZCA9IG5ldyBXZWFrTWFwPG9iamVjdCwgSnNvbj4oKTsNCg0KZXhwb3J0IGNvbnN0IGpzb24gPSAodjogVmFsdWUpOiBKc29uID0+IHsNCiAgaWYgKHR5cGVvZiB2ICE9PSAib2JqZWN0IikgcmV0dXJuIHY7DQogIGlmICh2LmtpbmQgPT09ICJtb2RlbCIpIHJldHVybiB2Lm5hbWU7DQogIGxldCBqID0gcHJvamVjdGVkLmdldCh2KTsNCiAgaWYgKGogPT09IHVuZGVmaW5lZCkgew0KICAgIGlmICh2LmtpbmQgPT09ICJpbnRlcnZhbCIpIHsNCiAgICAgIGNvbnN0IG1lbWJlcnM6IEpzb25bXSA9IFtdOw0KICAgICAgZm9yIChsZXQgayA9IHYubG87IGsgPD0gdi5oaTsgaysrKSBtZW1iZXJzLnB1c2goayk7DQogICAgICBqID0gbWVtYmVyczsNCiAgICB9IGVsc2UgaWYgKHYua2luZCA9PT0gInNldCIpIHsNCiAgICAgIGNvbnN0IG1lbWJlcnM6IEpzb25bXSA9IFtdOw0KICAgICAgZm9yIChjb25zdCBtIG9mIHYubWVtYmVycykgbWVtYmVycy5wdXNoKGpzb24obSkpOw0KICAgICAgaiA9IG1lbWJlcnM7DQogICAgfSBlbHNlIHsNCiAgICAgIGNvbnN0IGZpZWxkczogW3N0cmluZywgSnNvbl1bXSA9IFtdOw0KICAgICAgZm9yIChsZXQgaSA9IDA7IGkgPCB2LmtleXMubGVuZ3RoOyBpKyspIHsNCiAgICAgICAgY29uc3QgayA9IGpzb24odi5rZXlzW2ldKTsNCiAgICAgICAgZmllbGRzLnB1c2goW3R5cGVvZiBrID09PSAib2JqZWN0IiA/IEpTT04uc3RyaW5naWZ5KGspIDogU3RyaW5nKGspLCBqc29uKHYudmFsdWVzW2ldKV0pOw0KICAgICAgfQ0KICAgICAgaiA9IE9iamVjdC5mcm9tRW50cmllcyhmaWVsZHMpOw0KICAgIH0NCiAgICBwcm9qZWN0ZWQuc2V0KHYsIGopOw0KICB9DQogIHJldHVybiBqOw0KfTsNCg0KY29uc3QgcHJvamVjdGVkVmFycyA9IG5ldyBXZWFrTWFwPFZhcnMsIHsgW25hbWU6IHN0cmluZ106IEpzb24gfT4oKTsNCg0KY29uc3QganNvblZhcnMgPSAodmFyczogVmFycykgPT4gew0KICBsZXQgaiA9IHByb2plY3RlZFZhcnMuZ2V0KHZhcnMpOw0KICBpZiAoaiA9PT0gdW5kZWZpbmVkKSB7DQogICAgY29uc3QgZmllbGRzOiBbc3RyaW5nLCBKc29uXVtdID0gW107DQogICAgZm9yIChjb25zdCBbbmFtZSwgdl0gb2YgT2JqZWN0LmVudHJpZXModmFycykpIGZpZWxkcy5wdXNoKFtuYW1lLCBqc29uKHYpXSk7DQogICAgaiA9IE9iamVjdC5mcm9tRW50cmllcyhmaWVsZHMpOw0KICAgIHByb2plY3RlZFZhcnMuc2V0KHZhcnMsIGopOw0KICB9DQogIHJldHVybiBqOw0KfTsNCg0KY29uc3QgVEhFTUVfQ09MT1JTID0gWyJibHVlIiwgIm9yYW5nZSIsICJwdXJwbGUiLCAieWVsbG93IiwgInRlYWwiLCAidGFuIiwgInBpbmsiXTsNCg0KY29uc3QgaXNGdW5jdGlvbiA9ICh2OiB1bmtub3duKTogdiBpcyAoLi4uYXJnczogdW5rbm93bltdKSA9PiB1bmtub3duID0+IHR5cGVvZiB2ID09PSAiZnVuY3Rpb24iOw0KDQpjb25zdCBpc1BsYWluT2JqZWN0ID0gKHY6IHVua25vd24pOiB2IGlzIHsgW2tleTogc3RyaW5nXTogdW5rbm93biB9ID0+IHsNCiAgaWYgKHR5cGVvZiB2ICE9PSAib2JqZWN0IiB8fCB2ID09PSBudWxsKSByZXR1cm4gZmFsc2U7DQogIGNvbnN0IHByb3RvID0gT2JqZWN0LmdldFByb3RvdHlwZU9mKHYpOw0KICByZXR1cm4gcHJvdG8gPT09IE9iamVjdC5wcm90b3R5cGUgfHwgcHJvdG8gPT09IG51bGw7DQp9Ow0KDQpjb25zdCBpc1N0cmluZyA9ICh2OiB1bmtub3duKSA9PiB0eXBlb2YgdiA9PT0gInN0cmluZyI7DQoNCmNvbnN0IFZJRVdfRVhQT1JUUyA9IFsic3RhdGUiLCAic3RlcCIsICJncm91cCIsICJjb2xvcnMiLCAidGl0bGUiXTsNCg0KdHlwZSBJbnNwZWN0ID0gKHZhbHVlOiB1bmtub3duLCBvcHRpb25zOiB7IGJyZWFrTGVuZ3RoOiBudW1iZXIgfSkgPT4gc3RyaW5nOw0KDQpleHBvcnQgZnVuY3Rpb24gY2hlY2tWaWV3KA0KICB2aWV3OiB7IHJlYWRvbmx5IFtuYW1lOiBzdHJpbmddOiB1bmtub3duIH0sDQogIGluc3BlY3Q6IEluc3BlY3QsDQopOiBDaGVja2VkVmlldyB7DQogIGNvbnN0IGxpdGVyYWwgPSAodjogdW5rbm93bikgPT4NCiAgICB0eXBlb2YgdiA9PT0gInN0cmluZyIgPyBKU09OLnN0cmluZ2lmeSh2KSA6IGluc3BlY3QodiwgeyBicmVha0xlbmd0aDogSW5maW5pdHkgfSk7DQogIGNvbnN0IGV4dHJhOiBzdHJpbmdbXSA9IFtdOw0KICBmb3IgKGNvbnN0IG5hbWUgb2YgT2JqZWN0LmtleXModmlldykpIGlmICghVklFV19FWFBPUlRTLmluY2x1ZGVzKG5hbWUpKSBleHRyYS5wdXNoKG5hbWUpOw0KICBpZiAoZXh0cmEubGVuZ3RoKQ0KICAgIHRocm93IG5ldyBFcnJvcigNCiAgICAgIGBUaGUgdmlldyBleHBvcnRzICR7bGlzdChleHRyYSl9LCB3aGljaCB0aGUgY29tbWFuZCBkb2VzIG5vdCByZWFkLiBFeHBvcnQgb25seSAke2xpc3QoVklFV19FWFBPUlRTKX0uYCwNCiAgICApOw0KICBjb25zdCB3cm9uZzogc3RyaW5nW10gPSBbXTsNCiAgY29uc3QgcGljayA9IDxUPihuYW1lOiBzdHJpbmcsIGtpbmQ6IHN0cmluZywgZml0czogKHY6IHVua25vd24pID0+IHYgaXMgVCkgPT4gew0KICAgIGNvbnN0IHYgPSB2aWV3W25hbWVdOw0KICAgIGlmICh2ID09PSB1bmRlZmluZWQgfHwgZml0cyh2KSkgcmV0dXJuIHY7DQogICAgd3JvbmcucHVzaChgJHtuYW1lfSBtdXN0IGJlICR7a2luZH1gKTsNCiAgICByZXR1cm4gdW5kZWZpbmVkOw0KICB9Ow0KICBjb25zdCBzdGF0ZSA9IHBpY2soInN0YXRlIiwgImEgZnVuY3Rpb24iLCBpc0Z1bmN0aW9uKTsNCiAgY29uc3Qgc3RlcCA9IHBpY2soInN0ZXAiLCAiYSBmdW5jdGlvbiIsIGlzRnVuY3Rpb24pOw0KICBjb25zdCBncm91cCA9IHBpY2soImdyb3VwIiwgImEgZnVuY3Rpb24iLCBpc0Z1bmN0aW9uKTsNCiAgY29uc3QgZXhwb3J0ZWQgPSBwaWNrKCJjb2xvcnMiLCAiYSBwbGFpbiBvYmplY3QiLCBpc1BsYWluT2JqZWN0KTsNCiAgY29uc3QgdGl0bGUgPSBwaWNrKCJ0aXRsZSIsICJhIHN0cmluZyIsIGlzU3RyaW5nKTsNCiAgaWYgKHdyb25nLmxlbmd0aCkgdGhyb3cgbmV3IEVycm9yKGBUaGUgdmlldydzICR7bGlzdCh3cm9uZyl9LmApOw0KICBpZiAoZ3JvdXAgIT09IHVuZGVmaW5lZCAmJiBleHBvcnRlZCA9PT0gdW5kZWZpbmVkKQ0KICAgIHRocm93IG5ldyBFcnJvcigiVGhlIHZpZXcgZXhwb3J0cyBncm91cCgpIGJ1dCBubyBjb2xvcnMuIEdpdmUgZWFjaCBncm91cCBhIGNvbG9yIGluIGNvbG9ycy4iKTsNCiAgY29uc3QgY29sb3JzOiB7IFtncm91cDogc3RyaW5nXTogc3RyaW5nIH0gPSBPYmplY3QuY3JlYXRlKG51bGwpOw0KICBjb25zdCBiYWQ6IHN0cmluZ1tdID0gW107DQogIGZvciAoY29uc3QgW25hbWUsIGNvbG9yXSBvZiBPYmplY3QuZW50cmllcyhleHBvcnRlZCA/PyB7fSkpIHsNCiAgICBpZiAodHlwZW9mIGNvbG9yID09PSAic3RyaW5nIiAmJiBUSEVNRV9DT0xPUlMuaW5jbHVkZXMoY29sb3IpKSBjb2xvcnNbbmFtZV0gPSBjb2xvcjsNCiAgICBlbHNlIGJhZC5wdXNoKGAke0pTT04uc3RyaW5naWZ5KG5hbWUpfSB0aGUgY29sb3IgJHtsaXRlcmFsKGNvbG9yKX1gKTsNCiAgfQ0KICBpZiAoYmFkLmxlbmd0aCkNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgVGhlIHZpZXcncyBjb2xvcnMgZ2l2ZSAke2xpc3QoYmFkKX0uIEdpdmUgZWFjaCBncm91cCAke2xpc3QoVEhFTUVfQ09MT1JTLCAib3IiKX0uYCwNCiAgICApOw0KICBjb25zdCBuYW1lZCA9DQogICAgZ3JvdXAgJiYNCiAgICAoKHZhcnM6IFZhcnMpID0+IHsNCiAgICAgIGNvbnN0IGcgPSBncm91cChqc29uVmFycyh2YXJzKSk7DQogICAgICBpZiAoZyAhPT0gdW5kZWZpbmVkICYmICFPYmplY3QuaGFzT3duKGNvbG9ycywgdHlwZW9mIGcgPT09ICJzeW1ib2wiID8gZyA6IFN0cmluZyhnKSkpDQogICAgICAgIHRocm93IG5ldyBFcnJvcigNCiAgICAgICAgICBgVGhlIHZpZXcncyBncm91cCgpIHJldHVybmVkICR7bGl0ZXJhbChnKX0sIHdoaWNoIGNvbG9ycyBkb2VzIG5vdCBuYW1lLiBHaXZlIGVhY2ggZ3JvdXAgYSBjb2xvciBpbiBjb2xvcnMuYCwNCiAgICAgICAgKTsNCiAgICAgIHJldHVybiBnOw0KICAgIH0pOw0KICByZXR1cm4gew0KICAgIHN0YXRlOiBzdGF0ZSAmJiAoKHZhcnM6IFZhcnMpID0+IHN0YXRlKGpzb25WYXJzKHZhcnMpKSksDQogICAgc3RlcDoNCiAgICAgIHN0ZXAgJiYNCiAgICAgICgoYWN0aW9uOiBzdHJpbmcsIGZyb206IFZhcnMsIHRvOiBWYXJzKSA9PiBzdGVwKGFjdGlvbiwganNvblZhcnMoZnJvbSksIGpzb25WYXJzKHRvKSkpLA0KICAgIGdyb3VwOiBuYW1lZCwNCiAgICBjb2xvcnMsDQogICAgdGl0bGUsDQogICAgW2NoZWNrZWRdOiB0cnVlLA0KICB9Ow0KfQ0K
+import { type CheckedView, checked, list, type Value, type Vars } from "../ir.ts";
+
+type Json = boolean | number | string | Json[] | { [key: string]: Json };
+
+const projected = new WeakMap<object, Json>();
+
+export const json = (v: Value): Json => {
+  if (typeof v !== "object") return v;
+  if (v.kind === "model") return v.name;
+  let j = projected.get(v);
+  if (j === undefined) {
+    if (v.kind === "interval") {
+      const members: Json[] = [];
+      for (let k = v.lo; k <= v.hi; k++) members.push(k);
+      j = members;
+    } else if (v.kind === "set") {
+      const members: Json[] = [];
+      for (const m of v.members) members.push(json(m));
+      j = members;
+    } else {
+      const fields: [string, Json][] = [];
+      for (let i = 0; i < v.keys.length; i++) {
+        const k = json(v.keys[i]);
+        fields.push([typeof k === "object" ? JSON.stringify(k) : String(k), json(v.values[i])]);
+      }
+      j = Object.fromEntries(fields);
+    }
+    projected.set(v, j);
+  }
+  return j;
+};
+
+const projectedVars = new WeakMap<Vars, { [name: string]: Json }>();
+
+const jsonVars = (vars: Vars) => {
+  let j = projectedVars.get(vars);
+  if (j === undefined) {
+    const fields: [string, Json][] = [];
+    for (const [name, v] of Object.entries(vars)) fields.push([name, json(v)]);
+    j = Object.fromEntries(fields);
+    projectedVars.set(vars, j);
+  }
+  return j;
+};
+
+const THEME_COLORS = ["blue", "orange", "purple", "yellow", "teal", "tan", "pink"];
+
+const isFunction = (v: unknown): v is (...args: unknown[]) => unknown => typeof v === "function";
+
+const isPlainObject = (v: unknown): v is { [key: string]: unknown } => {
+  if (typeof v !== "object" || v === null) return false;
+  const proto = Object.getPrototypeOf(v);
+  return proto === Object.prototype || proto === null;
+};
+
+const isString = (v: unknown) => typeof v === "string";
+
+const VIEW_EXPORTS = ["state", "step", "group", "colors", "title"];
+
+type Inspect = (value: unknown, options: { breakLength: number }) => string;
+
+export function checkView(
+  view: { readonly [name: string]: unknown },
+  inspect: Inspect,
+): CheckedView {
+  const literal = (v: unknown) =>
+    typeof v === "string" ? JSON.stringify(v) : inspect(v, { breakLength: Infinity });
+  const extra: string[] = [];
+  for (const name of Object.keys(view)) if (!VIEW_EXPORTS.includes(name)) extra.push(name);
+  if (extra.length)
+    throw new Error(
+      `The view exports ${list(extra)}, which the command does not read. Export only ${list(VIEW_EXPORTS)}.`,
+    );
+  const wrong: string[] = [];
+  const pick = <T>(name: string, kind: string, fits: (v: unknown) => v is T) => {
+    const v = view[name];
+    if (v === undefined || fits(v)) return v;
+    wrong.push(`${name} must be ${kind}`);
+    return undefined;
+  };
+  const state = pick("state", "a function", isFunction);
+  const step = pick("step", "a function", isFunction);
+  const group = pick("group", "a function", isFunction);
+  const exported = pick("colors", "a plain object", isPlainObject);
+  const title = pick("title", "a string", isString);
+  if (wrong.length) throw new Error(`The view's ${list(wrong)}.`);
+  if (group !== undefined && exported === undefined)
+    throw new Error("The view exports group() but no colors. Give each group a color in colors.");
+  const colors: { [group: string]: string } = Object.create(null);
+  const bad: string[] = [];
+  for (const [name, color] of Object.entries(exported ?? {})) {
+    if (typeof color === "string" && THEME_COLORS.includes(color)) colors[name] = color;
+    else bad.push(`${JSON.stringify(name)} the color ${literal(color)}`);
+  }
+  if (bad.length)
+    throw new Error(
+      `The view's colors give ${list(bad)}. Give each group ${list(THEME_COLORS, "or")}.`,
+    );
+  const named =
+    group &&
+    ((vars: Vars) => {
+      const g = group(jsonVars(vars));
+      if (g !== undefined && !Object.hasOwn(colors, typeof g === "symbol" ? g : String(g)))
+        throw new Error(
+          `The view's group() returned ${literal(g)}, which colors does not name. Give each group a color in colors.`,
+        );
+      return g;
+    });
+  return {
+    state: state && ((vars: Vars) => state(jsonVars(vars))),
+    step:
+      step &&
+      ((action: string, from: Vars, to: Vars) => step(action, jsonVars(from), jsonVars(to))),
+    group: named,
+    colors,
+    title,
+    [checked]: true,
+  };
+}

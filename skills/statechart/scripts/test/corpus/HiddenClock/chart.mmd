@@ -1,1 +1,13 @@
-c3RhdGVEaWFncmFtLXYyDQogIHN0YXRlICJMZWdlbmQiIGFzIGxlZ2VuZCB7DQogICAgbGcwOiBQYXRoIHRvIHRoZSBFbmRzQXRaZXJvIGJ1Zw0KICAgIGxnMTogUmVwZWF0cyBmb3JldmVyLCBzbyBFbmRzQXRaZXJvIGJyZWFrcw0KICB9DQogIGNsYXNzIGxnMCBidWdQYXRoDQogIGNsYXNzIGxnMSByZXBlYXRzDQogIHMwOiB4PTAgY2xvY2s9MA0KICBzMTogeD0xIGNsb2NrPTENCiAgWypdIC0tPiBzMA0KICBzMCAtLT4gczE6IFRpY2sNCiAgY2xhc3MgczAgYnVnUGF0aA0KICBjbGFzcyBzMSByZXBlYXRzDQo=
+stateDiagram-v2
+  state "Legend" as legend {
+    lg0: Path to the EndsAtZero bug
+    lg1: Repeats forever, so EndsAtZero breaks
+  }
+  class lg0 bugPath
+  class lg1 repeats
+  s0: x=0 clock=0
+  s1: x=1 clock=1
+  [*] --> s0
+  s0 --> s1: Tick
+  class s0 bugPath
+  class s1 repeats

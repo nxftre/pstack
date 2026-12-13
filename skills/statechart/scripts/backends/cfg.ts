@@ -1,1 +1,33 @@
-aW1wb3J0IHsgQ0hBUlRfU1RBVEVTLCB0eXBlIENvbmZpZ1NlY3Rpb24sIFJFUlVOX1NUQVRFUywgdHlwZSBTcGVjIH0gZnJvbSAiLi4vaXIudHMiOw0KDQpleHBvcnQgZnVuY3Rpb24gY29uZmlnVGV4dChzZWN0aW9uczogQ29uZmlnU2VjdGlvbltdLCBleHRyYTogc3RyaW5nW10pIHsNCiAgY29uc3QgbGluZXM6IHN0cmluZ1tdID0gW107DQogIGZvciAoY29uc3QgcyBvZiBzZWN0aW9ucykgbGluZXMucHVzaChgJHtzLmtleX0gJHtzLnRva2Vucy5qb2luKCIgIil9YCk7DQogIGxpbmVzLnB1c2goLi4uZXh0cmEpOw0KICByZXR1cm4gbGluZXMuam9pbigiXG4iKTsNCn0NCg0KZXhwb3J0IGNvbnN0IGJvdW5kUnVuID0gKG1vZHVsZTogc3RyaW5nKSA9Pg0KICBbDQogICAgYC0tLS0gTU9EVUxFIENoYXJ0Qm91bmQgLS0tLWAsDQogICAgYEVYVEVORFMgJHttb2R1bGV9YCwNCiAgICBgQ2hhcnRUTEMgPT0gSU5TVEFOQ0UgVExDYCwNCiAgICBgQ2hhcnROYXR1cmFscyA9PSBJTlNUQU5DRSBOYXR1cmFsc2AsDQogICAgYENoYXJ0Qm91bmQgPT0gQ2hhcnROYXR1cmFscyE8KENoYXJ0VExDIVRMQ0dldCgiZGlzdGluY3QiKSwgJHtSRVJVTl9TVEFURVN9KWAsDQogICAgYD09PT1gLA0KICBdLmpvaW4oIlxuIik7DQoNCmV4cG9ydCBmdW5jdGlvbiBjaGFydFJ1bih7IG1vZHVsZSwgdmFyaWFibGVzLCBpbnZhcmlhbnRzIH06IFNwZWMsIHRhZzogc3RyaW5nKSB7DQogIGNvbnN0IGV2ZXJ5OiBzdHJpbmdbXSA9IFtdOw0KICBmb3IgKGNvbnN0IG5hbWUgb2YgaW52YXJpYW50cykgZXZlcnkucHVzaChgKElGIH4ke25hbWV9IFRIRU4geyIke25hbWV9In0gRUxTRSB7fSkgXFxjdXAgYCk7DQogIHJldHVybiBbDQogICAgYC0tLS0gTU9EVUxFIENoYXJ0UnVuIC0tLS1gLA0KICAgIGBFWFRFTkRTICR7bW9kdWxlfWAsDQogICAgYENoYXJ0VExDID09IElOU1RBTkNFIFRMQ2AsDQogICAgYENoYXJ0TmF0dXJhbHMgPT0gSU5TVEFOQ0UgTmF0dXJhbHNgLA0KICAgIGBDaGFydEJ1ZGdldCA9PSBDaGFydE5hdHVyYWxzITw9KENoYXJ0VExDIVRMQ0dldCgiZGlzdGluY3QiKSwgJHtDSEFSVF9TVEFURVN9KWAsDQogICAgYENoYXJ0QnJva2VuID09ICR7ZXZlcnkuam9pbigiIil9e31gLA0KICAgIGBDaGFydE1hcmsgPT0gQ2hhcnRCcm9rZW4gPSB7fSBcXC8gQ2hhcnRUTEMhUHJpbnRUKDw8IiR7dGFnfSIsIDw8JHt2YXJpYWJsZXMuam9pbigiLCAiKX0+PiwgQ2hhcnRCcm9rZW4+PilgLA0KICAgIGA9PT09YCwNCiAgXS5qb2luKCJcbiIpOw0KfQ0K
+import { CHART_STATES, type ConfigSection, RERUN_STATES, type Spec } from "../ir.ts";
+
+export function configText(sections: ConfigSection[], extra: string[]) {
+  const lines: string[] = [];
+  for (const s of sections) lines.push(`${s.key} ${s.tokens.join(" ")}`);
+  lines.push(...extra);
+  return lines.join("\n");
+}
+
+export const boundRun = (module: string) =>
+  [
+    `---- MODULE ChartBound ----`,
+    `EXTENDS ${module}`,
+    `ChartTLC == INSTANCE TLC`,
+    `ChartNaturals == INSTANCE Naturals`,
+    `ChartBound == ChartNaturals!<(ChartTLC!TLCGet("distinct"), ${RERUN_STATES})`,
+    `====`,
+  ].join("\n");
+
+export function chartRun({ module, variables, invariants }: Spec, tag: string) {
+  const every: string[] = [];
+  for (const name of invariants) every.push(`(IF ~${name} THEN {"${name}"} ELSE {}) \\cup `);
+  return [
+    `---- MODULE ChartRun ----`,
+    `EXTENDS ${module}`,
+    `ChartTLC == INSTANCE TLC`,
+    `ChartNaturals == INSTANCE Naturals`,
+    `ChartBudget == ChartNaturals!<=(ChartTLC!TLCGet("distinct"), ${CHART_STATES})`,
+    `ChartBroken == ${every.join("")}{}`,
+    `ChartMark == ChartBroken = {} \\/ ChartTLC!PrintT(<<"${tag}", <<${variables.join(", ")}>>, ChartBroken>>)`,
+    `====`,
+  ].join("\n");
+}

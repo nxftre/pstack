@@ -1,1 +1,13 @@
-aW1wb3J0IGZzIGZyb20gIm5vZGU6ZnMiOw0KaW1wb3J0IHsgZmluaXNoZWQgfSBmcm9tICJub2RlOnN0cmVhbS9wcm9taXNlcyI7DQppbXBvcnQgeyBraWxsR3JvdXAgfSBmcm9tICIuL2tpbGwudHMiOw0KDQpjb25zdCBbcGlkLCAuLi5kaXJzXSA9IHByb2Nlc3MuYXJndi5zbGljZSgyKTsNCg0KbGV0IGlucHV0ID0gIiI7DQpwcm9jZXNzLnN0ZGluLnNldEVuY29kaW5nKCJ1dGY4Iikub24oImRhdGEiLCAoY2h1bms6IHN0cmluZykgPT4gKGlucHV0ICs9IGNodW5rKSk7DQphd2FpdCBmaW5pc2hlZChwcm9jZXNzLnN0ZGluKS5jYXRjaCgoKSA9PiB7fSk7DQpjb25zdCBydW5uaW5nID0gIWlucHV0LmluY2x1ZGVzKCJleGl0ZWQiKTsNCmNvbnN0IGdyb3VwT3V0bGl2ZXNXb3JrZXIgPSBwcm9jZXNzLnBsYXRmb3JtICE9PSAid2luMzIiOw0KaWYgKHJ1bm5pbmcgfHwgZ3JvdXBPdXRsaXZlc1dvcmtlcikgYXdhaXQga2lsbEdyb3VwKE51bWJlcihwaWQpKTsNCmZvciAoY29uc3QgZGlyIG9mIGRpcnMpIGZzLnJtU3luYyhkaXIsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsNCg==
+import fs from "node:fs";
+import { finished } from "node:stream/promises";
+import { killGroup } from "./kill.ts";
+
+const [pid, ...dirs] = process.argv.slice(2);
+
+let input = "";
+process.stdin.setEncoding("utf8").on("data", (chunk: string) => (input += chunk));
+await finished(process.stdin).catch(() => {});
+const running = !input.includes("exited");
+const groupOutlivesWorker = process.platform !== "win32";
+if (running || groupOutlivesWorker) await killGroup(Number(pid));
+for (const dir of dirs) fs.rmSync(dir, { recursive: true, force: true });

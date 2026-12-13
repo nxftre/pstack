@@ -1,1 +1,648 @@
-aW1wb3J0IHsgaW5zcGVjdCB9IGZyb20gIm5vZGU6dXRpbCI7DQppbXBvcnQgeyBkcmF3bkVkZ2VzLCBtZXJtYWlkIGFzIGNoYXJ0VGV4dCB9IGZyb20gIi4uL2JhY2tlbmRzL21lcm1haWQudHMiOw0KaW1wb3J0IHsgY2hlY2tWaWV3IH0gZnJvbSAiLi4vZnJvbnRlbmRzL3ZpZXcudHMiOw0KaW1wb3J0IHR5cGUgeyBDaGFydCwgQ2hhcnRTdGF0ZSwgU3RhdGUsIFN0ZXAsIFZpZXcgfSBmcm9tICIuLi9pci50cyI7DQppbXBvcnQgeyB3YWxrIH0gZnJvbSAiLi4vcGFzc2VzL3JlYWNoLnRzIjsNCmltcG9ydCB7IHByb2plY3QgfSBmcm9tICIuLi9waXBlbGluZS50cyI7DQoNCmV4cG9ydCB0eXBlIFJlbmRlciA9ICh0ZXh0OiBzdHJpbmcpID0+IHsgc3ZnOiBzdHJpbmcgfTsNCg0KdHlwZSBNZXJtYWlkTm9kZSA9IHsNCiAgaWQ6IHN0cmluZzsNCiAgbGFiZWw/OiBzdHJpbmc7DQogIHNoYXBlPzogc3RyaW5nOw0KICBwYXJlbnRJZD86IHN0cmluZzsNCiAgaXNHcm91cD86IGJvb2xlYW47DQogIGRpcj86IHN0cmluZzsNCn07DQoNCmV4cG9ydCB0eXBlIE1lcm1haWQgPSB7DQogIHBhcnNlOiAodGV4dDogc3RyaW5nKSA9PiBQcm9taXNlPHVua25vd24+Ow0KICBtZXJtYWlkQVBJOiB7DQogICAgZ2V0RGlhZ3JhbUZyb21UZXh0OiAodGV4dDogc3RyaW5nKSA9PiBQcm9taXNlPHsNCiAgICAgIGRiOiB7DQogICAgICAgIGdldERhdGE6ICgpID0+IHsNCiAgICAgICAgICBub2RlczogTWVybWFpZE5vZGVbXTsNCiAgICAgICAgICBlZGdlczogeyBzdGFydDogc3RyaW5nOyBlbmQ6IHN0cmluZzsgbGFiZWw/OiBzdHJpbmcgfVtdOw0KICAgICAgICAgIGRpcmVjdGlvbj86IHN0cmluZzsNCiAgICAgICAgfTsNCiAgICAgIH07DQogICAgfT47DQogIH07DQp9Ow0KDQpleHBvcnQgdHlwZSBIdG1sID0gKG1hcmt1cDogc3RyaW5nKSA9PiBzdHJpbmc7DQoNCnR5cGUgVG9vbHMgPSB7IHJlbmRlcjogUmVuZGVyOyBtZXJtYWlkOiBNZXJtYWlkOyBodG1sOiBIdG1sIH07DQoNCmNvbnN0IFRIRU1FID0gWyJibHVlIiwgIm9yYW5nZSIsICJwdXJwbGUiLCAieWVsbG93IiwgInRlYWwiLCAidGFuIiwgInBpbmsiXTsNCmNvbnN0IFdPUkRTID0gWyJJZGxlIiwgIlJ1biIsICJhIiwgImIiLCAieDEiLCAib2siLCAiRG9uZSIsICJ3YWl0aW5nIiwgIm9uIiwgIm9mZiIsICJwIHEiXTsNCmNvbnN0IFNZTlRBWCA9IFsNCiAgIi0tPiIsDQogICJbKl0iLA0KICAieyIsDQogICJ9IiwNCiAgIlsiLA0KICAiXSIsDQogICIoIiwNCiAgIikiLA0KICAiOiIsDQogICI7IiwNCiAgIiMiLA0KICAiJSUiLA0KICAnIicsDQogICInIiwNCiAgImAiLA0KICAifCIsDQogICJcXCIsDQogICI6OjoiLA0KICAiOjo6IHgiLA0KICAiLS0iLA0KICAiLS0tIiwNCiAgIjw8Zm9yaz4+IiwNCiAgIjw8am9pbj4+IiwNCiAgIjw8Y2hvaWNlPj4iLA0KICAiW1tmb3JrXV0iLA0KICAiW1tqb2luXV0iLA0KICAiW1tjaG9pY2VdXSIsDQogICI8YnI+IiwNCiAgIjxiPng8L2I+IiwNCiAgIjxhIiwNCiAgIjxhPSIsDQogICI9IiwNCiAgIiZhbXA7IiwNCiAgIiZsdDsiLA0KICAiJiM1OTsiLA0KICAiJnF1b3Q7IiwNCiAgIiNxdW90OyIsDQogICIjNTk7IiwNCiAgIiMzNTsiLA0KICAiKioiLA0KICAiX18iLA0KICAiKiIsDQogICJfIiwNCiAgIn5+IiwNCiAgIiQkIiwNCiAgIiR7eH0iLA0KICAic3RhdGUiLA0KICAiYXMiLA0KICAibm90ZSIsDQogICJlbmQiLA0KICAiY2xhc3MiLA0KICAiY2xhc3NEZWYiLA0KICAic3R5bGUiLA0KICAiY2xpY2siLA0KICAiZGlyZWN0aW9uIExSIiwNCiAgImRpcmVjdGlvbiBUQiIsDQogICJEaXJlY3Rpb24gcmwiLA0KICAiZGlyZWN0aW9uXHRCVCIsDQogICJkaXJlY3Rpb24gIExSIiwNCiAgImFjY1RpdGxlOiB4IiwNCiAgImFjY0Rlc2NyOiB5IiwNCiAgInRpdGxlOiB0IiwNCiAgIiUleyIsDQogICJ9JSUiLA0KICAiJSV7aW5pdDoge319JSUiLA0KICAiQzRDb250ZXh0IiwNCiAgIkM0Q29udGFpbmVyIiwNCiAgIkM0Q29tcG9uZW50IiwNCiAgIkM0RHluYW1pYyIsDQogICJDNERlcGxveW1lbnQiLA0KICAiJm5ic3A7IiwNCiAgIlxcbiIsDQogICItLS1cbiIsDQogICJgKipiKipgIiwNCiAgIu+sgsKwwrA2NcK2w58iLA0KICAi76yCwrBsdMK2w58iLA0KICAnbWFya2VyLWVuZD0idXJsKGEjJywNCiAgIjw8IiwNCiAgIj4+IiwNCiAgIjw8YT4+IiwNCiAgInwtPiIsDQogICI6PiIsDQogICJAQCIsDQogICIvXFwiLA0KICAiXFwvIiwNCiAgIi4uIiwNCiAgJyJBIicsDQogICd4PSJhIicsDQogICJbYSB8LT4gMV0iLA0KICAiezEsIDJ9IiwNCiAgJyJcXG4iJywNCiAgIiYiLA0KICAiPCIsDQogICI+IiwNCiAgIkAiLA0KICAifiIsDQogICJeIiwNCiAgIiQiLA0KICAiJSIsDQpdOw0KY29uc3QgU1BBQ0UgPSBbDQogICIgIiwNCiAgIiAgIiwNCiAgIlx0IiwNCiAgIlxuIiwNCiAgIlxyIiwNCiAgIlxyXG4iLA0KICAiXHYiLA0KICAiXGYiLA0KICAiXHUwMGEwIiwNCiAgIlx1MjAyOCIsDQogICJcdTIwMjkiLA0KICAiXHUwMDg1IiwNCiAgIlx1MjAwYiIsDQogICJcdWZlZmYiLA0KICAiXHUzMDAwIiwNCl07DQpjb25zdCBPVEhFUiA9IFsNCiAgIsOpIiwNCiAgIsO8IiwNCiAgIuS4reaWhyIsDQogICLwn5iAIiwNCiAgIvCfkanigI3wn5K7IiwNCiAgImVcdTAzMDEiLA0KICAiXHUyMDJlIiwNCiAgIlx1MjAwZiIsDQogICLDnyIsDQogICLOqSIsDQogICJcdWQ4MDAiLA0KICAiXHg3ZiIsDQogICJceDgwIiwNCiAgIlx4OWYiLA0KICAiXHgxYiIsDQogICJceDAwIiwNCl07DQpjb25zdCBCQURfQ09MT1JTOiB1bmtub3duW10gPSBbDQogICJwaW5rXG4gIHM5OTogR2hvc3Qgc3RhdGUiLA0KICAiYmx1ZVxyXG5jbGFzc0RlZiB4IGZpbGw6I2YwMCIsDQogICJ0ZWFsXHIiLA0KICAiIHBpbmsiLA0KICAiUGluayIsDQogICJyZWQiLA0KICAiIzAwZiIsDQogICJicmVha3MiLA0KICAibWF5QnJlYWsiLA0KICAiYnVnUGF0aCIsDQogICJyZXBlYXRzIiwNCiAgInRvU3RyaW5nIiwNCiAgIiIsDQogIG51bGwsDQogIDcsDQogIFsiYmx1ZSJdLA0KXTsNCg0KY29uc3QgcmFuZG9tID0gKHNlZWQ6IG51bWJlcikgPT4gew0KICBsZXQgYSA9IHNlZWQgPj4+IDA7DQogIGNvbnN0IG5leHQgPSAoKSA9PiB7DQogICAgYSA9IChhICsgMHg2ZDJiNzlmNSkgPj4+IDA7DQogICAgbGV0IHQgPSBhOw0KICAgIHQgPSBNYXRoLmltdWwodCBeICh0ID4+PiAxNSksIHQgfCAxKTsNCiAgICB0IF49IHQgKyBNYXRoLmltdWwodCBeICh0ID4+PiA3KSwgdCB8IDYxKTsNCiAgICByZXR1cm4gKCh0IF4gKHQgPj4+IDE0KSkgPj4+IDApIC8gNDI5NDk2NzI5NjsNCiAgfTsNCiAgY29uc3QgaW50ID0gKG46IG51bWJlcikgPT4gTWF0aC5mbG9vcihuZXh0KCkgKiBuKTsNCiAgcmV0dXJuIHsNCiAgICBpbnQsDQogICAgcmFuZ2U6IChsbzogbnVtYmVyLCBoaTogbnVtYmVyKSA9PiBsbyArIGludChoaSAtIGxvICsgMSksDQogICAgY2hhbmNlOiAocDogbnVtYmVyKSA9PiBuZXh0KCkgPCBwLA0KICAgIHBpY2s6IDxUPihpdGVtczogcmVhZG9ubHkgVFtdKSA9PiBpdGVtc1tpbnQoaXRlbXMubGVuZ3RoKV0sDQogIH07DQp9Ow0KDQp0eXBlIFJhbmRvbSA9IFJldHVyblR5cGU8dHlwZW9mIHJhbmRvbT47DQoNCmNvbnN0IGxhYmVsID0gKHI6IFJhbmRvbSkgPT4gew0KICBsZXQgcyA9ICIiOw0KICBmb3IgKGxldCBuID0gci5yYW5nZSgxLCA0KTsgbiA+IDA7IG4tLSkgew0KICAgIGNvbnN0IGsgPSByLmludCgxMyk7DQogICAgaWYgKGsgPCA0KSBzICs9IHIucGljayhXT1JEUyk7DQogICAgZWxzZSBpZiAoayA8IDcpIHMgKz0gci5waWNrKFNZTlRBWCk7DQogICAgZWxzZSBpZiAoayA8IDkpIHMgKz0gci5waWNrKFNQQUNFKTsNCiAgICBlbHNlIGlmIChrIDwgMTEpIHMgKz0gci5waWNrKE9USEVSKTsNCiAgICBlbHNlIHMgKz0gU3RyaW5nLmZyb21DaGFyQ29kZSgzMiArIHIuaW50KDk1KSk7DQogIH0NCiAgcmV0dXJuIHM7DQp9Ow0KDQpjb25zdCBjb2xvciA9IChyOiBSYW5kb20pID0+IHsNCiAgaWYgKHIuY2hhbmNlKDAuODUpKSByZXR1cm4gci5waWNrKFRIRU1FKTsNCiAgY29uc3QgayA9IHIuaW50KDMpOw0KICBpZiAoayA9PT0gMCkgcmV0dXJuIHIucGljayhCQURfQ09MT1JTKTsNCiAgaWYgKGsgPT09IDEpIHJldHVybiByLnBpY2soVEhFTUUpICsgci5waWNrKFNQQUNFKSArIGxhYmVsKHIpOw0KICByZXR1cm4gbGFiZWwocik7DQp9Ow0KDQpjb25zdCBzZXZlcmFsID0gPFQ+KG46IG51bWJlciwgbWFrZTogKCkgPT4gVCkgPT4gew0KICBjb25zdCBvdXQ6IFRbXSA9IFtdOw0KICBmb3IgKGxldCBpID0gMDsgaSA8IG47IGkrKykgb3V0LnB1c2gobWFrZSgpKTsNCiAgcmV0dXJuIG91dDsNCn07DQoNCnR5cGUgU2hhcGUgPQ0KICB8IHsgbW9kZTogImZsYXQiOyBsZWFmOiBudW1iZXJbXSB9DQogIHwgeyBtb2RlOiAicGFyZW50cyI7IGxlYWY6IG51bWJlcltdOyBwYXJlbnRzOiBudW1iZXJbXTsgcGFyZW50T2Y6IG51bWJlcltdIH0NCiAgfCB7IG1vZGU6ICJyZWdpb25zIjsgcmVnaW9uczogbnVtYmVyW107IHBvb2xzOiBudW1iZXJbXVtdOyB2YWx1ZXM6IG51bWJlcltdW10gfTsNCg0KdHlwZSBHcm91cHMgPQ0KICB8IHsgZ3JvdXBzPzogdW5kZWZpbmVkOyBjb2xvcnM/OiB1bmRlZmluZWQ7IGdyb3VwT2Y/OiB1bmRlZmluZWQgfQ0KICB8IHsgZ3JvdXBzOiBudW1iZXJbXTsgY29sb3JzOiB1bmtub3duW107IGdyb3VwT2Y6IG51bWJlcltdIH07DQoNCnR5cGUgQ2FzZSA9IFNoYXBlICYNCiAgR3JvdXBzICYgeyBuOiBudW1iZXI7IGxhYmVsczogc3RyaW5nW107IGFjdGlvbnM6IG51bWJlcltdOyBzdGVwczogbnVtYmVyW11bXTsgdGl0bGU/OiBudW1iZXIgfTsNCg0KZnVuY3Rpb24gZ2VuZXJhdGUocjogUmFuZG9tKTogQ2FzZSB7DQogIGNvbnN0IGxhYmVsczogc3RyaW5nW10gPSBbXTsNCiAgY29uc3Qgc2xvdCA9ICgpID0+IGxhYmVscy5wdXNoKGxhYmVsKHIpKSAtIDE7DQogIGNvbnN0IGsgPSByLmludCgxMCk7DQogIGNvbnN0IG1vZGUgPSBrIDwgNCA/ICJmbGF0IiA6IGsgPCA3ID8gInBhcmVudHMiIDogInJlZ2lvbnMiOw0KICBjb25zdCBuID0gci5yYW5nZSgyLCA0KTsNCiAgbGV0IHNoYXBlOiBTaGFwZTsNCiAgaWYgKG1vZGUgPT09ICJyZWdpb25zIikgew0KICAgIHNoYXBlID0gew0KICAgICAgbW9kZSwNCiAgICAgIHJlZ2lvbnM6IFtzbG90KCksIHNsb3QoKV0sDQogICAgICBwb29sczogWw0KICAgICAgICBbc2xvdCgpLCBzbG90KCldLA0KICAgICAgICBbc2xvdCgpLCBzbG90KCldLA0KICAgICAgXSwNCiAgICAgIHZhbHVlczogc2V2ZXJhbChuLCAoKSA9PiBbci5pbnQoMiksIHIuaW50KDIpXSksDQogICAgfTsNCiAgfSBlbHNlIHsNCiAgICBjb25zdCBsZWFmID0gc2V2ZXJhbChuLCBzbG90KTsNCiAgICBpZiAobW9kZSA9PT0gInBhcmVudHMiKSB7DQogICAgICBjb25zdCBwYXJlbnRzID0gci5jaGFuY2UoMC41KSA/IFtzbG90KCksIHNsb3QoKV0gOiBbc2xvdCgpXTsNCiAgICAgIGNvbnN0IHBhcmVudE9mID0gc2V2ZXJhbChuLCAoKSA9PiAoci5jaGFuY2UoMC43NSkgPyByLmludChwYXJlbnRzLmxlbmd0aCkgOiAtMSkpOw0KICAgICAgc2hhcGUgPSB7IG1vZGUsIGxlYWYsIHBhcmVudHMsIHBhcmVudE9mIH07DQogICAgfSBlbHNlIHNoYXBlID0geyBtb2RlLCBsZWFmIH07DQogIH0NCiAgY29uc3QgYWN0aW9ucyA9IHNldmVyYWwoci5yYW5nZSgxLCAzKSwgc2xvdCk7DQogIGNvbnN0IHN0ZXBzID0gc2V2ZXJhbChyLnJhbmdlKDEsIDUpLCAoKSA9PiBbci5pbnQobiksIHIuaW50KG4pLCByLmludChhY3Rpb25zLmxlbmd0aCldKTsNCiAgbGV0IGdyb3VwczogR3JvdXBzID0ge307DQogIGlmIChyLmNoYW5jZSgwLjQpKSB7DQogICAgY29uc3QgbmFtZWQgPSBzZXZlcmFsKHIucmFuZ2UoMSwgMiksIHNsb3QpOw0KICAgIGNvbnN0IGNvbG9ycyA9IHNldmVyYWwobmFtZWQubGVuZ3RoLCAoKSA9PiBjb2xvcihyKSk7DQogICAgY29uc3QgZ3JvdXBPZiA9IHNldmVyYWwobiwgKCkgPT4gKHIuY2hhbmNlKDAuOCkgPyByLmludChuYW1lZC5sZW5ndGgpIDogLTEpKTsNCiAgICBncm91cHMgPSB7IGdyb3VwczogbmFtZWQsIGNvbG9ycywgZ3JvdXBPZiB9Ow0KICB9DQogIGNvbnN0IHRpdGxlID0gci5jaGFuY2UoMC4zKSA/IHNsb3QoKSA6IHVuZGVmaW5lZDsNCiAgcmV0dXJuIHsgLi4uc2hhcGUsIC4uLmdyb3VwcywgbiwgbGFiZWxzLCBhY3Rpb25zLCBzdGVwcywgdGl0bGUgfTsNCn0NCg0KdHlwZSBSYXdWaWV3ID0gew0KICBzdGF0ZTogKHZhcnM6IHsgazogbnVtYmVyIH0pID0+IHVua25vd247DQogIHN0ZXA6IChhY3Rpb246IHN0cmluZykgPT4gc3RyaW5nOw0KICBncm91cD86ICh2YXJzOiB7IGs6IG51bWJlciB9KSA9PiBzdHJpbmcgfCB1bmRlZmluZWQ7DQogIGNvbG9ycz86IHsgW2dyb3VwOiBzdHJpbmddOiB1bmtub3duIH07DQogIHRpdGxlPzogc3RyaW5nOw0KfTsNCg0KZnVuY3Rpb24gYnVpbGQoYzogQ2FzZSwgbGFiZWxzOiBzdHJpbmdbXSkgew0KICBjb25zdCBzdGF0ZXMgPSBuZXcgTWFwPHN0cmluZywgU3RhdGU+KCk7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgYy5uOyBpKyspDQogICAgc3RhdGVzLnNldChTdHJpbmcoaSksIHsgdmFyczogeyBrOiBpIH0sIHN0YXJ0OiBpID09PSAwLCBicmVha3M6IFtdIH0pOw0KICBjb25zdCBzdGVwczogU3RlcFtdID0gW107DQogIGZvciAoY29uc3QgW2Zyb20sIHRvLCBhXSBvZiBjLnN0ZXBzKQ0KICAgIHN0ZXBzLnB1c2goeyBmcm9tOiBTdHJpbmcoZnJvbSksIHRvOiBTdHJpbmcodG8pLCBhY3Rpb246IGBBJHthfWAgfSk7DQogIGNvbnN0IHZpZXc6IFJhd1ZpZXcgPSB7DQogICAgc3RhdGU6ICh7IGsgfSkgPT4gew0KICAgICAgaWYgKGMubW9kZSA9PT0gInJlZ2lvbnMiKSB7DQogICAgICAgIGNvbnN0IHNoYXBlOiBbc3RyaW5nLCBzdHJpbmddW10gPSBbXTsNCiAgICAgICAgZm9yIChsZXQgaiA9IDA7IGogPCBjLnJlZ2lvbnMubGVuZ3RoOyBqKyspDQogICAgICAgICAgc2hhcGUucHVzaChbbGFiZWxzW2MucmVnaW9uc1tqXV0sIGxhYmVsc1tjLnBvb2xzW2pdW2MudmFsdWVzW2tdW2pdXV1dKTsNCiAgICAgICAgcmV0dXJuIE9iamVjdC5mcm9tRW50cmllcyhzaGFwZSk7DQogICAgICB9DQogICAgICBjb25zdCBsZWFmID0gbGFiZWxzW2MubGVhZltrXV07DQogICAgICByZXR1cm4gYy5tb2RlID09PSAicGFyZW50cyIgJiYgYy5wYXJlbnRPZltrXSA+PSAwDQogICAgICAgID8gW2xhYmVsc1tjLnBhcmVudHNbYy5wYXJlbnRPZltrXV1dLCBsZWFmXQ0KICAgICAgICA6IGxlYWY7DQogICAgfSwNCiAgICBzdGVwOiAoYWN0aW9uKSA9PiBsYWJlbHNbYy5hY3Rpb25zW051bWJlcihhY3Rpb24uc2xpY2UoMSkpXV0sDQogIH07DQogIGlmIChjLmdyb3Vwcykgew0KICAgIHZpZXcuZ3JvdXAgPSAoeyBrIH0pID0+IChjLmdyb3VwT2Zba10gPCAwID8gdW5kZWZpbmVkIDogbGFiZWxzW2MuZ3JvdXBzW2MuZ3JvdXBPZltrXV1dKTsNCiAgICBjb25zdCBjb2xvcnM6IFtzdHJpbmcsIHVua25vd25dW10gPSBbXTsNCiAgICBmb3IgKGxldCBqID0gMDsgaiA8IGMuZ3JvdXBzLmxlbmd0aDsgaisrKSBjb2xvcnMucHVzaChbbGFiZWxzW2MuZ3JvdXBzW2pdXSwgYy5jb2xvcnNbal1dKTsNCiAgICB2aWV3LmNvbG9ycyA9IE9iamVjdC5mcm9tRW50cmllcyhjb2xvcnMpOw0KICB9DQogIGlmIChjLnRpdGxlICE9PSB1bmRlZmluZWQpIHZpZXcudGl0bGUgPSBsYWJlbHNbYy50aXRsZV07DQogIHJldHVybiB7IGdyYXBoOiB7IHN0YXRlcywgc3RlcHMgfSwgdmlldyB9Ow0KfQ0KDQpjb25zdCB2aXNpYmxlID0gKHM6IHN0cmluZykgPT4NCiAgcw0KICAgIC50b1dlbGxGb3JtZWQoKQ0KICAgIC5yZXBsYWNlKC8oPyFbXHQtXHJceDg1XSlbXHB7Q2N9XHUyMDBiLVx1MjAwZlx1MjAyYS1cdTIwMmVcdTIwNjAtXHUyMDY5XHVmZWZmXS9ndSwgIiIpDQogICAgLnJlcGxhY2UoL1xwe1doaXRlX1NwYWNlfSsvZ3UsICIgIikNCiAgICAudHJpbSgpOw0KY29uc3Qgd3JhcHBlZCA9IChzOiBzdHJpbmcpID0+IHZpc2libGUocykucmVwbGFjZUFsbCgiICIsICIiKTsNCmNvbnN0IHRpdGxlZCA9ICh3YW50OiBXYW50KSA9PiAvW15cMFx4ODAtXHg4NFx4ODYtXHg5Zl0vLnRlc3Qod2FudC50aXRsZSA/PyAiIik7DQpjb25zdCBOQU1FRDogeyBbbmFtZTogc3RyaW5nXTogc3RyaW5nIH0gPSB7DQogIHF1b3Q6ICciJywNCiAgbHQ6ICI8IiwNCiAgZ3Q6ICI+IiwNCiAgYW1wOiAiJiIsDQogIGFwb3M6ICInIiwNCiAgbmJzcDogIlx1MDBhMCIsDQp9Ow0KY29uc3QgV0lORE9XU18xMjUyID0gIuKCrFx4ODHigJrGkuKAnuKApuKAoOKAocuG4oCwxaDigLnFklx4OGTFvVx4OGZceDkw4oCY4oCZ4oCc4oCd4oCi4oCT4oCUy5zihKLFoeKAusWTXHg5ZMW+xbgiOw0KY29uc3QgZnJvbVJlZiA9IChuOiBudW1iZXIpID0+IHsNCiAgaWYgKG4gPT09IDAgfHwgbiA+IDB4MTBmZmZmIHx8IChuID49IDB4ZDgwMCAmJiBuIDw9IDB4ZGZmZikpIHJldHVybiAiXHVmZmZkIjsNCiAgaWYgKG4gPj0gMHg4MCAmJiBuIDw9IDB4OWYpIHJldHVybiBXSU5ET1dTXzEyNTJbbiAtIDB4ODBdOw0KICByZXR1cm4gU3RyaW5nLmZyb21Db2RlUG9pbnQobik7DQp9Ow0KY29uc3QgZnJvbU1lcm1haWQgPSAoczogc3RyaW5nKSA9Pg0KICBzLnJlcGxhY2UoL++sgsKwwrAoXGQrKcK2w59876yCwrAoXHcrKcK2w58vZywgKF8sIGQsIG4pID0+DQogICAgZCA/IGZyb21SZWYoTnVtYmVyKGQpKSA6IChOQU1FRFtuXSA/PyBgJiR7bn07YCksDQogICk7DQpjb25zdCBkZWNvZGVkID0gKHM6IHN0cmluZykgPT4NCiAgcw0KICAgIC5yZXBsYWNlKC/vrILCsMKwL2csICImIyIpDQogICAgLnJlcGxhY2UoL++sgsKwL2csICImIikNCiAgICAucmVwbGFjZSgvwrbDny9nLCAiOyIpOw0KY29uc3QgTUFSS0VSX0VORCA9IC9tYXJrZXItZW5kPSJ1cmxcKFtcZCsuLzo9P0EtWmEtei1dKj8jL2c7DQpjb25zdCByZXdyaXR0ZW4gPSAoczogc3RyaW5nKSA9Pg0KICAv76yCwrB8wrbDny8udGVzdChzKSB8fCBzLnJlcGxhY2UoTUFSS0VSX0VORCwgJ21hcmtlci1lbmQ9InVybCgjJykgIT09IHM7DQpjb25zdCBmcm9tU3ZnID0gKHM6IHN0cmluZykgPT4NCiAgcw0KICAgIC5yZXBsYWNlKC88XC90c3Bhbj5ccyo8dHNwYW5bXj5dKj4vZywgIiAiKQ0KICAgIC5yZXBsYWNlKC88W14+XSo+L2csICIiKQ0KICAgIC5yZXBsYWNlKC8mI3goWzAtOWEtZl0rKTsvZ2ksIChfLCBoKSA9PiBmcm9tUmVmKHBhcnNlSW50KGgsIDE2KSkpDQogICAgLnJlcGxhY2UoLyYjKFxkKyk7L2csIChfLCBkKSA9PiBmcm9tUmVmKE51bWJlcihkKSkpDQogICAgLnJlcGxhY2UoLyYocXVvdHxsdHxndHxhcG9zfG5ic3ApOy9nLCAoXywgbikgPT4gTkFNRURbbl0pDQogICAgLnJlcGxhY2UoLyZhbXA7L2csICImIik7DQoNCnR5cGUgTm9kZSA9IHsgdGV4dDogc3RyaW5nOyBwYXJlbnQ6IHN0cmluZyB8IG51bGw7IGdyb3VwOiBib29sZWFuIH07DQoNCnR5cGUgV2FudCA9IHsNCiAgbm9kZXM6IE1hcDxzdHJpbmcsIE5vZGU+Ow0KICBlZGdlczogc3RyaW5nW11bXTsNCiAgZGlyZWN0aW9uOiBzdHJpbmc7DQogIHRpdGxlOiBzdHJpbmcgfCB1bmRlZmluZWQ7DQp9Ow0KDQpmdW5jdGlvbiBleHBlY3RlZChjaGFydDogQ2hhcnQpOiBXYW50IHsNCiAgY29uc3Qgbm9kZXMgPSBuZXcgTWFwPHN0cmluZywgTm9kZT4oKTsNCiAgY29uc3QgZWRnZXM6IHN0cmluZ1tdW10gPSBbXTsNCiAgY29uc3QgaWRzID0gbmV3IE1hcDxzdHJpbmcsIHN0cmluZz4oKTsNCiAgY29uc3QgaWQgPSAocmVnaW9uOiBzdHJpbmcsIHBhdGg6IHN0cmluZ1tdKSA9PiB7DQogICAgY29uc3Qga2V5ID0gSlNPTi5zdHJpbmdpZnkoW3JlZ2lvbiwgcGF0aF0pOw0KICAgIGNvbnN0IGZvdW5kID0gaWRzLmdldChrZXkpID8/IGBzJHtpZHMuc2l6ZX1gOw0KICAgIGlkcy5zZXQoa2V5LCBmb3VuZCk7DQogICAgcmV0dXJuIGZvdW5kOw0KICB9Ow0KICBjb25zdCBtdWx0aSA9IGNoYXJ0LnJlZ2lvbnMubGVuZ3RoID4gMTsNCiAgY29uc3QgdXNlZCA9IG5ldyBTZXQ8c3RyaW5nPigpOw0KICBpZiAobXVsdGkpIG5vZGVzLnNldCgiYWxsIiwgeyB0ZXh0OiAiQXQgdGhlIHNhbWUgdGltZSIsIHBhcmVudDogbnVsbCwgZ3JvdXA6IHRydWUgfSk7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgY2hhcnQucmVnaW9ucy5sZW5ndGg7IGkrKykgew0KICAgIGNvbnN0IHJlZ2lvbiA9IGNoYXJ0LnJlZ2lvbnNbaV07DQogICAgY29uc3Qgd3JhcCA9IG11bHRpID8gYHIke2l9YCA6IG51bGw7DQogICAgaWYgKHdyYXApIG5vZGVzLnNldCh3cmFwLCB7IHRleHQ6IHJlZ2lvbi5uYW1lLCBwYXJlbnQ6ICJhbGwiLCBncm91cDogdHJ1ZSB9KTsNCiAgICBjb25zdCBkcmF3biA9IGRyYXduRWRnZXMocmVnaW9uKTsNCiAgICBjb25zdCB0cmVlID0gKHByZWZpeDogc3RyaW5nW10sIHBhcmVudDogc3RyaW5nIHwgbnVsbCwgYmVsb3c6IENoYXJ0U3RhdGVbXSkgPT4gew0KICAgICAgY29uc3QgaGVhZHMgPSBuZXcgTWFwPHN0cmluZywgQ2hhcnRTdGF0ZVtdPigpOw0KICAgICAgZm9yIChjb25zdCBzIG9mIGJlbG93KSB7DQogICAgICAgIGNvbnN0IGhlYWQgPSBzLnBhdGhbcHJlZml4Lmxlbmd0aF07DQogICAgICAgIGhlYWRzLnNldChoZWFkLCBbLi4uKGhlYWRzLmdldChoZWFkKSA/PyBbXSksIHNdKTsNCiAgICAgIH0NCiAgICAgIGZvciAoY29uc3QgW2hlYWQsIHVuZGVyXSBvZiBoZWFkcykgew0KICAgICAgICBjb25zdCBwYXRoID0gWy4uLnByZWZpeCwgaGVhZF07DQogICAgICAgIGNvbnN0IGlubmVyOiBDaGFydFN0YXRlW10gPSBbXTsNCiAgICAgICAgbGV0IGxlYWY6IENoYXJ0U3RhdGUgfCB1bmRlZmluZWQ7DQogICAgICAgIGZvciAoY29uc3QgcyBvZiB1bmRlcikNCiAgICAgICAgICBpZiAocy5wYXRoLmxlbmd0aCA+IHBhdGgubGVuZ3RoKSBpbm5lci5wdXNoKHMpOw0KICAgICAgICAgIGVsc2UgbGVhZiA9IHM7DQogICAgICAgIGNvbnN0IG5vZGUgPSBpZChyZWdpb24ubmFtZSwgcGF0aCk7DQogICAgICAgIG5vZGVzLnNldChub2RlLCB7IHRleHQ6IGhlYWQsIHBhcmVudCwgZ3JvdXA6IGlubmVyLmxlbmd0aCA+IDAgfSk7DQogICAgICAgIGlmIChpbm5lci5sZW5ndGgpIHsNCiAgICAgICAgICB0cmVlKHBhdGgsIG5vZGUsIGlubmVyKTsNCiAgICAgICAgICBjb25zdCBrZXkgPSBKU09OLnN0cmluZ2lmeShwYXRoKTsNCiAgICAgICAgICBmb3IgKGNvbnN0IGUgb2YgZHJhd24pDQogICAgICAgICAgICBpZiAoZS5zdGFydCAmJiBKU09OLnN0cmluZ2lmeShlLmZyb20pID09PSBrZXkpDQogICAgICAgICAgICAgIGVkZ2VzLnB1c2goW2Ake25vZGV9X3N0YXJ0YCwgaWQocmVnaW9uLm5hbWUsIGUudG8pLCBlLmxhYmVsID8/ICIiXSk7DQogICAgICAgIH0gZWxzZSBpZiAobGVhZj8uZ3JvdXAgIT09IHVuZGVmaW5lZCkgdXNlZC5hZGQoY2hhcnQuY29sb3JzW1N0cmluZyhsZWFmLmdyb3VwKV0pOw0KICAgICAgfQ0KICAgIH07DQogICAgdHJlZShbXSwgd3JhcCwgcmVnaW9uLnN0YXRlcyk7DQogICAgZm9yIChjb25zdCBlIG9mIGRyYXduKQ0KICAgICAgaWYgKCFlLnN0YXJ0IHx8ICFlLmZyb20ubGVuZ3RoKQ0KICAgICAgICBlZGdlcy5wdXNoKFsNCiAgICAgICAgICBlLnN0YXJ0ID8gYCR7d3JhcCA/PyAicm9vdCJ9X3N0YXJ0YCA6IGlkKHJlZ2lvbi5uYW1lLCBlLmZyb20pLA0KICAgICAgICAgIGlkKHJlZ2lvbi5uYW1lLCBlLnRvKSwNCiAgICAgICAgICBlLmxhYmVsID8/ICIiLA0KICAgICAgICBdKTsNCiAgfQ0KICBsZXQgbGVnZW5kID0gMDsNCiAgZm9yIChjb25zdCBbdGV4dCwgY2xzXSBvZiBPYmplY3QuZW50cmllcyhjaGFydC5jb2xvcnMpKQ0KICAgIGlmICh1c2VkLmhhcyhjbHMpKSBub2Rlcy5zZXQoYGxnJHtsZWdlbmQrK31gLCB7IHRleHQsIHBhcmVudDogImxlZ2VuZCIsIGdyb3VwOiBmYWxzZSB9KTsNCiAgaWYgKGxlZ2VuZCkgbm9kZXMuc2V0KCJsZWdlbmQiLCB7IHRleHQ6ICJMZWdlbmQiLCBwYXJlbnQ6IG51bGwsIGdyb3VwOiB0cnVlIH0pOw0KICByZXR1cm4geyBub2RlcywgZWRnZXMsIGRpcmVjdGlvbjogbXVsdGkgPyAiTFIiIDogIlRCIiwgdGl0bGU6IGNoYXJ0LnRpdGxlIH07DQp9DQoNCmNvbnN0IGVkZ2VLZXlzID0gKGVkZ2VzOiBzdHJpbmdbXVtdLCB3aXRoTGFiZWxzOiBib29sZWFuKSA9PiB7DQogIGNvbnN0IGtleXM6IHN0cmluZ1tdID0gW107DQogIGZvciAoY29uc3QgW2Zyb20sIHRvLCB0ZXh0XSBvZiBlZGdlcykNCiAgICBrZXlzLnB1c2god2l0aExhYmVscyA/IGAke2Zyb219ICR7dG99ICR7dmlzaWJsZSh0ZXh0KX1gIDogYCR7ZnJvbX0gJHt0b31gKTsNCiAgcmV0dXJuIGtleXMuc29ydCgpLmpvaW4oIlxuIik7DQp9Ow0KDQphc3luYyBmdW5jdGlvbiByZWFkTWVybWFpZCh0ZXh0OiBzdHJpbmcsIHdhbnQ6IFdhbnQsIHsgbWVybWFpZCwgaHRtbCB9OiBUb29scywgcHJvYmxlbXM6IHN0cmluZ1tdKSB7DQogIGxldCBkYXRhOw0KICB0cnkgew0KICAgIGRhdGEgPSAoYXdhaXQgbWVybWFpZC5tZXJtYWlkQVBJLmdldERpYWdyYW1Gcm9tVGV4dCh0ZXh0KSkuZGIuZ2V0RGF0YSgpOw0KICB9IGNhdGNoIChlKSB7DQogICAgaWYgKCEoZSBpbnN0YW5jZW9mIEVycm9yKSkgdGhyb3cgZTsNCiAgICBwcm9ibGVtcy5wdXNoKGBtZXJtYWlkLXJlZnVzZXM6ICR7ZS5tZXNzYWdlLnNwbGl0KCJcbiIpWzBdfWApOw0KICAgIHJldHVybjsNCiAgfQ0KICBjb25zdCBieUlkID0gbmV3IE1hcDxzdHJpbmcgfCB1bmRlZmluZWQsIE1lcm1haWROb2RlPigpOw0KICBmb3IgKGNvbnN0IG4gb2YgZGF0YS5ub2RlcykgYnlJZC5zZXQobi5pZCwgbik7DQogIGxldCBjb3VudCA9IDA7DQogIGZvciAoY29uc3QgbiBvZiBkYXRhLm5vZGVzKSB7DQogICAgaWYgKG4uc2hhcGUgPT09ICJkaXZpZGVyIiB8fCBuLnNoYXBlID09PSAic3RhdGVTdGFydCIgfHwgbi5zaGFwZSA9PT0gInN0YXRlRW5kIikgY29udGludWU7DQogICAgY291bnQrKzsNCiAgICBsZXQgcGFyZW50ID0gYnlJZC5nZXQobi5wYXJlbnRJZCk7DQogICAgd2hpbGUgKHBhcmVudD8uc2hhcGUgPT09ICJkaXZpZGVyIikgcGFyZW50ID0gYnlJZC5nZXQocGFyZW50LnBhcmVudElkKTsNCiAgICBjb25zdCB3ID0gd2FudC5ub2Rlcy5nZXQobi5pZCk7DQogICAgY29uc3Qgc2hvd24gPSBmcm9tTWVybWFpZChuLmxhYmVsID8/ICIiKTsNCiAgICBpZiAoIXcgfHwgKHBhcmVudD8uaWQgPz8gbnVsbCkgIT09IHcucGFyZW50IHx8IEJvb2xlYW4obi5pc0dyb3VwKSAhPT0gdy5ncm91cCkNCiAgICAgIHByb2JsZW1zLnB1c2goYG1lcm1haWQtbm9kZXM6IE1lcm1haWQgZHJhd3MgJHtuLmlkfSB3aGVyZSB0aGUgY2hhcnQgaGFzIG5vIHN1Y2ggbm9kZWApOw0KICAgIGVsc2UgaWYgKHJld3JpdHRlbihzaG93bikpDQogICAgICBwcm9ibGVtcy5wdXNoKA0KICAgICAgICBgbWVybWFpZC10ZXh0OiBNZXJtYWlkJ3MgU1ZHIGNsZWFudXAgcmV3cml0ZXMgJHtuLmlkfSdzICR7SlNPTi5zdHJpbmdpZnkoc2hvd24pfWAsDQogICAgICApOw0KICAgIGVsc2UgaWYgKHZpc2libGUoaHRtbChkZWNvZGVkKG4ubGFiZWwgPz8gIiIpKSkgIT09IHZpc2libGUody50ZXh0KSkNCiAgICAgIHByb2JsZW1zLnB1c2goDQogICAgICAgIGBtZXJtYWlkLXRleHQ6ICR7bi5pZH0gc2hvd3MgJHtKU09OLnN0cmluZ2lmeShodG1sKGRlY29kZWQobi5sYWJlbCA/PyAiIikpKX0gZm9yICR7SlNPTi5zdHJpbmdpZnkody50ZXh0KX1gLA0KICAgICAgKTsNCiAgICBpZiAobi5pc0dyb3VwICYmIG4uZGlyICYmIG4uZGlyICE9PSAiVEIiKQ0KICAgICAgcHJvYmxlbXMucHVzaChgbWVybWFpZC1kaXJlY3Rpb246ICR7bi5pZH0gcnVucyAke24uZGlyfWApOw0KICB9DQogIGlmIChjb3VudCAhPT0gd2FudC5ub2Rlcy5zaXplKQ0KICAgIHByb2JsZW1zLnB1c2goYG1lcm1haWQtbm9kZXM6ICR7Y291bnR9IG5vZGVzIGZvciAke3dhbnQubm9kZXMuc2l6ZX1gKTsNCiAgaWYgKChkYXRhLmRpcmVjdGlvbiA/PyAiVEIiKSAhPT0gd2FudC5kaXJlY3Rpb24pDQogICAgcHJvYmxlbXMucHVzaChgbWVybWFpZC1kaXJlY3Rpb246IHRoZSBjaGFydCBydW5zICR7ZGF0YS5kaXJlY3Rpb259YCk7DQogIGNvbnN0IGhlYWQgPSB0ZXh0Lm1hdGNoKC9eLS0tXG50aXRsZTogKC4qKVxuLS0tXG4vKTsNCiAgY29uc3QgcmF3ID0gaGVhZCA/IFN0cmluZyhKU09OLnBhcnNlKGhlYWRbMV0pKSA6IHVuZGVmaW5lZDsNCiAgY29uc3QgdGl0bGUgPSByYXcgPT09IHVuZGVmaW5lZCA/IHVuZGVmaW5lZCA6IGZyb21NZXJtYWlkKHJhdyk7DQogIGlmICgodGl0bGUgIT09IHVuZGVmaW5lZCkgIT09IHRpdGxlZCh3YW50KSkNCiAgICBwcm9ibGVtcy5wdXNoKGBtZXJtYWlkLXRpdGxlOiBNZXJtYWlkIGRyYXdzIGEgdGl0bGUgZm9yICR7SlNPTi5zdHJpbmdpZnkod2FudC50aXRsZSl9YCk7DQogIGVsc2UgaWYgKHJhdz8uaW5jbHVkZXMoIjwiKSkNCiAgICBwcm9ibGVtcy5wdXNoKA0KICAgICAgYG1lcm1haWQtdGl0bGU6IE1lcm1haWQncyBzYW5pdGl6ZXIgcmVhZHMgdGhlIDwgaW4gJHtKU09OLnN0cmluZ2lmeShyYXcpfSBhcyBhIHRhZ2AsDQogICAgKTsNCiAgZWxzZSBpZiAodGl0bGU/LmluY2x1ZGVzKCJcMCIpKQ0KICAgIHByb2JsZW1zLnB1c2goYG1lcm1haWQtdGl0bGU6IGEgYnJvd3NlciBkcmF3cyB0aGUgTlVMIGluICR7SlNPTi5zdHJpbmdpZnkodGl0bGUpfSBhcyBVK0ZGRkRgKTsNCiAgZWxzZSBpZiAodGl0bGUgIT09IHVuZGVmaW5lZCAmJiB2aXNpYmxlKHRpdGxlKSAhPT0gdmlzaWJsZSh3YW50LnRpdGxlID8/ICIiKSkNCiAgICBwcm9ibGVtcy5wdXNoKA0KICAgICAgYG1lcm1haWQtdGV4dDogdGhlIHRpdGxlIHNob3dzICR7SlNPTi5zdHJpbmdpZnkodGl0bGUpfSBmb3IgJHtKU09OLnN0cmluZ2lmeSh3YW50LnRpdGxlKX1gLA0KICAgICk7DQogIGNvbnN0IGdvdDogc3RyaW5nW11bXSA9IFtdOw0KICBjb25zdCBzaG93bjogc3RyaW5nW11bXSA9IFtdOw0KICBmb3IgKGNvbnN0IGUgb2YgZGF0YS5lZGdlcykgew0KICAgIGdvdC5wdXNoKFtlLnN0YXJ0LCBlLmVuZCwgZnJvbU1lcm1haWQoZS5sYWJlbCA/PyAiIildKTsNCiAgICBzaG93bi5wdXNoKFtlLnN0YXJ0LCBlLmVuZCwgaHRtbChkZWNvZGVkKGUubGFiZWwgPz8gIiIpKV0pOw0KICB9DQogIGlmIChlZGdlS2V5cyhnb3QsIGZhbHNlKSAhPT0gZWRnZUtleXMod2FudC5lZGdlcywgZmFsc2UpKQ0KICAgIHByb2JsZW1zLnB1c2goIm1lcm1haWQtZWRnZXM6IHRoZSBhcnJvd3Mgam9pbiBvdGhlciBzdGF0ZXMiKTsNCiAgZWxzZSBpZiAoZWRnZUtleXMoc2hvd24sIHRydWUpICE9PSBlZGdlS2V5cyh3YW50LmVkZ2VzLCB0cnVlKSkNCiAgICBwcm9ibGVtcy5wdXNoKCJtZXJtYWlkLXRleHQ6IGFuIGFycm93IHNob3dzIG90aGVyIHRleHQiKTsNCiAgZm9yIChjb25zdCBbZnJvbSwgdG8sIHRleHRdIG9mIGdvdCkNCiAgICBpZiAocmV3cml0dGVuKHRleHQpKQ0KICAgICAgcHJvYmxlbXMucHVzaCgNCiAgICAgICAgYG1lcm1haWQtdGV4dDogTWVybWFpZCdzIFNWRyBjbGVhbnVwIHJld3JpdGVzIHRoZSBhcnJvdyBmcm9tICR7ZnJvbX0gdG8gJHt0b30ncyAke0pTT04uc3RyaW5naWZ5KHRleHQpfWAsDQogICAgICApOw0KfQ0KDQpmdW5jdGlvbiByZWFkUGVsZSh0ZXh0OiBzdHJpbmcsIHdhbnQ6IFdhbnQsIHJlbmRlcjogUmVuZGVyLCBwcm9ibGVtczogc3RyaW5nW10pIHsNCiAgbGV0IHN2Zzogc3RyaW5nOw0KICB0cnkgew0KICAgICh7IHN2ZyB9ID0gcmVuZGVyKHRleHQpKTsNCiAgfSBjYXRjaCAoZSkgew0KICAgIGlmICghKGUgaW5zdGFuY2VvZiBFcnJvcikpIHRocm93IGU7DQogICAgcHJvYmxlbXMucHVzaChgcGVsZS1yZWZ1c2VzOiAke2UubWVzc2FnZS5zcGxpdCgiXG4iKVswXX1gKTsNCiAgICByZXR1cm47DQogIH0NCiAgY29uc3QgZHJhd24gPSBuZXcgTWFwPHN0cmluZywgc3RyaW5nPigpOw0KICBmb3IgKGNvbnN0IG0gb2Ygc3ZnLm1hdGNoQWxsKA0KICAgIC88ZyBjbGFzcz0icGVsZS0oPzpub2RlfGNsdXN0ZXIpIChbXiJdKikiIGRhdGEtaWQ9IihbXiJdKikiW14+XSo+KFtcc1xTXSo/KTxcL2c+L2csDQogICkpIHsNCiAgICBpZiAoL3N0YXRlLShzdGFydHxlbmQpLy50ZXN0KG1bMV0pKSBjb250aW51ZTsNCiAgICBjb25zdCB0ID0gbVszXS5tYXRjaCgvPHRleHRbXj5dKj4oW1xzXFNdKj8pPFwvdGV4dD4vKTsNCiAgICBkcmF3bi5zZXQobVsyXSwgdCA/IGZyb21TdmcodFsxXSkgOiAiIik7DQogIH0NCiAgaWYgKGRyYXduLnNpemUgIT09IHdhbnQubm9kZXMuc2l6ZSkNCiAgICBwcm9ibGVtcy5wdXNoKGBwZWxlLW5vZGVzOiAke2RyYXduLnNpemV9IG5vZGVzIGZvciAke3dhbnQubm9kZXMuc2l6ZX1gKTsNCiAgZm9yIChjb25zdCBbbm9kZSwgd10gb2Ygd2FudC5ub2Rlcykgew0KICAgIGNvbnN0IHNob3duID0gZHJhd24uZ2V0KG5vZGUpOw0KICAgIGlmIChzaG93biA9PT0gdW5kZWZpbmVkKSBwcm9ibGVtcy5wdXNoKGBwZWxlLW5vZGVzOiBQZWxlIGRyYXdzIG5vICR7bm9kZX1gKTsNCiAgICBlbHNlIGlmICh3cmFwcGVkKHNob3duKSAhPT0gd3JhcHBlZCh3LnRleHQpKQ0KICAgICAgcHJvYmxlbXMucHVzaCgNCiAgICAgICAgYHBlbGUtdGV4dDogJHtub2RlfSBzaG93cyAke0pTT04uc3RyaW5naWZ5KHNob3duKX0gZm9yICR7SlNPTi5zdHJpbmdpZnkody50ZXh0KX1gLA0KICAgICAgKTsNCiAgfQ0KICBsZXQgYXJyb3dzID0gMDsNCiAgZm9yIChjb25zdCBfIG9mIHN2Zy5tYXRjaEFsbCgvPGcgY2xhc3M9InBlbGUtZWRnZSBwZWxlLXRyYW5zaXRpb24iL2cpKSBhcnJvd3MrKzsNCiAgaWYgKGFycm93cyAhPT0gd2FudC5lZGdlcy5sZW5ndGgpDQogICAgcHJvYmxlbXMucHVzaChgcGVsZS1lZGdlczogJHthcnJvd3N9IGFycm93cyBmb3IgJHt3YW50LmVkZ2VzLmxlbmd0aH1gKTsNCiAgZm9yIChjb25zdCBtIG9mIHN2Zy5tYXRjaEFsbCgNCiAgICAvPGcgY2xhc3M9InBlbGUtZWRnZS1sYWJlbCIgZGF0YS1pZD0iZWRnZShcZCspIltePl0qPltcc1xTXSo/PHRleHRbXj5dKj4oW1xzXFNdKj8pPFwvdGV4dD4vZywNCiAgKSkgew0KICAgIGNvbnN0IHcgPSB3YW50LmVkZ2VzW051bWJlcihtWzFdKV07DQogICAgaWYgKCF3KSBwcm9ibGVtcy5wdXNoKGBwZWxlLWVkZ2VzOiBQZWxlIGxhYmVscyBlZGdlJHttWzFdfSwgd2hpY2ggdGhlIGNoYXJ0IGRvZXMgbm90IGhhdmVgKTsNCiAgICBlbHNlIGlmICh3cmFwcGVkKGZyb21TdmcobVsyXSkpICE9PSB3cmFwcGVkKHdbMl0pKQ0KICAgICAgcHJvYmxlbXMucHVzaCgNCiAgICAgICAgYHBlbGUtdGV4dDogZWRnZSR7bVsxXX0gc2hvd3MgJHtKU09OLnN0cmluZ2lmeShmcm9tU3ZnKG1bMl0pKX0gZm9yICR7SlNPTi5zdHJpbmdpZnkod1syXSl9YCwNCiAgICAgICk7DQogIH0NCiAgY29uc3QgdGl0bGUgPSBzdmcubWF0Y2goLzx0ZXh0IGNsYXNzPSJwZWxlLXRpdGxlIltePl0qPihbXHNcU10qPyk8XC90ZXh0Pi8pOw0KICBpZiAoQm9vbGVhbih0aXRsZSkgIT09IHRpdGxlZCh3YW50KSkNCiAgICBwcm9ibGVtcy5wdXNoKGBwZWxlLXRpdGxlOiBQZWxlIGRyYXdzIGEgdGl0bGUgZm9yICR7SlNPTi5zdHJpbmdpZnkod2FudC50aXRsZSl9YCk7DQogIGVsc2UgaWYgKHRpdGxlICYmIHdyYXBwZWQoZnJvbVN2Zyh0aXRsZVsxXSkpICE9PSB3cmFwcGVkKHdhbnQudGl0bGUgPz8gIiIpKQ0KICAgIHByb2JsZW1zLnB1c2goDQogICAgICBgcGVsZS10ZXh0OiB0aGUgdGl0bGUgc2hvd3MgJHtKU09OLnN0cmluZ2lmeShmcm9tU3ZnKHRpdGxlWzFdKSl9IGZvciAke0pTT04uc3RyaW5naWZ5KHdhbnQudGl0bGUpfWAsDQogICAgKTsNCn0NCg0KdHlwZSBDaGVja2VkID0geyByZWZ1c2VkPzogdHJ1ZTsgdGV4dD86IHN0cmluZzsgcHJvYmxlbXM6IHN0cmluZ1tdIH07DQoNCmFzeW5jIGZ1bmN0aW9uIGNoZWNrKGM6IENhc2UsIGxhYmVsczogc3RyaW5nW10sIHRvb2xzOiBUb29scyk6IFByb21pc2U8Q2hlY2tlZD4gew0KICBjb25zdCB7IGdyYXBoLCB2aWV3IH0gPSBidWlsZChjLCBsYWJlbHMpOw0KICBsZXQgcmVmdXNlID0gZmFsc2U7DQogIGZvciAoY29uc3QgWywgdmFsdWVdIG9mIE9iamVjdC5lbnRyaWVzKHZpZXcuY29sb3JzID8/IHt9KSkNCiAgICBpZiAodHlwZW9mIHZhbHVlICE9PSAic3RyaW5nIiB8fCAhVEhFTUUuaW5jbHVkZXModmFsdWUpKSByZWZ1c2UgPSB0cnVlOw0KICBsZXQgY2hlY2tlZDogVmlldzsNCiAgdHJ5IHsNCiAgICBjaGVja2VkID0gY2hlY2tWaWV3KHZpZXcsIGluc3BlY3QpOw0KICB9IGNhdGNoIChlKSB7DQogICAgaWYgKCEoZSBpbnN0YW5jZW9mIEVycm9yKSkgdGhyb3cgZTsNCiAgICBpZiAocmVmdXNlICYmIC9eVGhlIHZpZXcncyBjb2xvcnMgZ2l2ZSAvLnRlc3QoZS5tZXNzYWdlKSkNCiAgICAgIHJldHVybiB7IHJlZnVzZWQ6IHRydWUsIHByb2JsZW1zOiBbXSB9Ow0KICAgIHJldHVybiB7IHByb2JsZW1zOiBbYHNraWxsLXRocm93czogJHtlLm1lc3NhZ2V9YF0gfTsNCiAgfQ0KICBpZiAocmVmdXNlKSByZXR1cm4geyBwcm9ibGVtczogWyJjb2xvcnM6IGNoZWNrVmlldyBhY2NlcHRzIGEgY29sb3IgdGhhdCBpcyBub3QgaW4gdGhlIHRoZW1lIl0gfTsNCiAgbGV0IGNoYXJ0OiBDaGFydDsNCiAgbGV0IHRleHQ6IHN0cmluZzsNCiAgdHJ5IHsNCiAgICAoeyBjaGFydCB9ID0gcHJvamVjdChncmFwaCwgd2FsayhncmFwaCksIGNoZWNrZWQsIFtdKSk7DQogICAgdGV4dCA9IGNoYXJ0VGV4dChjaGFydCk7DQogIH0gY2F0Y2ggKGUpIHsNCiAgICBpZiAoIShlIGluc3RhbmNlb2YgRXJyb3IpKSB0aHJvdyBlOw0KICAgIGlmICgvXlRoZSB2aWV3J3MgKHN0YXRlfHN0ZXApXChcKSByZXR1cm5lZCAvLnRlc3QoZS5tZXNzYWdlKSkNCiAgICAgIHJldHVybiB7IHJlZnVzZWQ6IHRydWUsIHByb2JsZW1zOiBbXSB9Ow0KICAgIHJldHVybiB7IHByb2JsZW1zOiBbYHNraWxsLXRocm93czogJHtlLmNvbnN0cnVjdG9yLm5hbWV9OiAke2UubWVzc2FnZX1gXSB9Ow0KICB9DQogIGNvbnN0IHdhbnQgPSBleHBlY3RlZChjaGFydCk7DQogIGNvbnN0IHByb2JsZW1zOiBzdHJpbmdbXSA9IFtdOw0KICBhd2FpdCByZWFkTWVybWFpZCh0ZXh0LCB3YW50LCB0b29scywgcHJvYmxlbXMpOw0KICByZWFkUGVsZSh0ZXh0LCB3YW50LCB0b29scy5yZW5kZXIsIHByb2JsZW1zKTsNCiAgcmV0dXJuIHsgdGV4dCwgcHJvYmxlbXMgfTsNCn0NCg0KY29uc3Qga2luZCA9IChwcm9ibGVtOiBzdHJpbmcpID0+IHByb2JsZW0uc2xpY2UoMCwgcHJvYmxlbS5pbmRleE9mKCI6IikpOw0KDQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZnV6eih7DQogIHNlZWQsDQogIGNoYXJ0cywNCiAgLi4udG9vbHMNCn06IHsgc2VlZDogbnVtYmVyOyBjaGFydHM6IG51bWJlciB9ICYgVG9vbHMpOiBQcm9taXNlPHsNCiAgZHJhd246IG51bWJlcjsNCiAgcmVmdXNlZDogbnVtYmVyOw0KICBmYWlsdXJlPzogc3RyaW5nOw0KfT4gew0KICBhd2FpdCB0b29scy5tZXJtYWlkLnBhcnNlKCJzdGF0ZURpYWdyYW0tdjJcbiAgczA6IGEiKTsNCiAgY29uc3QgciA9IHJhbmRvbShzZWVkKTsNCiAgbGV0IGRyYXduID0gMDsNCiAgbGV0IHJlZnVzZWQgPSAwOw0KICBmb3IgKGxldCBpID0gMTsgaSA8PSBjaGFydHM7IGkrKykgew0KICAgIGNvbnN0IGMgPSBnZW5lcmF0ZShyKTsNCiAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBjaGVjayhjLCBjLmxhYmVscywgdG9vbHMpOw0KICAgIGlmIChyZXN1bHQucmVmdXNlZCkgcmVmdXNlZCsrOw0KICAgIGVsc2UgZHJhd24rKzsNCiAgICBpZiAoIXJlc3VsdC5wcm9ibGVtcy5sZW5ndGgpIGNvbnRpbnVlOw0KICAgIGNvbnN0IGZpcnN0ID0ga2luZChyZXN1bHQucHJvYmxlbXNbMF0pOw0KICAgIGxldCBsYWJlbHMgPSBjLmxhYmVsczsNCiAgICBmb3IgKGxldCBqID0gMDsgaiA8IGxhYmVscy5sZW5ndGg7IGorKykgew0KICAgICAgY29uc3QgcGxhaW4gPSBsYWJlbHMud2l0aChqLCBgbiR7an1gKTsNCiAgICAgIGNvbnN0IGFnYWluID0gYXdhaXQgY2hlY2soYywgcGxhaW4sIHRvb2xzKTsNCiAgICAgIGxldCBzYW1lID0gZmFsc2U7DQogICAgICBmb3IgKGNvbnN0IHAgb2YgYWdhaW4ucHJvYmxlbXMpIGlmIChraW5kKHApID09PSBmaXJzdCkgc2FtZSA9IHRydWU7DQogICAgICBpZiAoc2FtZSkgbGFiZWxzID0gcGxhaW47DQogICAgfQ0KICAgIGNvbnN0IGtlcHQgPSBbXTsNCiAgICBmb3IgKGxldCBqID0gMDsgaiA8IGxhYmVscy5sZW5ndGg7IGorKykgaWYgKGxhYmVsc1tqXSAhPT0gYG4ke2p9YCkga2VwdC5wdXNoKGxhYmVsc1tqXSk7DQogICAgY29uc3QgbGFzdCA9IGF3YWl0IGNoZWNrKGMsIGxhYmVscywgdG9vbHMpOw0KICAgIGNvbnN0IGNvbG9ycyA9IGMuY29sb3JzID8gYCBhbmQgdGhlIGNvbG9ycyAke0pTT04uc3RyaW5naWZ5KGMuY29sb3JzKX1gIDogIiI7DQogICAgcmV0dXJuIHsNCiAgICAgIGRyYXduLA0KICAgICAgcmVmdXNlZCwNCiAgICAgIGZhaWx1cmU6IFsNCiAgICAgICAgYENoYXJ0ICR7aX0gb2Ygc2VlZCAke3NlZWR9IGdvZXMgd3Jvbmcgd2l0aCB0aGUgbGFiZWxzICR7SlNPTi5zdHJpbmdpZnkoa2VwdCl9JHtjb2xvcnN9OmAsDQogICAgICAgIC4uLmxhc3QucHJvYmxlbXMsDQogICAgICAgICIiLA0KICAgICAgICBsYXN0LnRleHQgPz8gIiIsDQogICAgICBdLmpvaW4oIlxuIiksDQogICAgfTsNCiAgfQ0KICByZXR1cm4geyBkcmF3biwgcmVmdXNlZCB9Ow0KfQ0K
+import { inspect } from "node:util";
+import { drawnEdges, mermaid as chartText } from "../backends/mermaid.ts";
+import { checkView } from "../frontends/view.ts";
+import type { Chart, ChartState, State, Step, View } from "../ir.ts";
+import { walk } from "../passes/reach.ts";
+import { project } from "../pipeline.ts";
+
+export type Render = (text: string) => { svg: string };
+
+type MermaidNode = {
+  id: string;
+  label?: string;
+  shape?: string;
+  parentId?: string;
+  isGroup?: boolean;
+  dir?: string;
+};
+
+export type Mermaid = {
+  parse: (text: string) => Promise<unknown>;
+  mermaidAPI: {
+    getDiagramFromText: (text: string) => Promise<{
+      db: {
+        getData: () => {
+          nodes: MermaidNode[];
+          edges: { start: string; end: string; label?: string }[];
+          direction?: string;
+        };
+      };
+    }>;
+  };
+};
+
+export type Html = (markup: string) => string;
+
+type Tools = { render: Render; mermaid: Mermaid; html: Html };
+
+const THEME = ["blue", "orange", "purple", "yellow", "teal", "tan", "pink"];
+const WORDS = ["Idle", "Run", "a", "b", "x1", "ok", "Done", "waiting", "on", "off", "p q"];
+const SYNTAX = [
+  "-->",
+  "[*]",
+  "{",
+  "}",
+  "[",
+  "]",
+  "(",
+  ")",
+  ":",
+  ";",
+  "#",
+  "%%",
+  '"',
+  "'",
+  "`",
+  "|",
+  "\\",
+  ":::",
+  "::: x",
+  "--",
+  "---",
+  "<<fork>>",
+  "<<join>>",
+  "<<choice>>",
+  "[[fork]]",
+  "[[join]]",
+  "[[choice]]",
+  "<br>",
+  "<b>x</b>",
+  "<a",
+  "<a=",
+  "=",
+  "&amp;",
+  "&lt;",
+  "&#59;",
+  "&quot;",
+  "#quot;",
+  "#59;",
+  "#35;",
+  "**",
+  "__",
+  "*",
+  "_",
+  "~~",
+  "$$",
+  "${x}",
+  "state",
+  "as",
+  "note",
+  "end",
+  "class",
+  "classDef",
+  "style",
+  "click",
+  "direction LR",
+  "direction TB",
+  "Direction rl",
+  "direction\tBT",
+  "direction  LR",
+  "accTitle: x",
+  "accDescr: y",
+  "title: t",
+  "%%{",
+  "}%%",
+  "%%{init: {}}%%",
+  "C4Context",
+  "C4Container",
+  "C4Component",
+  "C4Dynamic",
+  "C4Deployment",
+  "&nbsp;",
+  "\\n",
+  "---\n",
+  "`**b**`",
+  "ﬂ°°65¶ß",
+  "ﬂ°lt¶ß",
+  'marker-end="url(a#',
+  "<<",
+  ">>",
+  "<<a>>",
+  "|->",
+  ":>",
+  "@@",
+  "/\\",
+  "\\/",
+  "..",
+  '"A"',
+  'x="a"',
+  "[a |-> 1]",
+  "{1, 2}",
+  '"\\n"',
+  "&",
+  "<",
+  ">",
+  "@",
+  "~",
+  "^",
+  "$",
+  "%",
+];
+const SPACE = [
+  " ",
+  "  ",
+  "\t",
+  "\n",
+  "\r",
+  "\r\n",
+  "\v",
+  "\f",
+  "\u00a0",
+  "\u2028",
+  "\u2029",
+  "\u0085",
+  "\u200b",
+  "\ufeff",
+  "\u3000",
+];
+const OTHER = [
+  "é",
+  "ü",
+  "中文",
+  "😀",
+  "👩‍💻",
+  "e\u0301",
+  "\u202e",
+  "\u200f",
+  "ß",
+  "Ω",
+  "\ud800",
+  "\x7f",
+  "\x80",
+  "\x9f",
+  "\x1b",
+  "\x00",
+];
+const BAD_COLORS: unknown[] = [
+  "pink\n  s99: Ghost state",
+  "blue\r\nclassDef x fill:#f00",
+  "teal\r",
+  " pink",
+  "Pink",
+  "red",
+  "#00f",
+  "breaks",
+  "mayBreak",
+  "bugPath",
+  "repeats",
+  "toString",
+  "",
+  null,
+  7,
+  ["blue"],
+];
+
+const random = (seed: number) => {
+  let a = seed >>> 0;
+  const next = () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  const int = (n: number) => Math.floor(next() * n);
+  return {
+    int,
+    range: (lo: number, hi: number) => lo + int(hi - lo + 1),
+    chance: (p: number) => next() < p,
+    pick: <T>(items: readonly T[]) => items[int(items.length)],
+  };
+};
+
+type Random = ReturnType<typeof random>;
+
+const label = (r: Random) => {
+  let s = "";
+  for (let n = r.range(1, 4); n > 0; n--) {
+    const k = r.int(13);
+    if (k < 4) s += r.pick(WORDS);
+    else if (k < 7) s += r.pick(SYNTAX);
+    else if (k < 9) s += r.pick(SPACE);
+    else if (k < 11) s += r.pick(OTHER);
+    else s += String.fromCharCode(32 + r.int(95));
+  }
+  return s;
+};
+
+const color = (r: Random) => {
+  if (r.chance(0.85)) return r.pick(THEME);
+  const k = r.int(3);
+  if (k === 0) return r.pick(BAD_COLORS);
+  if (k === 1) return r.pick(THEME) + r.pick(SPACE) + label(r);
+  return label(r);
+};
+
+const several = <T>(n: number, make: () => T) => {
+  const out: T[] = [];
+  for (let i = 0; i < n; i++) out.push(make());
+  return out;
+};
+
+type Shape =
+  | { mode: "flat"; leaf: number[] }
+  | { mode: "parents"; leaf: number[]; parents: number[]; parentOf: number[] }
+  | { mode: "regions"; regions: number[]; pools: number[][]; values: number[][] };
+
+type Groups =
+  | { groups?: undefined; colors?: undefined; groupOf?: undefined }
+  | { groups: number[]; colors: unknown[]; groupOf: number[] };
+
+type Case = Shape &
+  Groups & { n: number; labels: string[]; actions: number[]; steps: number[][]; title?: number };
+
+function generate(r: Random): Case {
+  const labels: string[] = [];
+  const slot = () => labels.push(label(r)) - 1;
+  const k = r.int(10);
+  const mode = k < 4 ? "flat" : k < 7 ? "parents" : "regions";
+  const n = r.range(2, 4);
+  let shape: Shape;
+  if (mode === "regions") {
+    shape = {
+      mode,
+      regions: [slot(), slot()],
+      pools: [
+        [slot(), slot()],
+        [slot(), slot()],
+      ],
+      values: several(n, () => [r.int(2), r.int(2)]),
+    };
+  } else {
+    const leaf = several(n, slot);
+    if (mode === "parents") {
+      const parents = r.chance(0.5) ? [slot(), slot()] : [slot()];
+      const parentOf = several(n, () => (r.chance(0.75) ? r.int(parents.length) : -1));
+      shape = { mode, leaf, parents, parentOf };
+    } else shape = { mode, leaf };
+  }
+  const actions = several(r.range(1, 3), slot);
+  const steps = several(r.range(1, 5), () => [r.int(n), r.int(n), r.int(actions.length)]);
+  let groups: Groups = {};
+  if (r.chance(0.4)) {
+    const named = several(r.range(1, 2), slot);
+    const colors = several(named.length, () => color(r));
+    const groupOf = several(n, () => (r.chance(0.8) ? r.int(named.length) : -1));
+    groups = { groups: named, colors, groupOf };
+  }
+  const title = r.chance(0.3) ? slot() : undefined;
+  return { ...shape, ...groups, n, labels, actions, steps, title };
+}
+
+type RawView = {
+  state: (vars: { k: number }) => unknown;
+  step: (action: string) => string;
+  group?: (vars: { k: number }) => string | undefined;
+  colors?: { [group: string]: unknown };
+  title?: string;
+};
+
+function build(c: Case, labels: string[]) {
+  const states = new Map<string, State>();
+  for (let i = 0; i < c.n; i++)
+    states.set(String(i), { vars: { k: i }, start: i === 0, breaks: [] });
+  const steps: Step[] = [];
+  for (const [from, to, a] of c.steps)
+    steps.push({ from: String(from), to: String(to), action: `A${a}` });
+  const view: RawView = {
+    state: ({ k }) => {
+      if (c.mode === "regions") {
+        const shape: [string, string][] = [];
+        for (let j = 0; j < c.regions.length; j++)
+          shape.push([labels[c.regions[j]], labels[c.pools[j][c.values[k][j]]]]);
+        return Object.fromEntries(shape);
+      }
+      const leaf = labels[c.leaf[k]];
+      return c.mode === "parents" && c.parentOf[k] >= 0
+        ? [labels[c.parents[c.parentOf[k]]], leaf]
+        : leaf;
+    },
+    step: (action) => labels[c.actions[Number(action.slice(1))]],
+  };
+  if (c.groups) {
+    view.group = ({ k }) => (c.groupOf[k] < 0 ? undefined : labels[c.groups[c.groupOf[k]]]);
+    const colors: [string, unknown][] = [];
+    for (let j = 0; j < c.groups.length; j++) colors.push([labels[c.groups[j]], c.colors[j]]);
+    view.colors = Object.fromEntries(colors);
+  }
+  if (c.title !== undefined) view.title = labels[c.title];
+  return { graph: { states, steps }, view };
+}
+
+const visible = (s: string) =>
+  s
+    .toWellFormed()
+    .replace(/(?![\t-\r\x85])[\p{Cc}\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]/gu, "")
+    .replace(/\p{White_Space}+/gu, " ")
+    .trim();
+const wrapped = (s: string) => visible(s).replaceAll(" ", "");
+const titled = (want: Want) => /[^\0\x80-\x84\x86-\x9f]/.test(want.title ?? "");
+const NAMED: { [name: string]: string } = {
+  quot: '"',
+  lt: "<",
+  gt: ">",
+  amp: "&",
+  apos: "'",
+  nbsp: "\u00a0",
+};
+const WINDOWS_1252 = "€\x81‚ƒ„…†‡ˆ‰Š‹Œ\x8dŽ\x8f\x90‘’“”•–—˜™š›œ\x9džŸ";
+const fromRef = (n: number) => {
+  if (n === 0 || n > 0x10ffff || (n >= 0xd800 && n <= 0xdfff)) return "\ufffd";
+  if (n >= 0x80 && n <= 0x9f) return WINDOWS_1252[n - 0x80];
+  return String.fromCodePoint(n);
+};
+const fromMermaid = (s: string) =>
+  s.replace(/ﬂ°°(\d+)¶ß|ﬂ°(\w+)¶ß/g, (_, d, n) =>
+    d ? fromRef(Number(d)) : (NAMED[n] ?? `&${n};`),
+  );
+const decoded = (s: string) =>
+  s
+    .replace(/ﬂ°°/g, "&#")
+    .replace(/ﬂ°/g, "&")
+    .replace(/¶ß/g, ";");
+const MARKER_END = /marker-end="url\([\d+./:=?A-Za-z-]*?#/g;
+const rewritten = (s: string) =>
+  /ﬂ°|¶ß/.test(s) || s.replace(MARKER_END, 'marker-end="url(#') !== s;
+const fromSvg = (s: string) =>
+  s
+    .replace(/<\/tspan>\s*<tspan[^>]*>/g, " ")
+    .replace(/<[^>]*>/g, "")
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => fromRef(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => fromRef(Number(d)))
+    .replace(/&(quot|lt|gt|apos|nbsp);/g, (_, n) => NAMED[n])
+    .replace(/&amp;/g, "&");
+
+type Node = { text: string; parent: string | null; group: boolean };
+
+type Want = {
+  nodes: Map<string, Node>;
+  edges: string[][];
+  direction: string;
+  title: string | undefined;
+};
+
+function expected(chart: Chart): Want {
+  const nodes = new Map<string, Node>();
+  const edges: string[][] = [];
+  const ids = new Map<string, string>();
+  const id = (region: string, path: string[]) => {
+    const key = JSON.stringify([region, path]);
+    const found = ids.get(key) ?? `s${ids.size}`;
+    ids.set(key, found);
+    return found;
+  };
+  const multi = chart.regions.length > 1;
+  const used = new Set<string>();
+  if (multi) nodes.set("all", { text: "At the same time", parent: null, group: true });
+  for (let i = 0; i < chart.regions.length; i++) {
+    const region = chart.regions[i];
+    const wrap = multi ? `r${i}` : null;
+    if (wrap) nodes.set(wrap, { text: region.name, parent: "all", group: true });
+    const drawn = drawnEdges(region);
+    const tree = (prefix: string[], parent: string | null, below: ChartState[]) => {
+      const heads = new Map<string, ChartState[]>();
+      for (const s of below) {
+        const head = s.path[prefix.length];
+        heads.set(head, [...(heads.get(head) ?? []), s]);
+      }
+      for (const [head, under] of heads) {
+        const path = [...prefix, head];
+        const inner: ChartState[] = [];
+        let leaf: ChartState | undefined;
+        for (const s of under)
+          if (s.path.length > path.length) inner.push(s);
+          else leaf = s;
+        const node = id(region.name, path);
+        nodes.set(node, { text: head, parent, group: inner.length > 0 });
+        if (inner.length) {
+          tree(path, node, inner);
+          const key = JSON.stringify(path);
+          for (const e of drawn)
+            if (e.start && JSON.stringify(e.from) === key)
+              edges.push([`${node}_start`, id(region.name, e.to), e.label ?? ""]);
+        } else if (leaf?.group !== undefined) used.add(chart.colors[String(leaf.group)]);
+      }
+    };
+    tree([], wrap, region.states);
+    for (const e of drawn)
+      if (!e.start || !e.from.length)
+        edges.push([
+          e.start ? `${wrap ?? "root"}_start` : id(region.name, e.from),
+          id(region.name, e.to),
+          e.label ?? "",
+        ]);
+  }
+  let legend = 0;
+  for (const [text, cls] of Object.entries(chart.colors))
+    if (used.has(cls)) nodes.set(`lg${legend++}`, { text, parent: "legend", group: false });
+  if (legend) nodes.set("legend", { text: "Legend", parent: null, group: true });
+  return { nodes, edges, direction: multi ? "LR" : "TB", title: chart.title };
+}
+
+const edgeKeys = (edges: string[][], withLabels: boolean) => {
+  const keys: string[] = [];
+  for (const [from, to, text] of edges)
+    keys.push(withLabels ? `${from} ${to} ${visible(text)}` : `${from} ${to}`);
+  return keys.sort().join("\n");
+};
+
+async function readMermaid(text: string, want: Want, { mermaid, html }: Tools, problems: string[]) {
+  let data;
+  try {
+    data = (await mermaid.mermaidAPI.getDiagramFromText(text)).db.getData();
+  } catch (e) {
+    if (!(e instanceof Error)) throw e;
+    problems.push(`mermaid-refuses: ${e.message.split("\n")[0]}`);
+    return;
+  }
+  const byId = new Map<string | undefined, MermaidNode>();
+  for (const n of data.nodes) byId.set(n.id, n);
+  let count = 0;
+  for (const n of data.nodes) {
+    if (n.shape === "divider" || n.shape === "stateStart" || n.shape === "stateEnd") continue;
+    count++;
+    let parent = byId.get(n.parentId);
+    while (parent?.shape === "divider") parent = byId.get(parent.parentId);
+    const w = want.nodes.get(n.id);
+    const shown = fromMermaid(n.label ?? "");
+    if (!w || (parent?.id ?? null) !== w.parent || Boolean(n.isGroup) !== w.group)
+      problems.push(`mermaid-nodes: Mermaid draws ${n.id} where the chart has no such node`);
+    else if (rewritten(shown))
+      problems.push(
+        `mermaid-text: Mermaid's SVG cleanup rewrites ${n.id}'s ${JSON.stringify(shown)}`,
+      );
+    else if (visible(html(decoded(n.label ?? ""))) !== visible(w.text))
+      problems.push(
+        `mermaid-text: ${n.id} shows ${JSON.stringify(html(decoded(n.label ?? "")))} for ${JSON.stringify(w.text)}`,
+      );
+    if (n.isGroup && n.dir && n.dir !== "TB")
+      problems.push(`mermaid-direction: ${n.id} runs ${n.dir}`);
+  }
+  if (count !== want.nodes.size)
+    problems.push(`mermaid-nodes: ${count} nodes for ${want.nodes.size}`);
+  if ((data.direction ?? "TB") !== want.direction)
+    problems.push(`mermaid-direction: the chart runs ${data.direction}`);
+  const head = text.match(/^---\ntitle: (.*)\n---\n/);
+  const raw = head ? String(JSON.parse(head[1])) : undefined;
+  const title = raw === undefined ? undefined : fromMermaid(raw);
+  if ((title !== undefined) !== titled(want))
+    problems.push(`mermaid-title: Mermaid draws a title for ${JSON.stringify(want.title)}`);
+  else if (raw?.includes("<"))
+    problems.push(
+      `mermaid-title: Mermaid's sanitizer reads the < in ${JSON.stringify(raw)} as a tag`,
+    );
+  else if (title?.includes("\0"))
+    problems.push(`mermaid-title: a browser draws the NUL in ${JSON.stringify(title)} as U+FFFD`);
+  else if (title !== undefined && visible(title) !== visible(want.title ?? ""))
+    problems.push(
+      `mermaid-text: the title shows ${JSON.stringify(title)} for ${JSON.stringify(want.title)}`,
+    );
+  const got: string[][] = [];
+  const shown: string[][] = [];
+  for (const e of data.edges) {
+    got.push([e.start, e.end, fromMermaid(e.label ?? "")]);
+    shown.push([e.start, e.end, html(decoded(e.label ?? ""))]);
+  }
+  if (edgeKeys(got, false) !== edgeKeys(want.edges, false))
+    problems.push("mermaid-edges: the arrows join other states");
+  else if (edgeKeys(shown, true) !== edgeKeys(want.edges, true))
+    problems.push("mermaid-text: an arrow shows other text");
+  for (const [from, to, text] of got)
+    if (rewritten(text))
+      problems.push(
+        `mermaid-text: Mermaid's SVG cleanup rewrites the arrow from ${from} to ${to}'s ${JSON.stringify(text)}`,
+      );
+}
+
+function readPele(text: string, want: Want, render: Render, problems: string[]) {
+  let svg: string;
+  try {
+    ({ svg } = render(text));
+  } catch (e) {
+    if (!(e instanceof Error)) throw e;
+    problems.push(`pele-refuses: ${e.message.split("\n")[0]}`);
+    return;
+  }
+  const drawn = new Map<string, string>();
+  for (const m of svg.matchAll(
+    /<g class="pele-(?:node|cluster) ([^"]*)" data-id="([^"]*)"[^>]*>([\s\S]*?)<\/g>/g,
+  )) {
+    if (/state-(start|end)/.test(m[1])) continue;
+    const t = m[3].match(/<text[^>]*>([\s\S]*?)<\/text>/);
+    drawn.set(m[2], t ? fromSvg(t[1]) : "");
+  }
+  if (drawn.size !== want.nodes.size)
+    problems.push(`pele-nodes: ${drawn.size} nodes for ${want.nodes.size}`);
+  for (const [node, w] of want.nodes) {
+    const shown = drawn.get(node);
+    if (shown === undefined) problems.push(`pele-nodes: Pele draws no ${node}`);
+    else if (wrapped(shown) !== wrapped(w.text))
+      problems.push(
+        `pele-text: ${node} shows ${JSON.stringify(shown)} for ${JSON.stringify(w.text)}`,
+      );
+  }
+  let arrows = 0;
+  for (const _ of svg.matchAll(/<g class="pele-edge pele-transition"/g)) arrows++;
+  if (arrows !== want.edges.length)
+    problems.push(`pele-edges: ${arrows} arrows for ${want.edges.length}`);
+  for (const m of svg.matchAll(
+    /<g class="pele-edge-label" data-id="edge(\d+)"[^>]*>[\s\S]*?<text[^>]*>([\s\S]*?)<\/text>/g,
+  )) {
+    const w = want.edges[Number(m[1])];
+    if (!w) problems.push(`pele-edges: Pele labels edge${m[1]}, which the chart does not have`);
+    else if (wrapped(fromSvg(m[2])) !== wrapped(w[2]))
+      problems.push(
+        `pele-text: edge${m[1]} shows ${JSON.stringify(fromSvg(m[2]))} for ${JSON.stringify(w[2])}`,
+      );
+  }
+  const title = svg.match(/<text class="pele-title"[^>]*>([\s\S]*?)<\/text>/);
+  if (Boolean(title) !== titled(want))
+    problems.push(`pele-title: Pele draws a title for ${JSON.stringify(want.title)}`);
+  else if (title && wrapped(fromSvg(title[1])) !== wrapped(want.title ?? ""))
+    problems.push(
+      `pele-text: the title shows ${JSON.stringify(fromSvg(title[1]))} for ${JSON.stringify(want.title)}`,
+    );
+}
+
+type Checked = { refused?: true; text?: string; problems: string[] };
+
+async function check(c: Case, labels: string[], tools: Tools): Promise<Checked> {
+  const { graph, view } = build(c, labels);
+  let refuse = false;
+  for (const [, value] of Object.entries(view.colors ?? {}))
+    if (typeof value !== "string" || !THEME.includes(value)) refuse = true;
+  let checked: View;
+  try {
+    checked = checkView(view, inspect);
+  } catch (e) {
+    if (!(e instanceof Error)) throw e;
+    if (refuse && /^The view's colors give /.test(e.message))
+      return { refused: true, problems: [] };
+    return { problems: [`skill-throws: ${e.message}`] };
+  }
+  if (refuse) return { problems: ["colors: checkView accepts a color that is not in the theme"] };
+  let chart: Chart;
+  let text: string;
+  try {
+    ({ chart } = project(graph, walk(graph), checked, []));
+    text = chartText(chart);
+  } catch (e) {
+    if (!(e instanceof Error)) throw e;
+    if (/^The view's (state|step)\(\) returned /.test(e.message))
+      return { refused: true, problems: [] };
+    return { problems: [`skill-throws: ${e.constructor.name}: ${e.message}`] };
+  }
+  const want = expected(chart);
+  const problems: string[] = [];
+  await readMermaid(text, want, tools, problems);
+  readPele(text, want, tools.render, problems);
+  return { text, problems };
+}
+
+const kind = (problem: string) => problem.slice(0, problem.indexOf(":"));
+
+export async function fuzz({
+  seed,
+  charts,
+  ...tools
+}: { seed: number; charts: number } & Tools): Promise<{
+  drawn: number;
+  refused: number;
+  failure?: string;
+}> {
+  await tools.mermaid.parse("stateDiagram-v2\n  s0: a");
+  const r = random(seed);
+  let drawn = 0;
+  let refused = 0;
+  for (let i = 1; i <= charts; i++) {
+    const c = generate(r);
+    const result = await check(c, c.labels, tools);
+    if (result.refused) refused++;
+    else drawn++;
+    if (!result.problems.length) continue;
+    const first = kind(result.problems[0]);
+    let labels = c.labels;
+    for (let j = 0; j < labels.length; j++) {
+      const plain = labels.with(j, `n${j}`);
+      const again = await check(c, plain, tools);
+      let same = false;
+      for (const p of again.problems) if (kind(p) === first) same = true;
+      if (same) labels = plain;
+    }
+    const kept = [];
+    for (let j = 0; j < labels.length; j++) if (labels[j] !== `n${j}`) kept.push(labels[j]);
+    const last = await check(c, labels, tools);
+    const colors = c.colors ? ` and the colors ${JSON.stringify(c.colors)}` : "";
+    return {
+      drawn,
+      refused,
+      failure: [
+        `Chart ${i} of seed ${seed} goes wrong with the labels ${JSON.stringify(kept)}${colors}:`,
+        ...last.problems,
+        "",
+        last.text ?? "",
+      ].join("\n"),
+    };
+  }
+  return { drawn, refused };
+}

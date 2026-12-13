@@ -1,1 +1,14 @@
-IyBDb3VudGVySW5zdGFuY2UNCg0KVExDIHJlYWNoZWQgMyBzdGF0ZXMgYW5kIDMgc3RlcHMuIFRoZSBjaGFydCBkcmF3cyAzIHN0YXRlcyBhbmQgMyBhcnJvd3MuDQoNCiMjIFJlYWNoZXNUaHJlZSBicmVha3MNClRMQydzIGNvdW50ZXJleGFtcGxlIGlzIGluIHRsYy1SZWFjaGVzVGhyZWUub3V0LiBJdCBoYXMgMyBzdGVwczoNCjAuIDANCjEuIEMhVXA6IDENCjIuIEMhVXA6IDINCjMuIEMhQmFjazogMQ0KVGhlIHJ1biBsb29wcyB0aHJvdWdoICIxIiBhbmQgIjIiIGZvcmV2ZXIuDQoNCiMjIFJ1bGVzIHRoYXQgaG9sZA0KTm9EZWFkbG9jaw0K
+# CounterInstance
+
+TLC reached 3 states and 3 steps. The chart draws 3 states and 3 arrows.
+
+## ReachesThree breaks
+TLC's counterexample is in tlc-ReachesThree.out. It has 3 steps:
+0. 0
+1. C!Up: 1
+2. C!Up: 2
+3. C!Back: 1
+The run loops through "1" and "2" forever.
+
+## Rules that hold
+NoDeadlock

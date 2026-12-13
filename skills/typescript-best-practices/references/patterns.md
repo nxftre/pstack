@@ -1,1 +1,328 @@
-IyBUeXBlU2NyaXB0IHBhdHRlcm5zDQoNCkNvZGUgZXhhbXBsZXMgZm9yIGVhY2ggcnVsZSBpbiBgU0tJTEwubWRgLiBUaGUgdW5kZXJseWluZyBwcmluY2lwbGVzIGFyZSBsYW5ndWFnZS1hZ25vc3RpYy4gU2VlIHRoZSAqKnR5cGUtc3lzdGVtLWRpc2NpcGxpbmUqKiBhbmQgKipib3VuZGFyeS1kaXNjaXBsaW5lKiogcHJpbmNpcGxlIHNraWxscy4NCg0KIyMgQnJhbmRlZCB0eXBlcw0KDQpCcmFuZCBwcmltaXRpdmVzIHNvIHRoZXkgY2FuJ3QgYmUgbWl4ZWQgdXAuIFZhbGlkYXRlIG9uY2UgYXQgdGhlIGJvdW5kYXJ5LiBEb3duc3RyZWFtIGNvZGUgdHJ1c3RzIHRoZSB0eXBlLg0KDQpgYGB0cw0KdHlwZSBBZ2VudElkID0gc3RyaW5nICYgeyByZWFkb25seSBfX2JyYW5kOiAiQWdlbnRJZCIgfTsNCg0KZnVuY3Rpb24gaXNBZ2VudElkKGlucHV0OiBzdHJpbmcpOiBpbnB1dCBpcyBBZ2VudElkIHsNCiAgcmV0dXJuIGlzVVVJRChpbnB1dCk7DQp9DQoNCmZ1bmN0aW9uIHBhcnNlQWdlbnRJZChpbnB1dDogc3RyaW5nKTogQWdlbnRJZCB7DQogIGlmICghaXNBZ2VudElkKGlucHV0KSkgdGhyb3cgbmV3IEVycm9yKGBJbnZhbGlkIGFnZW50IGlkOiAke2lucHV0fWApOw0KICByZXR1cm4gaW5wdXQ7DQp9DQoNCmZ1bmN0aW9uIGZvY3VzQWdlbnQoaWQ6IEFnZW50SWQpOiB2b2lkIHsNCiAgLyogaW5wdXQgaXMgdHJ1c3RlZCAqLw0KfQ0KYGBgDQoNCk1hdGNoIHRoZSBgcmVhZG9ubHkgX19icmFuZDogJ1gnYCBzaGFwZS4gRG9uJ3QgaW52ZW50IGEgbmV3IGNvbnZlbnRpb24uDQoNCiMjIERpc2NyaW1pbmF0ZWQgdW5pb25zDQoNCk1vZGVsIHZhcmlhbnRzIHdpdGggYSBsaXRlcmFsIGRpc2NyaW1pbmFudC4gRXZlcnkgdmFyaWFudCBzaGFyZXMgdGhlIGZpZWxkIG5hbWUgYW5kIGVhY2ggdmFyaWFudCdzIHZhbHVlIGlzIHVuaXF1ZSwgc28gaW1wb3NzaWJsZSBjb21ib3MgY2FuJ3QgYmUgcmVwcmVzZW50ZWQuDQoNCmBgYHRzDQovLyBEb24ndC4gQm9vbGVhbiArIG9wdGlvbmFscyBsZXRzIGNvbnRyYWRpY3Rvcnkgc3RhdGVzIGV4aXN0Lg0KdHlwZSBEaWZmU3RhdGUgPSB7IGxvYWRpbmc6IGJvb2xlYW47IGRpZmY/OiBHaXREaWZmOyBlcnJvcj86IHN0cmluZyB9Ow0KDQovLyBEby4gT25seSB2YWxpZCBzdGF0ZXMgZXhpc3QuDQp0eXBlIERpZmZTdGF0ZSA9DQogIHwgeyBraW5kOiAibG9hZGluZyIgfQ0KICB8IHsga2luZDogInJlYWR5IjsgZGlmZjogR2l0RGlmZiB9DQogIHwgeyBraW5kOiAiZXJyb3IiOyBlcnJvcjogc3RyaW5nIH07DQpgYGANCg0KUGljayBvbmUgZGlzY3JpbWluYW50IG5hbWUgKGBraW5kYCwgYHR5cGVgLCBgdGFnYCkgYW5kIHN0aWNrIHRvIGl0Lg0KDQojIyBDb25zdHJ1Y3RpdmUgbW9kZWxpbmcNCg0KQnVpbGQgdGhlIHR5cGUgZnJvbSBwYXJ0cyB0aGF0IGFyZSBhbGwgbGVnYWwgaW5zdGVhZCBvZiByZXN0cmljdGluZyBhIGxvb3NlIHR5cGUgd2l0aCBydW50aW1lIGNoZWNrcy4NCg0KTm9uLWVtcHR5LCB2aWEgYSB2YXJpYWRpYyB0dXBsZToNCg0KYGBgdHMNCnR5cGUgTm9uRW1wdHk8VD4gPSBbVCwgLi4uVFtdXTsNCg0KLy8gRG9uJ3Q6IFRbXSBwbHVzIGEgbGVuZ3RoIGNoZWNrIGV2ZXJ5IGNhbGxlciBtdXN0IHJlcGVhdA0KZnVuY3Rpb24gcGlja1dpbm5lcihlbnRyaWVzOiBzdHJpbmdbXSk6IHN0cmluZyB7DQogIGlmIChlbnRyaWVzLmxlbmd0aCA9PT0gMCkgdGhyb3cgbmV3IEVycm9yKCJubyBlbnRyaWVzIik7DQogIHJldHVybiBlbnRyaWVzW01hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIGVudHJpZXMubGVuZ3RoKV07DQp9DQoNCi8vIERvOiBhbiBlbXB0eSB2YWx1ZSBvZiB0aGUgdHlwZSBjYW4ndCBleGlzdA0KZnVuY3Rpb24gcGlja1dpbm5lcihlbnRyaWVzOiBOb25FbXB0eTxzdHJpbmc+KTogc3RyaW5nIHsNCiAgcmV0dXJuIGVudHJpZXNbTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogZW50cmllcy5sZW5ndGgpXTsNCn0NCmBgYA0KDQpXaGVyZSBhIHBsYWluIGBUW11gIGFycml2ZXMsIG5hcnJvdyBvbmNlIHdpdGggYSBndWFyZC4gVGhlIGZhY3QgdGhlbiB0cmF2ZWxzIGluIHRoZSB0eXBlOg0KDQpgYGB0cw0KY29uc3QgaXNOb25FbXB0eSA9IDxUPihhcnI6IFRbXSk6IGFyciBpcyBOb25FbXB0eTxUPiA9PiBhcnIubGVuZ3RoID4gMDsNCmBgYA0KDQpFdmVuIGxlbmd0aCwgYXMgcGFpcnM6DQoNCmBgYHRzDQp0eXBlIFBhaXJzPFQ+ID0gW1QsIFRdW107DQpgYGANCg0KQSB0aW1lIHJhbmdlLCBhcyBzdGFydCBwbHVzIGR1cmF0aW9uOg0KDQpgYGB0cw0KLy8gRG9uJ3Q6IGEgY29tbWVudCBob2xkcyB0aGUgaW52YXJpYW50DQp0eXBlIFRpbWVSYW5nZSA9IHsgc3RhcnQ6IERhdGU7IGVuZDogRGF0ZSB9OyAvLyBzdGFydCA8PSBlbmQNCg0KLy8gRG86IGEgbmVnYXRpdmUgcmFuZ2UgY2FuJ3QgYmUgd3JpdHRlbjsgZGVyaXZlIGVuZCB3aGVuIG5lZWRlZA0KdHlwZSBUaW1lUmFuZ2UgPSB7IHN0YXJ0OiBEYXRlOyBkdXJhdGlvbk1zOiBudW1iZXIgfTsNCmBgYA0KDQpLZWVwIGBkdXJhdGlvbk1zYCBhIHBsYWluIG51bWJlci4gQnJhbmQgaXQgKHBlciBCcmFuZGVkIHR5cGVzKSBvbmx5IGlmIGEgcmF3IG51bWJlciBjb3VsZCBiZSBwYXNzZWQgd2hlcmUgYSBkdXJhdGlvbiBpcyBleHBlY3RlZCwgbm90IGJ5IHJlZmxleC4gUGljayB0aGUgcmVwcmVzZW50YXRpb24gdGhhdCBtYWtlcyB0aGUgYmFkIHN0YXRlIHVuY29uc3RydWN0YWJsZSwgdGhlbiBleHBvc2UgdGhlIHJlYWRpbmcgeW91IG5lZWQgb24gdG9wIChgcGFpcnMuZmxhdCgpYCwgYSBgcmFuZ2VFbmQoKWAgaGVscGVyKS4NCg0KIyMgU2ltcGxlc3QgdG90YWwgdHlwZQ0KDQpEb24ndCBzdHJlbmd0aGVuIGV2ZXJ5dGhpbmcuIEtlZXAgYFRbXWAgd2hlbiBldmVyeSBvcGVyYXRpb24gb24gaXQgaXMgdG90YWw6DQoNCmBgYHRzDQpjb25zdCBzdW0gPSAoeHM6IG51bWJlcltdKSA9PiB4cy5yZWR1Y2UoKGEsIGIpID0+IGEgKyBiLCAwKTsgLy8gW10gaXMgMCwgZmluZQ0KYGBgDQoNClN0cmVuZ3RoZW4gd2hlbiB0aGUgbG9vc2UgdHlwZSBmb3JjZXMgYSBsaWUgYXQgYSB1c2Ugc2l0ZS4gVGhlIHRlbGxzIGFyZSBgIWAsIGBhcnJbMF0gYXMgVGAsIGFuZCBhICJzaG91bGQgbmV2ZXIgaGFwcGVuIiB0aHJvdzoNCg0KYGBgdHMNCi8vIERvbid0OiBwYXJ0aWFsaXR5IHNtdWdnbGVkIHBhc3QgdGhlIGNvbXBpbGVyDQpmdW5jdGlvbiBuZXdlc3RTZXNzaW9uKHNlc3Npb25zOiBTZXNzaW9uW10pOiBTZXNzaW9uIHsNCiAgcmV0dXJuIHNlc3Npb25zLmF0KDApITsNCn0NCg0KLy8gRG86IHN0cmVuZ3RoZW4gdGhlIGlucHV0OyB0aGUgYXNzZXJ0aW9uIGRpc2FwcGVhcnMNCmZ1bmN0aW9uIG5ld2VzdFNlc3Npb24oc2Vzc2lvbnM6IE5vbkVtcHR5PFNlc3Npb24+KTogU2Vzc2lvbiB7DQogIHJldHVybiBzZXNzaW9uc1swXTsNCn0NCmBgYA0KDQpXZWFrZW5pbmcgdGhlIHJlc3VsdCB0byBgU2Vzc2lvbiB8IHVuZGVmaW5lZGAgaXMgdGhlIG90aGVyIHRvdGFsIHNpZ25hdHVyZS4NCg0KIyMgYHVua25vd25gIG92ZXIgYGFueWANCg0KRXh0ZXJuYWwgZGF0YSBpcyBhbHdheXMgYHVua25vd25gLiBOYXJyb3cgYmVmb3JlIHVzZS4NCg0KYGBgdHMNCi8vIERvbid0DQpmdW5jdGlvbiBoYW5kbGUoaW5wdXQ6IGFueSkgew0KICByZXR1cm4gaW5wdXQuZm9vLmJhcjsNCn0NCg0KLy8gRG8NCmZ1bmN0aW9uIGhhbmRsZShpbnB1dDogdW5rbm93bikgew0KICBpZiAodHlwZW9mIGlucHV0ID09PSAib2JqZWN0IiAmJiBpbnB1dCAhPT0gbnVsbCAmJiAiZm9vIiBpbiBpbnB1dCkgew0KICAgIC8vIG5hcnJvd2VkOyBjb21waWxlciB2ZXJpZmllcyBhY2Nlc3MNCiAgfQ0KfQ0KYGBgDQoNCkV4dGVybmFsIHNvdXJjZXMgaW5jbHVkZSBSUEMgcGF5bG9hZHMsIGBKU09OLnBhcnNlYCwgYHBvc3RNZXNzYWdlYCwgSVBDLCBmaWxlIGNvbnRlbnRzLCBlbnZpcm9ubWVudCB2YXJpYWJsZXMsIGRhdGFiYXNlIHJlc3VsdHMuDQoNCiMjIFNjaGVtYXMgYmVmb3JlIGhhbmQtcm9sbGVkIGd1YXJkcw0KDQpCZWZvcmUgd3JpdGluZyBhIHByb3BlcnR5LWJ5LXByb3BlcnR5IHR5cGUgZ3VhcmQgZm9yIGV4dGVybmFsIGRhdGEsIGxvb2sgZm9yIHRoZSByZXBvc2l0b3J5J3MgcnVudGltZSBzY2hlbWEgbGlicmFyeSBhbmQgZXhpc3Rpbmcgc2NoZW1hcy4gTGV0IG9uZSBzY2hlbWEgb3duIHZhbGlkYXRpb24gYW5kIGRlcml2ZSB0aGUgVHlwZVNjcmlwdCB0eXBlIGZyb20gaXQuIERvIG5vdCBtYWludGFpbiBhIHNjaGVtYSwgYSBkdXBsaWNhdGUgaW50ZXJmYWNlLCBhbmQgYSBndWFyZCB0aGF0IGNhbiBkcmlmdCBhcGFydC4NCg0KYGBgdHMNCmltcG9ydCB7IHogfSBmcm9tICJ6b2QiOw0KDQpjb25zdCBVc2VyU2NoZW1hID0gei5vYmplY3Qoew0KICBpZDogei5zdHJpbmcoKS51dWlkKCksDQogIHJvbGU6IHouZW51bShbImFkbWluIiwgIm1lbWJlciJdKSwNCn0pOw0KDQp0eXBlIFVzZXIgPSB6LmluZmVyPHR5cGVvZiBVc2VyU2NoZW1hPjsNCg0KZnVuY3Rpb24gcGFyc2VVc2VyKGlucHV0OiB1bmtub3duKTogVXNlciB7DQogIHJldHVybiBVc2VyU2NoZW1hLnBhcnNlKGlucHV0KTsNCn0NCmBgYA0KDQpVc2UgYHNhZmVQYXJzZWAgd2hlbiBmYWlsdXJlIGlzIGFuIGV4cGVjdGVkIGJyYW5jaC4gVXNlIHRoZSBlcXVpdmFsZW50IGluZmVyZW5jZSBoZWxwZXIgd2hlbiB0aGUgcmVwb3NpdG9yeSB1c2VzIGFub3RoZXIgc2NoZW1hIGxpYnJhcnkuIERvIG5vdCBhZGQgYSBuZXcgc2NoZW1hIGRlcGVuZGVuY3kgZm9yIG9uZSBndWFyZC4gVGhpcyBydWxlIHByZWZlcnMgdGhlIHNjaGVtYSBzeXN0ZW0gdGhlIGNvZGViYXNlIGFscmVhZHkgdHJ1c3RzLg0KDQojIyBObyBgYXNgIGNhc3RzDQoNCkV2ZXJ5IGBhc2AgaXMgYSBwb3RlbnRpYWwgcnVudGltZSBjcmFzaC4gQ2FzdCBvbmx5IGFmdGVyIHRoZSB0eXBlIHN5c3RlbSBoYXMgdmVyaWZpZWQgdGhlIGNsYWltLg0KDQpgYGB0cw0KaW1wb3J0IHsgeiB9IGZyb20gInpvZCI7DQoNCi8vIERvbid0DQpjb25zdCB1c2VyID0gZGF0YSBhcyBVc2VyOw0KDQovLyBEb24ndA0KZnVuY3Rpb24gaXNVc2VyKGRhdGE6IHVua25vd24pOiBkYXRhIGlzIFVzZXIgew0KICByZXR1cm4gdHlwZW9mIGRhdGEgPT09ICJvYmplY3QiICYmIGRhdGEgIT09IG51bGwgJiYgImlkIiBpbiBkYXRhOw0KfQ0KDQovLyBEbw0KY29uc3QgdXNlclNjaGVtYSA9IHoub2JqZWN0KHsgaWQ6IHouc3RyaW5nKCksIG5hbWU6IHouc3RyaW5nKCkgfSk7DQp0eXBlIFVzZXIgPSB6LmluZmVyPHR5cGVvZiB1c2VyU2NoZW1hPjsNCg0KZnVuY3Rpb24gcGFyc2VVc2VyKGRhdGE6IHVua25vd24pOiBVc2VyIHsNCiAgcmV0dXJuIHVzZXJTY2hlbWEucGFyc2UoZGF0YSk7DQp9DQpgYGANCg0KV2hlbiB0aGUgdHlwZSBjb21lcyBmaXJzdCwgYW5ub3RhdGUgdGhlIHZhbGlkYXRvciB3aXRoIHRoZSB0eXBlIGl0IHByb3Zlcy4gVGhlIGNvbXBpbGVyIHRoZW4gcmVqZWN0cyBhIHZhbGlkYXRvciB0aGF0IHByb3ZlcyBsZXNzIHRoYW4gdGhlIHR5cGUuIFJlbW92ZSBgbmFtZWAgZnJvbSB0aGUgb2JqZWN0IGJlbG93IGFuZCB0aGUgYXNzaWdubWVudCBmYWlscyB0byBjb21waWxlLg0KDQpgYGB0cw0KdHlwZSBVc2VyID0geyBpZDogc3RyaW5nOyBuYW1lOiBzdHJpbmcgfTsNCg0KY29uc3QgdXNlclNjaGVtYTogei5ab2RUeXBlPFVzZXI+ID0gei5vYmplY3QoeyBpZDogei5zdHJpbmcoKSwgbmFtZTogei5zdHJpbmcoKSB9KTsNCmBgYA0KDQpXaGVuIHJlZmFjdG9yaW5nIGFuIGBhc2Agb3V0IG9mIGV4aXN0aW5nIGNvZGUsIGlkZW50aWZ5IHdoeSBUeXBlU2NyaXB0IGNhbid0IGluZmVyOg0KDQotIE1pc3NpbmcgZGlzY3JpbWluYW50OiBhZGQgb25lLCBzd2l0Y2ggdG8gYSBkaXNjcmltaW5hdGVkIHVuaW9uLg0KLSBPdmVybHkgd2lkZSBzb3VyY2UgdHlwZSAoZS5nLiBgUmVjb3JkPHN0cmluZywgdW5rbm93bj5gKTogbmFycm93IGl0Lg0KLSBVbnR5cGVkIGJvdW5kYXJ5OiBwYXJzZSB3aXRoIHRoZSBzY2hlbWEgdGhhdCBvd25zIHRoZSBzaGFwZS4gQWRkIGEgc2NoZW1hIG9ubHkgd2hlcmUgbm9uZSBleGlzdHMuDQotIEdlbnVpbmVseSBpbmV4cHJlc3NpYmxlOiB1c2UgYSBicmFuZGVkIHR5cGUgb3IgYHNhdGlzZmllc2AuDQoNCiMjIE5hcnJvd2luZyBoaWVyYXJjaHkNCg0KRnJvbSBiZXN0IHRvIGxhc3QtcmVzb3J0Og0KDQoxLiAqKkRpc2NyaW1pbmF0ZWQgdW5pb24gc3dpdGNoIC8gaWYuKiogQ29tcGlsZXIgbmFycm93cyBhdXRvbWF0aWNhbGx5Lg0KMi4gKipgaW5gIG9wZXJhdG9yLioqIGAia2V5IiBpbiBvYmpgIG5hcnJvd3MgdG8gdmFyaWFudHMgY29udGFpbmluZyB0aGF0IGtleS4NCjMuICoqYHR5cGVvZmAgLyBgaW5zdGFuY2VvZmAuKiogRm9yIHByaW1pdGl2ZXMgYW5kIGNsYXNzIGluc3RhbmNlcy4NCjQuICoqVXNlci1kZWZpbmVkIHR5cGUgZ3VhcmQuKiogV2hlbiB0aGUgYWJvdmUgYXJlbid0IGVub3VnaC4NCjUuICoqYGFzYCBjYXN0LioqIE9ubHkgYWZ0ZXIgdmFsaWRhdGlvbi4NCg0KYGBgdHMNCmZ1bmN0aW9uIGFyZWEoczogU2hhcGUpOiBudW1iZXIgew0KICBpZiAoInJhZGl1cyIgaW4gcykgcmV0dXJuIE1hdGguUEkgKiBzLnJhZGl1cyAqKiAyOyAvLyBuYXJyb3dlZCB0byBjaXJjbGUNCiAgcmV0dXJuIHMud2lkdGggKiBzLmhlaWdodDsgLy8gbmFycm93ZWQgdG8gcmVjdA0KfQ0KYGBgDQoNCiMjIFR5cGUgZ3VhcmRzDQoNCkEgZ3VhcmQgbXVzdCBhY3R1YWxseSB2ZXJpZnkgdGhlIGNsYWltLiBBIGx5aW5nIGd1YXJkIGlzIHdvcnNlIHRoYW4gYGFzYC4NCg0KYGBgdHMNCmZ1bmN0aW9uIGlzQ2lyY2xlKHM6IFNoYXBlKTogcyBpcyBTaGFwZSAmIHsga2luZDogImNpcmNsZSIgfSB7DQogIHJldHVybiBzLmtpbmQgPT09ICJjaXJjbGUiOw0KfQ0KYGBgDQoNClByZWZlciBkaXNjcmltaW5hbnQgbmFycm93aW5nIHdoZW4gcG9zc2libGUuDQoNCiMjIEV4aGF1c3RpdmVuZXNzDQoNCkluIGRlZmF1bHQgYXJtcywgYXNzaWduIHRoZSBkaXNjcmltaW5hbnQgdG8gYSBgbmV2ZXJgLXR5cGVkIGxvY2FsLg0KDQpgYGB0cw0KLy8gVmFsdWUtcmV0dXJuaW5nIHN3aXRjaA0KZnVuY3Rpb24gYXJlYShzOiBTaGFwZSk6IG51bWJlciB7DQogIHN3aXRjaCAocy5raW5kKSB7DQogICAgY2FzZSAiY2lyY2xlIjoNCiAgICAgIHJldHVybiBNYXRoLlBJICogcy5yYWRpdXMgKiogMjsNCiAgICBjYXNlICJyZWN0IjoNCiAgICAgIHJldHVybiBzLndpZHRoICogcy5oZWlnaHQ7DQogICAgZGVmYXVsdDogew0KICAgICAgY29uc3QgX2V4aGF1c3RpdmU6IG5ldmVyID0gczsNCiAgICAgIHJldHVybiBfZXhoYXVzdGl2ZTsNCiAgICB9DQogIH0NCn0NCg0KLy8gVm9pZCBzd2l0Y2gNCmZ1bmN0aW9uIGhhbmRsZShzOiBTaGFwZSk6IHZvaWQgew0KICBzd2l0Y2ggKHMua2luZCkgew0KICAgIGNhc2UgImNpcmNsZSI6DQogICAgICBkcmF3Q2lyY2xlKHMpOw0KICAgICAgYnJlYWs7DQogICAgY2FzZSAicmVjdCI6DQogICAgICBkcmF3UmVjdChzKTsNCiAgICAgIGJyZWFrOw0KICAgIGRlZmF1bHQ6IHsNCiAgICAgIGNvbnN0IF9leGhhdXN0aXZlOiBuZXZlciA9IHM7DQogICAgICB2b2lkIF9leGhhdXN0aXZlOw0KICAgIH0NCiAgfQ0KfQ0KYGBgDQoNClJldHVybi1zdHlsZSBpbiB2YWx1ZS1yZXR1cm5pbmcgc3dpdGNoZXMsIHZvaWQtc3R5bGUgaW4gc3RhdGVtZW50IHN3aXRjaGVzLg0KDQojIyBgc2F0aXNmaWVzYCBvdmVyIGBhc2ANCg0KYHNhdGlzZmllc2AgdmFsaWRhdGVzIHdpdGhvdXQgd2lkZW5pbmcgbGl0ZXJhbCB0eXBlcy4NCg0KYGBgdHMNCi8vIERvbid0LiBXaWRlbnMsIGxvc2VzIGxpdGVyYWwgdHlwZXMuDQpjb25zdCBjb25maWcgPSB7IHRoZW1lOiAiZGFyayIsIGNvbHM6IDMgfSBhcyBDb25maWc7DQoNCi8vIERvLiBWYWxpZGF0ZXMgQU5EIHByZXNlcnZlcyBsaXRlcmFsIHR5cGVzLg0KY29uc3QgY29uZmlnID0geyB0aGVtZTogImRhcmsiLCBjb2xzOiAzIH0gc2F0aXNmaWVzIENvbmZpZzsNCi8vIGNvbmZpZy50aGVtZSBpcyAiZGFyayIgKGxpdGVyYWwpLCBub3Qgc3RyaW5nDQpgYGANCg0KIyMgQm91bmRhcnkgdmFsaWRhdGlvbg0KDQpWYWxpZGF0ZSBvbmNlIHdoZXJlIGRhdGEgY3Jvc3NlcyBpbi4gVHJ1c3QgdHlwZXMgaW5zaWRlLiBTZWUgdGhlICoqYm91bmRhcnktZGlzY2lwbGluZSoqIHByaW5jaXBsZSBza2lsbC4NCg0KLSAqKldpcmUgZm9ybWF0cyoqIChwcm90bywgSlNPTi1SUEMpOiBwYXJzZSB3aXRoIGBpZ25vcmVVbmtub3duRmllbGRzYCBzbyBmb3J3YXJkLWNvbXBhdGlibGUgY2hhbmdlcyBkb24ndCBicmVhayBvbGQgY2xpZW50cy4NCi0gKipQZXJzaXN0ZWQgSlNPTjoqKiB2ZXJzaW9uZWQgYmxvYiB3aXRoIGEgdHJ5L2NhdGNoIGFyb3VuZCB0aGUgcGFyc2UuDQotICoqRG9uJ3QgcmUtdmFsaWRhdGUqKiBkZWVwIGluIGNhbGwgY2hhaW5zLg0KDQojIyBTY2hlbWEtZGVyaXZlZCB0eXBlcw0KDQpXaGVuIGEgYC5wcm90b2AsIE9wZW5BUEkgc3BlYywgR3JhcGhRTCBzY2hlbWEsIG9yIGRhdGFiYXNlIG1pZ3JhdGlvbiBhbHJlYWR5IGRlZmluZXMgYSBzaGFwZSwgZGVyaXZlIGZyb20gdGhlIGdlbmVyYXRlZCB0eXBlcyBpbnN0ZWFkIG9mIGR1cGxpY2F0aW5nIHRoZW0uDQoNCmBgYHRzDQovLyBEb24ndC4gRHVwbGljYXRlIHNoYXBlLCBkcmlmdHMgd2hlbiB0aGUgc2NoZW1hIGNoYW5nZXMuDQp0eXBlIENoZWNrU3VtbWFyeSA9IHsNCiAgdG90YWxDb3VudDogbnVtYmVyOw0KICBjaGVja3M6IHsgbmFtZTogc3RyaW5nOyBzdGF0dXM6IHN0cmluZyB9W107DQp9Ow0KZnVuY3Rpb24gcmVuZGVyQ2hlY2tzKHM6IENoZWNrU3VtbWFyeSkgew0KICAvKiAuLi4gKi8NCn0NCg0KLy8gRG8uIERlcml2ZSBmcm9tIHRoZSBnZW5lcmF0ZWQgc2NoZW1hIHR5cGUuDQppbXBvcnQgdHlwZSB7IENoZWNrc01lc3NhZ2UgfSBmcm9tICI8Z2VuZXJhdGVkIG1vZHVsZT4iOw0KZnVuY3Rpb24gcmVuZGVyQ2hlY2tzKHM6IFBpY2s8Q2hlY2tzTWVzc2FnZSwgInRvdGFsQ291bnQiIHwgImNoZWNrcyI+KSB7DQogIC8qIC4uLiAqLw0KfQ0KYGBgDQoNClJlYWNoIGZvciBgUGlja2AsIGBPbWl0YCwgYFBhcmFtZXRlcnNgLCBgUmV0dXJuVHlwZWAsIGBBd2FpdGVkYCwgYHR5cGVvZmAgYmVmb3JlIHdyaXRpbmcgYSBuZXcgaW50ZXJmYWNlLg0KDQojIyBPYmplY3QgYXJncw0KDQpgYGB0cw0KLy8gRG9uJ3QuIFN3YXAgdHdvIGFyZ3MsIHN0aWxsIGNvbXBpbGVzLg0Kb3BlbkZpbGUodXJpLCB7DQogIHN0YXJ0TGluZU51bWJlcjogMTAsDQogIHN0YXJ0Q29sdW1uOiAxLA0KICBlbmRMaW5lTnVtYmVyOiAxMCwNCiAgZW5kQ29sdW1uOiAxLA0KfSk7DQoNCi8vIERvLiBPcmRlci1pbmRlcGVuZGVudCwgc2VsZi1kb2N1bWVudGluZy4NCm9wZW5GaWxlKHsNCiAgdXJpLA0KICBzZWxlY3Rpb246IHsNCiAgICBzdGFydExpbmVOdW1iZXI6IDEwLA0KICAgIHN0YXJ0Q29sdW1uOiAxLA0KICAgIGVuZExpbmVOdW1iZXI6IDEwLA0KICAgIGVuZENvbHVtbjogMSwNCiAgfSwNCn0pOw0KYGBgDQoNClNraXAgb24gaG90IHBhdGhzOiBwZXItZnJhbWUgcmVuZGVyLCB0b2tlbml6ZXJzLCBwYXJzZXJzLCBhbnl0aGluZyBpbiBhIHRpZ2h0IGxvb3Agd2hlcmUgdGhlIGFsbG9jYXRpb24gY29zdCBtYXR0ZXJzLg0K
+# TypeScript patterns
+
+Code examples for each rule in `SKILL.md`. The underlying principles are language-agnostic. See the **type-system-discipline** and **boundary-discipline** principle skills.
+
+## Branded types
+
+Brand primitives so they can't be mixed up. Validate once at the boundary. Downstream code trusts the type.
+
+```ts
+type AgentId = string & { readonly __brand: "AgentId" };
+
+function isAgentId(input: string): input is AgentId {
+  return isUUID(input);
+}
+
+function parseAgentId(input: string): AgentId {
+  if (!isAgentId(input)) throw new Error(`Invalid agent id: ${input}`);
+  return input;
+}
+
+function focusAgent(id: AgentId): void {
+  /* input is trusted */
+}
+```
+
+Match the `readonly __brand: 'X'` shape. Don't invent a new convention.
+
+## Discriminated unions
+
+Model variants with a literal discriminant. Every variant shares the field name and each variant's value is unique, so impossible combos can't be represented.
+
+```ts
+// Don't. Boolean + optionals lets contradictory states exist.
+type DiffState = { loading: boolean; diff?: GitDiff; error?: string };
+
+// Do. Only valid states exist.
+type DiffState =
+  | { kind: "loading" }
+  | { kind: "ready"; diff: GitDiff }
+  | { kind: "error"; error: string };
+```
+
+Pick one discriminant name (`kind`, `type`, `tag`) and stick to it.
+
+## Constructive modeling
+
+Build the type from parts that are all legal instead of restricting a loose type with runtime checks.
+
+Non-empty, via a variadic tuple:
+
+```ts
+type NonEmpty<T> = [T, ...T[]];
+
+// Don't: T[] plus a length check every caller must repeat
+function pickWinner(entries: string[]): string {
+  if (entries.length === 0) throw new Error("no entries");
+  return entries[Math.floor(Math.random() * entries.length)];
+}
+
+// Do: an empty value of the type can't exist
+function pickWinner(entries: NonEmpty<string>): string {
+  return entries[Math.floor(Math.random() * entries.length)];
+}
+```
+
+Where a plain `T[]` arrives, narrow once with a guard. The fact then travels in the type:
+
+```ts
+const isNonEmpty = <T>(arr: T[]): arr is NonEmpty<T> => arr.length > 0;
+```
+
+Even length, as pairs:
+
+```ts
+type Pairs<T> = [T, T][];
+```
+
+A time range, as start plus duration:
+
+```ts
+// Don't: a comment holds the invariant
+type TimeRange = { start: Date; end: Date }; // start <= end
+
+// Do: a negative range can't be written; derive end when needed
+type TimeRange = { start: Date; durationMs: number };
+```
+
+Keep `durationMs` a plain number. Brand it (per Branded types) only if a raw number could be passed where a duration is expected, not by reflex. Pick the representation that makes the bad state unconstructable, then expose the reading you need on top (`pairs.flat()`, a `rangeEnd()` helper).
+
+## Simplest total type
+
+Don't strengthen everything. Keep `T[]` when every operation on it is total:
+
+```ts
+const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0); // [] is 0, fine
+```
+
+Strengthen when the loose type forces a lie at a use site. The tells are `!`, `arr[0] as T`, and a "should never happen" throw:
+
+```ts
+// Don't: partiality smuggled past the compiler
+function newestSession(sessions: Session[]): Session {
+  return sessions.at(0)!;
+}
+
+// Do: strengthen the input; the assertion disappears
+function newestSession(sessions: NonEmpty<Session>): Session {
+  return sessions[0];
+}
+```
+
+Weakening the result to `Session | undefined` is the other total signature.
+
+## `unknown` over `any`
+
+External data is always `unknown`. Narrow before use.
+
+```ts
+// Don't
+function handle(input: any) {
+  return input.foo.bar;
+}
+
+// Do
+function handle(input: unknown) {
+  if (typeof input === "object" && input !== null && "foo" in input) {
+    // narrowed; compiler verifies access
+  }
+}
+```
+
+External sources include RPC payloads, `JSON.parse`, `postMessage`, IPC, file contents, environment variables, database results.
+
+## Schemas before hand-rolled guards
+
+Before writing a property-by-property type guard for external data, look for the repository's runtime schema library and existing schemas. Let one schema own validation and derive the TypeScript type from it. Do not maintain a schema, a duplicate interface, and a guard that can drift apart.
+
+```ts
+import { z } from "zod";
+
+const UserSchema = z.object({
+  id: z.string().uuid(),
+  role: z.enum(["admin", "member"]),
+});
+
+type User = z.infer<typeof UserSchema>;
+
+function parseUser(input: unknown): User {
+  return UserSchema.parse(input);
+}
+```
+
+Use `safeParse` when failure is an expected branch. Use the equivalent inference helper when the repository uses another schema library. Do not add a new schema dependency for one guard. This rule prefers the schema system the codebase already trusts.
+
+## No `as` casts
+
+Every `as` is a potential runtime crash. Cast only after the type system has verified the claim.
+
+```ts
+import { z } from "zod";
+
+// Don't
+const user = data as User;
+
+// Don't
+function isUser(data: unknown): data is User {
+  return typeof data === "object" && data !== null && "id" in data;
+}
+
+// Do
+const userSchema = z.object({ id: z.string(), name: z.string() });
+type User = z.infer<typeof userSchema>;
+
+function parseUser(data: unknown): User {
+  return userSchema.parse(data);
+}
+```
+
+When the type comes first, annotate the validator with the type it proves. The compiler then rejects a validator that proves less than the type. Remove `name` from the object below and the assignment fails to compile.
+
+```ts
+type User = { id: string; name: string };
+
+const userSchema: z.ZodType<User> = z.object({ id: z.string(), name: z.string() });
+```
+
+When refactoring an `as` out of existing code, identify why TypeScript can't infer:
+
+- Missing discriminant: add one, switch to a discriminated union.
+- Overly wide source type (e.g. `Record<string, unknown>`): narrow it.
+- Untyped boundary: parse with the schema that owns the shape. Add a schema only where none exists.
+- Genuinely inexpressible: use a branded type or `satisfies`.
+
+## Narrowing hierarchy
+
+From best to last-resort:
+
+1. **Discriminated union switch / if.** Compiler narrows automatically.
+2. **`in` operator.** `"key" in obj` narrows to variants containing that key.
+3. **`typeof` / `instanceof`.** For primitives and class instances.
+4. **User-defined type guard.** When the above aren't enough.
+5. **`as` cast.** Only after validation.
+
+```ts
+function area(s: Shape): number {
+  if ("radius" in s) return Math.PI * s.radius ** 2; // narrowed to circle
+  return s.width * s.height; // narrowed to rect
+}
+```
+
+## Type guards
+
+A guard must actually verify the claim. A lying guard is worse than `as`.
+
+```ts
+function isCircle(s: Shape): s is Shape & { kind: "circle" } {
+  return s.kind === "circle";
+}
+```
+
+Prefer discriminant narrowing when possible.
+
+## Exhaustiveness
+
+In default arms, assign the discriminant to a `never`-typed local.
+
+```ts
+// Value-returning switch
+function area(s: Shape): number {
+  switch (s.kind) {
+    case "circle":
+      return Math.PI * s.radius ** 2;
+    case "rect":
+      return s.width * s.height;
+    default: {
+      const _exhaustive: never = s;
+      return _exhaustive;
+    }
+  }
+}
+
+// Void switch
+function handle(s: Shape): void {
+  switch (s.kind) {
+    case "circle":
+      drawCircle(s);
+      break;
+    case "rect":
+      drawRect(s);
+      break;
+    default: {
+      const _exhaustive: never = s;
+      void _exhaustive;
+    }
+  }
+}
+```
+
+Return-style in value-returning switches, void-style in statement switches.
+
+## `satisfies` over `as`
+
+`satisfies` validates without widening literal types.
+
+```ts
+// Don't. Widens, loses literal types.
+const config = { theme: "dark", cols: 3 } as Config;
+
+// Do. Validates AND preserves literal types.
+const config = { theme: "dark", cols: 3 } satisfies Config;
+// config.theme is "dark" (literal), not string
+```
+
+## Boundary validation
+
+Validate once where data crosses in. Trust types inside. See the **boundary-discipline** principle skill.
+
+- **Wire formats** (proto, JSON-RPC): parse with `ignoreUnknownFields` so forward-compatible changes don't break old clients.
+- **Persisted JSON:** versioned blob with a try/catch around the parse.
+- **Don't re-validate** deep in call chains.
+
+## Schema-derived types
+
+When a `.proto`, OpenAPI spec, GraphQL schema, or database migration already defines a shape, derive from the generated types instead of duplicating them.
+
+```ts
+// Don't. Duplicate shape, drifts when the schema changes.
+type CheckSummary = {
+  totalCount: number;
+  checks: { name: string; status: string }[];
+};
+function renderChecks(s: CheckSummary) {
+  /* ... */
+}
+
+// Do. Derive from the generated schema type.
+import type { ChecksMessage } from "<generated module>";
+function renderChecks(s: Pick<ChecksMessage, "totalCount" | "checks">) {
+  /* ... */
+}
+```
+
+Reach for `Pick`, `Omit`, `Parameters`, `ReturnType`, `Awaited`, `typeof` before writing a new interface.
+
+## Object args
+
+```ts
+// Don't. Swap two args, still compiles.
+openFile(uri, {
+  startLineNumber: 10,
+  startColumn: 1,
+  endLineNumber: 10,
+  endColumn: 1,
+});
+
+// Do. Order-independent, self-documenting.
+openFile({
+  uri,
+  selection: {
+    startLineNumber: 10,
+    startColumn: 1,
+    endLineNumber: 10,
+    endColumn: 1,
+  },
+});
+```
+
+Skip on hot paths: per-frame render, tokenizers, parsers, anything in a tight loop where the allocation cost matters.

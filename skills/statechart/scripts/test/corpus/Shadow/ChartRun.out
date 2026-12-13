@@ -1,1 +1,61 @@
-QCFAIUBTVEFSVE1TRyAyMjYyOjAgQCFAIUANClRMQzIgVmVyc2lvbiAyLjE5IG9mIDA4IEF1Z3VzdCAyMDI0IChyZXY6IDVhNDc4MDIpDQpAIUAhQEVORE1TRyAyMjYyIEAhQCFADQpAIUAhQFNUQVJUTVNHIDI0MDE6MyBAIUAhQA0KUGxlYXNlIHJ1biB0aGUgSmF2YSBWTSB3aGljaCBleGVjdXRlcyBUTEMgd2l0aCBhIHRocm91Z2hwdXQgb3B0aW1pemVkIGdhcmJhZ2UgY29sbGVjdG9yIGJ5IHBhc3NpbmcgdGhlICItWFg6K1VzZVBhcmFsbGVsR0MiIHByb3BlcnR5Lg0KQCFAIUBFTkRNU0cgMjQwMSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg3OjAgQCFAIUANClJ1bm5pbmcgYnJlYWR0aC1maXJzdCBzZWFyY2ggTW9kZWwtQ2hlY2tpbmcgd2l0aCBmcCAwIGFuZCBzZWVkIDYyNDU1MzQxMzQ1ODU2ODAzODIgd2l0aCAxIHdvcmtlciBvbiA4IGNvcmVzIHdpdGggMjM4ODhNQiBoZWFwIGFuZCA2NE1CIG9mZmhlYXAgbWVtb3J5IFtwaWQ6IDU3OTk0M10gKExpbnV4IDYuMTIuOTQrIGFtZDY0LCBFY2xpcHNlIEFkb3B0aXVtIDI1LjAuNSB4ODZfNjQsIE1TQkRpc2tGUFNldCwgRGlza1N0YXRlUXVldWUpLg0KQCFAIUBFTkRNU0cgMjE4NyBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMjIwOjAgQCFAIUANClN0YXJ0aW5nIFNBTlkuLi4NCkAhQCFARU5ETVNHIDIyMjAgQCFAIUANClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtRjNtOG5NL3N0YXRlY2hhcnQtekhMTjhlL0NoYXJ0UnVuLnRsYQ0KUGFyc2luZyBmaWxlIC9hZ2VudC9yZXBvcy9wbHVnaW5zL3BzdGFjay9za2lsbHMvc3RhdGVjaGFydC9zY3JpcHRzL3Rlc3QvY29ycHVzL1NoYWRvdy9TaGFkb3cudGxhDQpQYXJzaW5nIGZpbGUgL3RtcC9zdGF0ZWNoYXJ0LUYzbThuTS9zdGF0ZWNoYXJ0LXpITE44ZS90bXAtQ2hhcnRSdW4vTmF0dXJhbHMudGxhDQpQYXJzaW5nIGZpbGUgL2FnZW50L3JlcG9zL3BsdWdpbnMvcHN0YWNrL3NraWxscy9zdGF0ZWNoYXJ0L3NjcmlwdHMvdGVzdC9jb3JwdXMvU2hhZG93L1NoYWRvd0xpYi50bGENClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtRjNtOG5NL3N0YXRlY2hhcnQtekhMTjhlL3RtcC1DaGFydFJ1bi9UTEMudGxhDQpQYXJzaW5nIGZpbGUgL2FnZW50L3JlcG9zL3BsdWdpbnMvcHN0YWNrL3NraWxscy9zdGF0ZWNoYXJ0L3NjcmlwdHMvdGVzdC9jb3JwdXMvU2hhZG93L1NoYWRvd1N1Yi50bGENClBhcnNpbmcgZmlsZSAvdG1wL3N0YXRlY2hhcnQtRjNtOG5NL3N0YXRlY2hhcnQtekhMTjhlL3RtcC1DaGFydFJ1bi9TZXF1ZW5jZXMudGxhDQpQYXJzaW5nIGZpbGUgL3RtcC9zdGF0ZWNoYXJ0LUYzbThuTS9zdGF0ZWNoYXJ0LXpITE44ZS90bXAtQ2hhcnRSdW4vRmluaXRlU2V0cy50bGENClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIE5hdHVyYWxzDQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBTaGFkb3dTdWINClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIFNoYWRvd0xpYg0KU2VtYW50aWMgcHJvY2Vzc2luZyBvZiBtb2R1bGUgU2hhZG93DQpTZW1hbnRpYyBwcm9jZXNzaW5nIG9mIG1vZHVsZSBTZXF1ZW5jZXMNClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIEZpbml0ZVNldHMNClNlbWFudGljIHByb2Nlc3Npbmcgb2YgbW9kdWxlIFRMQw0KU2VtYW50aWMgcHJvY2Vzc2luZyBvZiBtb2R1bGUgQ2hhcnRSdW4NCkAhQCFAU1RBUlRNU0cgMjIxOTowIEAhQCFADQpTQU5ZIGZpbmlzaGVkLg0KQCFAIUBFTkRNU0cgMjIxOSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg1OjAgQCFAIUANClN0YXJ0aW5nLi4uICgyMDI2LTEwLTI2IDIxOjQ2OjMxKQ0KQCFAIUBFTkRNU0cgMjE4NSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTg5OjAgQCFAIUANCkNvbXB1dGluZyBpbml0aWFsIHN0YXRlcy4uLg0KQCFAIUBFTkRNU0cgMjE4OSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTkwOjAgQCFAIUANCkZpbmlzaGVkIGNvbXB1dGluZyBpbml0aWFsIHN0YXRlczogMSBkaXN0aW5jdCBzdGF0ZSBnZW5lcmF0ZWQgYXQgMjAyNi0xMC0yNiAyMTo0NjozMS4NCkAhQCFARU5ETVNHIDIxOTAgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5MzowIEAhQCFADQpNb2RlbCBjaGVja2luZyBjb21wbGV0ZWQuIE5vIGVycm9yIGhhcyBiZWVuIGZvdW5kLg0KICBFc3RpbWF0ZXMgb2YgdGhlIHByb2JhYmlsaXR5IHRoYXQgVExDIGRpZCBub3QgY2hlY2sgYWxsIHJlYWNoYWJsZSBzdGF0ZXMNCiAgYmVjYXVzZSB0d28gZGlzdGluY3Qgc3RhdGVzIGhhZCB0aGUgc2FtZSBmaW5nZXJwcmludDoNCiAgY2FsY3VsYXRlZCAob3B0aW1pc3RpYyk6ICB2YWwgPSAwLjANCkAhQCFARU5ETVNHIDIxOTMgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjIwMDowIEAhQCFADQpQcm9ncmVzcyg0KSBhdCAyMDI2LTEwLTI2IDIxOjQ2OjMxOiA0IHN0YXRlcyBnZW5lcmF0ZWQgKDY2NiBzL21pbiksIDQgZGlzdGluY3Qgc3RhdGVzIGZvdW5kICg2NjYgZHMvbWluKSwgMCBzdGF0ZXMgbGVmdCBvbiBxdWV1ZS4NCkAhQCFARU5ETVNHIDIyMDAgQCFAIUANCkAhQCFAU1RBUlRNU0cgMjE5OTowIEAhQCFADQo0IHN0YXRlcyBnZW5lcmF0ZWQsIDQgZGlzdGluY3Qgc3RhdGVzIGZvdW5kLCAwIHN0YXRlcyBsZWZ0IG9uIHF1ZXVlLg0KQCFAIUBFTkRNU0cgMjE5OSBAIUAhQA0KQCFAIUBTVEFSVE1TRyAyMTk0OjAgQCFAIUANClRoZSBkZXB0aCBvZiB0aGUgY29tcGxldGUgc3RhdGUgZ3JhcGggc2VhcmNoIGlzIDQuDQpAIUAhQEVORE1TRyAyMTk0IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIyNjg6MCBAIUAhQA0KVGhlIGF2ZXJhZ2Ugb3V0ZGVncmVlIG9mIHRoZSBjb21wbGV0ZSBzdGF0ZSBncmFwaCBpcyAxIChtaW5pbXVtIGlzIDAsIHRoZSBtYXhpbXVtIDEgYW5kIHRoZSA5NXRoIHBlcmNlbnRpbGUgaXMgMSkuDQpAIUAhQEVORE1TRyAyMjY4IEAhQCFADQpAIUAhQFNUQVJUTVNHIDIxODY6MCBAIUAhQA0KRmluaXNoZWQgaW4gMzY0bXMgYXQgKDIwMjYtMTAtMjYgMjE6NDY6MzEpDQpAIUAhQEVORE1TRyAyMTg2IEAhQCFADQo=
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2401:3 @!@!@
+Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+@!@!@ENDMSG 2401 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 0 and seed 6245534134585680382 with 1 worker on 8 cores with 23888MB heap and 64MB offheap memory [pid: 579943] (Linux 6.12.94+ amd64, Eclipse Adoptium 25.0.5 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /tmp/statechart-F3m8nM/statechart-zHLN8e/ChartRun.tla
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/Shadow/Shadow.tla
+Parsing file /tmp/statechart-F3m8nM/statechart-zHLN8e/tmp-ChartRun/Naturals.tla
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/Shadow/ShadowLib.tla
+Parsing file /tmp/statechart-F3m8nM/statechart-zHLN8e/tmp-ChartRun/TLC.tla
+Parsing file /agent/repos/plugins/pstack/skills/statechart/scripts/test/corpus/Shadow/ShadowSub.tla
+Parsing file /tmp/statechart-F3m8nM/statechart-zHLN8e/tmp-ChartRun/Sequences.tla
+Parsing file /tmp/statechart-F3m8nM/statechart-zHLN8e/tmp-ChartRun/FiniteSets.tla
+Semantic processing of module Naturals
+Semantic processing of module ShadowSub
+Semantic processing of module ShadowLib
+Semantic processing of module Shadow
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module ChartRun
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-10-26 21:46:31)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-10-26 21:46:31.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2193:0 @!@!@
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 0.0
+@!@!@ENDMSG 2193 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(4) at 2026-10-26 21:46:31: 4 states generated (666 s/min), 4 distinct states found (666 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+4 states generated, 4 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 4.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2268:0 @!@!@
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 1 and the 95th percentile is 1).
+@!@!@ENDMSG 2268 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 364ms at (2026-10-26 21:46:31)
+@!@!@ENDMSG 2186 @!@!@

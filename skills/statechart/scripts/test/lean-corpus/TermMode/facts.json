@@ -1,1 +1,71 @@
-ew0KICAiZm9ybWF0IjogMSwNCiAgImxlYW4iOiAidjQuMzQuMSIsDQogICJmaWxlIjogIlRlcm1Nb2RlLmxlYW4iLA0KICAibW9kdWxlIjogIlRlcm1Nb2RlIiwNCiAgInRhcmdldCI6ICJUZXJtTW9kZS5tYWluIiwNCiAgInRhcmdldFNwYW4iOiB7DQogICAgImxpbmUiOiA3LA0KICAgICJjb2x1bW4iOiAwLA0KICAgICJlbmRMaW5lIjogOCwNCiAgICAiZW5kQ29sdW1uIjogMTgNCiAgfSwNCiAgImF4aW9tcyI6IFsNCiAgICAicHJvcGV4dCIsDQogICAgIkNsYXNzaWNhbC5jaG9pY2UiLA0KICAgICJRdW90LnNvdW5kIg0KICBdLA0KICAiZGVjbHMiOiBbDQogICAgew0KICAgICAgIm5hbWUiOiAiVGVybU1vZGUubWFpbiIsDQogICAgICAidXNlck5hbWUiOiAiVGVybU1vZGUubWFpbiIsDQogICAgICAia2luZCI6ICJ0aGVvcmVtIiwNCiAgICAgICJ2aXNpYmxlIjogdHJ1ZSwNCiAgICAgICJpc1VzZXJEZWYiOiBmYWxzZSwNCiAgICAgICJtb2R1bGUiOiAiVGVybU1vZGUiLA0KICAgICAgImxpbmUiOiA3LA0KICAgICAgInN0YXRlbWVudCI6ICLiiIAgKFAgOiBQcm9wKSwgUCDiiKggwqxQIiwNCiAgICAgICJncm91cCI6IFsNCiAgICAgICAgIlRlcm1Nb2RlLm1haW4iDQogICAgICBdLA0KICAgICAgInVzZXMiOiBbDQogICAgICAgICJOb3QiLA0KICAgICAgICAiT3IiLA0KICAgICAgICAiVGVybU1vZGUuZGVjaWRhYmxlX3Byb3AiDQogICAgICBdLA0KICAgICAgInNvcnJpZXMiOiBbXQ0KICAgIH0sDQogICAgew0KICAgICAgIm5hbWUiOiAiVGVybU1vZGUuZGVjaWRhYmxlX3Byb3AiLA0KICAgICAgInVzZXJOYW1lIjogIlRlcm1Nb2RlLmRlY2lkYWJsZV9wcm9wIiwNCiAgICAgICJraW5kIjogInRoZW9yZW0iLA0KICAgICAgInZpc2libGUiOiB0cnVlLA0KICAgICAgImlzVXNlckRlZiI6IGZhbHNlLA0KICAgICAgIm1vZHVsZSI6ICJUZXJtTW9kZSIsDQogICAgICAibGluZSI6IDQsDQogICAgICAic3RhdGVtZW50IjogIuKIgCAoUCA6IFByb3ApLCBQIOKIqCDCrFAiLA0KICAgICAgImdyb3VwIjogWw0KICAgICAgICAiVGVybU1vZGUuZGVjaWRhYmxlX3Byb3AiDQogICAgICBdLA0KICAgICAgInVzZXMiOiBbDQogICAgICAgICJOb3QiLA0KICAgICAgICAiT3IiLA0KICAgICAgICAiQ2xhc3NpY2FsLmVtIg0KICAgICAgXSwNCiAgICAgICJzb3JyaWVzIjogW10NCiAgICB9DQogIF0sDQogICJvdXRzaWRlIjogWw0KICAgIHsNCiAgICAgICJuYW1lIjogIkNsYXNzaWNhbC5lbSIsDQogICAgICAia2luZCI6ICJ0aGVvcmVtIiwNCiAgICAgICJob21lIjogIkluaXQuQ2xhc3NpY2FsIiwNCiAgICAgICJheGlvbXMiOiBbDQogICAgICAgICJwcm9wZXh0IiwNCiAgICAgICAgIkNsYXNzaWNhbC5jaG9pY2UiLA0KICAgICAgICAiUXVvdC5zb3VuZCINCiAgICAgIF0NCiAgICB9DQogIF0sDQogICJtZXNzYWdlcyI6IFtdDQp9DQo=
+{
+  "format": 1,
+  "lean": "v4.34.1",
+  "file": "TermMode.lean",
+  "module": "TermMode",
+  "target": "TermMode.main",
+  "targetSpan": {
+    "line": 7,
+    "column": 0,
+    "endLine": 8,
+    "endColumn": 18
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "decls": [
+    {
+      "name": "TermMode.main",
+      "userName": "TermMode.main",
+      "kind": "theorem",
+      "visible": true,
+      "isUserDef": false,
+      "module": "TermMode",
+      "line": 7,
+      "statement": "∀ (P : Prop), P ∨ ¬P",
+      "group": [
+        "TermMode.main"
+      ],
+      "uses": [
+        "Not",
+        "Or",
+        "TermMode.decidable_prop"
+      ],
+      "sorries": []
+    },
+    {
+      "name": "TermMode.decidable_prop",
+      "userName": "TermMode.decidable_prop",
+      "kind": "theorem",
+      "visible": true,
+      "isUserDef": false,
+      "module": "TermMode",
+      "line": 4,
+      "statement": "∀ (P : Prop), P ∨ ¬P",
+      "group": [
+        "TermMode.decidable_prop"
+      ],
+      "uses": [
+        "Not",
+        "Or",
+        "Classical.em"
+      ],
+      "sorries": []
+    }
+  ],
+  "outside": [
+    {
+      "name": "Classical.em",
+      "kind": "theorem",
+      "home": "Init.Classical",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "messages": []
+}

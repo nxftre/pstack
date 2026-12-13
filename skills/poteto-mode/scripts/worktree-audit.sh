@@ -1,1 +1,144 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaA0KIyBSZWFkLW9ubHkgd29ya3RyZWUgcHJ1bmUgYXVkaXQuIENsYXNzaWZpZXMgZXZlcnkgZ2l0IHdvcmt0cmVlIGJ5IHNpemUsIG1lcmdlDQojIHN0YXRlLCB1bmNvbW1pdHRlZCB3b3JrLCByZW1vdGUvUFIgc3RhdGUsIGFuZCB0aGUgbW9zdCByZWNlbnQgY2hhdCB0aGF0DQojIG9wZXJhdGVkIGluIGl0LiBFbWl0cyBhIHRhYmxlIHNvcnRlZCBieSBzaXplIHdpdGggYSBzdWdnZXN0ZWQgYnVja2V0LiBOZXZlcg0KIyBkZWxldGVzIGFueXRoaW5nOyBkZWxldGlvbiBzdGF5cyBhIGh1bWFuLWdhdGVkIHN0ZXAgaW4gdGhlIHBsYXlib29rLg0KIw0KIyBVc2FnZTogd29ya3RyZWUtYXVkaXQuc2ggWy1ifC0tYmFzZSA8cmVmPl0gW3JlcG8tcGF0aF0NCiMgICByZXBvLXBhdGggZGVmYXVsdHMgdG8gdGhlIGN1cnJlbnQgcmVwby4NCiMgICAtYiBzZXRzIHRoZSByZWYgdGhlIE1FUkdFRCBjb2x1bW4gY2hlY2tzIGFnYWluc3QgKGUuZy4gb3JpZ2luL2ludGVncmF0aW9uKS4NCiMgICBXaXRob3V0IGl0IHRoZSBiYXNlIGlzIG9yaWdpbi9IRUFELCB0aGVuIG9yaWdpbi9tYWluLCB0aGVuIG9yaWdpbi9tYXN0ZXIuDQojICAgb3JpZ2luL0hFQUQgaXMgdGhlIHJlbW90ZSdzIGRlZmF1bHQgYnJhbmNoLCBub3QgbmVjZXNzYXJpbHkgdGhlIGJyYW5jaCBQUnMNCiMgICBtZXJnZSBpbnRvOyBwYXNzIC1iIHdoZW4gdGhleSBkaWZmZXIuDQpzZXQgLXUNCg0KYmFzZT0iIg0Kd2hpbGUgWyAkIyAtZ3QgMCBdOyBkbw0KCWNhc2UgIiQxIiBpbg0KCS1ifC0tYmFzZSkgWyAkIyAtZ2UgMiBdIHx8IHsgZWNobyAiZXJyb3I6ICQxIG5lZWRzIGEgcmVmIiA+JjI7IGV4aXQgMjsgfTsgYmFzZT0iJDIiOyBzaGlmdCAyIDs7DQoJLWh8LS1oZWxwKSBzZWQgLW4gJzIsL15zZXQgLXUvcCcgIiQwIiB8IHNlZCAnJGQ7IHMvXiMgXHswLDFcfS8vJzsgZXhpdCAwIDs7DQoJLSopIGVjaG8gImVycm9yOiB1bmtub3duIG9wdGlvbjogJDEiID4mMjsgZXhpdCAyIDs7DQoJKikgYnJlYWsgOzsNCgllc2FjDQpkb25lDQoNCnJlcG89IiR7MTotJChnaXQgcmV2LXBhcnNlIC0tc2hvdy10b3BsZXZlbCAyPi9kZXYvbnVsbCl9Ig0KWyAteiAiJHJlcG8iIF0gJiYgeyBlY2hvICJub3QgaW4gYSBnaXQgcmVwbzsgcGFzcyBhIHJlcG8gcGF0aCIgPiYyOyBleGl0IDE7IH0NCmNkICIkcmVwbyIgfHwgZXhpdCAxDQpnaXQgcmV2LXBhcnNlIC0tZ2l0LWRpciA+L2Rldi9udWxsIDI+JjEgfHwgeyBlY2hvICJlcnJvcjogbm90IGEgZ2l0IHJlcG86ICRyZXBvIiA+JjI7IGV4aXQgMTsgfQ0KDQojIE1haW4gd29ya3RyZWUgaXMgdGhlIGZpcnN0IGVudHJ5OyBldmVyeXRoaW5nIGVsc2UgaXMgYSBjYW5kaWRhdGUuDQptYWluX3d0PSQoZ2l0IHdvcmt0cmVlIGxpc3QgLS1wb3JjZWxhaW4gfCBhd2sgJy9ed29ya3RyZWUgL3twcmludCAkMjsgZXhpdH0nKQ0KDQppZiBbIC16ICIkYmFzZSIgXTsgdGhlbg0KCWZvciBjYW5kIGluICIkKGdpdCBzeW1ib2xpYy1yZWYgLS1zaG9ydCByZWZzL3JlbW90ZXMvb3JpZ2luL0hFQUQgMj4vZGV2L251bGwpIiBvcmlnaW4vbWFpbiBvcmlnaW4vbWFzdGVyOyBkbw0KCQlbIC1uICIkY2FuZCIgXSAmJiBnaXQgcmV2LXBhcnNlIC0tdmVyaWZ5IC0tcXVpZXQgIiRjYW5kXntjb21taXR9IiA+L2Rldi9udWxsICYmIHsgYmFzZT0iJGNhbmQiOyBicmVhazsgfQ0KCWRvbmUNCglbIC16ICIkYmFzZSIgXSAmJiB7IGVjaG8gImVycm9yOiBubyBiYXNlIHJlZiAob3JpZ2luL0hFQUQsIG9yaWdpbi9tYWluLCBvcmlnaW4vbWFzdGVyIGFsbCBtaXNzaW5nKTsgcGFzcyAtYiA8cmVmPiIgPiYyOyBleGl0IDE7IH0NCgllY2hvICJ3YXJuOiBubyAtYiBnaXZlbjsgTUVSR0VEIGNoZWNrcyBhZ2FpbnN0ICRiYXNlIiA+JjINCmZpDQoNCiMgVGhlIGJhc2UgZHJpdmVzIHRoZSBtZXJnZSBjaGVjay4gVGhlIGZldGNoIGlzIGJlc3QtZWZmb3J0IChzdGFsZSBpcyBmaW5lIGZvcg0KIyBhIGZpcnN0IHBhc3MpIGFuZCBydW5zIGJlZm9yZSB0aGUgY2hlY2ssIHNpbmNlIC1iIG1heSBuYW1lIGEgYnJhbmNoIG5vdA0KIyBmZXRjaGVkIHlldC4gVGhlIGV4cGxpY2l0IHJlZnNwZWMgY3JlYXRlcyBpdCBldmVuIGluIGEgc2luZ2xlLWJyYW5jaCBjbG9uZS4NCmNhc2UgIiRiYXNlIiBpbg0Kb3JpZ2luLyopIGdpdCBmZXRjaCBvcmlnaW4gIityZWZzL2hlYWRzLyR7YmFzZSNvcmlnaW4vfTpyZWZzL3JlbW90ZXMvJGJhc2UiIC0tcXVpZXQgMj4vZGV2L251bGwgXA0KCXx8IGVjaG8gIndhcm46IGNvdWxkIG5vdCBmZXRjaCAkYmFzZTsgbWVyZ2VkIGNvbHVtbiBtYXkgYmUgc3RhbGUiID4mMiA7Ow0KZXNhYw0KZ2l0IHJldi1wYXJzZSAtLXZlcmlmeSAtLXF1aWV0ICIkYmFzZV57Y29tbWl0fSIgPi9kZXYvbnVsbCAyPiYxIHx8IHsgZWNobyAiZXJyb3I6IGJhc2UgcmVmIG5vdCBmb3VuZDogJGJhc2UiID4mMjsgZXhpdCAxOyB9DQoNCiMgR05VIGNvcmV1dGlscyAoTGludXgsIEhvbWVicmV3IGdudWJpbikgcmVhZHMgYHN0YXQgLWZgIGFzIGZpbGUgc3lzdGVtIHN0YXR1cw0KIyBhbmQgYGRhdGUgLXJgIGFzIGEgZmlsZSwgc28gcGljayB0aGUgc3RhdCBhbmQgZGF0ZSBmbGFncyBvbmNlLg0KaWYgc3RhdCAtYyAlWSAvID4vZGV2L251bGwgMj4mMTsgdGhlbg0KCXN0YXRfZm10PSgtYyAnJVkgJW4nKTsgZm10X2RheSgpIHsgZGF0ZSAtZCAiQCQxIiAnKyVZLSVtLSVkJzsgfQ0KZWxzZQ0KCXN0YXRfZm10PSgtZiAnJW0gJU4nKTsgZm10X2RheSgpIHsgZGF0ZSAtciAiJDEiICcrJVktJW0tJWQnOyB9DQpmaQ0KDQojIFBSIHN0YXRlIGJ5IGJyYW5jaCwgZmV0Y2hlZCBvbmNlIGFzIFt7bnVtYmVyLCBzdGF0ZSwgaGVhZH1dIHdpdGggYSBsb3dlcmNhc2UNCiMgc3RhdGUuIE9yaWdpbiB3aGVuIGl0cyBDTEkgY2FuIHJlYWQgdGhpcyByZXBvJ3MgUFJzLCBvdGhlcndpc2UgZ2guIEVtcHR5IHdoZW4NCiMgbmVpdGhlciBjYW4uDQpwcnM9JChta3RlbXApDQppZiBjb21tYW5kIC12IG9yaWdpbiA+L2Rldi9udWxsIDI+JjEgXA0KCSYmIHJhdz0kKG9yaWdpbiBwciBsaXN0IC0tYXV0aG9yICJAbWUiIC0tc3RhdGUgYWxsIC0tbGltaXQgMTAwMCBcDQoJCS0tanNvbiBudW1iZXIsc3RhdHVzLGhlYWRSZWYgMj4vZGV2L251bGwpOyB0aGVuDQoJcHJpbnRmICclcycgIiRyYXciIHwganEgJ1suW10gfCB7bnVtYmVyLCBzdGF0ZTogLnN0YXR1cywgaGVhZDogLmhlYWRSZWZ9XScgPiAiJHBycyIgMj4vZGV2L251bGwNCmVsaWYgcmF3PSQoZ2ggcHIgbGlzdCAtLWF1dGhvciAiQG1lIiAtLXN0YXRlIGFsbCAtLWxpbWl0IDEwMDAgXA0KCS0tanNvbiBudW1iZXIsc3RhdGUsaGVhZFJlZk5hbWUgMj4vZGV2L251bGwpOyB0aGVuDQoJcHJpbnRmICclcycgIiRyYXciIHwganEgJ1suW10gfCB7bnVtYmVyLCBzdGF0ZTogKC5zdGF0ZSB8IGFzY2lpX2Rvd25jYXNlKSwgaGVhZDogLmhlYWRSZWZOYW1lfV0nID4gIiRwcnMiIDI+L2Rldi9udWxsDQpmaQ0KWyAtcyAiJHBycyIgXSB8fCBlY2hvICJbXSIgPiAiJHBycyINCg0KIyBDaGF0IHRyYW5zY3JpcHQgZGlycyBmb3IgYSBwYXRoLCBwZXIgaGFybmVzczogQ3Vyc29yLCBDbGF1ZGUgQ29kZSwgUGkuDQojIENvZGV4IGFuZCBPcGVuQ29kZSBkb24ndCBncm91cCBzZXNzaW9ucyBieSBwcm9qZWN0LCBzbyB0aGV5IGFyZW4ndCBzZWFyY2hlZC4NCnNsYXNoX3NsdWcoKSB7IHByaW50ZiAnJXMnICIkMSIgfCBzZWQgJ3MjXi8jIzsgcyMvIy0jZyc7IH0NCmNsYXVkZV9zbHVnKCkgeyBwcmludGYgJyVzJyAiJDEiIHwgc2VkICdzI1teQS1aYS16MC05XSMtI2cnOyB9DQp0cmFuc2NyaXB0X2RpcnMoKSB7DQoJZm9yIGQgaW4gIiRIT01FLy5jdXJzb3IvcHJvamVjdHMvJChzbGFzaF9zbHVnICIkMSIpL2FnZW50LXRyYW5zY3JpcHRzIiBcDQoJCSIkSE9NRS8uY2xhdWRlL3Byb2plY3RzLyQoY2xhdWRlX3NsdWcgIiQxIikiIFwNCgkJIiRIT01FLy5waS9hZ2VudC9zZXNzaW9ucy8tLSQoc2xhc2hfc2x1ZyAiJDEiKS0tIjsgZG8NCgkJWyAtZCAiJGQiIF0gJiYgcHJpbnRmICclc1xuJyAiJGQiDQoJZG9uZQ0KfQ0Kbm93PSQoZGF0ZSArJXMpDQoNCmVjaG8gIiMgYmFzZTogJGJhc2UiDQpwcmludGYgIlNJWkVcdEFHRVx0TUVSR0VEXHRESVJUWVx0UkVNT1RFXHRQUlx0TEFTVF9DSEFUXHRCVUNLRVRcdFdPUktUUkVFXG4iDQoNCmdpdCB3b3JrdHJlZSBsaXN0IC0tcG9yY2VsYWluIHwgYXdrICcvXndvcmt0cmVlIC97cHJpbnQgJDJ9JyB8IHdoaWxlIHJlYWQgLXIgd3Q7IGRvDQoJWyAiJHd0IiA9ICIkbWFpbl93dCIgXSAmJiBjb250aW51ZQ0KDQoJc2l6ZT0kKGR1IC1zaCAiJHd0IiAyPi9kZXYvbnVsbCB8IGF3ayAne3ByaW50ICQxfScpDQoJaGVhZD0kKGdpdCAtQyAiJHd0IiByZXYtcGFyc2UgSEVBRCAyPi9kZXYvbnVsbCkNCgloZWFkX3RzPSQoZ2l0IC1DICIkd3QiIGxvZyAtMSAtLWZvcm1hdD0nJWN0JyBIRUFEIDI+L2Rldi9udWxsIHx8IGVjaG8gMCkNCglhZ2U9JChbICIkaGVhZF90cyIgLWd0IDAgXSAyPi9kZXYvbnVsbCAmJiBlY2hvICIkKCggKG5vdyAtIGhlYWRfdHMpIC8gODY0MDAgKSlkIiB8fCBlY2hvICI/IikNCg0KCSMgU3F1YXNoLW1lcmdlZCBicmFuY2hlcyBhcmUgbm90IGFuY2VzdG9ycyBvZiB0aGUgYmFzZSwgc28gUFIgc3RhdGUgaXMgdGhlDQoJIyByZWFsIHNpZ25hbDsgbWVyZ2UtYmFzZSBvbmx5IGNhdGNoZXMgZmFzdC1mb3J3YXJkL3JlYmFzZSBtZXJnZXMuDQoJZ2l0IG1lcmdlLWJhc2UgLS1pcy1hbmNlc3RvciAiJGhlYWQiICIkYmFzZSIgMj4vZGV2L251bGwgJiYgbWVyZ2VkPVlFUyB8fCBtZXJnZWQ9bm8NCg0KCSMgRGlzdGluZ3Vpc2ggcmVhbCBXSVAgKHRyYWNrZWQgZWRpdHMpIGZyb20gZGlzcG9zYWJsZSB1bnRyYWNrZWQgc2NyYXRjaC4NCglwb3JjZWxhaW49JChnaXQgLUMgIiR3dCIgc3RhdHVzIC0tcG9yY2VsYWluIDI+L2Rldi9udWxsKQ0KCWlmIFsgLXogIiRwb3JjZWxhaW4iIF07IHRoZW4gZGlydHk9Y2xlYW4NCgllbGlmIHByaW50ZiAnJXNcbicgIiRwb3JjZWxhaW4iIHwgZ3JlcCAtcXYgJ14/Pyc7IHRoZW4NCgkJZGlydHk9IndpcDokKHByaW50ZiAnJXNcbicgIiRwb3JjZWxhaW4iIHwgZ3JlcCAtY3YgJ14/PycpIg0KCWVsc2UgZGlydHk9InNjcmF0Y2g6JChwcmludGYgJyVzXG4nICIkcG9yY2VsYWluIiB8IGdyZXAgLWMgJ14/PycpIjsgZmkNCg0KCWJyYW5jaD0kKGdpdCAtQyAiJHd0IiBzeW1ib2xpYy1yZWYgLS1xdWlldCAtLXNob3J0IEhFQUQgMj4vZGV2L251bGwgfHwgZWNobyAiIikNCglpZiBbIC16ICIkYnJhbmNoIiBdOyB0aGVuIHJlbW90ZT1kZXRhY2hlZA0KCWVsaWYgZ2l0IC1DICIkd3QiIHNob3ctcmVmIC0tdmVyaWZ5IC0tcXVpZXQgInJlZnMvcmVtb3Rlcy9vcmlnaW4vJGJyYW5jaCI7IHRoZW4NCgkJWyAiJChnaXQgLUMgIiR3dCIgcmV2LXBhcnNlICJvcmlnaW4vJGJyYW5jaCIgMj4vZGV2L251bGwpIiA9ICIkaGVhZCIgXSBcDQoJCQkmJiByZW1vdGU9cHVzaGVkIFwNCgkJCXx8IHJlbW90ZT0iYWhlYWQkKGdpdCAtQyAiJHd0IiByZXYtbGlzdCAtLWNvdW50ICJvcmlnaW4vJGJyYW5jaC4uSEVBRCIgMj4vZGV2L251bGwpIg0KCWVsc2UgcmVtb3RlPW5vLXJlbW90ZTsgZmkNCg0KCXByPSQoWyAtbiAiJGJyYW5jaCIgXSAmJiBqcSAtciAtLWFyZyBiICIkYnJhbmNoIiBcDQoJCScuW10gfCBzZWxlY3QoLmhlYWQ9PSRiKSB8ICIjXCgubnVtYmVyKS9cKC5zdGF0ZSkiJyAiJHBycyIgMj4vZGV2L251bGwgfCBoZWFkIC0xKQ0KCVsgLXogIiRwciIgXSAmJiBwcj0iLSINCg0KCSMgTW9zdCByZWNlbnQgY2hhdCB3aG9zZSB0cmFuc2NyaXB0IG9wZXJhdGVkIGluIHRoaXMgd29ya3RyZWUuIE1hdGNoIHBhdGgNCgkjIGZvbGxvd2VkIGJ5ICIvIiBvciBhIHF1b3RlIHNvIGdsaW50LTQ4MiBkb2VzIG5vdCBtYXRjaCBnbGludC00ODItcjM3Lg0KCSMgU2VhcmNoIHRoZSBtYWluIHJlcG8ncyB0cmFuc2NyaXB0IGRpcnMgYW5kIHRoZSB3b3JrdHJlZSdzIG93bi4NCglsYXN0PSItIjsgbGFzdF90cz0wDQoJZGlycz0kKCB7IHRyYW5zY3JpcHRfZGlycyAiJG1haW5fd3QiOyB0cmFuc2NyaXB0X2RpcnMgIiR3dCI7IH0gfCBzb3J0IC11KQ0KCWlmIFsgLW4gIiRkaXJzIiBdOyB0aGVuDQoJCWY9JChwcmludGYgJyVzXG4nICIkZGlycyIgfCB0ciAnXG4nICdcMCcgfCB4YXJncyAtMCByZyAtbCAtZSAiJHt3dH0vIiAtZSAiJHt3dH1cIiIgMj4vZGV2L251bGwgXA0KCQkJfCB4YXJncyBzdGF0ICIke3N0YXRfZm10W0BdfSIgMj4vZGV2L251bGwgfCBzb3J0IC1ybiB8IGhlYWQgLTEpDQoJCWlmIFsgLW4gIiRmIiBdOyB0aGVuIGxhc3RfdHM9JChlY2hvICIkZiIgfCBhd2sgJ3twcmludCAkMX0nKQ0KCQkJbGFzdD0kKGZtdF9kYXkgIiRsYXN0X3RzIiAyPi9kZXYvbnVsbCk7IGZpDQoJZmkNCglyZWNlbnQ9JChbICIkbGFzdF90cyIgLWd0IDAgXSAyPi9kZXYvbnVsbCAmJiBbICQoKCAobm93IC0gbGFzdF90cykgLyA4NjQwMCApKSAtbGUgNCBdICYmIGVjaG8geWVzIHx8IGVjaG8gbm8pDQoNCgljYXNlICIkZGlydHkiIGluIHdpcDoqKSBidWNrZXQ9aG9sZC13aXAgOzsgKikNCgkJY2FzZSAiJHByIiBpbiAqL29wZW58Ki9kcmFmdCkgYnVja2V0PWhvbGQtb3Blbi1wciA7OyAqKQ0KCQkJaWYgWyAiJHJlY2VudCIgPSB5ZXMgXTsgdGhlbiBidWNrZXQ9dmVyaWZ5LXJlY2VudC1jaGF0DQoJCQllbGlmIFsgIiRtZXJnZWQiID0gWUVTIF0gfHwgWyAiJHByIiAhPSAiLSIgXTsgdGhlbiBidWNrZXQ9c2FmZQ0KCQkJZWxzZSBidWNrZXQ9cmV2aWV3OyBmaSA7Ow0KCQllc2FjIDs7DQoJZXNhYw0KDQoJcHJpbnRmICIlc1x0JXNcdCVzXHQlc1x0JXNcdCVzXHQlc1x0JXNcdCVzXG4iIFwNCgkJIiRzaXplIiAiJGFnZSIgIiRtZXJnZWQiICIkZGlydHkiICIkcmVtb3RlIiAiJHByIiAiJGxhc3QiICIkYnVja2V0IiAiJHd0Ig0KZG9uZSB8IHNvcnQgLXQkJ1x0JyAtazEsMSAtcmgNCg0Kcm0gLWYgIiRwcnMiDQo=
+#!/usr/bin/env bash
+# Read-only worktree prune audit. Classifies every git worktree by size, merge
+# state, uncommitted work, remote/PR state, and the most recent chat that
+# operated in it. Emits a table sorted by size with a suggested bucket. Never
+# deletes anything; deletion stays a human-gated step in the playbook.
+#
+# Usage: worktree-audit.sh [-b|--base <ref>] [repo-path]
+#   repo-path defaults to the current repo.
+#   -b sets the ref the MERGED column checks against (e.g. origin/integration).
+#   Without it the base is origin/HEAD, then origin/main, then origin/master.
+#   origin/HEAD is the remote's default branch, not necessarily the branch PRs
+#   merge into; pass -b when they differ.
+set -u
+
+base=""
+while [ $# -gt 0 ]; do
+	case "$1" in
+	-b|--base) [ $# -ge 2 ] || { echo "error: $1 needs a ref" >&2; exit 2; }; base="$2"; shift 2 ;;
+	-h|--help) sed -n '2,/^set -u/p' "$0" | sed '$d; s/^# \{0,1\}//'; exit 0 ;;
+	-*) echo "error: unknown option: $1" >&2; exit 2 ;;
+	*) break ;;
+	esac
+done
+
+repo="${1:-$(git rev-parse --show-toplevel 2>/dev/null)}"
+[ -z "$repo" ] && { echo "not in a git repo; pass a repo path" >&2; exit 1; }
+cd "$repo" || exit 1
+git rev-parse --git-dir >/dev/null 2>&1 || { echo "error: not a git repo: $repo" >&2; exit 1; }
+
+# Main worktree is the first entry; everything else is a candidate.
+main_wt=$(git worktree list --porcelain | awk '/^worktree /{print $2; exit}')
+
+if [ -z "$base" ]; then
+	for cand in "$(git symbolic-ref --short refs/remotes/origin/HEAD 2>/dev/null)" origin/main origin/master; do
+		[ -n "$cand" ] && git rev-parse --verify --quiet "$cand^{commit}" >/dev/null && { base="$cand"; break; }
+	done
+	[ -z "$base" ] && { echo "error: no base ref (origin/HEAD, origin/main, origin/master all missing); pass -b <ref>" >&2; exit 1; }
+	echo "warn: no -b given; MERGED checks against $base" >&2
+fi
+
+# The base drives the merge check. The fetch is best-effort (stale is fine for
+# a first pass) and runs before the check, since -b may name a branch not
+# fetched yet. The explicit refspec creates it even in a single-branch clone.
+case "$base" in
+origin/*) git fetch origin "+refs/heads/${base#origin/}:refs/remotes/$base" --quiet 2>/dev/null \
+	|| echo "warn: could not fetch $base; merged column may be stale" >&2 ;;
+esac
+git rev-parse --verify --quiet "$base^{commit}" >/dev/null 2>&1 || { echo "error: base ref not found: $base" >&2; exit 1; }
+
+# GNU coreutils (Linux, Homebrew gnubin) reads `stat -f` as file system status
+# and `date -r` as a file, so pick the stat and date flags once.
+if stat -c %Y / >/dev/null 2>&1; then
+	stat_fmt=(-c '%Y %n'); fmt_day() { date -d "@$1" '+%Y-%m-%d'; }
+else
+	stat_fmt=(-f '%m %N'); fmt_day() { date -r "$1" '+%Y-%m-%d'; }
+fi
+
+# PR state by branch, fetched once as [{number, state, head}] with a lowercase
+# state. Origin when its CLI can read this repo's PRs, otherwise gh. Empty when
+# neither can.
+prs=$(mktemp)
+if command -v origin >/dev/null 2>&1 \
+	&& raw=$(origin pr list --author "@me" --state all --limit 1000 \
+		--json number,status,headRef 2>/dev/null); then
+	printf '%s' "$raw" | jq '[.[] | {number, state: .status, head: .headRef}]' > "$prs" 2>/dev/null
+elif raw=$(gh pr list --author "@me" --state all --limit 1000 \
+	--json number,state,headRefName 2>/dev/null); then
+	printf '%s' "$raw" | jq '[.[] | {number, state: (.state | ascii_downcase), head: .headRefName}]' > "$prs" 2>/dev/null
+fi
+[ -s "$prs" ] || echo "[]" > "$prs"
+
+# Chat transcript dirs for a path, per harness: Cursor, Claude Code, Pi.
+# Codex and OpenCode don't group sessions by project, so they aren't searched.
+slash_slug() { printf '%s' "$1" | sed 's#^/##; s#/#-#g'; }
+claude_slug() { printf '%s' "$1" | sed 's#[^A-Za-z0-9]#-#g'; }
+transcript_dirs() {
+	for d in "$HOME/.cursor/projects/$(slash_slug "$1")/agent-transcripts" \
+		"$HOME/.claude/projects/$(claude_slug "$1")" \
+		"$HOME/.pi/agent/sessions/--$(slash_slug "$1")--"; do
+		[ -d "$d" ] && printf '%s\n' "$d"
+	done
+}
+now=$(date +%s)
+
+echo "# base: $base"
+printf "SIZE\tAGE\tMERGED\tDIRTY\tREMOTE\tPR\tLAST_CHAT\tBUCKET\tWORKTREE\n"
+
+git worktree list --porcelain | awk '/^worktree /{print $2}' | while read -r wt; do
+	[ "$wt" = "$main_wt" ] && continue
+
+	size=$(du -sh "$wt" 2>/dev/null | awk '{print $1}')
+	head=$(git -C "$wt" rev-parse HEAD 2>/dev/null)
+	head_ts=$(git -C "$wt" log -1 --format='%ct' HEAD 2>/dev/null || echo 0)
+	age=$([ "$head_ts" -gt 0 ] 2>/dev/null && echo "$(( (now - head_ts) / 86400 ))d" || echo "?")
+
+	# Squash-merged branches are not ancestors of the base, so PR state is the
+	# real signal; merge-base only catches fast-forward/rebase merges.
+	git merge-base --is-ancestor "$head" "$base" 2>/dev/null && merged=YES || merged=no
+
+	# Distinguish real WIP (tracked edits) from disposable untracked scratch.
+	porcelain=$(git -C "$wt" status --porcelain 2>/dev/null)
+	if [ -z "$porcelain" ]; then dirty=clean
+	elif printf '%s\n' "$porcelain" | grep -qv '^??'; then
+		dirty="wip:$(printf '%s\n' "$porcelain" | grep -cv '^??')"
+	else dirty="scratch:$(printf '%s\n' "$porcelain" | grep -c '^??')"; fi
+
+	branch=$(git -C "$wt" symbolic-ref --quiet --short HEAD 2>/dev/null || echo "")
+	if [ -z "$branch" ]; then remote=detached
+	elif git -C "$wt" show-ref --verify --quiet "refs/remotes/origin/$branch"; then
+		[ "$(git -C "$wt" rev-parse "origin/$branch" 2>/dev/null)" = "$head" ] \
+			&& remote=pushed \
+			|| remote="ahead$(git -C "$wt" rev-list --count "origin/$branch..HEAD" 2>/dev/null)"
+	else remote=no-remote; fi
+
+	pr=$([ -n "$branch" ] && jq -r --arg b "$branch" \
+		'.[] | select(.head==$b) | "#\(.number)/\(.state)"' "$prs" 2>/dev/null | head -1)
+	[ -z "$pr" ] && pr="-"
+
+	# Most recent chat whose transcript operated in this worktree. Match path
+	# followed by "/" or a quote so glint-482 does not match glint-482-r37.
+	# Search the main repo's transcript dirs and the worktree's own.
+	last="-"; last_ts=0
+	dirs=$( { transcript_dirs "$main_wt"; transcript_dirs "$wt"; } | sort -u)
+	if [ -n "$dirs" ]; then
+		f=$(printf '%s\n' "$dirs" | tr '\n' '\0' | xargs -0 rg -l -e "${wt}/" -e "${wt}\"" 2>/dev/null \
+			| xargs stat "${stat_fmt[@]}" 2>/dev/null | sort -rn | head -1)
+		if [ -n "$f" ]; then last_ts=$(echo "$f" | awk '{print $1}')
+			last=$(fmt_day "$last_ts" 2>/dev/null); fi
+	fi
+	recent=$([ "$last_ts" -gt 0 ] 2>/dev/null && [ $(( (now - last_ts) / 86400 )) -le 4 ] && echo yes || echo no)
+
+	case "$dirty" in wip:*) bucket=hold-wip ;; *)
+		case "$pr" in */open|*/draft) bucket=hold-open-pr ;; *)
+			if [ "$recent" = yes ]; then bucket=verify-recent-chat
+			elif [ "$merged" = YES ] || [ "$pr" != "-" ]; then bucket=safe
+			else bucket=review; fi ;;
+		esac ;;
+	esac
+
+	printf "%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n" \
+		"$size" "$age" "$merged" "$dirty" "$remote" "$pr" "$last" "$bucket" "$wt"
+done | sort -t$'\t' -k1,1 -rh
+
+rm -f "$prs"

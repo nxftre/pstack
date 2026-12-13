@@ -1,1 +1,8 @@
-bmFtZXNwYWNlIElubGluZVN1YnByb29mDQoNCnRoZW9yZW0gbWFpbiAobiA6IE5hdCkgOiBuICsgMCA9IG4gOj0gYnkNCiAgaGF2ZSBoIDogMSArIDEgPSAyIDo9IGJ5IGRlY2lkZQ0KICBoYXZlIF8gOj0gaA0KICBvbWVnYQ0KDQplbmQgSW5saW5lU3VicHJvb2YNCg==
+namespace InlineSubproof
+
+theorem main (n : Nat) : n + 0 = n := by
+  have h : 1 + 1 = 2 := by decide
+  have _ := h
+  omega
+
+end InlineSubproof

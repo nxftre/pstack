@@ -1,1 +1,14 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtZml4LXJvb3QtY2F1c2VzDQpkZXNjcmlwdGlvbjogIkFwcGx5IHdoZW4gZGVidWdnaW5nLiBUcmFjZSBlYWNoIHN5bXB0b20gYmFjayB0byB0aGUgZmlyc3QgcGxhY2UgdGhlIHN5c3RlbSB3ZW50IHdyb25nIGFuZCBmaXggaXQgdGhlcmUuIEEgZ3VhcmQgaXMgYSBmaXggb25seSB3aGVuIHRoZSBzdGF0ZSBpdCBoYW5kbGVzIGlzIGxlZ2l0aW1hdGUuIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBGaXggUm9vdCBDYXVzZXMNCg0KRml4IHRoZSBmYXVsdCwgbm90IHRoZSBwbGFjZSB3aGVyZSBpdCBzdXJmYWNlZC4gVGhlIHJvb3QgY2F1c2UgaXMgdGhlIGZpcnN0IHBsYWNlIHRoZSBzeXN0ZW0gZGlkIHNvbWV0aGluZyBpdCBzaG91bGQgbm90IGRvLCBvciBmYWlsZWQgdG8gaGFuZGxlIGEgc3RhdGUgaXQgc2hvdWxkIGhhbmRsZS4NCg0KLSBSZXByb2R1Y2UgZmlyc3QuIEFzayAid2h5IiB1bnRpbCB0aGUgYW5zd2VyIGlzIGEgd3JvbmcgZGVjaXNpb24gaW4gdGhlIGNvZGUuIFdoZW4gc3R1Y2ssIGluc3RydW1lbnQgYW5kIHJlYWQgdGhlIGFjdHVhbCBzdGF0ZS4NCi0gQXNrIHdoZXRoZXIgdGhlIHN0YXRlIHRoYXQgdHJpZ2dlcmVkIHRoZSBzeW1wdG9tIGlzIGxlZ2l0aW1hdGUuIElmIGl0IGlzLCBoYW5kbGUgaXQgd2hlcmUgdGhlIGNvZGUgYnJva2UuIElmIGl0IHNob3VsZCBuZXZlciBleGlzdCwgYSBjaGVjayB0aGVyZSBoaWRlcyB0aGUgYnVnLCBzbyBmaW5kIHdoYXQgcHJvZHVjZWQgaXQuIEd1YXJkcywgcmV0cmllcywgc3dhbGxvd2VkIGVycm9ycywgY2xhbXBlZCB2YWx1ZXMsIGFuZCBkaXNjYXJkZWQgc3RhdGUgYXJlIHRoZSB1c3VhbCB3YXlzIHRvIGhpZGUgYSBidWcuDQotIEZpeCB0aGUgcGF0dGVybiwgbm90IHRoZSBpbnN0YW5jZS4gRmluZCBldmVyeSBwbGFjZSB3aXRoIHRoZSBzYW1lIGZhdWx0Lg0KLSBJZiB0aGUgZGVjaWRpbmcgZmFjdCB0b29rIGEgZGVlcCBkaWcsIHByb3Bvc2UgdGhlIGNoZWFwLCBhbHdheXMtb24gc2lnbmFsIHRoYXQgd291bGQgaGF2ZSBzaG93biBpdCBhdCBmaXJzdCBsb29rLg0K
+---
+name: principle-fix-root-causes
+description: "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate."
+disable-model-invocation: true
+---
+
+# Fix Root Causes
+
+Fix the fault, not the place where it surfaced. The root cause is the first place the system did something it should not do, or failed to handle a state it should handle.
+
+- Reproduce first. Ask "why" until the answer is a wrong decision in the code. When stuck, instrument and read the actual state.
+- Ask whether the state that triggered the symptom is legitimate. If it is, handle it where the code broke. If it should never exist, a check there hides the bug, so find what produced it. Guards, retries, swallowed errors, clamped values, and discarded state are the usual ways to hide a bug.
+- Fix the pattern, not the instance. Find every place with the same fault.
+- If the deciding fact took a deep dig, propose the cheap, always-on signal that would have shown it at first look.

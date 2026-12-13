@@ -1,1 +1,11 @@
-c3RyaWN0IGRpZ3JhcGggRGlza0dyYXBoIHsNCm5vZGVzZXA9MC4zNTsNCnN1YmdyYXBoIGNsdXN0ZXJfZ3JhcGggew0KY29sb3I9IndoaXRlIjsNCjcwMjUyNzE5OTc1MTA2ODIzNCBbbGFiZWw9InBpY2tlZCA9IHt9IixzdHlsZSA9IGZpbGxlZF0NCjcwMjUyNzE5OTc1MTA2ODIzNCAtPiAtODY3MjUzODYxMzE5Njk5NzAwNSBbbGFiZWw9IlBpY2siLGNvbG9yPSJibGFjayIsZm9udGNvbG9yPSJibGFjayJdOw0KLTg2NzI1Mzg2MTMxOTY5OTcwMDUgW2xhYmVsPSJwaWNrZWQgPSB7dzF9Il07DQo3MDI1MjcxOTk3NTEwNjgyMzQgLT4gLTg2NzI1Mzg2MTMxOTY5OTcwMDUgW2xhYmVsPSJQaWNrIixjb2xvcj0iYmxhY2siLGZvbnRjb2xvcj0iYmxhY2siXTsNCntyYW5rID0gc2FtZTsgNzAyNTI3MTk5NzUxMDY4MjM0O30NCn0NCn0=
+strict digraph DiskGraph {
+nodesep=0.35;
+subgraph cluster_graph {
+color="white";
+702527199751068234 [label="picked = {}",style = filled]
+702527199751068234 -> -8672538613196997005 [label="Pick",color="black",fontcolor="black"];
+-8672538613196997005 [label="picked = {w1}"];
+702527199751068234 -> -8672538613196997005 [label="Pick",color="black",fontcolor="black"];
+{rank = same; 702527199751068234;}
+}
+}

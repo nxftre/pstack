@@ -1,1 +1,93 @@
-aW1wb3J0IHsgRUMsIHR5cGUgTWFyaywgbWVtbywgdHlwZSBQYXJ0LCB0eXBlIFRyYWNlU3RhdGUsIHR5cGUgVmFsdWUgfSBmcm9tICIuLi9pci50cyI7DQppbXBvcnQgeyBhY3Rpb25PZiwgbWVzc2FnZVN0YXRlIH0gZnJvbSAiLi9tZXNzYWdlcy50cyI7DQppbXBvcnQgeyBCUkFDS0VULCBpc1NwYWNlLCBwYXJzZVZhbHVlLCB0b2tlbkVuZCwgdW5yZWFkYWJsZSB9IGZyb20gIi4vdmFsdWUudHMiOw0KDQpjb25zdCBtYXJrVGV4dHMgPSAoY2h1bms6IHN0cmluZywgdG9wOiBudW1iZXJbXSwgaW5uZXI6IG51bWJlcltdKSA9PiB7DQogIGlmICh0b3AubGVuZ3RoICE9PSAyKSByZXR1cm4gdW5kZWZpbmVkOw0KICBjb25zdCBbYSwgYl0gPSB0b3A7DQogIGNvbnN0IG9wZW4gPSBjaHVuay5pbmRleE9mKCI8PCIsIGEpOw0KICBjb25zdCBjbG9zZSA9IGNodW5rLmxhc3RJbmRleE9mKCI+PiIsIGIpOw0KICBjb25zdCBlbmQgPSBjaHVuay50cmltRW5kKCkubGVuZ3RoIC0gMjsNCiAgaWYgKG9wZW4gPCAwIHx8IGNodW5rLnNsaWNlKGEgKyAxLCBvcGVuKS50cmltKCkgfHwgY2h1bmsuc2xpY2UoY2xvc2UgKyAyLCBiKS50cmltKCkpDQogICAgcmV0dXJuIHVuZGVmaW5lZDsNCiAgaWYgKCFjaHVuay5zdGFydHNXaXRoKCI+PiIsIGVuZCkpIHJldHVybiB1bmRlZmluZWQ7DQogIGNvbnN0IGN1dHMgPSBbb3BlbiArIDFdOw0KICBmb3IgKGNvbnN0IGsgb2YgaW5uZXIpIGlmIChrID4gb3BlbiAmJiBrIDwgY2xvc2UpIGN1dHMucHVzaChrKTsNCiAgY3V0cy5wdXNoKGNsb3NlKTsNCiAgY29uc3QgdGV4dHM6IHN0cmluZ1tdID0gW107DQogIGZvciAobGV0IGsgPSAxOyBrIDwgY3V0cy5sZW5ndGg7IGsrKykgdGV4dHMucHVzaChjaHVuay5zbGljZShjdXRzW2sgLSAxXSArIDEsIGN1dHNba10pKTsNCiAgcmV0dXJuIHsgdmFsdWVzOiB0ZXh0cywgcnVsZXM6IGNodW5rLnNsaWNlKGIgKyAxLCBlbmQpIH07DQp9Ow0KDQpjb25zdCBydWxlTmFtZXMgPSAodjogVmFsdWUpID0+IHsNCiAgaWYgKHR5cGVvZiB2ICE9PSAib2JqZWN0IiB8fCB2LmtpbmQgIT09ICJzZXQiKSByZXR1cm4gdW5kZWZpbmVkOw0KICBjb25zdCBuYW1lczogc3RyaW5nW10gPSBbXTsNCiAgZm9yIChjb25zdCBtIG9mIHYubWVtYmVycykgew0KICAgIGlmICh0eXBlb2YgbSAhPT0gInN0cmluZyIpIHJldHVybiB1bmRlZmluZWQ7DQogICAgbmFtZXMucHVzaChtKTsNCiAgfQ0KICByZXR1cm4gbmFtZXM7DQp9Ow0KDQpleHBvcnQgZnVuY3Rpb24qIHJlYWRNYXJrcyhtZXNzYWdlczogSXRlcmFibGU8UGFydD4sIHRhZzogc3RyaW5nKTogR2VuZXJhdG9yPE1hcms+IHsNCiAgY29uc3QgcmVhZCA9IG1lbW8ocGFyc2VWYWx1ZSk7DQogIGNvbnN0IHN0YXJ0ID0gYCIke3RhZ30iLGA7DQogIGxldCBjaHVuayA9ICIiOw0KICBsZXQgZGVwdGggPSAwOw0KICBsZXQgdG9wOiBudW1iZXJbXSA9IFtdOw0KICBsZXQgaW5uZXI6IG51bWJlcltdID0gW107DQogIGZvciAoY29uc3QgbGluZSBvZiBtZXNzYWdlcykgew0KICAgIGlmICh0eXBlb2YgbGluZSAhPT0gInN0cmluZyIpIGNvbnRpbnVlOw0KICAgIGlmICghY2h1bmspIHsNCiAgICAgIGlmICghbGluZS5zdGFydHNXaXRoKCI8PCIpIHx8ICFsaW5lLnNsaWNlKDIpLnRyaW1TdGFydCgpLnN0YXJ0c1dpdGgoc3RhcnQpKSBjb250aW51ZTsNCiAgICAgIGRlcHRoID0gMDsNCiAgICAgIHRvcCA9IFtdOw0KICAgICAgaW5uZXIgPSBbXTsNCiAgICB9DQogICAgY29uc3QgYmFzZSA9IGNodW5rLmxlbmd0aDsNCiAgICBjaHVuayArPSBsaW5lICsgIlxuIjsNCiAgICBsZXQgaSA9IDA7DQogICAgbGV0IGxhc3QgPSAwOw0KICAgIHdoaWxlIChpIDwgbGluZS5sZW5ndGgpIHsNCiAgICAgIGNvbnN0IGMgPSBsaW5lLmNoYXJDb2RlQXQoaSk7DQogICAgICBpZiAoaXNTcGFjZShjKSkgew0KICAgICAgICBpKys7DQogICAgICAgIGNvbnRpbnVlOw0KICAgICAgfQ0KICAgICAgY29uc3QgaiA9IHRva2VuRW5kKGxpbmUsIGkpOw0KICAgICAgaWYgKGogPT09IC0xKSB0aHJvdyB1bnJlYWRhYmxlKGxpbmUgKyAiXG4iLCBsYXN0KTsNCiAgICAgIGlmIChjID09PSA0NCAmJiBkZXB0aCA9PT0gMSkgdG9wLnB1c2goYmFzZSArIGkpOw0KICAgICAgZWxzZSBpZiAoYyA9PT0gNDQgJiYgZGVwdGggPT09IDIpIGlubmVyLnB1c2goYmFzZSArIGkpOw0KICAgICAgZGVwdGggKz0gQlJBQ0tFVFtjXTsNCiAgICAgIGkgPSBsYXN0ID0gajsNCiAgICB9DQogICAgaWYgKGRlcHRoID4gMCkgY29udGludWU7DQogICAgY29uc3QgdGV4dHMgPSBtYXJrVGV4dHMoY2h1bmssIHRvcCwgaW5uZXIpOw0KICAgIGNvbnN0IHZhbHVlczogVmFsdWVbXSA9IFtdOw0KICAgIGlmICh0ZXh0cykgZm9yIChjb25zdCB2IG9mIHRleHRzLnZhbHVlcykgdmFsdWVzLnB1c2gocmVhZCh2KSk7DQogICAgY29uc3QgYnJva2VuID0gdGV4dHMgJiYgcnVsZU5hbWVzKHJlYWQodGV4dHMucnVsZXMpKTsNCiAgICBpZiAoIWJyb2tlbikNCiAgICAgIHRocm93IG5ldyBFcnJvcihgVExDIHByaW50ZWQgYSBtYXJrIHRoYXQgdGhlIGNvbW1hbmQgY2Fubm90IHJlYWQ6XG4ke2NodW5rLnNsaWNlKDAsIDIwMDApfWApOw0KICAgIGNodW5rID0gIiI7DQogICAgeWllbGQgeyB2YWx1ZXMsIGJyb2tlbiB9Ow0KICB9DQogIGlmIChjaHVuaykNCiAgICB0aHJvdyBuZXcgRXJyb3IoDQogICAgICBgVExDJ3Mgb3V0cHV0IGVuZHMgaW5zaWRlIGEgbWFya2VkIHN0YXRlLCBzbyB0aGUgY29tbWFuZCBjYW5ub3QgdGVsbCB3aGljaCBydWxlcyBpdCBicmVha3M6XG4ke2NodW5rLnNsaWNlKDAsIDIwMDApfWAsDQogICAgKTsNCn0NCg0KZXhwb3J0IGZ1bmN0aW9uIHJlYWRDb3VudGVyZXhhbXBsZShtZXNzYWdlczogSXRlcmFibGU8UGFydD4pIHsNCiAgY29uc3QgdHJhY2U6IFRyYWNlU3RhdGVbXSA9IFtdOw0KICBmb3IgKGNvbnN0IG0gb2YgbWVzc2FnZXMpIHsNCiAgICBpZiAodHlwZW9mIG0gPT09ICJzdHJpbmciKSBjb250aW51ZTsNCiAgICBjb25zdCBhY3Rpb24gPSBtLmNvZGUgPT09IEVDLlRMQ19TVEFURV9QUklOVDIgPyBhY3Rpb25PZihtKSA6IHVuZGVmaW5lZDsNCiAgICBpZiAoYWN0aW9uICE9PSB1bmRlZmluZWQpIHRyYWNlLnB1c2goeyBhY3Rpb24sIHZhcnM6IG1lc3NhZ2VTdGF0ZShtKSB9KTsNCiAgICBlbHNlIGlmICgNCiAgICAgIG0uY29kZSA9PT0gRUMuVExDX0lOVkFSSUFOVF9WSU9MQVRFRF9JTklUSUFMIHx8DQogICAgICBtLmNvZGUgPT09IEVDLlRMQ19QUk9QRVJUWV9WSU9MQVRFRF9JTklUSUFMDQogICAgKQ0KICAgICAgdHJhY2UucHVzaCh7IGFjdGlvbjogIiIsIHZhcnM6IG1lc3NhZ2VTdGF0ZShtKSB9KTsNCiAgfQ0KICByZXR1cm4gdHJhY2U7DQp9DQo=
+import { EC, type Mark, memo, type Part, type TraceState, type Value } from "../ir.ts";
+import { actionOf, messageState } from "./messages.ts";
+import { BRACKET, isSpace, parseValue, tokenEnd, unreadable } from "./value.ts";
+
+const markTexts = (chunk: string, top: number[], inner: number[]) => {
+  if (top.length !== 2) return undefined;
+  const [a, b] = top;
+  const open = chunk.indexOf("<<", a);
+  const close = chunk.lastIndexOf(">>", b);
+  const end = chunk.trimEnd().length - 2;
+  if (open < 0 || chunk.slice(a + 1, open).trim() || chunk.slice(close + 2, b).trim())
+    return undefined;
+  if (!chunk.startsWith(">>", end)) return undefined;
+  const cuts = [open + 1];
+  for (const k of inner) if (k > open && k < close) cuts.push(k);
+  cuts.push(close);
+  const texts: string[] = [];
+  for (let k = 1; k < cuts.length; k++) texts.push(chunk.slice(cuts[k - 1] + 1, cuts[k]));
+  return { values: texts, rules: chunk.slice(b + 1, end) };
+};
+
+const ruleNames = (v: Value) => {
+  if (typeof v !== "object" || v.kind !== "set") return undefined;
+  const names: string[] = [];
+  for (const m of v.members) {
+    if (typeof m !== "string") return undefined;
+    names.push(m);
+  }
+  return names;
+};
+
+export function* readMarks(messages: Iterable<Part>, tag: string): Generator<Mark> {
+  const read = memo(parseValue);
+  const start = `"${tag}",`;
+  let chunk = "";
+  let depth = 0;
+  let top: number[] = [];
+  let inner: number[] = [];
+  for (const line of messages) {
+    if (typeof line !== "string") continue;
+    if (!chunk) {
+      if (!line.startsWith("<<") || !line.slice(2).trimStart().startsWith(start)) continue;
+      depth = 0;
+      top = [];
+      inner = [];
+    }
+    const base = chunk.length;
+    chunk += line + "\n";
+    let i = 0;
+    let last = 0;
+    while (i < line.length) {
+      const c = line.charCodeAt(i);
+      if (isSpace(c)) {
+        i++;
+        continue;
+      }
+      const j = tokenEnd(line, i);
+      if (j === -1) throw unreadable(line + "\n", last);
+      if (c === 44 && depth === 1) top.push(base + i);
+      else if (c === 44 && depth === 2) inner.push(base + i);
+      depth += BRACKET[c];
+      i = last = j;
+    }
+    if (depth > 0) continue;
+    const texts = markTexts(chunk, top, inner);
+    const values: Value[] = [];
+    if (texts) for (const v of texts.values) values.push(read(v));
+    const broken = texts && ruleNames(read(texts.rules));
+    if (!broken)
+      throw new Error(`TLC printed a mark that the command cannot read:\n${chunk.slice(0, 2000)}`);
+    chunk = "";
+    yield { values, broken };
+  }
+  if (chunk)
+    throw new Error(
+      `TLC's output ends inside a marked state, so the command cannot tell which rules it breaks:\n${chunk.slice(0, 2000)}`,
+    );
+}
+
+export function readCounterexample(messages: Iterable<Part>) {
+  const trace: TraceState[] = [];
+  for (const m of messages) {
+    if (typeof m === "string") continue;
+    const action = m.code === EC.TLC_STATE_PRINT2 ? actionOf(m) : undefined;
+    if (action !== undefined) trace.push({ action, vars: messageState(m) });
+    else if (
+      m.code === EC.TLC_INVARIANT_VIOLATED_INITIAL ||
+      m.code === EC.TLC_PROPERTY_VIOLATED_INITIAL
+    )
+      trace.push({ action: "", vars: messageState(m) });
+  }
+  return trace;
+}

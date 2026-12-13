@@ -1,1 +1,238 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHsgZXhlY0ZpbGVTeW5jIH0gZnJvbSAibm9kZTpjaGlsZF9wcm9jZXNzIjsNCmltcG9ydCBmcyBmcm9tICJub2RlOmZzIjsNCmltcG9ydCB7IGNyZWF0ZVJlcXVpcmUgfSBmcm9tICJub2RlOm1vZHVsZSI7DQppbXBvcnQgb3MgZnJvbSAibm9kZTpvcyI7DQppbXBvcnQgcGF0aCBmcm9tICJub2RlOnBhdGgiOw0KaW1wb3J0IHsgYmVmb3JlLCB0ZXN0IH0gZnJvbSAibm9kZTp0ZXN0IjsNCmltcG9ydCB7IGZpbGVVUkxUb1BhdGgsIHBhdGhUb0ZpbGVVUkwgfSBmcm9tICJub2RlOnVybCI7DQppbXBvcnQgZmMgZnJvbSAiZmFzdC1jaGVjayI7DQppbXBvcnQgeyBlbmNvZGVUZXh0LCByZW5kZXJGbG93IH0gZnJvbSAiLi4vbGVhbi9iYWNrZW5kcy9tZXJtYWlkLnRzIjsNCmltcG9ydCB0eXBlIHsgRmxvdywgRmxvd1NoYXBlIH0gZnJvbSAiLi4vbGVhbi9pci50cyI7DQoNCnR5cGUgUmVuZGVyRm4gPSAoDQogIHRleHQ6IHN0cmluZywNCiAgb3B0aW9ucz86IHsgbGltaXQ/OiBudW1iZXI7IG91dHB1dExpbWl0PzogbnVtYmVyOyBtYXhFZGdlcz86IG51bWJlciB9LA0KKSA9PiB7IHN2Zzogc3RyaW5nIH07DQp0eXBlIE1lcm1haWRBcGkgPSB7IHBhcnNlOiAodGV4dDogc3RyaW5nKSA9PiBQcm9taXNlPHVua25vd24+IH07DQoNCmNvbnN0IFBFTEVfT1BUUyA9IHsgbGltaXQ6IDFfMDAwXzAwMCwgb3V0cHV0TGltaXQ6IDhfMDAwXzAwMCwgbWF4RWRnZXM6IDEwXzAwMCB9Ow0KDQpjb25zdCBoZXJlID0gcGF0aC5kaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSk7DQpjb25zdCBjb3JwdXMgPSBwYXRoLmpvaW4oaGVyZSwgImxlYW4tY29ycHVzIik7DQpjb25zdCBndWlkZSA9IGZzLnJlYWRGaWxlU3luYyhwYXRoLmpvaW4oaGVyZSwgIi4uLy4uL3JlZmVyZW5jZXMvcmVuZGVyLm1kIiksICJ1dGY4Iik7DQpjb25zdCBjc3NNYXRjaCA9IGd1aWRlLm1hdGNoKC9gYGBjc3NcbihbXHNcU10qPylgYGAvKTsNCmFzc2VydC5vayhjc3NNYXRjaCwgInJlZmVyZW5jZXMvcmVuZGVyLm1kIGhhcyBubyBjc3MgYmxvY2siKTsNCmNvbnN0IHRoZW1lID0gY3NzTWF0Y2hbMV07DQoNCmNvbnN0IGNhY2hlID0gcGF0aC5qb2luKA0KICBwcm9jZXNzLmVudi5YREdfQ0FDSEVfSE9NRSA/PyBwYXRoLmpvaW4ob3MuaG9tZWRpcigpLCAiLmNhY2hlIiksDQogICJzdGF0ZWNoYXJ0IiwNCik7DQoNCmNvbnN0IGluc3RhbGwgPSAobmFtZTogc3RyaW5nLCBjaGVja1BrZzogc3RyaW5nLCAuLi5wYWNrYWdlczogc3RyaW5nW10pID0+IHsNCiAgY29uc3QgZGlyID0gcGF0aC5qb2luKGNhY2hlLCBuYW1lKTsNCiAgY29uc3QgcGtnSnNvbiA9IHBhdGguam9pbihkaXIsICJwYWNrYWdlLmpzb24iKTsNCiAgaWYgKGZzLmV4aXN0c1N5bmMocGtnSnNvbikpIHsNCiAgICB0cnkgew0KICAgICAgY29uc3QgcmVxID0gY3JlYXRlUmVxdWlyZShwa2dKc29uKTsNCiAgICAgIHJlcS5yZXNvbHZlKGNoZWNrUGtnKTsNCiAgICAgIHJldHVybiByZXE7DQogICAgfSBjYXRjaCB7fQ0KICB9DQogIGV4ZWNGaWxlU3luYygNCiAgICAibnBtIiwNCiAgICBbImluc3RhbGwiLCAiLS1wcmVmaXgiLCBkaXIsICItLW5vLWF1ZGl0IiwgIi0tbm8tZnVuZCIsICItLXNhdmUtZXhhY3QiLCAuLi5wYWNrYWdlc10sDQogICAgeyBzdGRpbzogWyJpZ25vcmUiLCAicGlwZSIsICJwaXBlIl0gfSwNCiAgKTsNCiAgcmV0dXJuIGNyZWF0ZVJlcXVpcmUocGtnSnNvbik7DQp9Ow0KDQpsZXQgcmVuZGVyOiBSZW5kZXJGbjsNCmxldCBtZXJtYWlkOiBNZXJtYWlkQXBpOw0KDQpiZWZvcmUoYXN5bmMgKCkgPT4gew0KICBjb25zdCBwZWxlID0gaW5zdGFsbCgidGVzdC1sZWFuLXBlbGUtMS45LjAiLCAicGVsZSIsICJwZWxlQDEuOS4wIik7DQogICh7IHJlbmRlciB9ID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwocGVsZS5yZXNvbHZlKCJwZWxlIikpLmhyZWYpKTsNCg0KICBjb25zdCBwYXJzZXIgPSBpbnN0YWxsKA0KICAgICJ0ZXN0LWxlYW4tbWVybWFpZC0xMS4xNi4wIiwNCiAgICAibWVybWFpZCIsDQogICAgIm1lcm1haWRAMTEuMTYuMCIsDQogICAgImpzZG9tQDI2LjEuMCIsDQogICk7DQogIGNvbnN0IHsgd2luZG93IH0gPSBuZXcgKHBhcnNlcigianNkb20iKS5KU0RPTSkoIiIpOw0KICBPYmplY3QuYXNzaWduKGdsb2JhbFRoaXMsIHsgd2luZG93LCBkb2N1bWVudDogd2luZG93LmRvY3VtZW50LCBET01QYXJzZXI6IHdpbmRvdy5ET01QYXJzZXIgfSk7DQogIG1lcm1haWQgPSAoYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwocGFyc2VyLnJlc29sdmUoIm1lcm1haWQiKSkuaHJlZikpLmRlZmF1bHQ7DQp9KTsNCg0KY29uc3QgY2hhcnRGaWxlczogc3RyaW5nW10gPSBbXTsNCmZvciAoY29uc3QgZGlyTmFtZSBvZiBmcy5yZWFkZGlyU3luYyhjb3JwdXMpLnNvcnQoKSkgew0KICBjb25zdCBkaXIgPSBwYXRoLmpvaW4oY29ycHVzLCBkaXJOYW1lKTsNCiAgaWYgKCFmcy5zdGF0U3luYyhkaXIpLmlzRGlyZWN0b3J5KCkpIGNvbnRpbnVlOw0KICBmb3IgKGNvbnN0IGZpbGUgb2YgZnMucmVhZGRpclN5bmMoZGlyKS5zb3J0KCkpIHsNCiAgICBpZiAoZmlsZS5lbmRzV2l0aCgiLm1tZCIpKSBjaGFydEZpbGVzLnB1c2gocGF0aC5qb2luKGRpciwgZmlsZSkpOw0KICB9DQp9DQoNCmNvbnN0IHVzZWRDbGFzc2VzID0gbmV3IFNldDxzdHJpbmc+KCk7DQpmb3IgKGNvbnN0IGNoYXJ0IG9mIGNoYXJ0RmlsZXMpIHsNCiAgY29uc3QgcmVsID0gcGF0aC5yZWxhdGl2ZShoZXJlLCBjaGFydCk7DQogIGNvbnN0IHRleHQgPSBmcy5yZWFkRmlsZVN5bmMoY2hhcnQsICJ1dGY4Iik7DQogIGNvbnN0IG1hcmtzID0gWy4uLnRleHQubWF0Y2hBbGwoL14gezJ9Y2xhc3MgKFx3KykgKFx3KykkL2dtKV07DQogIGZvciAoY29uc3QgWywgLCBjbHNdIG9mIG1hcmtzKSB1c2VkQ2xhc3Nlcy5hZGQoY2xzKTsNCg0KICB0ZXN0KGAke3JlbH0gcmVuZGVycyBpbiBQZWxlIDEuOS4wIHdpdGggZXZlcnkgY2xhc3Mgb24gaXRzIFNWRyBub2RlYCwgKCkgPT4gew0KICAgIGNvbnN0IHsgc3ZnIH0gPSByZW5kZXIodGV4dCwgUEVMRV9PUFRTKTsNCiAgICBhc3NlcnQubWF0Y2goc3ZnLCAvXjxzdmcgLyk7DQogICAgZm9yIChjb25zdCBbLCBpZCwgY2xzXSBvZiBtYXJrcykgew0KICAgICAgYXNzZXJ0Lm1hdGNoKA0KICAgICAgICBzdmcsDQogICAgICAgIG5ldyBSZWdFeHAoYGNsYXNzPSJwZWxlLW5vZGVbXiJdKlxcYiR7Y2xzfVxcYlteIl0qIiBkYXRhLWlkPSIke2lkfSJgKSwNCiAgICAgICAgYCR7cmVsfTogbWlzc2luZyBjbGFzcyAke2Nsc30gb24gJHtpZH1gLA0KICAgICAgKTsNCiAgICB9DQogICAgaWYgKHRleHQuaW5jbHVkZXMoIjxici8+IikpIHsNCiAgICAgIGFzc2VydC5tYXRjaChzdmcsIC88dHNwYW5cYi8sIGAke3JlbH06IGV4cGVjdGVkIDx0c3Bhbj4gbGluZSBicmVha3MgZnJvbSA8YnIvPmApOw0KICAgIH0NCiAgfSk7DQoNCiAgdGVzdChgJHtyZWx9IHBhcnNlcyBjbGVhbmx5IGluIG1lcm1haWQgMTEuMTYuMGAsIGFzeW5jICgpID0+IHsNCiAgICBhd2FpdCBtZXJtYWlkLnBhcnNlKHRleHQpOw0KICB9KTsNCn0NCg0KdGVzdCgiZW5jb2RlVGV4dCBicmVha3MgYXJiaXRyYXJ5IHJ1bnMgb2YgZGFzaGVzIGFuZCBicmFja2V0cyIsICgpID0+IHsNCiAgZm9yIChjb25zdCByYXcgb2YgWyItLSIsICItLS0iLCAiLS0tLSIsICJhLS0tYiIsICJbWyIsICJbW1siLCAiXV0iLCAiXV1dIl0pIHsNCiAgICBjb25zdCBlbmNvZGVkID0gZW5jb2RlVGV4dChyYXcpOw0KICAgIGFzc2VydC5lcXVhbChlbmNvZGVkLmluY2x1ZGVzKCItLSIpLCBmYWxzZSwgYCR7cmF3fSAtPiAke2VuY29kZWR9YCk7DQogICAgYXNzZXJ0LmVxdWFsKGVuY29kZWQuaW5jbHVkZXMoIltbIiksIGZhbHNlLCBgJHtyYXd9IC0+ICR7ZW5jb2RlZH1gKTsNCiAgICBhc3NlcnQuZXF1YWwoZW5jb2RlZC5pbmNsdWRlcygiXV0iKSwgZmFsc2UsIGAke3Jhd30gLT4gJHtlbmNvZGVkfWApOw0KICB9DQp9KTsNCg0KdGVzdCgicmVmZXJlbmNlcy9yZW5kZXIubWQgZGVmaW5lcyBsaWdodCBhbmQgZGFyayBDU1MgcnVsZXMgZm9yIGV2ZXJ5IExlYW4gZmxvd2NoYXJ0IGNsYXNzIiwgKCkgPT4gew0KICBjb25zdCBhbGxMZWFuQ2xhc3NlcyA9IFsNCiAgICAidGFyZ2V0IiwNCiAgICAiZ29hbFJvb3QiLA0KICAgICJzdWJSb290IiwNCiAgICAidGVybVJvb3QiLA0KICAgICJjbG9zZWQiLA0KICAgICJzb3JyeSIsDQogICAgImVycm9yIiwNCiAgICAib3BlbiIsDQogICAgImF4aW9tIiwNCiAgICAibmF0aXZlIiwNCiAgICAicmVzdHNPbiIsDQogICAgImRvdWJ0UGF0aCIsDQogICAgImZvbGRlZCIsDQogICAgInN0dWIiLA0KICAgICJub3RlIiwNCiAgXTsNCiAgZm9yIChjb25zdCBjbHMgb2YgbmV3IFNldChbLi4udXNlZENsYXNzZXMsIC4uLmFsbExlYW5DbGFzc2VzXSkpIHsNCiAgICBjb25zdCBwYXR0ZXJuID0gbmV3IFJlZ0V4cChgXFwucGVsZSBcXC4ke2Nsc30gcmVjdFxcYmAsICJnIik7DQogICAgY29uc3QgaGl0cyA9IHRoZW1lLm1hdGNoKHBhdHRlcm4pID8/IFtdOw0KICAgIGFzc2VydC5vayhoaXRzLmxlbmd0aCA+PSAyLCBgRXhwZWN0ZWQgbGlnaHQgYW5kIGRhcmsgQ1NTIHJ1bGVzIGZvciAucGVsZSAuJHtjbHN9YCk7DQogIH0NCn0pOw0KDQpjb25zdCBIT1NUSUxFX1RPS0VOUyA9IFsNCiAgIi0tPiIsDQogICItLi0+IiwNCiAgIj09PiIsDQogICJbWyIsDQogICJdXSIsDQogICJ7eyIsDQogICJ9fSIsDQogICIoWyIsDQogICJdKSIsDQogICItLS0iLA0KICAiLS0iLA0KICAiJSUiLA0KICAiJSV7aW5pdDoge319JSUiLA0KICAnIicsDQogICInIiwNCiAgImAiLA0KICAifD4iLA0KICAifCIsDQogICJcXCIsDQogICJcXG4iLA0KICAiPGJyPiIsDQogICI8YnIvPiIsDQogICI8Yj5ib2xkPC9iPiIsDQogICImbHQ7IiwNCiAgIiZhbXA7IiwNCiAgIiM1OTsiLA0KICAiIzM1OyIsDQogICIjcXVvdDsiLA0KICAi76yCwrAiLA0KICAiwrbDnyIsDQogICLvrILCsMKwNjXCtsOfIiwNCiAgIlwwIiwNCiAgIlxyXG4iLA0KICAiXHQiLA0KICAiZW5kIiwNCiAgInN1YmdyYXBoIiwNCiAgImNsYXNzRGVmIiwNCiAgImNsYXNzIiwNCiAgInN0eWxlIiwNCiAgImNsaWNrIiwNCiAgImRpcmVjdGlvbiBMUiIsDQogICLiiqIg4oiAIHgg4oiIIHMsIHgg4oiJIHQg4oinICjOsSDihpIgzrIg4oaUIM6zKSIsDQogICJ44oKBICsgeeKCgiDiiaQgeuKCgCDiiaAgMCIsDQogICLin6hhLCBi4p+pIMK3IOKWuCDDlzMg4oCmIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgCIsDQpdOw0KDQpjb25zdCBTSEFQRVM6IHJlYWRvbmx5IEZsb3dTaGFwZVtdID0gWyJib3giLCAicm91bmQiLCAiaGV4YWdvbiIsICJjaXJjbGUiLCAic3R1YiJdOw0KDQp0ZXN0KCJmYXN0LWNoZWNrOiBob3N0aWxlIGxhYmVscyBhY3Jvc3MgYWxsIGZsb3djaGFydCBzaGFwZXMgcGFyc2UgaW4gbWVybWFpZCAxMS4xNi4wIGFuZCByZW5kZXIgaW4gUGVsZSAxLjkuMCIsIGFzeW5jICgpID0+IHsNCiAgY29uc3QgaG9zdGlsZVN0cmluZyA9IGZjDQogICAgLmFycmF5KGZjLm9uZW9mKGZjLmNvbnN0YW50RnJvbSguLi5IT1NUSUxFX1RPS0VOUyksIGZjLnN0cmluZyh7IG1heExlbmd0aDogMTYgfSkpLCB7DQogICAgICBtaW5MZW5ndGg6IDEsDQogICAgICBtYXhMZW5ndGg6IDUsDQogICAgfSkNCiAgICAubWFwKChwYXJ0cykgPT4gcGFydHMuam9pbigiICIpKTsNCg0KICBhd2FpdCBmYy5hc3NlcnQoDQogICAgZmMuYXN5bmNQcm9wZXJ0eSgNCiAgICAgIGhvc3RpbGVTdHJpbmcsDQogICAgICBmYy5hcnJheSgNCiAgICAgICAgZmMucmVjb3JkKHsNCiAgICAgICAgICBzaGFwZTogZmMuY29uc3RhbnRGcm9tKC4uLlNIQVBFUyksDQogICAgICAgICAgbGluZXM6IGZjLmFycmF5KGhvc3RpbGVTdHJpbmcsIHsgbWluTGVuZ3RoOiAxLCBtYXhMZW5ndGg6IDQgfSksDQogICAgICAgIH0pLA0KICAgICAgICB7IG1pbkxlbmd0aDogMiwgbWF4TGVuZ3RoOiA1IH0sDQogICAgICApLA0KICAgICAgaG9zdGlsZVN0cmluZywNCiAgICAgIGhvc3RpbGVTdHJpbmcsDQogICAgICBmYy5ib29sZWFuKCksDQogICAgICBmYy5ib29sZWFuKCksDQogICAgICBhc3luYyAodGl0bGUsIG5vZGVTcGVjcywgZWRnZUxhYmVsLCBncm91cFRpdGxlLCBkb3R0ZWQsIHRoaWNrKSA9PiB7DQogICAgICAgIGNvbnN0IGZsb3c6IEZsb3cgPSB7DQogICAgICAgICAgdGl0bGUsDQogICAgICAgICAgbm9kZXM6IG5vZGVTcGVjcy5tYXAoKHNwZWMsIGkpID0+ICh7DQogICAgICAgICAgICBpZDogYG4ke2l9YCwNCiAgICAgICAgICAgIGxpbmVzOiBzcGVjLmxpbmVzLA0KICAgICAgICAgICAgc2hhcGU6IHNwZWMuc2hhcGUsDQogICAgICAgICAgICBjbGFzc2VzOiBpID09PSAwID8gWyJ0YXJnZXQiXSA6IGkgPT09IDEgPyBbInNvcnJ5Il0gOiBbXSwNCiAgICAgICAgICB9KSksDQogICAgICAgICAgZWRnZXM6IG5vZGVTcGVjcy5zbGljZSgxKS5tYXAoKF8sIGkpID0+ICh7DQogICAgICAgICAgICBmcm9tOiAibjAiLA0KICAgICAgICAgICAgdG86IGBuJHtpICsgMX1gLA0KICAgICAgICAgICAgbGFiZWw6IGVkZ2VMYWJlbCwNCiAgICAgICAgICAgIGRvdHRlZCwNCiAgICAgICAgICAgIHRoaWNrLA0KICAgICAgICAgIH0pKSwNCiAgICAgICAgICBncm91cHM6IFt7IHRpdGxlOiBncm91cFRpdGxlLCBub2RlczogWyJuMCIsICJuMSJdIH1dLA0KICAgICAgICAgIGxlZ2VuZDogW3sgdGV4dDogIlVzZXMgc29ycnkiLCBjbHM6ICJzb3JyeSIgfV0sDQogICAgICAgIH07DQogICAgICAgIGNvbnN0IHRleHQgPSByZW5kZXJGbG93KGZsb3cpOw0KICAgICAgICBhc3NlcnQuZG9lc05vdE1hdGNoKHRleHQsIC9b76yCwrDCtsOfXS8sICJyYXcgTWVybWFpZCBwbGFjZWhvbGRlciBsZWFrZWQgaW50byBvdXRwdXQiKTsNCiAgICAgICAgYXdhaXQgbWVybWFpZC5wYXJzZSh0ZXh0KTsNCiAgICAgICAgY29uc3QgeyBzdmcgfSA9IHJlbmRlcih0ZXh0LCBQRUxFX09QVFMpOw0KICAgICAgICBhc3NlcnQubWF0Y2goc3ZnLCAvXjxzdmcgLyk7DQogICAgICB9LA0KICAgICksDQogICAgeyBudW1SdW5zOiAyMDAgfSwNCiAgKTsNCn0pOw0K
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import { createRequire } from "node:module";
+import os from "node:os";
+import path from "node:path";
+import { before, test } from "node:test";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import fc from "fast-check";
+import { encodeText, renderFlow } from "../lean/backends/mermaid.ts";
+import type { Flow, FlowShape } from "../lean/ir.ts";
+
+type RenderFn = (
+  text: string,
+  options?: { limit?: number; outputLimit?: number; maxEdges?: number },
+) => { svg: string };
+type MermaidApi = { parse: (text: string) => Promise<unknown> };
+
+const PELE_OPTS = { limit: 1_000_000, outputLimit: 8_000_000, maxEdges: 10_000 };
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const corpus = path.join(here, "lean-corpus");
+const guide = fs.readFileSync(path.join(here, "../../references/render.md"), "utf8");
+const cssMatch = guide.match(/```css\n([\s\S]*?)```/);
+assert.ok(cssMatch, "references/render.md has no css block");
+const theme = cssMatch[1];
+
+const cache = path.join(
+  process.env.XDG_CACHE_HOME ?? path.join(os.homedir(), ".cache"),
+  "statechart",
+);
+
+const install = (name: string, checkPkg: string, ...packages: string[]) => {
+  const dir = path.join(cache, name);
+  const pkgJson = path.join(dir, "package.json");
+  if (fs.existsSync(pkgJson)) {
+    try {
+      const req = createRequire(pkgJson);
+      req.resolve(checkPkg);
+      return req;
+    } catch {}
+  }
+  execFileSync(
+    "npm",
+    ["install", "--prefix", dir, "--no-audit", "--no-fund", "--save-exact", ...packages],
+    { stdio: ["ignore", "pipe", "pipe"] },
+  );
+  return createRequire(pkgJson);
+};
+
+let render: RenderFn;
+let mermaid: MermaidApi;
+
+before(async () => {
+  const pele = install("test-lean-pele-1.9.0", "pele", "pele@1.9.0");
+  ({ render } = await import(pathToFileURL(pele.resolve("pele")).href));
+
+  const parser = install(
+    "test-lean-mermaid-11.16.0",
+    "mermaid",
+    "mermaid@11.16.0",
+    "jsdom@26.1.0",
+  );
+  const { window } = new (parser("jsdom").JSDOM)("");
+  Object.assign(globalThis, { window, document: window.document, DOMParser: window.DOMParser });
+  mermaid = (await import(pathToFileURL(parser.resolve("mermaid")).href)).default;
+});
+
+const chartFiles: string[] = [];
+for (const dirName of fs.readdirSync(corpus).sort()) {
+  const dir = path.join(corpus, dirName);
+  if (!fs.statSync(dir).isDirectory()) continue;
+  for (const file of fs.readdirSync(dir).sort()) {
+    if (file.endsWith(".mmd")) chartFiles.push(path.join(dir, file));
+  }
+}
+
+const usedClasses = new Set<string>();
+for (const chart of chartFiles) {
+  const rel = path.relative(here, chart);
+  const text = fs.readFileSync(chart, "utf8");
+  const marks = [...text.matchAll(/^ {2}class (\w+) (\w+)$/gm)];
+  for (const [, , cls] of marks) usedClasses.add(cls);
+
+  test(`${rel} renders in Pele 1.9.0 with every class on its SVG node`, () => {
+    const { svg } = render(text, PELE_OPTS);
+    assert.match(svg, /^<svg /);
+    for (const [, id, cls] of marks) {
+      assert.match(
+        svg,
+        new RegExp(`class="pele-node[^"]*\\b${cls}\\b[^"]*" data-id="${id}"`),
+        `${rel}: missing class ${cls} on ${id}`,
+      );
+    }
+    if (text.includes("<br/>")) {
+      assert.match(svg, /<tspan\b/, `${rel}: expected <tspan> line breaks from <br/>`);
+    }
+  });
+
+  test(`${rel} parses cleanly in mermaid 11.16.0`, async () => {
+    await mermaid.parse(text);
+  });
+}
+
+test("encodeText breaks arbitrary runs of dashes and brackets", () => {
+  for (const raw of ["--", "---", "----", "a---b", "[[", "[[[", "]]", "]]]"]) {
+    const encoded = encodeText(raw);
+    assert.equal(encoded.includes("--"), false, `${raw} -> ${encoded}`);
+    assert.equal(encoded.includes("[["), false, `${raw} -> ${encoded}`);
+    assert.equal(encoded.includes("]]"), false, `${raw} -> ${encoded}`);
+  }
+});
+
+test("references/render.md defines light and dark CSS rules for every Lean flowchart class", () => {
+  const allLeanClasses = [
+    "target",
+    "goalRoot",
+    "subRoot",
+    "termRoot",
+    "closed",
+    "sorry",
+    "error",
+    "open",
+    "axiom",
+    "native",
+    "restsOn",
+    "doubtPath",
+    "folded",
+    "stub",
+    "note",
+  ];
+  for (const cls of new Set([...usedClasses, ...allLeanClasses])) {
+    const pattern = new RegExp(`\\.pele \\.${cls} rect\\b`, "g");
+    const hits = theme.match(pattern) ?? [];
+    assert.ok(hits.length >= 2, `Expected light and dark CSS rules for .pele .${cls}`);
+  }
+});
+
+const HOSTILE_TOKENS = [
+  "-->",
+  "-.->",
+  "==>",
+  "[[",
+  "]]",
+  "{{",
+  "}}",
+  "([",
+  "])",
+  "---",
+  "--",
+  "%%",
+  "%%{init: {}}%%",
+  '"',
+  "'",
+  "`",
+  "|>",
+  "|",
+  "\\",
+  "\\n",
+  "<br>",
+  "<br/>",
+  "<b>bold</b>",
+  "&lt;",
+  "&amp;",
+  "#59;",
+  "#35;",
+  "#quot;",
+  "ﬂ°",
+  "¶ß",
+  "ﬂ°°65¶ß",
+  "\0",
+  "\r\n",
+  "\t",
+  "end",
+  "subgraph",
+  "classDef",
+  "class",
+  "style",
+  "click",
+  "direction LR",
+  "⊢ ∀ x ∈ s, x ∉ t ∧ (α → β ↔ γ)",
+  "x₁ + y₂ ≤ z₀ ≠ 0",
+  "⟨a, b⟩ · ▸ ×3 … ────────",
+];
+
+const SHAPES: readonly FlowShape[] = ["box", "round", "hexagon", "circle", "stub"];
+
+test("fast-check: hostile labels across all flowchart shapes parse in mermaid 11.16.0 and render in Pele 1.9.0", async () => {
+  const hostileString = fc
+    .array(fc.oneof(fc.constantFrom(...HOSTILE_TOKENS), fc.string({ maxLength: 16 })), {
+      minLength: 1,
+      maxLength: 5,
+    })
+    .map((parts) => parts.join(" "));
+
+  await fc.assert(
+    fc.asyncProperty(
+      hostileString,
+      fc.array(
+        fc.record({
+          shape: fc.constantFrom(...SHAPES),
+          lines: fc.array(hostileString, { minLength: 1, maxLength: 4 }),
+        }),
+        { minLength: 2, maxLength: 5 },
+      ),
+      hostileString,
+      hostileString,
+      fc.boolean(),
+      fc.boolean(),
+      async (title, nodeSpecs, edgeLabel, groupTitle, dotted, thick) => {
+        const flow: Flow = {
+          title,
+          nodes: nodeSpecs.map((spec, i) => ({
+            id: `n${i}`,
+            lines: spec.lines,
+            shape: spec.shape,
+            classes: i === 0 ? ["target"] : i === 1 ? ["sorry"] : [],
+          })),
+          edges: nodeSpecs.slice(1).map((_, i) => ({
+            from: "n0",
+            to: `n${i + 1}`,
+            label: edgeLabel,
+            dotted,
+            thick,
+          })),
+          groups: [{ title: groupTitle, nodes: ["n0", "n1"] }],
+          legend: [{ text: "Uses sorry", cls: "sorry" }],
+        };
+        const text = renderFlow(flow);
+        assert.doesNotMatch(text, /[ﬂ°¶ß]/, "raw Mermaid placeholder leaked into output");
+        await mermaid.parse(text);
+        const { svg } = render(text, PELE_OPTS);
+        assert.match(svg, /^<svg /);
+      },
+    ),
+    { numRuns: 200 },
+  );
+});

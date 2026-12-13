@@ -1,1 +1,11 @@
-IyBUd29QaGFzZUZpeGVkDQoNClRMQyByZWFjaGVkIDU2IHN0YXRlcyBhbmQgMTQyIHN0ZXBzLiBUaGUgY2hhcnQgZHJhd3MgMTAgc3RhdGVzIGFuZCAxMiBhcnJvd3MuDQpUaGUgY2hhcnQgZG9lcyBub3QgZHJhdyA0NSBzdGVwcyB0aGF0IHN0YXkgaW4gb25lIGNoYXJ0IHN0YXRlLg0KVGhlIHN0ZXAgUk1QcmVwYXJlIGNoYW5nZXMgb25seSBvbmUgb2YgcjEgYW5kIHIyIGF0IGEgdGltZS4NClRoZSBzdGVwIFJNQ2hvb3NlVG9BYm9ydCBjaGFuZ2VzIG9ubHkgb25lIG9mIHIxIGFuZCByMiBhdCBhIHRpbWUuDQpUaGUgc3RlcCBSTVJjdkFib3J0TXNnIGNoYW5nZXMgb25seSBvbmUgb2YgcjEgYW5kIHIyIGF0IGEgdGltZS4NClRoZSBzdGVwIFJNUmN2Q29tbWl0TXNnIGNoYW5nZXMgb25seSBvbmUgb2YgcjEgYW5kIHIyIGF0IGEgdGltZS4NCg0KIyMgUnVsZXMgdGhhdCBob2xkDQpUUFR5cGVPSywgVENDb25zaXN0ZW50LCBOb0RlYWRsb2NrDQo=
+# TwoPhaseFixed
+
+TLC reached 56 states and 142 steps. The chart draws 10 states and 12 arrows.
+The chart does not draw 45 steps that stay in one chart state.
+The step RMPrepare changes only one of r1 and r2 at a time.
+The step RMChooseToAbort changes only one of r1 and r2 at a time.
+The step RMRcvAbortMsg changes only one of r1 and r2 at a time.
+The step RMRcvCommitMsg changes only one of r1 and r2 at a time.
+
+## Rules that hold
+TPTypeOK, TCConsistent, NoDeadlock

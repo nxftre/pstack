@@ -1,1 +1,43 @@
-c3RhdGVEaWFncmFtLXYyDQogIGRpcmVjdGlvbiBMUg0KICBzdGF0ZSAiTGVnZW5kIiBhcyBsZWdlbmQgew0KICAgIGxnMDogQnJlYWtzIExvdWRXaGVuU3RvcHBlZCBpbiBzb21lIGNhc2VzDQogICAgbGcxOiBQYXRoIHRvIHRoZSBMb3VkV2hlblN0b3BwZWQgYnVnDQogIH0NCiAgY2xhc3MgbGcwIG1heUJyZWFrDQogIGNsYXNzIGxnMSBidWdQYXRoDQogIHN0YXRlICJBdCB0aGUgc2FtZSB0aW1lIiBhcyBhbGwgew0KICAgIHN0YXRlICJQbGF5YmFjayIgYXMgcjAgew0KICAgICAgczA6IFN0b3BwZWQNCiAgICAgIHMxOiBCdWZmZXJpbmcNCiAgICAgIHMyOiBQbGF5aW5nDQogICAgICBzMzogUGF1c2VkDQogICAgICBbKl0gLS0+IHMwDQogICAgICBzMCAtLT4gczE6IHlvdSBwcmVzcyBwbGF5DQogICAgICBzMSAtLT4gczA6IHlvdSBwcmVzcyBzdG9wDQogICAgICBzMSAtLT4gczI6IGVub3VnaCBkYXRhIGFycml2ZXMNCiAgICAgIHMyIC0tPiBzMDogdGhlIHRyYWNrIGVuZHMgb3IgeW91IHByZXNzIHN0b3ANCiAgICAgIHMyIC0tPiBzMTogdGhlIG5ldHdvcmsgc2xvd3MNCiAgICAgIHMyIC0tPiBzMzogYSBjYWxsIGNvbWVzIGluIG9yIHlvdSBwcmVzcyBwYXVzZQ0KICAgICAgczMgLS0+IHMwOiB5b3UgcHJlc3Mgc3RvcA0KICAgICAgczMgLS0+IHMyOiB5b3UgcHJlc3MgcGxheQ0KICAgIH0NCiAgICAtLQ0KICAgIHN0YXRlICJWb2x1bWUiIGFzIHIxIHsNCiAgICAgIHM0OiBOb3JtYWwgdm9sdW1lDQogICAgICBzNTogTG91ZA0KICAgICAgczY6IE11dGVkDQogICAgICBbKl0gLS0+IHM0DQogICAgICBzNCAtLT4gczU6IHlvdSB0dXJuIGl0IHVwDQogICAgICBzNCAtLT4gczY6IGEgY2FsbCBjb21lcyBpbiBvciB5b3UgcHJlc3MgbXV0ZQ0KICAgICAgczUgLS0+IHM0OiB0aGUgdHJhY2sgZW5kcyBvciB5b3UgcHJlc3Mgc3RvcCBvciB5b3UgdHVybiBpdCBkb3duDQogICAgICBzNSAtLT4gczY6IGEgY2FsbCBjb21lcyBpbiBvciB5b3UgcHJlc3MgbXV0ZQ0KICAgICAgczYgLS0+IHM0OiB0aGUgY2FsbCBlbmRzIG9yIHlvdSBwcmVzcyBtdXRlDQogICAgfQ0KICB9DQogIGNsYXNzRGVmIG1heUJyZWFrIGZpbGw6I2ZmZjNlNixzdHJva2U6I2U4NzMwYyxzdHJva2Utd2lkdGg6Mi41cHgsY29sb3I6I2I4NWEwNg0KICBjbGFzcyBzMCBtYXlCcmVhaw0KICBjbGFzcyBzMCBidWdQYXRoDQogIGNsYXNzIHM0IGJ1Z1BhdGgNCiAgY2xhc3MgczUgbWF5QnJlYWsNCiAgY2xhc3MgczUgYnVnUGF0aA0K
+stateDiagram-v2
+  direction LR
+  state "Legend" as legend {
+    lg0: Breaks LoudWhenStopped in some cases
+    lg1: Path to the LoudWhenStopped bug
+  }
+  class lg0 mayBreak
+  class lg1 bugPath
+  state "At the same time" as all {
+    state "Playback" as r0 {
+      s0: Stopped
+      s1: Buffering
+      s2: Playing
+      s3: Paused
+      [*] --> s0
+      s0 --> s1: you press play
+      s1 --> s0: you press stop
+      s1 --> s2: enough data arrives
+      s2 --> s0: the track ends or you press stop
+      s2 --> s1: the network slows
+      s2 --> s3: a call comes in or you press pause
+      s3 --> s0: you press stop
+      s3 --> s2: you press play
+    }
+    --
+    state "Volume" as r1 {
+      s4: Normal volume
+      s5: Loud
+      s6: Muted
+      [*] --> s4
+      s4 --> s5: you turn it up
+      s4 --> s6: a call comes in or you press mute
+      s5 --> s4: the track ends or you press stop or you turn it down
+      s5 --> s6: a call comes in or you press mute
+      s6 --> s4: the call ends or you press mute
+    }
+  }
+  classDef mayBreak fill:#fff3e6,stroke:#e8730c,stroke-width:2.5px,color:#b85a06
+  class s0 mayBreak
+  class s0 bugPath
+  class s4 bugPath
+  class s5 mayBreak
+  class s5 bugPath

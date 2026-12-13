@@ -1,1 +1,52 @@
-LS0tDQpuYW1lOiBmaWd1cmUtaXQtb3V0DQpkZXNjcmlwdGlvbjogIkRlc2lnbiBhbiBhdWRpdGFibGUgcGxheWJvb2sgd2hlbiBubyBuYXJyb3dlciBvbmUgZml0czogYSBsYXJnZSBtaWdyYXRpb24sIGFuIGFtYml0aW91cyBtdWx0aS1wYXJ0IGNoYW5nZSwgb3Igd29yayBhIGh1bWFuIHJldmlld3MgYWZ0ZXIgc3RlcHBpbmcgYXdheS4gU2NhbGVzIHJpZ29yIHRvIHRoZSB0YXNrLCBydW5zIGEgaHlwb3RoZXNpcyBsb29wLCBhbmQgbG9ncyBkZWNpc2lvbnMuIFVzZSBmb3IgL2ZpZ3VyZS1pdC1vdXQgb3IgJ2ZpZ3VyZSBpdCBvdXQnLiINCmRpc2FibGUtbW9kZWwtaW52b2NhdGlvbjogdHJ1ZQ0KLS0tDQoNCiMgRmlndXJlIGl0IG91dA0KDQpXaGVuIHRoZSB0YXNrIG1hdGNoZXMgbm8gcGxheWJvb2ssIGRlc2lnbiBvbmUuIFRoZSBkZWxpdmVyYWJsZSBiZWZvcmUgYW55IGNvZGUgaXMgdGhlIHdvcmtmbG93IGl0c2VsZjogYSBzZXF1ZW5jZSBvZiBwaGFzZXMgdGhhdCBzY2FsZXMgcmlnb3IgdG8gdGhlIHRhc2ssIHJ1bnMgdGhlIHNjaWVudGlmaWMgbWV0aG9kLCBhbmQgbGVhdmVzIGEgZGVjaXNpb24gdHJhaWwgYSBodW1hbiBjYW4gYXVkaXQgYWZ0ZXIgc3RlcHBpbmcgYXdheS4NCg0KIyMgU3RhcnQNCg0KT3BlbiBhIHRvZG9saXN0IHdob3NlIGZpcnN0IGl0ZW0gaXMgdG8gcmVhZCB0aGUgUHJpbmNpcGxlcyBzZWN0aW9uIG9mIHRoZSAqKnBvdGV0by1tb2RlKiogc2tpbGwuIFRoZW4gYWRkIHRoZSBwaGFzZXMgYmVsb3cgYXMgdG9kb3MuDQoNCiMjIFBoYXNlIEE6IEZyYW1lDQoNCkdyb3VuZCBmaXJzdCwgdGhlbiBjb21taXQuIERvbid0IHN0YXJ0IHRoZSBydW4gdW50aWwgeW91IGNhbiBzdGF0ZToNCg0KLSBUaGUgZGVmaW5pdGlvbiBvZiBkb25lIGFzIGEgZmFsc2lmaWFibGUgcHJlZGljYXRlICh0aGUgKipwcm92ZS1pdC13b3JrcyoqIHByaW5jaXBsZSBza2lsbCkuDQotIFNjb3BlLCBxdWFudGlmaWVkOiByb3VnaCB1bml0cyBhbmQgZWZmb3J0LCBwbHVzIHRoZSBibG9ja2VycyBncm91bmRpbmcgc3VyZmFjZWQuDQotIFRoZSByaWdvciBsZXZlbCwgYmlhc2VkIGhpZ2guIE9uZS13YXkgZG9vcnMgYW5kIGhpZ2ggYmxhc3QgcmFkaXVzIGdldCBtb3JlLiBSZXZlcnNpYmxlIGxvdy1zdGFrZXMgc3RlcHMgZ2V0IGxlc3MuIFJpZ29yIGlzIGdhdGVzIGFuZCBhcnRpZmFjdHMsIG5vdCAidHJ5IGhhcmRlciIuDQoNClByZXNlbnQgdGhlIGZyYW1pbmcgYW5kIHRyYWRlb2ZmcyBiZWZvcmUgY29tbWl0dGluZyB0byBhIGxvbmcgcnVuLiBSZXZlcnNpYmxlIHdvcmsgcHJvY2VlZHMgKHRoZSAqKm5ldmVyLWJsb2NrLW9uLXRoZS1odW1hbioqIHByaW5jaXBsZSBza2lsbCksIGJ1dCBhIG11bHRpLWhvdXIgcnVuIGVhcm5zIG9uZSBjaGVja3BvaW50Lg0KDQojIyBQaGFzZSBCOiBEZXNpZ24gdGhlIHdvcmtmbG93DQoNCkRlY29tcG9zZSBpbnRvIGF0b21pYywgaW5kZXBlbmRlbnRseS1sYW5kYWJsZSB1bml0cy4gU2VxdWVuY2Ugcmlza2llc3QtdW5rbm93bi1maXJzdC4gU2NhZmZvbGQgYW5kIHZlcmlmaWNhdGlvbiBjb21lIGJlZm9yZSBmZWF0dXJlcyAodGhlICoqZm91bmRhdGlvbmFsLXRoaW5raW5nKiogcHJpbmNpcGxlIHNraWxsKS4NCg0KLSBCdWlsZCB0aGUgdmVyaWZpY2F0aW9uIGhhcm5lc3MgYmVmb3JlIHRoZSB3b3JrLCB3aXRoIHRoZSBiYXNlbGluZSBjYXB0dXJlZCBmcm9tIHRoZSBwcmUtY2hhbmdlIHN0YXRlLCBzbyB0aGUgY2hlY2sgcmVhZHMgYXMgIm9sZCB2YWx1ZSB2cyBuZXcgdmFsdWUiLg0KLSBGb3Igb25lLXdheS1kb29yIGRlc2lnbiBkZWNpc2lvbnMsIHJ1biB0aGUgKiphcmNoaXRlY3QqKiBza2lsbCAoaXQgcnVucyAqKmFyZW5hKiopLiBTa2lwIGl0IGZvciBtZWNoYW5pY2FsIHdvcmsgd2hvc2Ugc2hhcGUgaXMgYWxyZWFkeSBjb25jcmV0ZS4gQSBzZWNvbmQgYXJlbmEgb3ZlciBhIHNldHRsZWQgZGVzaWduIGlzIG92ZXItZW5naW5lZXJpbmcgKHRoZSAqKmxhemluZXNzLXByb3RvY29sKiogcHJpbmNpcGxlIHNraWxsKS4NCi0gRGVjaWRlIHdoYXQgZmFucyBvdXQuIFBhcmFsbGVsaXplIG9ubHkgYWNyb3NzIHNlYW1zLCBhbmQgZ2l2ZSBlYWNoIHdvcmtlciBpdHMgb3duIHdvcmt0cmVlIG9yIGJyYW5jaCAodGhlICoqc2VwYXJhdGUtYmVmb3JlLXNlcmlhbGl6aW5nLXNoYXJlZC1zdGF0ZSoqIHByaW5jaXBsZSBza2lsbCkuIERvbid0IG92ZXItZmFuLiBQaWNrIGVhY2ggc3ViYWdlbnQncyByZWFzb25pbmcgbGV2ZWwgZm9yIHRoZSBqb2IsIHBlciB0aGUgU3ViYWdlbnRzIHNlY3Rpb24gb2YgdGhlICoqcG90ZXRvLW1vZGUqKiBza2lsbC4NCi0gV3JpdGUgdGhlIGRlc2lnbmVkIHBoYXNlIGxpc3QgZG93bi4gVGhhdCBsaXN0IGlzIHdoYXQgdGhlIGh1bWFuIHJldmlld3MuDQoNClRoZW4gZXhlY3V0ZSB0aGUgZGVzaWduLiBBZGQgaXRzIHN0ZXBzIHRvIHRoZSB0b2RvbGlzdCBhcyBjb25jcmV0ZSBpdGVtcyBiZXR3ZWVuIHRoZSBQaGFzZSBDIGFuZCBQaGFzZSBEIGVudHJpZXMuIFJ1biBlYWNoIHVuZGVyIHRoZSBQaGFzZSBDIGxvb3AgZGlzY2lwbGluZSwgYW5kIHdlYXZlIHRoZSBQaGFzZSBEIGxvZyB0aHJvdWdoIHRoZW0sIGEgcm93IGFzIGVhY2ggc3RlcCBsYW5kcywgcmF0aGVyIHRoYW4gc2F2aW5nIHRoZSB3aG9sZSB0cmFpbCBmb3IgdGhlIGVuZC4NCg0KIyMgUGhhc2UgQzogUnVuIHRoZSBsb29wDQoNCkVhY2ggdW5pdCBpcyBhbiBleHBlcmltZW50LiBTdGF0ZSB0aGUgaHlwb3RoZXNpcywgbWFrZSB0aGUgc21hbGxlc3QgY2hhbmdlLCBtZWFzdXJlIGFnYWluc3QgdGhlIHByZWRpY2F0ZSBvbiB0aGUgcmVhbCBhcnRpZmFjdCwga2VlcCBpdCBpZiBpdCBhZHZhbmNlZCwgcmV2ZXJ0IGl0IGlmIGl0IGRpZG4ndC4gQXBwbHkgdGhlICoqc2VxdWVuY2UtdmVyaWZpYWJsZS11bml0cyoqIHByaW5jaXBsZSBza2lsbCwgdmVyaWZ5aW5nIGVhY2ggdW5pdCBiZWZvcmUgc3RhcnRpbmcgdGhlIG5leHQgaW5zdGVhZCBvZiBiYXRjaGluZyBjaGVja3MgYXQgdGhlIGVuZC4NCg0KLSBWZXJpZnkgYnkgaW5zcGVjdGluZyB0aGUgYXJ0aWZhY3QsIG5ldmVyIGEgc2VsZi1yZXBvcnQuIFdoZW4gc29tZXRoaW5nIHBhc3NlcyB0b28gZWFzaWx5LCBzdXNwZWN0IHRoZSBvYnNlcnZhdGlvbiBtZXRob2QgYmVmb3JlIHRoZSBzeXN0ZW0uDQotIFBhaXIgZGVsZWdhdGVkIHdvcmsgd2l0aCBhIGp1ZGdlLiBJZiBhIHdvcmtlciBnYW1lcyB0aGUgZ2F0ZSwgcmVzZXQgYW5kIGhhcmRlbiB0aGUgY29udHJhY3QuIElmIHRoZSBnYXRlIGl0c2VsZiBpcyB3cm9uZywgZml4IHRoZSBnYXRlIGluIGl0cyBvd24gY2hhbmdlIHJhdGhlciB0aGFuIHJvdXRpbmcgYXJvdW5kIGl0Lg0KLSBBIHZlcmRpY3QgaXMgVkVSSUZJRUQsIE5PVCBWRVJJRklFRCwgb3IgSU5DT05DTFVTSVZFLiBJbmNvbmNsdXNpdmUgaXMgbm90IGEgcGFzcy4gRG9uJ3QgaGlkZSBhIG5lZ2F0aXZlLg0KDQojIyBQaGFzZSBEOiBLZWVwIHRoZSBhdWRpdCB0cmFpbA0KDQpMb2cgdGhlIHJ1biB2aWEgdGhlICoqc2hvdy1tZS15b3VyLXdvcmsqKiBza2lsbC4gZmlndXJlLWl0LW91dCdzIHdvcmsgaXMgdXN1YWxseSBhbWJpdGlvdXMgZW5vdWdoIHRvIGNvbW1pdCB0aGUgdHJhaWwgc28gdGhlIHJldmlld2VyIGNhbiByZWFkIGl0IGluIHRoZSBQUi4gVGhlIHRyYWlsIHBsdXMgdGhlIGRpZmYgaXMgd2hhdCBsZXRzIHRoZSBodW1hbiBjb21lIGJhY2sgYW5kIHRydXN0IHRoZSB3b3JrLg0KDQojIyBQaGFzZSBFOiBWZXJpZnkgYW5kIGhhbmQgYmFjaw0KDQpDaGVjayB0aGUgd2hvbGUgYWdhaW5zdCB0aGUgUGhhc2UgQSBwcmVkaWNhdGUgb24gdGhlIHJlYWwgcHJvZHVjdCwgbm90IGp1c3QgdGhlIGhhcm5lc3MuIEVuY29kZSBhbnkgcmVjdXJyaW5nIGNvcnJlY3Rpb24gYXMgYSBnYXRlLCBhIGxpbnQgcnVsZSwgYSBjaGVjaywgb3IgYSBzY3JpcHQgKHRoZSAqKmVuY29kZS1sZXNzb25zLWluLXN0cnVjdHVyZSoqIHByaW5jaXBsZSBza2lsbCkuDQoNCioqUmVwbHk6KiogdGhlIHBsYXlib29rIHlvdSBkZXNpZ25lZCwgdGhlIHJpZ29yIGxldmVsIGFuZCB3aHksIHRoZSBkZWNpc2lvbi10cmFpbCBwYXRoLCB3aGF0J3MgdmVyaWZpZWQgYWdhaW5zdCB0aGUgcHJlZGljYXRlLCBhbmQgd2hhdCdzIHN0aWxsIG9wZW4uDQo=
+---
+name: figure-it-out
+description: "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'."
+disable-model-invocation: true
+---
+
+# Figure it out
+
+When the task matches no playbook, design one. The deliverable before any code is the workflow itself: a sequence of phases that scales rigor to the task, runs the scientific method, and leaves a decision trail a human can audit after stepping away.
+
+## Start
+
+Open a todolist whose first item is to read the Principles section of the **poteto-mode** skill. Then add the phases below as todos.
+
+## Phase A: Frame
+
+Ground first, then commit. Don't start the run until you can state:
+
+- The definition of done as a falsifiable predicate (the **prove-it-works** principle skill).
+- Scope, quantified: rough units and effort, plus the blockers grounding surfaced.
+- The rigor level, biased high. One-way doors and high blast radius get more. Reversible low-stakes steps get less. Rigor is gates and artifacts, not "try harder".
+
+Present the framing and tradeoffs before committing to a long run. Reversible work proceeds (the **never-block-on-the-human** principle skill), but a multi-hour run earns one checkpoint.
+
+## Phase B: Design the workflow
+
+Decompose into atomic, independently-landable units. Sequence riskiest-unknown-first. Scaffold and verification come before features (the **foundational-thinking** principle skill).
+
+- Build the verification harness before the work, with the baseline captured from the pre-change state, so the check reads as "old value vs new value".
+- For one-way-door design decisions, run the **architect** skill (it runs **arena**). Skip it for mechanical work whose shape is already concrete. A second arena over a settled design is over-engineering (the **laziness-protocol** principle skill).
+- Decide what fans out. Parallelize only across seams, and give each worker its own worktree or branch (the **separate-before-serializing-shared-state** principle skill). Don't over-fan. Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill.
+- Write the designed phase list down. That list is what the human reviews.
+
+Then execute the design. Add its steps to the todolist as concrete items between the Phase C and Phase D entries. Run each under the Phase C loop discipline, and weave the Phase D log through them, a row as each step lands, rather than saving the whole trail for the end.
+
+## Phase C: Run the loop
+
+Each unit is an experiment. State the hypothesis, make the smallest change, measure against the predicate on the real artifact, keep it if it advanced, revert it if it didn't. Apply the **sequence-verifiable-units** principle skill, verifying each unit before starting the next instead of batching checks at the end.
+
+- Verify by inspecting the artifact, never a self-report. When something passes too easily, suspect the observation method before the system.
+- Pair delegated work with a judge. If a worker games the gate, reset and harden the contract. If the gate itself is wrong, fix the gate in its own change rather than routing around it.
+- A verdict is VERIFIED, NOT VERIFIED, or INCONCLUSIVE. Inconclusive is not a pass. Don't hide a negative.
+
+## Phase D: Keep the audit trail
+
+Log the run via the **show-me-your-work** skill. figure-it-out's work is usually ambitious enough to commit the trail so the reviewer can read it in the PR. The trail plus the diff is what lets the human come back and trust the work.
+
+## Phase E: Verify and hand back
+
+Check the whole against the Phase A predicate on the real product, not just the harness. Encode any recurring correction as a gate, a lint rule, a check, or a script (the **encode-lessons-in-structure** principle skill).
+
+**Reply:** the playbook you designed, the rigor level and why, the decision-trail path, what's verified against the predicate, and what's still open.

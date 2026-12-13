@@ -1,1 +1,50 @@
-LS0tDQpuYW1lOiBibGFzdC1yYWRpdXMNCmRlc2NyaXB0aW9uOiAiRmluZCB3aGF0IGEgY2hhbmdlIGNvdWxkIGJyZWFrIHNvbWV3aGVyZSBlbHNlIGJlZm9yZSBpdCBzaGlwcywgYmV5b25kIHRoZSBkaWZmLCBhbmQgcHJvdmUgdGhlIG9uZSBmYWN0IGl0J3Mgc2FmZSBiZWNhdXNlIG9mIGJ5IHJ1bm5pbmcgcmVhbCBjb2RlIGluc3RlYWQgb2Ygd3JpdGluZyBpdCB1cC4gVXNlIGZvciAnYmxhc3QgcmFkaXVzIG9mIFgnLCAnd2hhdCBjb3VsZCB0aGlzIGJyZWFrJywgb3IgcmV2aWV3aW5nIGEgc21hbGwgZGlmZiB5b3UgZG9uJ3QgdHJ1c3QuIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0KIyBCbGFzdCByYWRpdXMNCg0KRmluZCB3aGF0IGEgY2hhbmdlIGJyZWFrcyBzb21ld2hlcmUgZWxzZSwgYmVmb3JlIGl0IHNoaXBzLiBVc2UgZm9yICJibGFzdCByYWRpdXMgb2YgWCIsICJ3aGF0IGNvdWxkIHRoaXMgYnJlYWsiLCBvciByZXZpZXdpbmcgYSBzbWFsbCBkaWZmIHlvdSBkb24ndCB0cnVzdCB5ZXQuDQoNCkNvbXBhbmlvbiB0byBgaG93YCBhbmQgYHdoeWAuIGBob3dgIHRlbGxzIHlvdSB3aGF0IHRoZSBjb2RlIGRvZXMuIGB3aHlgIHRlbGxzIHlvdSB3aHkgaXQncyBzaGFwZWQgdGhhdCB3YXkuIEJsYXN0IHJhZGl1cyB0ZWxscyB5b3Ugd2hhdCBpdCBicmVha3Mgc29tZXdoZXJlIGVsc2UuDQoNCkxpc3RpbmcgdGhlIGNhbGxlcnMgaXMgbm90IHRoZSBqb2IuIFRoZSBhZ2VudCBjYW4gZ3JlcCB0aG9zZSBpbiBhIHNlY29uZC4gVGhlIGpvYiBpcyB0aGUgYnJlYWthZ2UgZ3JlcCB3b24ndCBzaG93IHlvdS4NCg0KIyMgRG9uJ3QgdHJ1c3QgeW91ciBvd24gd3JpdGV1cA0KDQpBIGJsYXN0LXJhZGl1cyB3cml0ZXVwIHRoYXQgc291bmRzIHJpZ2h0IGlzIHdvcnRobGVzcy4gSXQgcmVhZHMgYXMgY29udmluY2luZyB3aGV0aGVyIG9yIG5vdCBpdCdzIHRydWUuIFNvIGRvbid0IGhhbmQgYmFjayB0aGUgd3JpdGV1cC4gRmluZCB0aGUgb25lIG9yIHR3byBmYWN0cyB0aGUgd2hvbGUgdGhpbmcgZGVwZW5kcyBvbiBhbmQgcHJvdmUgdGhlbSBieSBydW5uaW5nIGNvZGUuDQoNCiMjIyBIb3cgc3VyZSBhcmUgeW91DQoNCkZvciBlYWNoIGZhY3QgdGhlIGNoYW5nZSdzIHNhZmV0eSBkZXBlbmRzIG9uLCBnZXQgaXQgYXMgZmFyIGRvd24gdGhpcyBsaXN0IGFzIGlzIGNoZWFwLCBhbmQgc2F5IHdoZXJlIGl0IHN0b3BwZWQuDQoNCjEuIFlvdSBzYWlkIHNvLiBXb3J0aGxlc3Mgb24gaXRzIG93bi4NCjIuIFlvdSBwb2ludGVkIGF0IHRoZSBsaW5lLiBBIHJlYWwgYGZpbGU6bGluZWAsIG9yIHRoZSBsaWJyYXJ5J3Mgb3duIHNvdXJjZS4NCjMuIFlvdSBzaG93ZWQgdGhlIGJhZCBjYXNlIGNhbid0IGhhcHBlbi4gWW91IHdhbGtlZCB0aGUgZmFpbHVyZSBzdGVwIGJ5IHN0ZXAgYW5kIGl0IGRvZXNuJ3QgcmVhY2guDQo0LiBZb3UgcmFuIGl0LiBBIHNjcmlwdCBvciB0ZXN0IHRoYXQgY2FsbHMgdGhlIHJlYWwgY29kZSBhbmQgZmFpbHMgbG91ZCBpZiB5b3UncmUgd3JvbmcuDQo1LiBZb3UgcmVwcm9kdWNlZCBpdCBpbiB0aGUgcnVubmluZyBhcHAuDQoNClN0ZXAgNCBpcyB1c3VhbGx5IG9uZSBzbWFsbCBzY3JpcHQgdGhhdCBpbXBvcnRzIHRoZSBzYW1lIGxpYnJhcnkgdGhlIGFwcCBzaGlwcyBhbmQgY2FsbHMgdGhlIGV4YWN0IGZ1bmN0aW9uIHlvdSdyZSB3b3JyaWVkIGFib3V0Lg0KDQojIyBTdGVwcw0KDQoxLiBSZWFkIHRoZSBjaGFuZ2UuIFRoZSBkaWZmLCB0aGUgc3ltYm9scyBpdCBhZGRzLCBjaGFuZ2VzLCBhbmQgZGVsZXRlcywgYW5kIHdoYXQgaXQgbm93IGRvZXMgZGlmZmVyZW50bHksIGluY2x1ZGluZyB0aGUgcGFydCB0aGUgZGlmZiBkb2Vzbid0IHNwZWxsIG91dC4gUHVsbCB0aGUgUFIgYW5kIGl0cyBjb21taXRzLg0KMi4gRmluZCB0aGUgb25lIGZhY3QgaXQncyBzYWZlIGJlY2F1c2Ugb2YuIE1vc3QgY2hhbmdlcyB0aGF0IGxvb2sgcmlza3kgYXJlIHNhZmUgYmVjYXVzZSBvZiBhIHNpbmdsZSBmYWN0LCBsaWtlICJ0aGlzIGNhbGwgb25seSBkcm9wcyBhbHJlYWR5LWRlYWQgY2FjaGUgZW50cmllcyBhbmQgZG9lcyBub3RoaW5nIGVsc2UiLiBGaW5kIHRoYXQgZmFjdC4gSWYgaXQgaG9sZHMsIG1vc3Qgcmlza3kgY2FzZXMgYXJlIGNsZWFyZWQgYXQgb25jZS4gU3BlbmQgeW91ciB0aW1lIGhlcmUsIG5vdCBvbiBhIGxvbmcgbGlzdCBvZiBtYXliZXMuDQozLiBMb29rIHdoZXJlIGdyZXAgc3RvcHMuIFJlYWQgdGhlIHNvdXJjZSBvZiB0aGUgbGlicmFyeSB5b3UgY2FsbCwgYW5kIGNoZWNrIGl0cyBwaW5uZWQgdmVyc2lvbiBhbmQgYW55IGxvY2FsIHBhdGNoLiBXb3JrIG91dCB3aGVuIHRoaW5ncyBydW46IG1pY3JvdGFza3MsIHVubW91bnQgYW5kIHRlYXJkb3duLCBTb2xpZCB2ZXJzdXMgUmVhY3QuIEZvbGxvdyB3aGF0IGEgc3ltYm9sIHNlYXJjaCBtaXNzZXM6IHRoZSBKU09OIGFuIEFQSSByZXR1cm5zLCBhIERCIGNvbHVtbiwgYSB3aXJlIGZvcm1hdCwgYW5vdGhlciBsYW5ndWFnZSByZWFkaW5nIHRoZSBzYW1lIGJ5dGVzLCBhIGZlYXR1cmUgZmxhZywgY29kZSB0aHJlZSBob3BzIGRvd25zdHJlYW0uDQo0LiBCZSBob25lc3QgYWJvdXQgZWFjaCByaXNrLiBHaXZlIGl0IGEgcmVhbCBjaGFuY2Ugb2YgaGFwcGVuaW5nIGFuZCBhIHJlYWwgY29zdCBpZiBpdCBkb2VzLiBLZWVwIHRoZSByaXNrcyB5b3UgY29uZmlybWVkLiBMaXN0IHRoZSBvbmVzIHlvdSBjaGVja2VkIGFuZCBjbGVhcmVkIHNlcGFyYXRlbHkuIENpdGUgYSByZWFsIGBmaWxlOmxpbmVgLCBhIHNlYXJjaCB0aGF0IGZpbmRzIG5vdGhpbmcgaXMgc3RpbGwgYW4gYW5zd2VyLCBhbmQgbmV2ZXIgbWFrZSB1cCBhIGNhbGxlciBvciBhbiBBUEkuDQo1LiBQcm92ZSB0aGUgb25lIGZhY3QuIFdyaXRlIGEgc2NyaXB0IG9yIHRlc3QgdGhhdCBydW5zIHRoZSByZWFsIGNvZGUsIHJ1biBpdCwgYW5kIHBhc3RlIHdoYXQgaGFwcGVuZWQuDQo2LiBGb3IgYSBiaWcgb3Igd2lkZSBjaGFuZ2UsIHJ1biBpdCBhcyBhbiBgYXJlbmFgLiBBc2sgbW9yZSB0aGFuIG9uZSBtb2RlbCB0aGUgc2FtZSBxdWVzdGlvbiBhbmQgbWVyZ2UgdGhlIGFuc3dlcnMuIERpZmZlcmVudCBtb2RlbHMgY2F0Y2ggZGlmZmVyZW50IHJlYWwgYnVncy4NCg0KIyMgV2hhdCB0byBoYW5kIGJhY2sNCg0KLSAqKldoYXQgaXQgZG9lcy4qKiBXaGF0IGNoYW5nZWQsIGluY2x1ZGluZyB0aGUgcGFydCB0aGF0IGlzbid0IG9idmlvdXMuDQotICoqVGhlIG9uZSBmYWN0IGl0J3Mgc2FmZSBiZWNhdXNlIG9mLioqIFN0YXRlIGl0LCBzYXkgd2hpY2ggc3RlcCB5b3UgZ290IGl0IHRvLCBhbmQgc2hvdyB0aGUgcHJvb2YuIElmIHlvdSBjb3VsZG4ndCBwcm92ZSBpdCwgd3JpdGUgdW5wcm92ZW4uDQotICoqUmlza3MuKiogRWFjaCBuYW1lcyBob3cgaXQgYnJlYWtzLCB0aGUgYGZpbGU6bGluZWAsIGhvdyBsaWtlbHkgYW5kIGhvdyBiYWQsIGFuZCBob3cgdG8gY2hlY2suIFBhc3RlIHRoZSBwcm9vZiBmb3IgdGhlIG9uZXMgdGhhdCBtYXR0ZXIuDQotICoqQ2xlYXJlZC4qKiBXaGF0IHlvdSBjaGVja2VkIGFuZCB3aHkgaXQncyBmaW5lLg0KLSAqKkJlZm9yZSB5b3UgbWVyZ2UuKiogVGhlIGNoZWFwZXN0IHRlc3Qgb3IgcmVwcm8gdGhhdCBjYXRjaGVzIHRoZSByZWFsIGJ1ZywgaW5jbHVkaW5nIHRoZSBzY3JpcHQgeW91IHdyb3RlLg0KDQpXcml0ZSBpdCB0aHJvdWdoIGB1bnNsb3BgLCBjaXRlIHJlYWwgY29kZSwgYW5kIHN0cmlwIGFueXRoaW5nIHByaXZhdGUgYmVmb3JlIGl0IGdvZXMgYW55d2hlcmUgcHVibGljLg0KDQoqKlJlcGx5OioqIHRoZSB3cml0ZXVwIGFib3ZlLCB3aXRoIHRoZSBvbmUgc2FmZXR5IGZhY3QgZWl0aGVyIHByb3ZlbiBvciBtYXJrZWQgdW5wcm92ZW4uDQo=
+---
+name: blast-radius
+description: "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust."
+disable-model-invocation: true
+---
+
+# Blast radius
+
+Find what a change breaks somewhere else, before it ships. Use for "blast radius of X", "what could this break", or reviewing a small diff you don't trust yet.
+
+Companion to `how` and `why`. `how` tells you what the code does. `why` tells you why it's shaped that way. Blast radius tells you what it breaks somewhere else.
+
+Listing the callers is not the job. The agent can grep those in a second. The job is the breakage grep won't show you.
+
+## Don't trust your own writeup
+
+A blast-radius writeup that sounds right is worthless. It reads as convincing whether or not it's true. So don't hand back the writeup. Find the one or two facts the whole thing depends on and prove them by running code.
+
+### How sure are you
+
+For each fact the change's safety depends on, get it as far down this list as is cheap, and say where it stopped.
+
+1. You said so. Worthless on its own.
+2. You pointed at the line. A real `file:line`, or the library's own source.
+3. You showed the bad case can't happen. You walked the failure step by step and it doesn't reach.
+4. You ran it. A script or test that calls the real code and fails loud if you're wrong.
+5. You reproduced it in the running app.
+
+Step 4 is usually one small script that imports the same library the app ships and calls the exact function you're worried about.
+
+## Steps
+
+1. Read the change. The diff, the symbols it adds, changes, and deletes, and what it now does differently, including the part the diff doesn't spell out. Pull the PR and its commits.
+2. Find the one fact it's safe because of. Most changes that look risky are safe because of a single fact, like "this call only drops already-dead cache entries and does nothing else". Find that fact. If it holds, most risky cases are cleared at once. Spend your time here, not on a long list of maybes.
+3. Look where grep stops. Read the source of the library you call, and check its pinned version and any local patch. Work out when things run: microtasks, unmount and teardown, Solid versus React. Follow what a symbol search misses: the JSON an API returns, a DB column, a wire format, another language reading the same bytes, a feature flag, code three hops downstream.
+4. Be honest about each risk. Give it a real chance of happening and a real cost if it does. Keep the risks you confirmed. List the ones you checked and cleared separately. Cite a real `file:line`, a search that finds nothing is still an answer, and never make up a caller or an API.
+5. Prove the one fact. Write a script or test that runs the real code, run it, and paste what happened.
+6. For a big or wide change, run it as an `arena`. Ask more than one model the same question and merge the answers. Different models catch different real bugs.
+
+## What to hand back
+
+- **What it does.** What changed, including the part that isn't obvious.
+- **The one fact it's safe because of.** State it, say which step you got it to, and show the proof. If you couldn't prove it, write unproven.
+- **Risks.** Each names how it breaks, the `file:line`, how likely and how bad, and how to check. Paste the proof for the ones that matter.
+- **Cleared.** What you checked and why it's fine.
+- **Before you merge.** The cheapest test or repro that catches the real bug, including the script you wrote.
+
+Write it through `unslop`, cite real code, and strip anything private before it goes anywhere public.
+
+**Reply:** the writeup above, with the one safety fact either proven or marked unproven.

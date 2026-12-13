@@ -1,1 +1,12 @@
-LS0tDQpuYW1lOiBwcmluY2lwbGUtZ3VhcmQtdGhlLWNvbnRleHQtd2luZG93DQpkZXNjcmlwdGlvbjogIkFwcGx5IHdoZW4gY29udGV4dCBpcyBmaWxsaW5nIHVwOiBsYXJnZSBvdXRwdXRzLCBsb25nIGZpbGVzLCByZXBlYXRlZCByZWFkcywgZmFuLW91dCBwbGFubmluZy4gUm91dGUgYnVsayB0byBzdWJhZ2VudHM7IGtlZXAgc3VtbWFyaWVzIGluIHRoZSBtYWluIHRocmVhZCwgbm90IHJhdyBwYXlsb2Fkcy4iDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQojIEd1YXJkIHRoZSBDb250ZXh0IFdpbmRvdw0KDQoqKldoeToqKiBDb250ZXh0IG92ZXJmbG93IGRlZ3JhZGVzIHJlYXNvbmluZyBxdWFsaXR5LCBjcmVhdGVzIGNvbXByZXNzaW9uIGFydGlmYWN0cywgYW5kIGhhbHRzIHByb2dyZXNzLg0KDQoqKlBhdHRlcm46KioNCi0gKipTaXplIHBoYXNlcyBhbmQgY2FwIHNjb3BlLioqIExpbWl0IGZpbGVzIHBlciBwaGFzZSwgc2V0IHR1cm4gYnVkZ2V0cywgYWNjb3VudCBmb3IgbWVjaGFuaXNtIGNvc3RzLg0K
+---
+name: principle-guard-the-context-window
+description: "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads."
+disable-model-invocation: true
+---
+
+# Guard the Context Window
+
+**Why:** Context overflow degrades reasoning quality, creates compression artifacts, and halts progress.
+
+**Pattern:**
+- **Size phases and cap scope.** Limit files per phase, set turn budgets, account for mechanism costs.
